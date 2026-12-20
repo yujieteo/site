@@ -1,8 +1,27 @@
+### Open-set axioms let continuity and compactness work without distance
+
+**Remember:** A topology closes open sets under arbitrary unions and finite intersections, freeing continuity from metrics.
+
+*Makes the theorem clean to state or prove.* Rank \#2. MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)). arXiv math.GN. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A topology on a set X is a family of subsets called open sets containing ∅ and X, closed under arbitrary unions and finite intersections. A topological space is a set equipped with a topology.
+
+**Problem.** Continuity, connectedness, and compactness can be defined and proved in full generality on arbitrary spaces—including non-metrizable function spaces and Zariski spectra—without choosing a metric.
+
+**How the definition helps.** Abstracting only the union and finite-intersection rules of metric open balls removes every numerical distance from topological proofs (our own). Preimages preserve all unions and intersections, so open sets pull back cleanly under arbitrary maps (our own). The work moves from estimating ε–δ inequalities to verifying open-set closure axioms (our own).
+
+**Wikipedia:** [Topological space](https://en.wikipedia.org/wiki/Topological_space). It says: “A topology on a set X may be defined as a collection τ of subsets of X, called open sets and satisfying the following axioms: Any arbitrary (finite or infinite) union of members of τ belongs to τ. The intersection of any finite number of members of τ belongs to τ.”
+
+**Sources:**
+
+- Felix Hausdorff, Grundzüge der Mengenlehre (1914)
+- James R. Munkres, Topology (2nd ed., 2000)
+
 ### Interiors commute with finite intersections
 
-**Remember:** The interior of a set is its largest open subset: open, inside the set, and containing every open subset.
+**Remember:** The interior is the largest open subset of A, so finite intersections of interiors are immediately maximal.
 
-*True by definition.* MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)). arXiv math.GN. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4936. MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)). arXiv math.GN. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The interior of a set is its largest open subset: it is open, it lies in the set, and it contains every open subset of the set.
 
@@ -14,11 +33,27 @@
 
 **Sources:** none listed.
 
-### Subspace topology preserves continuity into subsets
+### Product topology makes maps into products continuous coordinatewise
 
-**Remember:** The subspace topology on a subset S has as its open sets all intersections U ∩ S where U is open in the larger space.
+**Remember:** The product topology is the coarsest making projections continuous, so maps into it test coordinate by coordinate.
 
-*True by definition.* MSC 54B05 (Subspaces in general topology). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#179. MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+
+**Definition.** The product topology is the coarsest topology that makes every projection continuous. Its basic open sets fix open sets in finitely many coordinates and leave all other coordinates free.
+
+**Problem.** A map into a product is continuous if and only if each of its coordinate maps is continuous.
+
+**How the definition helps.** The preimage of a basic open set is a finite intersection of preimages under coordinate maps, so it is open when every coordinate map is continuous (our own). Conversely, composing a continuous map with each continuous projection gives continuous coordinates (our own).
+
+**Wikipedia:** [Product topology](https://en.wikipedia.org/wiki/Product_topology), [Box topology](https://en.wikipedia.org/wiki/Box_topology). It says: “It follows from the above universal property that a map f : Y → X is continuous if and only if fᵢ = pᵢ ∘ f is continuous for all i ∈ I.”
+
+**Sources:** none listed.
+
+### Subspace topology makes maps into subsets continuous automatically
+
+**Remember:** Intersecting open sets with S defines the subspace topology, making maps into S continuous iff continuous into X.
+
+*True by definition.* Rank \#1148. MSC 54B05 (Subspaces in general topology). arXiv math.GN. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The subspace topology on a subset S has as its open sets exactly the intersections U ∩ S, where U is open in the larger space.
 
@@ -30,43 +65,29 @@
 
 **Sources:** none listed.
 
-### Finite closed pieces preserve continuity
+### Disjoint union topology makes maps out of a sum continuous componentwise
 
-**Remember:** A map is continuous exactly when the preimage of every closed set is closed, matching the distance definition in metric spaces.
+**Remember:** Declaring a set open in ⊔ X<sub>i</sub> iff each X<sub>i</sub>-slice is open makes maps out of a disjoint union test piece by piece.
 
-*True by definition.* MSC 54C05 (Continuous maps), 54E35. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#3479. MSC 54B10 (Product spaces in general topology), 54B30. arXiv math.GN. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
-**Definition.** A map is continuous exactly when the preimage of every closed set is closed; in metric spaces this agrees with the distance definition.
+**Definition.** The disjoint union (topological sum) ⊔<sub>i ∈ I</sub> X<sub>i</sub> equips the disjoint union of sets with the finest topology making every inclusion X<sub>i</sub> ↪︎ ⊔ X<sub>i</sub> continuous: U is open iff U ∩ X<sub>i</sub> is open in X<sub>i</sub> for all i.
 
-**Problem.** Let finitely many closed sets cover a metric space. A map to another metric space is continuous if its restriction to each set is continuous.
+**Problem.** The disjoint union is the categorical coproduct in Top: a map f : ⊔ X<sub>i</sub> → Y is continuous if and only if its restriction to each summand X<sub>i</sub> is continuous, and each summand embeds as a clopen subspace.
 
-**How the definition helps.** The full preimage of each closed set is the union of its preimages on the pieces (our own). Each such preimage is closed in its piece and hence in the whole space, since the piece is closed (our own). A finite union of closed sets is closed (our own).
+**How the definition helps.** Because the preimage f⁻¹(V) meets each summand in (f\|<sub>X<sub>i</sub></sub>)⁻¹(V), the defining open-slice test turns continuity on the sum into independent checks on each piece in one line (our own). That isolates summands into clopen components and lets local atlases or CW cells assemble via quotients of sums (our own).
 
-**Paper or page:** [Pasting Lemma/Finite Union of Closed Sets](https://proofwiki.org/wiki/Pasting_Lemma/Finite_Union_of_Closed_Sets). It says: “Let I be a finite indexing set.”
+**Wikipedia:** [Disjoint union (topology)](https://en.wikipedia.org/wiki/Disjoint_union_%28topology%29). It says: “the disjoint union (also called the direct sum, free union, free sum, topological sum, or coproduct) of a family of topological spaces is a space formed by equipping the disjoint union of the underlying sets with a natural topology called the disjoint union topology.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Open covers let continuity glue
+- J. R. Munkres, Topology (2000)
 
-**Remember:** A map is continuous when every open set has an open preimage, where a set is open in S if it equals S ∩ U for some open U in the whole space.
+### Open preimages make continuity compose effortlessly
 
-*True by definition.* MSC 54C05 (Continuous maps). arXiv math.GN. Level 1: early undergraduate. Mechanism: Test Against Probes.
+**Remember:** Defining continuity by open preimages makes composition continuous in one line, since (g ∘ f)⁻¹ = f⁻¹ ∘ g⁻¹.
 
-**Definition.** A map is continuous if the preimage of every open set is open. On a subset S, open means S intersected with an open set of the whole space.
-
-**Problem.** A map that is continuous on each member of an open cover is continuous on the whole space.
-
-**How the definition helps.** Each open target set has a preimage that is open on every piece (our own). Each piece is itself open, so those preimages are open in the domain (our own). Their union is the full preimage (our own).
-
-**Paper or page:** [Pasting Lemma/Union of Open Sets](https://proofwiki.org/wiki/Pasting_Lemma/Union_of_Open_Sets). It says: “that is, f ↾ C is continuous.”
-
-**Sources:** none listed.
-
-### Open preimages make continuity compose
-
-**Remember:** A map is continuous when it pulls every open set back to an open set.
-
-*True by definition.* MSC 54C05 (Continuous maps). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#34. MSC 54C05 (Continuous maps). arXiv math.GN. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A map is continuous if it pulls each open set back to an open set.
 
@@ -78,27 +99,65 @@
 
 **Sources:** none listed.
 
-### Compactness keeps nested intersections nonempty
+### Bicontinuous bijections define topological isomorphism
 
-**Remember:** A space is compact when any family of closed sets whose finite selections all intersect has a common point.
+**Remember:** A homeomorphism is a continuous bijection with continuous inverse, matching open sets one-to-one.
 
-*True by definition.* MSC 54D30 (Compactness). arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#354. MSC 54C05 (Continuous maps). arXiv math.GN. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** A space is compact if every family of closed sets in which each finite selection has a common point has a common point overall. Taking complements turns this into the open-cover test.
+**Definition.** A homeomorphism between topological spaces is a continuous bijection whose inverse function is also continuous.
 
-**Problem.** In a compact space, every nested sequence of nonempty closed sets has a common point.
+**Problem.** Homeomorphisms are the isomorphisms of topological spaces, so any property stated purely in terms of open sets is automatically preserved under homeomorphism.
 
-**How the definition helps.** In a nested sequence, each finite selection contains its smallest set, which is nonempty and lies in all the others (our own proof). So the closed-set test gives a point common to the whole sequence.
+**How the definition helps.** Requiring continuity in both directions turns a homeomorphism into a bijection between the two open-set lattices (our own). Because topological properties depend only on open sets, transferring them across a homeomorphism needs no extra proof (our own). The hard work shifts to deciding when two spaces are not homeomorphic via invariants (our own).
 
-**Paper or page:** [Intersection of Closed Subsets satisfying Finite Intersection Property in Compact Space](https://proofwiki.org/wiki/Intersection_of_Closed_Subsets_satisfying_Finite_Intersection_Property_in_Compact_Space). It says: “Suppose that 𝓕 satisfies the finite intersection property. That is, the intersection of every finite subset is non-empty. Then the intersection of 𝓕 is non-empty.”
+**Wikipedia:** [Homeomorphism](https://en.wikipedia.org/wiki/Homeomorphism). It says: “a homeomorphism (from Greek roots meaning "similar shape", named by Henri Poincaré), also called topological isomorphism, or bicontinuous function, is a bijective and continuous function between topological spaces that has a continuous inverse function. Homeomorphisms are the isomorphisms in the category of topological spaces—that is, they are the mappings that preserve all the topological properties of a given space.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Compactness survives continuous images
+- James R. Munkres, Topology (2nd ed., 2000)
 
-**Remember:** A space is compact when every open cover of it has a finite subcover.
+### Continuity on each piece of a finite closed cover glues globally
 
-*True by definition.* MSC 54D30 (Compactness). arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+**Remember:** Testing continuity by closed preimages lets maps agreeing on finitely many closed pieces glue continuously in two lines.
+
+*True by definition.* Rank \#1987. MSC 54C05 (Continuous maps). arXiv math.GN. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A map f : X → Y is continuous iff the preimage of every closed subset C ⊆ Y is closed in X; given a cover X = A₁ ∪ … ∪ A<sub>n</sub> by closed sets, f⁻¹(C) = ⋃<sub>i</sub> (f\|<sub>A<sub>i</sub></sub>)⁻¹(C).
+
+**Problem.** The pasting lemma: if X is covered by finitely many (or a locally finite family of) closed subsets on each of which f is continuous, then f is continuous on X—making path concatenation and piecewise homotopies immediate.
+
+**How the definition helps.** Because closed sets are closed under finite (and locally finite) unions, expressing f⁻¹(C) as the union of its closed intersections with the cover pieces proves closedness immediately (our own). Switching from the open-set to the dual closed-set test is the tiny move that unlocks gluing along shared boundaries where pieces are not open (our own).
+
+**Wikipedia:** [Pasting lemma](https://en.wikipedia.org/wiki/Pasting_lemma). It says: “In topology, the pasting or gluing lemma, and sometimes the gluing rule, is an important result which says that two continuous functions can be "glued together" to create another continuous function. The pasting lemma is crucial to the construction of the fundamental group and fundamental groupoid of a topological space; it allows one to concatenate paths to create a new path.”
+
+**Sources:**
+
+- J. R. Munkres, Topology, §18 (2000)
+
+### Homeomorphism onto the image makes topological embeddings preserve subspace structure
+
+**Remember:** Requiring an injection f : X → Y to be a homeomorphism onto f(X) prevents continuous bijections from collapsing open sets.
+
+*Rules out counterexamples.* Rank \#2719. MSC 54C25 (Embedding), 54B05. arXiv math.GN. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A topological embedding is a continuous injective map f : X → Y that is a homeomorphism from X onto its image f(X) equipped with the subspace topology from Y.
+
+**Problem.** Topological embeddings—unlike mere continuous injections such as \[0, 2π) → S¹—faithfully identify X with a subspace of Y, and a family of maps separating points and closed sets automatically induces an embedding into their product.
+
+**How the definition helps.** Requiring f⁻¹ : f(X) → X to be continuous rules out injections that merge non-convergent nets into convergent ones, ensuring f(U) is relatively open for every open U ⊆ X (our own). The embedding lemma then reduces proving X ↪︎ ∏ Y<sub>i</sub> to checking that the maps separate points from closed sets (our own).
+
+**Wikipedia:** [Embedding](https://en.wikipedia.org/wiki/Embedding). It says: “When some object X is said to be embedded in another object Y, the embedding is given by some injective and structure-preserving map f:X→Y. The precise meaning of "structure-preserving" depends on the kind of mathematical structure of which X and Y are instances.”
+
+**Sources:**
+
+- J. R. Munkres, Topology, §16 (2000)
+
+### Open-cover compactness survives continuous images in one step
+
+**Remember:** Compactness means every open cover has a finite subcover, which pulls back and transfers along continuous maps.
+
+*True by definition.* Rank \#3. MSC 54D30 (Compactness). arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A space is compact if every open cover of it has a finite subcover.
 
@@ -110,59 +169,98 @@
 
 **Sources:** none listed.
 
-### Adding coordinate distances makes distance itself Lipschitz
+### Closed diagonal makes maps into Hausdorff spaces fixed on dense sets
 
-**Remember:** The sum metric on pairs of points adds the coordinate distances d(x, x′) + d(y, y′).
+**Remember:** Hausdorff means equality is a closed condition, so continuous maps agreeing on a dense set agree everywhere.
 
-*True by definition. Confidence: medium.* MSC 54E35 (Metric spaces, metrizability), 54E40. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#134. MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)). arXiv math.GN. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
-**Definition.** The sum metric on pairs of points adds the two coordinate distances: the distance from (x, y) to (x′, y′) is d(x, x′) + d(y, y′).
+**Definition.** A space Y is Hausdorff if the diagonal, the set of pairs (y, y) of equal points, is closed in Y × Y. Equivalently, any two distinct points have disjoint open neighbourhoods.
 
-**Problem.** The distance function on pairs of points is 1-Lipschitz for the sum metric. This means that its change is at most the sum distance between the pairs.
+**Problem.** Let f, g : X → Y be continuous maps that agree on a dense subset A of X. If Y is Hausdorff, then f = g.
 
-**How the definition helps.** The triangle inequality bounds the change in distance by the sum of the two endpoint moves, which is the sum metric (our own). Move one endpoint, then the other, and swap the roles to bound the absolute change (our own).
+**How the definition helps.** The continuous map x ↦ (f(x),g(x)) pulls the closed diagonal back to the set where f and g agree. This closed set contains the dense subset, so it equals X.
 
-**Paper or page:** [Distance Function of Metric Space is Continuous](https://proofwiki.org/wiki/Distance_Function_of_Metric_Space_is_Continuous). It says: “Then the distance function d: A × A → ℝ is a continuous mapping.”
+**nLab:** [Hausdorff space](https://ncatlab.org/nlab/show/Hausdorff+space). It says: “Since E is a closed subset of X and contains a dense subspace i: A ↪︎ X, it must be all of X (as a subset of itself).”
+
+**Sources:**
+
+- [Jérôme Lapuyade-Lahorgue, The epimorphisms of the category Haus are exactly the image-dense morphisms, arXiv:1810.00778 (2018)](https://arxiv.org/abs/1810.00778)
+
+### Connectedness as no map onto two points keeps continuous images connected
+
+**Remember:** A space is connected if no continuous map sends it onto {0, 1}, so continuous images stay connected by composition.
+
+*True by definition.* Rank \#256. MSC 54D05 (Connected and locally connected spaces (general aspects)), 54C05. arXiv math.GN. Level 1: early undergraduate. Mechanism: Test Against Probes.
+
+**Definition.** A space T is connected if there is no continuous map from T onto the discrete space {0, 1}. Equivalently, T is not the union of two nonempty separated sets, which are sets that each miss the closure of the other.
+
+**Problem.** The continuous image of a connected space is connected. As a corollary, a continuous real function on a closed interval has the intermediate value property.
+
+**How the definition helps.** A continuous map from the image onto {0, 1} would compose with f to give one from the connected domain (our own). Closed intervals are connected, and a real image that misses a value between two of its values splits into the parts below and above it (our own).
+
+**Paper or page:** [Equivalence of Definitions of Connected Topological Space/No Union of Separated Sets implies No Continuous Surjection to Discrete Two-Point Space](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Connected_Topological_Space/No_Union_of_Separated_Sets_implies_No_Continuous_Surjection_to_Discrete_Two-Point_Space), [Continuous Image of Connected Space is Connected/Corollary 3](https://proofwiki.org/wiki/Continuous_Image_of_Connected_Space_is_Connected/Corollary_3). It says: “Then there exists no continuous surjection from T onto a discrete two-point space.”
+
+**Sources:**
+
+- [ProofWiki, Equivalence of Definitions of Connected Topological Space/No Union of Separated Sets implies No Continuous Surjection to Discrete Two-Point Space](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Connected_Topological_Space/No_Union_of_Separated_Sets_implies_No_Continuous_Surjection_to_Discrete_Two-Point_Space)
+- [ProofWiki, Continuous Image of Connected Space is Connected/Corollary 3](https://proofwiki.org/wiki/Continuous_Image_of_Connected_Space_is_Connected/Corollary_3)
+
+### Compactness and Hausdorff separation make continuous bijections reversible
+
+**Remember:** Closed sets stay compact and compact sets stay closed, so any continuous compact-to-Hausdorff bijection is open.
+
+*Rules out counterexamples.* Rank \#509. MSC 54D30 (Compactness), 54D10. arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A space is compact if every open cover of it has a finite subcover. A space is Hausdorff if distinct points have disjoint open neighbourhoods.
+
+**Problem.** A continuous bijection from a compact space to a Hausdorff space is a homeomorphism.
+
+**How the definition helps.** Closed subsets of a compact space are compact, continuous images of compact sets are compact, and compact subsets of a Hausdorff space are closed. Hence a continuous map from a compact space to a Hausdorff space sends closed sets to closed sets, so a bijection has a continuous inverse. In our own counterexample, the identity maps the two-point discrete space onto the two-point space whose only open sets are the empty and whole sets. It is continuous, but its inverse is not, since a singleton is open in the domain and not in the target.
+
+**Paper or page:** [Continuous Bijection from Compact to Hausdorff is Homeomorphism](https://proofwiki.org/wiki/Continuous_Bijection_from_Compact_to_Hausdorff_is_Homeomorphism). It says: “Then f is a homeomorphism.”
 
 **Sources:** none listed.
 
-### Distance neighborhoods express every closed set as a countable intersection
+### Finite intersection property keeps nested closed intersections nonempty
 
-**Remember:** The radius-r neighborhood of a nonempty set A consists of points whose infimum distance to points of A is less than r.
+**Remember:** Compactness says closed families whose finite subfamilies meet have a common point, keeping nested chains nonempty.
 
-*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#886. MSC 54D30 (Compactness). arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** The distance from a point to a nonempty set A is the infimum of its distances to the points of A. The radius-r neighborhood of A consists of the points whose distance to A is less than r.
+**Definition.** A space is compact if every family of closed sets in which each finite selection has a common point has a common point overall. Taking complements turns this into the open-cover test.
 
-**Problem.** Every nonempty closed set in a metric space is the intersection of its neighborhoods of radii 1, 1/2, 1/3, and so on. In particular, every closed set is a countable intersection of open sets.
+**Problem.** In a compact space, every nested sequence of nonempty closed sets has a common point.
 
-**How the definition helps.** A point lies in every radius-1/n neighborhood exactly when its distance to A is zero, that is, when it lies in the closure of A (our own). So the intersection is the closure of A, which is A when A is closed (our own). The triangle inequality makes distance to A continuous, so each neighborhood is open (our own). For the empty set, intersect copies of the empty set (our own).
+**How the definition helps.** In a nested sequence, each finite selection contains its smallest set, which is nonempty and lies in all the others (our own proof). So the closed-set test gives a point common to the whole sequence.
 
-**Paper or page:** [Closed Set in Metric Space is G-Delta](https://proofwiki.org/wiki/Closed_Set_in_Metric_Space_is_G-Delta). It says: “Then F is a Gδ set of X.”
-
-**Sources:** none listed.
-
-### Distance to a set needs no nearest point
-
-**Remember:** The distance from a point to a nonempty set is the infimum of its distances to points in the set.
-
-*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The distance from a point to a nonempty set is the infimum of its distances to the points of the set; no nearest point is needed.
-
-**Problem.** Distance to a nonempty subset of a metric space changes by at most the distance moved.
-
-**How the definition helps.** For each point y of A, d(x, y) ≤ d(x, x′) + d(x′, y), so taking the infimum over y gives d(x, A) ≤ d(x, x′) + d(x′, A) (our own). Swapping x and x′ gives the other bound (our own).
-
-**Paper or page:** [Triangle Inequality on Distance from Point to Subset](https://proofwiki.org/wiki/Triangle_Inequality_on_Distance_from_Point_to_Subset). It says: “∀ x, y ∈ A: d(x, H) ≤ d(x, y) + d(y, H)”
+**Paper or page:** [Intersection of Closed Subsets satisfying Finite Intersection Property in Compact Space](https://proofwiki.org/wiki/Intersection_of_Closed_Subsets_satisfying_Finite_Intersection_Property_in_Compact_Space). It says: “Suppose that 𝓕 satisfies the finite intersection property. That is, the intersection of every finite subset is non-empty. Then the intersection of 𝓕 is non-empty.”
 
 **Sources:** none listed.
 
-### Distance zero only for equal points makes every metric space Hausdorff
+### Collapsing indistinguishable points builds a universal T₀ quotient
 
-**Remember:** A metric assigns a nonnegative symmetric distance satisfying the triangle inequality that is zero only for equal points.
+**Remember:** T₀ separates distinct points by some open set, and quotienting indistinguishable points preserves all open sets.
 
-*Rules out counterexamples.* MSC 54E35 (Metric spaces, metrizability), 54D10, 54A20. arXiv math.GN. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4975. MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 54B15. arXiv math.GN. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A space X is Kolmogorov (T₀) if for any two distinct points, at least one has an open neighborhood not containing the other. The Kolmogorov quotient X/∼ identifies points belonging to the exact same open sets.
+
+**Problem.** The Kolmogorov quotient map X → X/∼ induces an isomorphism on open-set lattices and acts as the left adjoint reflector from Top to T₀ spaces, letting topology-lattice properties reduce to T₀ spaces without loss.
+
+**How the definition helps.** Because topologically indistinguishable points always enter and leave every open set together, quotienting them out deletes purely set-theoretic redundancy without changing a single open set or continuous map into any T₀ space (our own). Moreover, T₀ makes the specialization preorder antisymmetric, turning it into a genuine partial order (our own).
+
+**Wikipedia:** [Kolmogorov space](https://en.wikipedia.org/wiki/Kolmogorov_space). It says: “a topological space X is a T0 space or Kolmogorov space (named after Andrey Kolmogorov) if for every pair of distinct points of X, at least one of them has a neighborhood not containing the other. Given any topological space one can construct a T0 space by identifying topologically indistinguishable points. T0 spaces that are not T1 spaces are exactly those spaces for which the specialization preorder is a nontrivial partial order.”
+
+**Sources:**
+
+- S. Willard, General Topology, §13 (1970)
+
+### Zero distance only for equal points makes every metric space Hausdorff
+
+**Remember:** Requiring d(x, y) = 0 only when x = y separates distinct points by disjoint balls of radius d(x, y)/2.
+
+*Rules out counterexamples.* Rank \#94. MSC 54E35 (Metric spaces, metrizability), 54D10, 54A20. arXiv math.GN. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A metric gives every pair of points a nonnegative, symmetric distance that obeys the triangle inequality and is zero exactly for equal points.
 
@@ -178,116 +276,43 @@
 - [ProofWiki, Partition Space is Pseudometrizable](https://proofwiki.org/wiki/Partition_Space_is_Pseudometrizable)
 - [ProofWiki, Partition Topology is not Hausdorff](https://proofwiki.org/wiki/Partition_Topology_is_not_Hausdorff)
 
-### Maximum distance gives coordinatewise convergence
+### Cauchy sequences test convergence without knowing the limit
 
-**Remember:** The maximum metric on a finite product of metric spaces equals the largest of the coordinate distances.
+**Remember:** Cauchy sequences shrink mutual distances below every ε, letting completeness yield limits without knowing them.
 
-*True by definition. Confidence: medium.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#105. MSC 54E50 (Complete metric spaces), 40A05, 97I30. arXiv math.GN, math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** On a finite product of metric spaces, the maximum metric takes the largest of the coordinate distances.
+**Definition.** A sequence in a metric space is Cauchy if its terms eventually stay within any given ε of each other. That is, for every ε &gt; 0 some N gives d(xₘ, xₙ) &lt; ε for all m, n ≥ N. A metric space is complete if every Cauchy sequence converges in it.
 
-**Problem.** In a finite product with the maximum metric, convergence is equivalent to convergence in every coordinate (our own).
+**Problem.** A normed space is complete exactly when every absolutely convergent series in it converges.
 
-**How the definition helps.** The maximum is below ε exactly when every coordinate distance is below ε (our own). If each coordinate converges, take the largest of the finitely many indices needed, and from then on the maximum is small (our own). Conversely, the maximum bounds each coordinate distance (our own).
+**How the definition helps.** Absolute convergence makes the partial sums Cauchy by the triangle inequality, so completeness gives a limit (our own). Conversely, a Cauchy sequence has a subsequence with successive gaps below 2⁻ᵏ, so the gaps form an absolutely convergent series and the subsequence converges (our own). A Cauchy sequence with a convergent subsequence converges to the same limit (our own).
 
-**Paper or page:** [Chebyshev Distance is Metric](https://proofwiki.org/wiki/Chebyshev_Distance_is_Metric). It says: “Then d∞ is a metric.”
-
-**Sources:** none listed.
-
-### Restricted distances give the subspace open sets
-
-**Remember:** The restricted metric on a subset A keeps original distances, so its open sets are unions of balls centered in A cut down to A.
-
-*True by definition. Confidence: medium.* MSC 54E35 (Metric spaces, metrizability), 54B05. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The restricted metric on a subset A keeps the original distances. So a ball in A is an original ball centered in A, cut down to A (our own). A set in A is open for this metric if it is a union of such balls.
-
-**Problem.** The open sets in the restricted metric on A are exactly the intersections of A with open sets of the original space.
-
-**How the definition helps.** Each ball in A is A intersected with an original ball, so a union of them is A intersected with an open set (our own). Conversely, each point of A in an original open set has an original ball around it inside that set (our own). That ball, cut down to A, is a ball in A, so the intersection with A is a union of such balls (our own).
-
-**Wikipedia:** [Metric space](https://en.wikipedia.org/wiki/Metric_space). It says: “An open set is a set which is a neighborhood of all its points.”
-
-**Paper or page:** [Subspace of Metric Space is Metric Space](https://proofwiki.org/wiki/Subspace_of_Metric_Space_is_Metric_Space). It says: “is a metric on H.”
+**Wikipedia:** [Cauchy sequence](https://en.wikipedia.org/wiki/Cauchy_sequence), [Absolute convergence](https://en.wikipedia.org/wiki/Absolute_convergence). It says: “The utility of Cauchy sequences lies in the fact that in a complete metric space (one where all such sequences are known to converge to a limit), the criterion for convergence depends only on the terms of the sequence itself”
 
 **Sources:** none listed.
 
-### Small diameter covers make total boundedness pass to subsets
+### Uniform contraction factor q &lt; 1 forces a unique fixed point in complete spaces
 
-**Remember:** A metric space is totally bounded when finitely many sets of diameter under ε cover it for every ε &gt; 0.
+**Remember:** Requiring d(f(x), f(y)) ≤ q d(x, y) with one q &lt; 1 makes iterates Cauchy and forces a unique fixed point.
 
-*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#187. MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
-**Definition.** A metric space is totally bounded if, for every ε &gt; 0, finitely many sets of diameter less than ε cover it. The diameter of a set is the supremum of the distances within it.
+**Definition.** A contraction of a metric space is a self-map f that shrinks all distances by one common factor q, with 0 ≤ q &lt; 1. That is, d(f(x), f(y)) ≤ q d(x, y) for all x and y.
 
-**Problem.** Every subset of a totally bounded metric space is totally bounded for the restricted metric.
+**Problem.** Every contraction from a nonempty complete metric space to itself has exactly one fixed point.
 
-**How the definition helps.** Intersect each covering set with the subset; the pieces still cover the subset, and their diameters do not grow (our own). Sets instead of balls avoid the need for centers inside the subset (our own).
+**How the definition helps.** Successive steps shrink geometrically, so the iterates form a Cauchy sequence, and completeness and continuity make its limit a fixed point (our own). Two fixed points would satisfy d ≤ q d, so they coincide (our own). The map x ↦ x + 1/(x+1) on \[0, ∞) shrinks every distance but has no fixed point (our own).
 
-**nLab:** [totally bounded space](https://ncatlab.org/nlab/show/totally+bounded+space). It says: “there is a finite open cover 𝒞 of X such that every set in 𝒞 has diameter less than ε.”
-
-**Paper or page:** [Subset of Totally Bounded Metric Space is Totally Bounded](https://proofwiki.org/wiki/Subset_of_Totally_Bounded_Metric_Space_is_Totally_Bounded). It says: “Then A is totally bounded.”
+**Paper or page:** [Banach Fixed-Point Theorem](https://proofwiki.org/wiki/Banach_Fixed-Point_Theorem). It says: “Then there exists a unique fixed point of f.”
 
 **Sources:** none listed.
-
-### Truncating distances keeps both the topology and completeness
-
-**Remember:** The truncated metric min(1, d(x, y)) caps every distance at 1 while leaving distances under 1 unchanged.
-
-*True by definition.* MSC 54E35 (Metric spaces, metrizability), 54E50. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The truncated metric min(1, d(x, y)) caps every distance at one and leaves smaller distances unchanged.
-
-**Problem.** The truncated metric has the same open sets and preserves completeness.
-
-**How the definition helps.** Below radius one the two metrics have the same balls, and open sets, limits and Cauchy sequences depend only on small balls (our own). The triangle inequality survives because capping a sum at one gives at most the sum of the capped terms (our own).
-
-**Paper or page:** [Standard Bounded Metric is Metric/Topological Equivalence](https://proofwiki.org/wiki/Standard_Bounded_Metric_is_Metric/Topological_Equivalence). It says: “d̄ is topologically equivalent to d.”
-
-**Sources:** none listed.
-
-### Unions of balls make arbitrary unions open
-
-**Remember:** In a metric space, an open ball holds points at distance under r from its center, and an open set is any union of open balls.
-
-*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** In a metric space, the open ball of radius r about x is the set of points at distance less than r from x. An open set is any union of open balls.
-
-**Problem.** Every union of open sets in a metric space is open.
-
-**How the definition helps.** A union of open sets is the union of all the balls that make up its members, so it is open (our own).
-
-**Wikipedia:** [Metric space](https://en.wikipedia.org/wiki/Metric_space). It says: “the open sets of M are exactly the unions of open balls.”
-
-**Paper or page:** [Union of Open Sets of Metric Space is Open](https://proofwiki.org/wiki/Union_of_Open_Sets_of_Metric_Space_is_Open). It says: “The union of a set of open sets of M is open in M.”
-
-**Sources:** none listed.
-
-### Zero distance only between equal points makes limits unique
-
-**Remember:** A metric gives pairs of points a nonnegative symmetric distance obeying the triangle inequality that is zero only for equal points.
-
-*Rules out counterexamples.* MSC 54E35 (Metric spaces, metrizability), 54D10, 54A20. arXiv math.GN. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
-
-**Definition.** A metric gives each pair of points a nonnegative symmetric distance that satisfies the triangle inequality and is zero exactly when the points are equal.
-
-**Problem.** In a metric space, a sequence has at most one limit.
-
-**How the definition helps.** If a sequence xₙ converges to x and to y, then d(x,y) ≤ d(x,xₙ) + d(xₙ,y), and the right side tends to zero (our own). Hence d(x,y) = 0 and x = y (our own). In a two-point pseudometric space with all distances zero, a constant sequence converges to both points (our own).
-
-**Paper or page:** [Convergent Sequence in Metric Space has Unique Limit](https://proofwiki.org/wiki/Convergent_Sequence_in_Metric_Space_has_Unique_Limit), [Pseudometric Space is Metric Space iff Kolmogorov](https://proofwiki.org/wiki/Pseudometric_Space_is_Metric_Space_iff_Kolmogorov). It says: “Let ⟨xₙ⟩ be a sequence in M. Then ⟨xₙ⟩ can have at most one limit in M.”
-
-**Sources:**
-
-- [ProofWiki, Convergent Sequence in Metric Space has Unique Limit](https://proofwiki.org/wiki/Convergent_Sequence_in_Metric_Space_has_Unique_Limit)
-- [ProofWiki, Pseudometric Space is Metric Space iff Kolmogorov](https://proofwiki.org/wiki/Pseudometric_Space_is_Metric_Space_iff_Kolmogorov)
 
 ### Uniform continuity preserves Cauchy sequences
 
-**Remember:** A map f between metric spaces is uniformly continuous when each ε &gt; 0 has one δ &gt; 0 keeping d(f(x), f(y)) &lt; ε for all d(x, y) &lt; δ.
+**Remember:** Picking one δ for all points per ε makes uniformly continuous maps send every Cauchy sequence to a Cauchy sequence.
 
-*Rules out counterexamples.* MSC 54E40 (Special maps on metric spaces), 26A15. arXiv math.GN. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#521. MSC 54E40 (Special maps on metric spaces), 26A15. arXiv math.GN. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A map f between metric spaces is uniformly continuous if one closeness bound works everywhere. For every ε &gt; 0 there is δ &gt; 0 such that d(x, y) &lt; δ implies d(f(x), f(y)) &lt; ε for all x, y.
 
@@ -301,43 +326,30 @@
 
 **Sources:** none listed.
 
-### Compactness makes the distance infimum attainable
+### Global Lipschitz bounds give uniform continuity and real extensions
 
-**Remember:** A subset of a metric space is sequentially compact when every sequence in it has a subsequence converging to a point of the subset.
+**Remember:** Bounding d(f(x), f(y)) ≤ K d(x, y) uniformly gives δ = ε/K for uniform continuity and explicit real extensions.
 
-*Rules out counterexamples.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1573. MSC 54E40 (Special maps on metric spaces), 54C20. arXiv math.GN, math.MG. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
-**Definition.** A subset of a metric space is sequentially compact if every sequence in it has a subsequence that converges to a point of the subset.
+**Definition.** A map f between metric spaces is K-Lipschitz continuous if d(f(x), f(y)) ≤ K d(x, y) for all points x, y and a fixed constant K ≥ 0.
 
-**Problem.** Every point of a metric space has a nearest point in each nonempty sequentially compact subset.
+**Problem.** Every Lipschitz map is uniformly continuous, a family with a common Lipschitz constant is equicontinuous, and any K-Lipschitz real function on a subset extends to the whole metric space with the same constant K.
 
-**How the definition helps.** Take points of the set whose distances to x approach the infimum (our own). A subsequence converges to a point of the set, and by continuity of distance that point is at the infimum distance (our own). In metric spaces sequential compactness is the same as compactness (our own). In the open interval (0, 1), distances to zero approach zero without reaching it (our own).
+**How the definition helps.** Choosing δ = ε/K proves uniform continuity and equicontinuity instantly without case analysis (our own). The explicit McShane–Whitney formula inf<sub>u ∈ U</sub> (f(u) + K d(x, u)) extends f to the whole space while preserving the Lipschitz constant K directly from the triangle inequality (our own). The analytical work moves to verifying the global ratio bound K (our own).
 
-**Paper or page:** [Distance from Point to Compact Set in Metric Space is Attained](https://proofwiki.org/wiki/Distance_from_Point_to_Compact_Set_in_Metric_Space_is_Attained). It says: “d(x, A) = d(x, α)”
+**Wikipedia:** [Lipschitz continuity](https://en.wikipedia.org/wiki/Lipschitz_continuity). It says: “Every Lipschitz continuous map is uniformly continuous, and hence continuous. More generally, a set of functions with bounded Lipschitz constant forms an equicontinuous set. ... If U is a subset of the metric space M and f : U → R is a Lipschitz continuous function, there always exist Lipschitz continuous maps M → R that extend f and have the same Lipschitz constant as f”
 
-**Sources:** none listed.
+**Sources:**
 
-### Cauchy sequences test convergence without knowing the limit
+- E. J. McShane, Extension of range of functions, Bull. Amer. Math. Soc. 40 (1934), 837–842
+- Juha Heinonen, Lectures on Analysis on Metric Spaces (2001)
 
-**Remember:** A sequence is Cauchy when for every ε &gt; 0 all terms past some index lie within ε, and a space is complete when every Cauchy sequence converges in it.
+### Sequential closedness characterizes complete subspaces of complete metric spaces
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E50 (Complete metric spaces), 40A05. arXiv math.GN, math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+**Remember:** Defining closed sets by containing all sequence limits makes closed subsets of complete spaces complete.
 
-**Definition.** A sequence in a metric space is Cauchy if its terms eventually stay within any given ε of each other. That is, for every ε &gt; 0 some N gives d(xₘ, xₙ) &lt; ε for all m, n ≥ N. A metric space is complete if every Cauchy sequence converges in it.
-
-**Problem.** A normed space is complete exactly when every absolutely convergent series in it converges.
-
-**How the definition helps.** Absolute convergence makes the partial sums Cauchy by the triangle inequality, so completeness gives a limit (our own). Conversely, a Cauchy sequence has a subsequence with successive gaps below 2⁻ᵏ, so the gaps form an absolutely convergent series and the subsequence converges (our own). A Cauchy sequence with a convergent subsequence converges to the same limit (our own).
-
-**Wikipedia:** [Cauchy sequence](https://en.wikipedia.org/wiki/Cauchy_sequence), [Absolute convergence](https://en.wikipedia.org/wiki/Absolute_convergence). It says: “The utility of Cauchy sequences lies in the fact that in a complete metric space (one where all such sequences are known to converge to a limit), the criterion for convergence depends only on the terms of the sequence itself”
-
-**Sources:** none listed.
-
-### Sequential closedness keeps subspaces complete
-
-**Remember:** A subset of a metric space is closed when it contains the limit of every sequence in it that converges in the whole space.
-
-*True by definition.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2754. MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A subset of a metric space is closed if it contains the limit of each of its sequences that converges in the whole space.
 
@@ -349,198 +361,11 @@
 
 **Sources:** none listed.
 
-### The supremum metric is complete
-
-**Remember:** The supremum metric on bounded real functions is d(f, g) = sup \|f − g\|, the least upper bound of \|f(x) − g(x)\| over all points.
-
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces), 40A30. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The supremum metric on the bounded real functions on a nonempty set is d(f, g) = sup \|f − g\|. This is the least upper bound of the differences \|f(x) − g(x)\| over all points x. So a small distance means a small error at every point at once.
-
-**Problem.** Every Cauchy sequence for the supremum metric on bounded real functions converges in that metric to a bounded function.
-
-**How the definition helps.** A Cauchy sequence for this metric is Cauchy at each point, so it has a pointwise limit because ℝ is complete (our own). Letting one index tend to infinity keeps each uniform bound \|fₘ − fₙ\| ≤ ε, which gives uniform convergence (our own). The limit lies within one unit of a bounded term, so it is bounded (our own).
-
-**nLab:** [uniform convergence](https://ncatlab.org/nlab/show/uniform+convergence). It says: “every Cauchy sequence of functions converges uniformly.”
-
-**Paper or page:** [Sequence of Functions is Uniformly Cauchy iff Uniformly Convergent](https://proofwiki.org/wiki/Sequence_of_Functions_is_Uniformly_Cauchy_iff_Uniformly_Convergent). It says: “Let ⟨fₙ⟩ be a sequence of real functions S → ℝ.”
-
-**Sources:** none listed.
-
-### Uniform gaps make discrete metric spaces complete
-
-**Remember:** A metric space is uniformly discrete when one gap r &gt; 0 separates all distinct points with d(x, y) ≥ r.
-
-*Rules out counterexamples.* MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A metric space is uniformly discrete if one positive gap separates all pairs of different points. That is, some r &gt; 0 has d(x, y) ≥ r whenever x ≠ y.
-
-**Problem.** Every uniformly discrete metric space is complete, meaning that every Cauchy sequence converges in the space. A discrete space can fail this test.
-
-**How the definition helps.** A Cauchy sequence eventually has all terms closer than r, so its terms are eventually equal and it converges (our own). The set {1, 1/2, 1/3, …} is discrete, but its sequence 1/n is Cauchy with no limit in the set (our own).
-
-**Wikipedia:** [Discrete space](https://en.wikipedia.org/wiki/Discrete_space). It says: “The topology underlying a metric space can be discrete, without the metric being uniformly discrete”
-
-**Sources:** none listed.
-
-### Uniform shrinking gives fixed points
-
-**Remember:** A contraction is a self-map f satisfying d(f(x), f(y)) ≤ q d(x, y) for all x, y and some fixed factor 0 ≤ q &lt; 1.
-
-*Rules out counterexamples.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A contraction of a metric space is a self-map f that shrinks all distances by one common factor q, with 0 ≤ q &lt; 1. That is, d(f(x), f(y)) ≤ q d(x, y) for all x and y.
-
-**Problem.** Every contraction from a nonempty complete metric space to itself has exactly one fixed point.
-
-**How the definition helps.** Successive steps shrink geometrically, so the iterates form a Cauchy sequence, and completeness and continuity make its limit a fixed point (our own). Two fixed points would satisfy d ≤ q d, so they coincide (our own). The map x ↦ x + 1/(x+1) on \[0, ∞) shrinks every distance but has no fixed point (our own).
-
-**Paper or page:** [Banach Fixed-Point Theorem](https://proofwiki.org/wiki/Banach_Fixed-Point_Theorem). It says: “Then there exists a unique fixed point of f.”
-
-**Sources:** none listed.
-
-### Uniformly equivalent metrics preserve completeness
-
-**Remember:** Two metrics are uniformly equivalent when the identity map between them is uniformly continuous in both directions.
-
-*Rules out counterexamples. Confidence: medium.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Two metrics d and e on a set are uniformly equivalent if the identity map is uniformly continuous in both directions. That is, for every ε &gt; 0 some δ &gt; 0 makes e(x, y) &lt; ε whenever d(x, y) &lt; δ. The same holds with d and e exchanged.
-
-**Problem.** If two metrics are uniformly equivalent, either both are complete or neither is complete.
-
-**How the definition helps.** Uniformly continuous maps send Cauchy sequences to Cauchy sequences, so the two metrics have the same Cauchy sequences (our own). They also have the same limits, so completeness passes both ways (our own). Topological equivalence is not enough: on ℝ, the usual distance and \|arctan x − arctan y\| give the same open sets (our own). The positive integers are Cauchy only for the second and have no limit there (our own).
-
-**Wikipedia:** [Equivalence of metrics](https://en.wikipedia.org/wiki/Equivalence_of_metrics). It says: “or all uniformly continuous maps, obtaining uniform equivalence.”
-
-**Sources:** none listed.
-
-### Regular open sets form a Boolean algebra where open sets do not
-
-**Remember:** An open set is regular open when it equals the interior of its closure.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)), 06E10. arXiv math.GN, math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An open set U is regular open if it equals the interior of its closure. Equivalently, taking the interior of the complement twice gives back U (our own). For example, (0, 1) ∪ (1, 2) is not regular open, because the interior of its closure is (0, 2) (our own).
-
-**Problem.** The regular open sets of any space X form a complete Boolean algebra. In it, the complement of U is the interior of X ∖ U.
-
-**How the definition helps.** Regular open sets are exactly the open sets U with ¬¬U = U, where ¬U is the interior of X ∖ U (our own). The open sets form a complete Heyting algebra with negation ¬, and its elements with ¬¬U = U always form a complete Boolean algebra (our own). There the complement of U is ¬U, and the join of a family is the interior of the closure of its union (our own).
-
-**Wikipedia:** [Regular open set](https://en.wikipedia.org/wiki/Regular_open_set). It says: “The collection of all regular open sets in X forms a complete Boolean algebra”
-
-**Sources:** none listed.
-
-### The boundary obeys the Leibniz rule on closed sets
-
-**Remember:** The boundary ∂S of a set S is its closure minus its interior, which equals S minus its interior when S is closed.
-
-*Rules out counterexamples.* MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)), 54B10, 06D20. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The boundary ∂S of a subset S is its closure minus its interior, so for a closed set it is the set minus its interior.
-
-**Problem.** For closed subsets A and B, the boundary satisfies the Leibniz rule ∂(A × B) = (∂A × B) ∪ (A × ∂B). It has the same shape as the product rule for derivatives.
-
-**How the definition helps.** For closed A and B, the product is closed with interior int A × int B, so its boundary is A × B minus that interior (our own). These are the points with at least one coordinate on its factor’s boundary (our own). For A = B = (0,1), the corner (0,0) lies in ∂(A × B) but in neither term (our own).
-
-**nLab:** [boundary](https://ncatlab.org/nlab/show/boundary). It says: “Notice the conclusion must fail if A, B are not closed, since in this case (∂A × B) ∪ (A × ∂B) is not closed (it doesn't include ∂A × ∂B).”
-
-**Sources:**
-
-- [M. Zarycki, Quelque notions fondamentales de l'Analysis Situs au point de vue de l'Algèbre de la Logique, Fundamenta Mathematicae 9 (1927) 3–15](https://matwbn.icm.edu.pl/ksiazki/fm/fm9/fm912.pdf)
-
-### A countable local base lets sequences detect closure
-
-**Remember:** A space is first-countable when each point has a countable list of open neighborhoods, one inside every neighborhood of the point.
-
-*Rules out counterexamples.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D70. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A space is first-countable if each point has a countable list of open neighborhoods such that every neighborhood of the point contains one of them. Intersecting the first n of them makes the list shrink.
-
-**Problem.** In a first-countable space, a point lies in the closure of a set exactly when some sequence from that set converges to it.
-
-**How the definition helps.** Pick a point of the set in each shrinking neighborhood of a closure point, and the sequence eventually enters every neighborhood. Without first countability this fails: take an uncountable space whose nonempty open sets are the sets with countable complement (our own counterexample). There a point x lies in the closure of the other points. Yet removing the values of any sequence that avoids x leaves a neighborhood of x.
-
-**Wikipedia:** [First-countable space](https://en.wikipedia.org/wiki/First-countable_space). It says: “every first-countable space is a Fréchet-Urysohn space”
-
-**Sources:** none listed.
-
-### Bourbaki's limit of a function gives the chain rule without exceptions
-
-**Remember:** For c in the closure of D, f has Bourbaki limit L at c when every neighborhood V of L contains f(U ∩ D) for some unpunctured neighborhood U of c.
-
-*Rules out counterexamples.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54C05. arXiv math.GN, math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** Let c lie in the closure of the domain D of f. Then f tends to L at c in Bourbaki’s sense if every neighborhood V of L contains f(U ∩ D) for some neighborhood U of c. Unlike the usual limit, U is not punctured, so f(c) must lie in every such V when c ∈ D (our own).
-
-**Problem.** If g tends to b at c and f tends to L at b in Bourbaki’s sense, then f ∘ g tends to L at c. At a point c of its domain, f is continuous exactly when f tends to f(c) at c in Bourbaki’s sense.
-
-**How the definition helps.** Pull a neighborhood of L back first through the condition for f, then through that for g (our own). With L = f(c), the condition is the neighborhood test for continuity (our own). The punctured limit fails for g ≡ 0 with f(0) = 0 and f(u) = 1 elsewhere (our own). There f tends to 1 at zero in the punctured sense, yet f ∘ g ≡ 0 (our own).
-
-**nLab:** [limit of a function](https://ncatlab.org/nlab/show/limit+of+a+function). It says: “Using the Bourbaki definition, the limit of a composite function f ∘ g approaching c is equal to the limit of f approaching the limit of g approaching c, if the latter exists”
-
-**Sources:** none listed.
-
-### Nets detect the Hausdorff property through unique limits
-
-**Remember:** A net is a map from a nonempty preordered set where any two indices share an upper bound, converging to x when every neighborhood of x contains all later values.
-
-*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A net is a function on a directed set, a nonempty preordered set in which any two indices have a common upper bound. It converges to x if each neighborhood of x contains all values from some index onward.
-
-**Problem.** A space is Hausdorff if and only if every convergent net in it has exactly one limit. With sequences in place of nets, only one direction holds.
-
-**How the definition helps.** Two disjoint neighborhoods would each hold a tail, and a common upper bound of the two tail indices would put a value in both (our own). For inseparable points, index by pairs of their neighborhoods under reverse inclusion and pick a point in each intersection, giving a net that converges to both (our own). An uncountable space with the cocountable topology is not Hausdorff, yet its convergent sequences are eventually constant (our own).
-
-**Wikipedia:** [Net (mathematics)](https://en.wikipedia.org/wiki/Net_%28mathematics%29), [Hausdorff space](https://en.wikipedia.org/wiki/Hausdorff_space). It says: “Thus the uniqueness of the limit is equivalent to the Hausdorff condition on the space, and indeed this may be taken as the definition.”
-
-**Sources:**
-
-- [Moore, E. H. and Smith, H. L. (1922). A General Theory of Limits. American Journal of Mathematics 44(2), 102–121.](https://doi.org/10.2307/2370388)
-- [van Douwen, E. K. (1993). An anti-Hausdorff Fréchet space in which convergent sequences have unique limits. Topology and its Applications 51(2), 147–158.](https://doi.org/10.1016/0166-8641(93)90147-6)
-
-### Nets make continuity mean preserving limits in every space
-
-**Remember:** A net is indexed by a nonempty preordered set where pairs of indices have upper bounds, converging to x when every neighborhood of x holds a tail.
-
-*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A net is a family of points indexed by a directed set: a nonempty preordered set where any two indices have a common upper bound. One directed set is the neighbourhoods of a point, ordered by reverse inclusion (our own). A net converges to x if each neighbourhood of x contains all its points from some index onward.
-
-**Problem.** A function f between any two spaces is continuous exactly when it sends each net converging to x to a net converging to f(x). Also, a point is in the closure of a set exactly when some net in the set converges to it.
-
-**How the definition helps.** Because neighbourhoods can serve as indices, a net can approach a point through every neighbourhood at once (our own). Choosing a point in each neighbourhood gives a net in the set at a closure point, and a bad net where continuity fails (our own). Conversely, continuity pulls neighbourhoods back to neighbourhoods, so it preserves net limits (our own).
-
-**Wikipedia:** [Net (mathematics)](https://en.wikipedia.org/wiki/Net_%28mathematics%29). It says: “it is necessary to allow for directed sets other than just the natural numbers if X is not a first-countable space (or not a sequential space).”
-
-**Sources:**
-
-- [Moore, E. H. and Smith, H. L. (1922). A General Theory of Limits. American Journal of Mathematics 44(2), 102–121.](https://doi.org/10.2307/2370388)
-
-### Subnets are chosen so that compactness means convergent subnets
-
-**Remember:** A subnet of a net x is a net in the same space that lies from some index onward in every set that x eventually stays in.
-
-*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A subnet of a net x is a net y in the same space that is eventually in every set that x is eventually in. A net is eventually in a set if all its values from some index on lie in that set.
-
-**Problem.** A space is compact if and only if every net in it has a convergent subnet.
-
-**How the definition helps.** The sets that x is eventually in form its tail filter, so a subnet of x is a net with a larger tail filter (our own). Every proper filter is the tail filter of some net, so adding the neighbourhoods of a cluster point of x gives a convergent subnet (our own). A space is compact exactly when every proper filter has a cluster point (our own). So the filter criterion becomes the net criterion (our own).
-
-**nLab:** [subnet](https://ncatlab.org/nlab/show/subnet), [net](https://ncatlab.org/nlab/show/net). It says: “The point of the definition is to ensure that in classical mathematics, compact spaces are equivalently those for which every net has a converging subnet.”
-
-**Sources:**
-
-- [J. L. Kelley, Convergence in topology, Duke Mathematical Journal 17 (1950)](https://doi.org/10.1215/S0012-7094-50-01726-1)
-
 ### Ultrafilters turn Tychonoff's theorem into a short argument
 
-**Remember:** An ultrafilter on X is closed under finite intersections and supersets, holds exactly one of A and X ∖ A for each A ⊆ X, and converges to x when it holds all neighborhoods of x.
+**Remember:** Ultrafilters decide every subset and push forward cleanly, reducing product compactness to coordinate limits.
 
-*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#406. MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An ultrafilter on X is a family of subsets, closed under finite intersections and supersets, that picks a side of every split. That is, for each A ⊆ X it contains exactly one of A and X ∖ A. It converges to x if it contains every neighbourhood of x.
 
@@ -555,241 +380,187 @@
 - [Cartan, H. (1937). Théorie des filtres. Comptes rendus de l'Académie des sciences 205, 595–598.](http://gallica.bnf.fr/ark:/12148/bpt6k3157c/f594.image)
 - [Kelley, J. L. (1950). Convergence in topology. Duke Mathematical Journal 17(3), 277–283.](https://doi.org/10.1215/S0012-7094-50-01726-1)
 
-### Coordinatewise continuity lets paths join points in a product
+### Nets make continuity mean preserving limits in every space
 
-**Remember:** The product topology is the coarsest topology making all projections continuous, with basic open sets restricting finitely many coordinates to open sets.
+**Remember:** Indexing by arbitrary directed sets lets nets characterize closure, continuity, and Hausdorffness in every space.
 
-*True by definition.* MSC 54B10 (Product spaces in general topology), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#1015. MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 40J05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
-**Definition.** The product topology is the coarsest topology that makes each coordinate projection continuous. Its basic open sets restrict finitely many coordinates to open sets and leave the other coordinates free.
+**Definition.** A net is a family of points indexed by a directed set: a nonempty preordered set where any two indices have a common upper bound. One directed set is the neighbourhoods of a point, ordered by reverse inclusion (our own). A net converges to x if each neighbourhood of x contains all its points from some index onward.
 
-**Problem.** A nonempty product is path-connected, meaning any two points are joined by a path, exactly when each factor is path-connected.
+**Problem.** A function f between any two spaces is continuous exactly when it sends each net converging to x to a net converging to f(x). Also, a point is in the closure of a set exactly when some net in the set converges to it.
 
-**How the definition helps.** A map into the product, such as a path from \[0,1\], is continuous exactly when every coordinate map is. This coordinate test holds because a basic open set restricts only finitely many coordinates, so its preimage is a finite intersection of open sets (our own). So a tuple of paths, one per coordinate and all on the same time parameter, is a path in the product. Conversely, projecting a path between two tuples gives a path between their coordinates.
+**How the definition helps.** Because neighbourhoods can serve as indices, a net can approach a point through every neighbourhood at once (our own). Choosing a point in each neighbourhood gives a net in the set at a closure point, and a bad net where continuity fails (our own). Conversely, continuity pulls neighbourhoods back to neighbourhoods, so it preserves net limits (our own).
 
-**Paper or page:** [Product Space is Path-connected iff Factor Spaces are Path-connected](https://proofwiki.org/wiki/Product_Space_is_Path-connected_iff_Factor_Spaces_are_Path-connected). It says: “is a path-connected space”
-
-**Sources:** none listed.
-
-### Finite coordinate restrictions keep arbitrary products connected
-
-**Remember:** In the product topology, open sets are unions of basic open sets that restrict finitely many coordinates to open sets and leave the rest free.
-
-*Rules out counterexamples.* MSC 54B10 (Product spaces in general topology), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
-
-**Definition.** In the product topology, a basic open set restricts only finitely many coordinates to open sets and leaves every other coordinate free. The open sets are the unions of these basic sets.
-
-**Problem.** An arbitrary product of connected spaces is connected in the product topology.
-
-**How the definition helps.** So every nonempty open set contains a point that differs from a fixed point b in only finitely many coordinates, and these points are dense. They form a union of connected finite products that all contain b, so the union is connected and so is its closure, the whole product. In our own box example, moving every coordinate of a real sequence by less than one keeps it bounded or unbounded, so ℝᴺ splits.
-
-**Wikipedia:** [Box topology](https://en.wikipedia.org/wiki/Box_topology). It says: “The box topology is neither compact nor connected”
-
-**Sources:** none listed.
-
-### Finite coordinate restrictions keep countable products second-countable
-
-**Remember:** A space is second-countable when countably many open sets form a base, and basic open sets in a product restrict finitely many coordinates to factor base sets.
-
-*Rules out counterexamples.* MSC 54B10 (Product spaces in general topology), 54D70. arXiv math.GN. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
-
-**Definition.** A space is second-countable if countably many open sets form a base, so that every open set is a union of some of them. In the product topology, a basic open set restricts only finitely many coordinates, each to a basic open set of its factor.
-
-**Problem.** A countable product of second-countable spaces is second-countable.
-
-**How the definition helps.** Countably many factors with countable bases give only countably many finite lists of restrictions, and these lists form a base for the product. Our own counterexample uses the box topology, which allows restrictions on every coordinate. On binary sequences it makes each singleton open, so any base must contain uncountably many singletons.
-
-**Paper or page:** [Countable Product of Second-Countable Spaces is Second-Countable](https://proofwiki.org/wiki/Countable_Product_of_Second-Countable_Spaces_is_Second-Countable). It says: “is also second-countable.”
-
-**Sources:** none listed.
-
-### Finite restrictions in the product topology let Tychonoff's theorem hold
-
-**Remember:** Basic open sets in the product topology restrict finitely many coordinates to open sets, whereas the box topology allows open restrictions in every coordinate.
-
-*Rules out counterexamples.* MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
-
-**Definition.** In the product topology, a basic open set restricts only finitely many coordinates and leaves the rest free. The box topology instead allows an open restriction in every coordinate.
-
-**Problem.** Every product of compact spaces is compact in the product topology. An infinite box product of compact spaces can fail compactness, connectedness or metrizability.
-
-**How the definition helps.** With finitely many restrictions, a product ultrafilter converges to any tuple of coordinate limits, so compactness follows from the ultrafilter criterion (our own). The countable box product of two-point discrete spaces is discrete and infinite, so it is not compact (our own). In the box product \[0,1\]ᴺ, the sequences that tend to zero form an open and closed proper subset, so it is not connected (our own). Shrinking the nth box in coordinate n defeats any countable neighbourhood base at zero, so this box product is not metrizable (our own).
-
-**Wikipedia:** [Box topology](https://en.wikipedia.org/wiki/Box_topology), [Product topology](https://en.wikipedia.org/wiki/Product_topology). It says: “In particular, if all the component spaces are compact, the box topology on their Cartesian product will not necessarily be compact, although the product topology on their Cartesian product will always be compact.”
+**Wikipedia:** [Net (mathematics)](https://en.wikipedia.org/wiki/Net_%28mathematics%29). It says: “it is necessary to allow for directed sets other than just the natural numbers if X is not a first-countable space (or not a sequential space).”
 
 **Sources:**
 
-- [Tychonoff, A. (1935). Über einen Funktionenraum. Mathematische Annalen 111, 762–766.](https://doi.org/10.1007/BF01472255)
+- [Moore, E. H. and Smith, H. L. (1922). A General Theory of Limits. American Journal of Mathematics 44(2), 102–121.](https://doi.org/10.2307/2370388)
 
-### Open rectangles make product projections open
+### Nets detect Hausdorff separation through unique limits
 
-**Remember:** Open sets in the product topology on X × Y are unions of open rectangles U × V with U open in X and V open in Y.
+**Remember:** Directed-set nets replace sequences so every space is Hausdorff iff every convergent net has one limit.
 
-*True by definition.* MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3692. MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
-**Definition.** The open sets of the product topology on X × Y are the unions of open rectangles. An open rectangle is a set U × V with U open in X and V open in Y.
+**Definition.** A net is a function on a directed set, a nonempty preordered set in which any two indices have a common upper bound. It converges to x if each neighborhood of x contains all values from some index onward.
 
-**Problem.** Each coordinate projection from X × Y to a factor sends open sets to open sets.
+**Problem.** A space is Hausdorff if and only if every convergent net in it has exactly one limit. With sequences in place of nets, only one direction holds.
 
-**How the definition helps.** A nonempty open rectangle U × V projects onto its open side U, and the empty rectangle projects onto ∅. Images preserve unions, so every open set projects to an open set.
+**How the definition helps.** Two disjoint neighborhoods would each hold a tail, and a common upper bound of the two tail indices would put a value in both (our own). For inseparable points, index by pairs of their neighborhoods under reverse inclusion and pick a point in each intersection, giving a net that converges to both (our own). An uncountable space with the cocountable topology is not Hausdorff, yet its convergent sequences are eventually constant (our own).
 
-**Paper or page:** [Projection from Product Topology is Open and Continuous](https://proofwiki.org/wiki/Projection_from_Product_Topology_is_Open_and_Continuous). It says: “are open and continuous.”
-
-**Sources:** none listed.
-
-### The product topology makes maps into a product continuous coordinatewise
-
-**Remember:** The product topology is the coarsest topology making every projection continuous, generated by sets fixing open sets in finitely many coordinates.
-
-*True by definition.* MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** The product topology is the coarsest topology that makes every projection continuous. Its basic open sets fix open sets in finitely many coordinates and leave all other coordinates free.
-
-**Problem.** A map into a product is continuous if and only if each of its coordinate maps is continuous.
-
-**How the definition helps.** The preimage of a basic open set is a finite intersection of preimages under coordinate maps, so it is open when every coordinate map is continuous (our own). Conversely, composing a continuous map with each continuous projection gives continuous coordinates (our own).
-
-**Wikipedia:** [Product topology](https://en.wikipedia.org/wiki/Product_topology), [Box topology](https://en.wikipedia.org/wiki/Box_topology). It says: “It follows from the above universal property that a map f : Y → X is continuous if and only if fᵢ = pᵢ ∘ f is continuous for all i ∈ I.”
-
-**Sources:** none listed.
-
-### Closed classes make a quotient space have closed points
-
-**Remember:** In a quotient space, a set of classes is closed exactly when their union is closed in the original space, and a space is T₁ when each point is closed.
-
-*True by definition.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** In a quotient space, a set of classes is closed exactly when the union of those classes is closed in the original space. A space is T₁ if each single point is a closed set.
-
-**Problem.** A quotient space is T₁ exactly when every class is closed in the original space.
-
-**How the definition helps.** A point of the quotient is closed exactly when its class, which is its preimage, is closed in the original space.
-
-**Wikipedia:** [Quotient space (topology)](https://en.wikipedia.org/wiki/Quotient_space_%28topology%29). It says: “is a T₁ space if and only if every equivalence class of ∼ is closed in X.”
-
-**Sources:** none listed.
-
-### Closed quotient maps preserve Hausdorff separation from compact spaces
-
-**Remember:** A closed quotient map is a quotient map that sends every closed set to a closed set.
-
-*Rules out counterexamples.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A quotient map q is closed if it sends closed sets to closed sets.
-
-**Problem.** A quotient of a compact Hausdorff space is Hausdorff exactly when the quotient map is closed.
-
-**How the definition helps.** If q is closed and U is an open set containing a class, the points whose whole class lies in U form an open set. Classes are closed, so normality separates two of them by open sets, and these shrink to disjoint open sets of the quotient. Conversely, closed sets are compact, and their compact images are closed in a Hausdorff quotient. In our own counterexample, collapsing (0,1\] in \[0,1\] gives a non-Hausdorff quotient, since the collapsed point has a preimage that is not closed.
-
-**nLab:** [quotient projections out of compact Hausdorff spaces are closed precisely if the codomain is Hausdorff](https://ncatlab.org/nlab/show/quotient+projections+out+of+compact+Hausdorff+spaces+are+closed+precisely+if+the+codomain+is+Hausdorff). It says: “These are now clearly disjoint open neighbourhoods”
-
-**Sources:** none listed.
-
-### Closed relations give Hausdorff open quotients
-
-**Remember:** A closed equivalence relation on Y has its equivalent pairs closed in Y × Y, and an open quotient map sends open sets to open sets.
-
-*Rules out counterexamples.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54C10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An equivalence relation on a space Y is closed if the set of equivalent pairs is closed in Y × Y. So every inequivalent pair has an open rectangle U × V around it that contains no equivalent pair (our own). The quotient map is open if it sends open sets to open sets.
-
-**Problem.** The quotient by a closed equivalence relation is Hausdorff whenever the quotient map is open.
-
-**How the definition helps.** No point of U is equivalent to one of V, so the open map sends U and V to disjoint open sets around the two classes (our own). Identifying matching nonzero points of two real lines gives an open quotient map with two origins that cannot be separated (our own). There the relation is not closed, because the origin pair is a limit of equivalent pairs (our own).
-
-**Paper or page:** [A converse theorem for hyperbolic surface spectra and the conformal bootstrap](https://arxiv.org/abs/2509.17935v1). It says: “Let Y be a topological space, and ∼ a closed equivalence relation on Y such that the quotient map Y → Y/∼ is open. Then Y/∼ is Hausdorff.”
-
-**Sources:** none listed.
-
-### Joining the endpoints in the quotient topology gives a circle
-
-**Remember:** In the quotient of \[0, 1\] gluing 0 and 1 into one point, a set is open exactly when its preimage in \[0, 1\] is open.
-
-*Makes the theorem clean to state or prove.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54C05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The quotient space of \[0,1\] with its endpoints glued has one point for {0,1} and one point for each other t. In the quotient topology, a set of these points is open exactly when its preimage in \[0,1\] is open.
-
-**Problem.** Identifying the endpoints of \[0,1\] gives a space homeomorphic to the unit circle in the plane.
-
-**How the definition helps.** A map out of the quotient is continuous exactly when the corresponding map from \[0,1\] is. The map t ↦ (cos 2πt, sin 2πt) takes equal values exactly at 0 and 1, so it gives a continuous bijection from the quotient onto the circle. The quotient is compact as an image of \[0,1\], and the circle is Hausdorff. A continuous bijection from a compact space to a Hausdorff space is a homeomorphism.
-
-**nLab:** [quotient projections out of compact Hausdorff spaces are closed precisely if the codomain is Hausdorff](https://ncatlab.org/nlab/show/quotient+projections+out+of+compact+Hausdorff+spaces+are+closed+precisely+if+the+codomain+is+Hausdorff). It says: “the above map is in fact a homeomorphism”
-
-**Sources:** none listed.
-
-### Open or closed surjections recover the quotient topology
-
-**Remember:** A quotient map is an onto continuous map where a target set is open, or equivalently closed, as soon as its preimage is.
-
-*True by definition.* MSC 54B15 (Quotient spaces, decompositions in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A quotient map is an onto continuous map f such that a set V in the target is open as soon as f⁻¹(V) is open. Equivalently, V is closed as soon as f⁻¹(V) is closed.
-
-**Problem.** An onto continuous map is a quotient map if it sends open sets to open sets or closed sets to closed sets.
-
-**How the definition helps.** Because f is onto, V = f(f⁻¹(V)) for every set V in the target. So if f is open and f⁻¹(V) is open, then V is open. The closed case is the same argument with closed sets.
-
-**Paper or page:** [Continuous Open Surjective Mapping is Quotient Mapping](https://proofwiki.org/wiki/Continuous_Open_Surjective_Mapping_is_Quotient_Mapping), [Continuous Closed Surjective Mapping is Quotient Mapping](https://proofwiki.org/wiki/Continuous_Closed_Surjective_Mapping_is_Quotient_Mapping). It says: “Then f is a quotient mapping.”
-
-**Sources:** none listed.
-
-### The open preimage test makes quotient maps compose
-
-**Remember:** A quotient map is an onto map for which a target set is open exactly when its preimage is open.
-
-*True by definition.* MSC 54B15 (Quotient spaces, decompositions in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A quotient map is an onto map for which a set in the target is open exactly when its preimage is open.
-
-**Problem.** The composite of two quotient maps is a quotient map.
-
-**How the definition helps.** For quotient maps f and then g, a set V is open exactly when g⁻¹(V) is open, which holds exactly when f⁻¹(g⁻¹(V)) = (g ∘ f)⁻¹(V) is open. The composite is also onto.
-
-**Paper or page:** [Composite of Quotient Mappings in Topology is Quotient Mapping](https://proofwiki.org/wiki/Composite_of_Quotient_Mappings_in_Topology_is_Quotient_Mapping). It says: “Then g ∘ f : S₁ → S₃ is a quotient mapping.”
-
-**Sources:** none listed.
-
-### Distance functions represent Hausdorff distance
-
-**Remember:** For nonempty compact A, B ⊂ ℝⁿ, the distance function d<sub>A</sub>(x) is the distance from x to A, with uniform distance sup<sub>x</sub> \|d<sub>A</sub>(x) − d<sub>B</sub>(x)\|.
-
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.MG, cs.CG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The distance function of a nonempty compact set A in ℝⁿ is d<sub>A</sub>, where d<sub>A</sub>(x) is the distance from x to A. The uniform distance between two distance functions d<sub>A</sub> and d<sub>B</sub> is the supremum of \|d<sub>A</sub>(x) − d<sub>B</sub>(x)\| over all x.
-
-**Problem.** The uniform distance between d<sub>A</sub> and d<sub>B</sub> equals the Hausdorff distance d<sub>H</sub>(A,B), the least r with each set within r of the other. So the triangle inequality for d<sub>H</sub> is the triangle inequality of the uniform norm.
-
-**How the definition helps.** For every x, d<sub>A</sub>(x) ≤ d<sub>B</sub>(x) + d<sub>H</sub>(A,B), so the gap is at most d<sub>H</sub> (our own). On points a of A the gap is d<sub>B</sub>(a), whose supremum is one directed distance, and symmetrically on B (our own). So the two distances are equal, and the uniform-norm triangle inequality passes to d<sub>H</sub> (our own).
-
-**nLab:** [Hausdorff metric](https://ncatlab.org/nlab/show/Hausdorff+metric). It says: “its symmetrization is the Hausdorff metric”
-
-**Paper or page:** [Computing the Hausdorff Distance of Two Sets from Their Signed Distance Functions](https://arxiv.org/abs/1812.06740v1). It says: “dH(A, B) = ‖dA − dB‖∞”
-
-**Sources:** none listed.
-
-### The Hausdorff distance becomes a metric on nonempty compact sets
-
-**Remember:** The Hausdorff distance between nonempty compact sets A and B is the least r such that every point of each lies within r of the other.
-
-*Makes the theorem clean to state or prove.* MSC 54B20 (Hyperspaces in general topology), 54E35. arXiv math.GN, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** The Hausdorff distance between nonempty compact sets A and B of a metric space is the least r with two properties. Every point of A is within r of B, and every point of B is within r of A.
-
-**Problem.** Hausdorff distance is a metric on the nonempty compact subsets of a metric space M. This metric space is complete if M is complete and compact if M is compact.
-
-**How the definition helps.** Compact sets are bounded and closed, so the distance is finite, and distance zero puts each set in the other's closure, hence equality (our own). Without closedness, (0,1) and \[0,1\] have distance zero (our own). The Hausdorff hyperspace theorem gives completeness and compactness under the stated hypotheses (our own).
-
-**Wikipedia:** [Hausdorff distance](https://en.wikipedia.org/wiki/Hausdorff_distance). It says: “It turns the set of non-empty compact subsets of a metric space into a metric space in its own right.”
+**Wikipedia:** [Net (mathematics)](https://en.wikipedia.org/wiki/Net_%28mathematics%29), [Hausdorff space](https://en.wikipedia.org/wiki/Hausdorff_space). It says: “Thus the uniqueness of the limit is equivalent to the Hausdorff condition on the space, and indeed this may be taken as the definition.”
 
 **Sources:**
 
-- [Hausdorff, F. (1914). Grundzüge der Mengenlehre. Leipzig: Veit &amp; Comp.](https://archive.org/details/grundzgedermen00hausuoft)
+- [Moore, E. H. and Smith, H. L. (1922). A General Theory of Limits. American Journal of Mathematics 44(2), 102–121.](https://doi.org/10.2307/2370388)
+- [van Douwen, E. K. (1993). An anti-Hausdorff Fréchet space in which convergent sequences have unique limits. Topology and its Applications 51(2), 147–158.](https://doi.org/10.1016/0166-8641(93)90147-6)
 
-### Initial and final topologies make limits of spaces immediate
+### Four Kuratowski closure axioms uniquely determine a topology
 
-**Remember:** The initial topology is the coarsest making outgoing maps continuous, and the final topology is the finest making incoming maps continuous.
+**Remember:** A closure operator preserving ∅, A ⊆ cl(A), cl(cl(A)) = cl(A), and finite unions uniquely defines a topology.
 
-*True by definition. Confidence: medium.* MSC 54B30 (Categorical methods in general topology), 18A30, 18F60. arXiv math.GN, math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4254. MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A Kuratowski closure operator assigns each subset A of X a subset cl(A) such that cl(∅) = ∅, A ⊆ cl(A), cl(cl(A)) = cl(A), and cl(A ∪ B) = cl(A) ∪ cl(B).
+
+**Problem.** Defining closed sets as the fixed points cl(C) = C gives a bijection between Kuratowski closure operators on X and topologies on X.
+
+**How the definition helps.** Fixed points of cl automatically include ∅ and X, stay closed under finite unions by additivity, and stay closed under arbitrary intersections by monotonicity and idempotence (our own). Thus any closure-like construction—such as Zariski or algebraic closure—yields a topology just by checking four algebraic equations (our own).
+
+**Wikipedia:** [Kuratowski closure axioms](https://en.wikipedia.org/wiki/Kuratowski_closure_axioms). It says: “We shall say that a subset C ⊆ X is closed with respect to a Kuratowski closure operator c : P(X) → P(X) if and only if it is a fixed point of said operator, or in other words it is stable under c, i.e. c(C) = C.”
+
+**Sources:**
+
+- Kazimierz Kuratowski, Topology, Vol. I (1966)
+- John L. Kelley, General Topology (1955)
+
+### Inclusion order makes all topologies on a set a complete lattice
+
+**Remember:** Ordering topologies by inclusion closes them under arbitrary intersections, guaranteeing unique coarsest and finest bounds.
+
+*True by definition.* Rank \#4285. MSC 54A10 (Several topologies on one set (change of topology, comparison of topologies, lattices of topologies)), 06B23. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** On a fixed set X, a topology τ₁ is coarser than τ₂ (and τ₂ finer than τ₁) if τ₁ ⊆ τ₂, meaning every τ₁-open set is τ₂-open.
+
+**Problem.** The set of all topologies on X forms a complete bounded lattice under inclusion, so every family of subsets generates a unique coarsest topology and every family of topologies has a unique meet and join.
+
+**How the definition helps.** Because the open-set axioms (arbitrary unions, finite intersections, ∅, X) are universal closure properties, any intersection of topologies is immediately a topology (our own). That gives arbitrary meets for free, and in any complete meet-semilattice with a top element (the discrete topology), joins follow automatically as meets of upper bounds (our own).
+
+**Wikipedia:** [Comparison of topologies](https://en.wikipedia.org/wiki/Comparison_of_topologies). It says: “The set of all topologies on a set X together with the partial ordering relation ⊆ forms a complete lattice that is also closed under arbitrary intersections. That is, any collection of topologies on X have a meet (or infimum) and a join (or supremum). The meet of a collection of topologies is the intersection of those topologies.”
+
+**Sources:**
+
+- N. Bourbaki, General Topology, Ch. I (1966)
+
+### Arbitrary open intersections turn Alexandrov topologies into preorders
+
+**Remember:** Closing open sets under arbitrary intersections gives smallest neighborhoods, equating topologies with preorders.
+
+*True by definition.* Rank \#5173. MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)), 06A06. arXiv math.GN. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** An Alexandrov topology on a set X is a topology in which the intersection of any arbitrary family of open sets is open. Equivalently, every point has a unique smallest open neighborhood.
+
+**Problem.** Alexandrov topologies on X correspond bijectively to preorders on X (via upper sets), and continuous maps between them are precisely the order-preserving maps.
+
+**How the definition helps.** Arbitrary intersections guarantee a smallest open set U<sub>x</sub> containing each x, defining the specialization preorder x ≤ y iff y ∈ U<sub>x</sub> (our own). Conversely, the upper sets of any preorder are closed under arbitrary unions and intersections, making finite and discrete-order topology purely combinatorial (our own).
+
+**Wikipedia:** [Alexandrov topology](https://en.wikipedia.org/wiki/Alexandrov_topology). It says: “In general topology, an Alexandrov topology is a topology in which the intersection of an arbitrary family of open sets is open (while the definition of a topology only requires this for a finite family). Equivalently, an Alexandrov topology is one whose open sets are the upper sets for some preorder on the space.”
+
+**Sources:**
+
+- P. Alexandroff, Diskrete Räume, Mat. Sb. 2 (1937)
+
+### Countable local bases let sequences detect closure and continuity
+
+**Remember:** First-countability gives each point a countable neighborhood base, letting sequences detect every closure point.
+
+*Rules out counterexamples.* Rank \#5975. MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D70. arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A space is first-countable if each point has a countable list of open neighborhoods such that every neighborhood of the point contains one of them. Intersecting the first n of them makes the list shrink.
+
+**Problem.** In a first-countable space, a point lies in the closure of a set exactly when some sequence from that set converges to it.
+
+**How the definition helps.** Pick a point of the set in each shrinking neighborhood of a closure point, and the sequence eventually enters every neighborhood. Without first countability this fails: take an uncountable space whose nonempty open sets are the sets with countable complement (our own counterexample). There a point x lies in the closure of the other points. Yet removing the values of any sequence that avoids x leaves a neighborhood of x.
+
+**Wikipedia:** [First-countable space](https://en.wikipedia.org/wiki/First-countable_space). It says: “every first-countable space is a Fréchet-Urysohn space”
+
+**Sources:** none listed.
+
+### Flexible subnets make compactness mean every net has a convergent subnet
+
+**Remember:** Letting a subnet change directed index sets makes compactness mean every net admits a convergent subnet.
+
+*Makes the theorem clean to state or prove.* Rank \#9630. MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A subnet of a net x is a net y in the same space that is eventually in every set that x is eventually in. A net is eventually in a set if all its values from some index on lie in that set.
+
+**Problem.** A space is compact if and only if every net in it has a convergent subnet.
+
+**How the definition helps.** The sets that x is eventually in form its tail filter, so a subnet of x is a net with a larger tail filter (our own). Every proper filter is the tail filter of some net, so adding the neighbourhoods of a cluster point of x gives a convergent subnet (our own). A space is compact exactly when every proper filter has a cluster point (our own). So the filter criterion becomes the net criterion (our own).
+
+**nLab:** [subnet](https://ncatlab.org/nlab/show/subnet), [net](https://ncatlab.org/nlab/show/net). It says: “The point of the definition is to ensure that in classical mathematics, compact spaces are equivalently those for which every net has a converging subnet.”
+
+**Sources:**
+
+- [J. L. Kelley, Convergence in topology, Duke Mathematical Journal 17 (1950)](https://doi.org/10.1215/S0012-7094-50-01726-1)
+
+### Bourbaki's unpunctured limit gives the chain rule without exceptions
+
+**Remember:** Including the limit point in closure neighborhoods makes composition of limits hold without the deleted-point trap.
+
+*Rules out counterexamples.* Rank \#10945. MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54C05. arXiv math.GN, math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** Let c lie in the closure of the domain D of f. Then f tends to L at c in Bourbaki’s sense if every neighborhood V of L contains f(U ∩ D) for some neighborhood U of c. Unlike the usual limit, U is not punctured, so f(c) must lie in every such V when c ∈ D (our own).
+
+**Problem.** If g tends to b at c and f tends to L at b in Bourbaki’s sense, then f ∘ g tends to L at c. At a point c of its domain, f is continuous exactly when f tends to f(c) at c in Bourbaki’s sense.
+
+**How the definition helps.** Pull a neighborhood of L back first through the condition for f, then through that for g (our own). With L = f(c), the condition is the neighborhood test for continuity (our own). The punctured limit fails for g ≡ 0 with f(0) = 0 and f(u) = 1 elsewhere (our own). There f tends to 1 at zero in the punctured sense, yet f ∘ g ≡ 0 (our own).
+
+**nLab:** [limit of a function](https://ncatlab.org/nlab/show/limit+of+a+function). It says: “Using the Bourbaki definition, the limit of a composite function f ∘ g approaching c is equal to the limit of f approaching the limit of g approaching c, if the latter exists”
+
+**Sources:** none listed.
+
+### Regular open sets form a complete Boolean algebra where open sets fail
+
+**Remember:** Keeping open sets equal to the interior of their closure turns opens into a complete Boolean algebra.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10978. MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)), 06E10. arXiv math.GN, math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+
+**Definition.** An open set U is regular open if it equals the interior of its closure. Equivalently, taking the interior of the complement twice gives back U (our own). For example, (0, 1) ∪ (1, 2) is not regular open, because the interior of its closure is (0, 2) (our own).
+
+**Problem.** The regular open sets of any space X form a complete Boolean algebra. In it, the complement of U is the interior of X ∖ U.
+
+**How the definition helps.** Regular open sets are exactly the open sets U with ¬¬U = U, where ¬U is the interior of X ∖ U (our own). The open sets form a complete Heyting algebra with negation ¬, and its elements with ¬¬U = U always form a complete Boolean algebra (our own). There the complement of U is ¬U, and the join of a family is the interior of the closure of its union (our own).
+
+**Wikipedia:** [Regular open set](https://en.wikipedia.org/wiki/Regular_open_set). It says: “The collection of all regular open sets in X forms a complete Boolean algebra”
+
+**Sources:** none listed.
+
+### Closure-minus-interior boundaries obey the Leibniz rule on products
+
+**Remember:** Defining ∂S as cl(S) ∖ int(S) turns product boundaries of closed sets into (∂A × B) ∪ (A × ∂B).
+
+*Rules out counterexamples.* Rank \#11737. MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)), 54B10, 06D20. arXiv math.GN. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** The boundary ∂S of a subset S is its closure minus its interior, so for a closed set it is the set minus its interior.
+
+**Problem.** For closed subsets A and B, the boundary satisfies the Leibniz rule ∂(A × B) = (∂A × B) ∪ (A × ∂B). It has the same shape as the product rule for derivatives.
+
+**How the definition helps.** For closed A and B, the product is closed with interior int A × int B, so its boundary is A × B minus that interior (our own). These are the points with at least one coordinate on its factor’s boundary (our own). For A = B = (0,1), the corner (0,0) lies in ∂(A × B) but in neither term (our own).
+
+**nLab:** [boundary](https://ncatlab.org/nlab/show/boundary). It says: “Notice the conclusion must fail if A, B are not closed, since in this case (∂A × B) ∪ (A × ∂B) is not closed (it doesn't include ∂A × ∂B).”
+
+**Sources:**
+
+- [M. Zarycki, Quelque notions fondamentales de l'Analysis Situs au point de vue de l'Algèbre de la Logique, Fundamenta Mathematicae 9 (1927) 3–15](https://matwbn.icm.edu.pl/ksiazki/fm/fm9/fm912.pdf)
+
+### Initial and final topologies make limits and colimits of spaces immediate
+
+**Remember:** Initial (coarsest) and final (finest) topologies lift set limits and colimits to topological spaces at once.
+
+*True by definition. Confidence: medium.* Rank \#771. MSC 54B30 (Categorical methods in general topology), 18A30, 18F60. arXiv math.GN, math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The initial topology for maps pᵢ from a set S into spaces is the coarsest topology that makes every pᵢ continuous. Dually, the final topology for maps from spaces into a set is the finest topology that makes every map continuous.
 
@@ -803,11 +574,239 @@
 
 - [N. Bourbaki, General Topology, Chapters 1–4, Elements of Mathematics, Springer (1995 printing; original 1971)](https://doi.org/10.1007/978-3-642-61701-0)
 
+### Finite coordinate restrictions in products let Tychonoff's theorem hold
+
+**Remember:** Restricting only finitely many coordinates in basic opens keeps arbitrary products of compact spaces compact.
+
+*Rules out counterexamples.* Rank \#1296. MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** In the product topology, a basic open set restricts only finitely many coordinates and leaves the rest free. The box topology instead allows an open restriction in every coordinate.
+
+**Problem.** Every product of compact spaces is compact in the product topology. An infinite box product of compact spaces can fail compactness, connectedness or metrizability.
+
+**How the definition helps.** With finitely many restrictions, a product ultrafilter converges to any tuple of coordinate limits, so compactness follows from the ultrafilter criterion (our own). The countable box product of two-point discrete spaces is discrete and infinite, so it is not compact (our own). In the box product \[0,1\]ᴺ, the sequences that tend to zero form an open and closed proper subset, so it is not connected (our own). Shrinking the nth box in coordinate n defeats any countable neighbourhood base at zero, so this box product is not metrizable (our own).
+
+**Wikipedia:** [Box topology](https://en.wikipedia.org/wiki/Box_topology), [Product topology](https://en.wikipedia.org/wiki/Product_topology). It says: “In particular, if all the component spaces are compact, the box topology on their Cartesian product will not necessarily be compact, although the product topology on their Cartesian product will always be compact.”
+
+**Sources:**
+
+- [Tychonoff, A. (1935). Über einen Funktionenraum. Mathematische Annalen 111, 762–766.](https://doi.org/10.1007/BF01472255)
+
+### Open or closed surjections automatically recover the quotient topology
+
+**Remember:** A quotient map makes target sets open iff their preimages are open, so any open or closed surjection is quotient.
+
+*True by definition.* Rank \#1737. MSC 54B15 (Quotient spaces, decompositions in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A quotient map is an onto continuous map f such that a set V in the target is open as soon as f⁻¹(V) is open. Equivalently, V is closed as soon as f⁻¹(V) is closed.
+
+**Problem.** An onto continuous map is a quotient map if it sends open sets to open sets or closed sets to closed sets.
+
+**How the definition helps.** Because f is onto, V = f(f⁻¹(V)) for every set V in the target. So if f is open and f⁻¹(V) is open, then V is open. The closed case is the same argument with closed sets.
+
+**Paper or page:** [Continuous Open Surjective Mapping is Quotient Mapping](https://proofwiki.org/wiki/Continuous_Open_Surjective_Mapping_is_Quotient_Mapping), [Continuous Closed Surjective Mapping is Quotient Mapping](https://proofwiki.org/wiki/Continuous_Closed_Surjective_Mapping_is_Quotient_Mapping). It says: “Then f is a quotient mapping.”
+
+**Sources:** none listed.
+
+### Hausdorff distance turns nonempty compact sets into a metric space
+
+**Remember:** The least ε-thickening containing each compact set turns nonempty compact subsets into a metric space.
+
+*Makes the theorem clean to state or prove.* Rank \#2137. MSC 54B20 (Hyperspaces in general topology), 54E35. arXiv math.GN, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The Hausdorff distance between nonempty compact sets A and B of a metric space is the least r with two properties. Every point of A is within r of B, and every point of B is within r of A.
+
+**Problem.** Hausdorff distance is a metric on the nonempty compact subsets of a metric space M. This metric space is complete if M is complete and compact if M is compact.
+
+**How the definition helps.** Compact sets are bounded and closed, so the distance is finite, and distance zero puts each set in the other's closure, hence equality (our own). Without closedness, (0,1) and \[0,1\] have distance zero (our own). The Hausdorff hyperspace theorem gives completeness and compactness under the stated hypotheses (our own).
+
+**Wikipedia:** [Hausdorff distance](https://en.wikipedia.org/wiki/Hausdorff_distance). It says: “It turns the set of non-empty compact subsets of a metric space into a metric space in its own right.”
+
+**Sources:**
+
+- [Hausdorff, F. (1914). Grundzüge der Mengenlehre. Leipzig: Veit &amp; Comp.](https://archive.org/details/grundzgedermen00hausuoft)
+
+### Adjunction spaces glue spaces along maps to build CW complexes inductively
+
+**Remember:** Quotienting X ⊔ Y by a ∼ f(a) for a ∈ A builds the pushout X ∪<sub>f</sub> Y so maps out glue from agreeing pairs.
+
+*True by definition.* Rank \#4321. MSC 54B17 (Adjunction spaces and similar constructions in general topology), 54B15. arXiv math.GN, math.AT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+
+**Definition.** Given spaces X and Y, a subspace A ⊆ Y, and a continuous attaching map f : A → X, the adjunction space X ∪<sub>f</sub> Y is the quotient of X ⊔ Y identifying each a ∈ A with f(a) ∈ X.
+
+**Problem.** The adjunction space is the topological pushout of A ↪︎ Y and f : A → X; when A is closed in Y, gluing preserves normality, paracompactness, and ANR structure, powering the inductive cell attachment of CW complexes.
+
+**How the definition helps.** By the quotient universal property, continuous maps out of X ∪<sub>f</sub> Y correspond bijectively to pairs of continuous maps on X and Y agreeing on A via f (our own). When A is closed, X embeds as a closed subspace and Y ∖ A as an open subspace, letting Tietze extensions and local retractions pass inductively across cell attachments (our own).
+
+**Wikipedia:** [Adjunction space](https://en.wikipedia.org/wiki/Adjunction_space). It says: “Formally, X∪fY=(X⊔Y)/∼ where the equivalence relation ∼ is generated by a∼f(a) for all a in A, and the quotient is given the quotient topology. As a set, X∪fY consists of the disjoint union of X and (Y−A).”
+
+**Sources:**
+
+- J. Dugundji, Topology, Ch. VI (1966)
+
+### Closed quotient maps keep compact Hausdorff quotients Hausdorff
+
+**Remember:** Requiring a quotient map to send closed sets to closed sets preserves Hausdorffness from compact spaces.
+
+*Rules out counterexamples.* Rank \#6785. MSC 54B15 (Quotient spaces, decompositions in general topology), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A quotient map q is closed if it sends closed sets to closed sets.
+
+**Problem.** A quotient of a compact Hausdorff space is Hausdorff exactly when the quotient map is closed.
+
+**How the definition helps.** If q is closed and U is an open set containing a class, the points whose whole class lies in U form an open set. Classes are closed, so normality separates two of them by open sets, and these shrink to disjoint open sets of the quotient. Conversely, closed sets are compact, and their compact images are closed in a Hausdorff quotient. In our own counterexample, collapsing (0,1\] in \[0,1\] gives a non-Hausdorff quotient, since the collapsed point has a preimage that is not closed.
+
+**nLab:** [quotient projections out of compact Hausdorff spaces are closed precisely if the codomain is Hausdorff](https://ncatlab.org/nlab/show/quotient+projections+out+of+compact+Hausdorff+spaces+are+closed+precisely+if+the+codomain+is+Hausdorff). It says: “These are now clearly disjoint open neighbourhoods”
+
+**Sources:** none listed.
+
+### Collapsing the wedge sum inside a product defines the pointed smash product
+
+**Remember:** Quotienting X × Y by the axes X ∨ Y defines the smash product X ∧ Y, making spheres multiply as S<sup>m</sup> ∧ S<sup>n</sup> ≅ S<sup>m+n</sup>.
+
+*True by definition.* Rank \#6819. MSC 54B17 (Adjunction spaces and similar constructions in general topology), 55P05. arXiv math.GN, math.AT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** For pointed spaces (X, x₀) and (Y, y₀), the wedge sum X ∨ Y joins X and Y at their basepoints, and the smash product X ∧ Y is the quotient (X × Y)/(X ∨ Y) collapsing (X × {y₀}) ∪ ({x₀} × Y) to the new basepoint.
+
+**Problem.** The smash product satisfies S<sup>m</sup> ∧ S<sup>n</sup> ≅ S<sup>m+n</sup>, defines reduced suspension ΣX = S¹ ∧ X, and becomes left adjoint to pointed mapping spaces (symmetric monoidal) in compactly generated spaces.
+
+**How the definition helps.** Dividing out the coordinate axes kills the extraneous lower-dimensional cells of X × Y so that pointed bilinear maps X × Y → Z vanishing on both axes correspond uniquely to pointed maps X ∧ Y → Z (our own). Passing to compactly generated spaces repairs the one subtle flaw—associativity for non-locally-compact quotients (our own).
+
+**Wikipedia:** [Smash product](https://en.wikipedia.org/wiki/Smash_product), [Wedge sum](https://en.wikipedia.org/wiki/Wedge_sum). It says: “One can think of X and Y as sitting inside X × Y as the subspaces X × {y0} and {x0} × Y. These subspaces intersect at a single point: (x0, y0), the basepoint of X × Y. So the union of these subspaces can be identified with the wedge sum X∨Y=(X⨿Y)/∼. The smash product is then the quotient X∧Y=(X×Y)/(X∨Y).”
+
+**Sources:**
+
+- J. P. May, A Concise Course in Algebraic Topology (1999)
+
+### Locally closed sets characterize open subsets of closures and local compactness
+
+**Remember:** Defining locally closed sets as open ∩ closed makes them open in their closure, classifying locally compact subspaces.
+
+*True by definition.* Rank \#7672. MSC 54B05 (Subspaces in general topology), 54D45. arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A subset E of a topological space X is locally closed if it is the intersection of an open set and a closed set—equivalently, E is open in its closure cl(E), or every x ∈ E has a neighborhood U with E ∩ U closed in U.
+
+**Problem.** A subspace of a locally compact Hausdorff space is itself locally compact if and only if it is locally closed; moreover, locally closed sets form the exact building blocks of constructible sets in algebraic geometry.
+
+**How the definition helps.** Expressing E as U ∩ F splits any subspace question into an open step and a closed step, both of which preserve local compactness in Hausdorff spaces (our own). Conversely, covering a locally compact subspace by compact neighborhoods whose closures meet E cleanly exhibits E as open inside cl(E) (our own).
+
+**Wikipedia:** [Locally closed subset](https://en.wikipedia.org/wiki/Locally_closed_subset). It says: “a subset E of a topological space X is said to be locally closed if any of the following equivalent conditions are satisfied: E is the intersection of an open set and a closed set in X. For each point x∈E, there is a neighborhood U of x such that E∩U is closed in U. E is open in its closure E‾.”
+
+**Sources:**
+
+- N. Bourbaki, General Topology, Ch. I §3 (1966)
+
+### Distance functions turn Hausdorff distance into the uniform norm
+
+**Remember:** Encoding compact A by d<sub>A</sub>(x) = d(x, A) makes Hausdorff distance equal sup<sub>x</sub> \|d<sub>A</sub>(x) − d<sub>B</sub>(x)\|.
+
+*True by definition.* Rank \#8781. MSC 54B20 (Hyperspaces in general topology). arXiv math.MG, cs.CG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** The distance function of a nonempty compact set A in ℝⁿ is d<sub>A</sub>, where d<sub>A</sub>(x) is the distance from x to A. The uniform distance between two distance functions d<sub>A</sub> and d<sub>B</sub> is the supremum of \|d<sub>A</sub>(x) − d<sub>B</sub>(x)\| over all x.
+
+**Problem.** The uniform distance between d<sub>A</sub> and d<sub>B</sub> equals the Hausdorff distance d<sub>H</sub>(A,B), the least r with each set within r of the other. So the triangle inequality for d<sub>H</sub> is the triangle inequality of the uniform norm.
+
+**How the definition helps.** For every x, d<sub>A</sub>(x) ≤ d<sub>B</sub>(x) + d<sub>H</sub>(A,B), so the gap is at most d<sub>H</sub> (our own). On points a of A the gap is d<sub>B</sub>(a), whose supremum is one directed distance, and symmetrically on B (our own). So the two distances are equal, and the uniform-norm triangle inequality passes to d<sub>H</sub> (our own).
+
+**nLab:** [Hausdorff metric](https://ncatlab.org/nlab/show/Hausdorff+metric). It says: “its symmetrization is the Hausdorff metric”
+
+**Paper or page:** [Computing the Hausdorff Distance of Two Sets from Their Signed Distance Functions](https://arxiv.org/abs/1812.06740v1). It says: “dH(A, B) = ‖dA − dB‖∞”
+
+**Sources:** none listed.
+
+### Equicontinuity characterizes compactness in spaces of continuous functions
+
+**Remember:** Using one neighborhood per point for a whole function family turns Arzelà–Ascoli compactness into pointwise bounds.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#299. MSC 54C35 (Function spaces in general topology), 54D30. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A family F of real functions on X is equicontinuous if, at each point x, one neighbourhood serves every f ∈ F at once. That is, for every ε &gt; 0 some neighbourhood U of x gives \|f(y) − f(x)\| &lt; ε for all f ∈ F and y ∈ U.
+
+**Problem.** Let X be compact Hausdorff and give its continuous real functions the uniform norm. A subset is compact exactly when it is closed, pointwise bounded and equicontinuous.
+
+**How the definition helps.** With one neighbourhood for all f, finitely many points of the compact X control the whole family, so a pointwise bounded family is totally bounded (our own). Equicontinuity is the extra condition that makes this a Heine–Borel test, since in C\[0,1\] closed bounded sets need not be compact. For example, the functions xⁿ are bounded, but no subsequence converges uniformly, because the pointwise limit is not continuous (our own example).
+
+**Wikipedia:** [Equicontinuity](https://en.wikipedia.org/wiki/Equicontinuity). It says: “Equicontinuity appears in the formulation of Ascoli's theorem, which states that a subset of C(X), the space of continuous functions on a compact Hausdorff space X, is compact if and only if it is closed, pointwise bounded and equicontinuous.”
+
+**Sources:** none listed.
+
+### Normality extends every continuous real function from any closed subset
+
+**Remember:** Disjoint open separation of closed sets lets a geometric series of Urysohn maps extend any closed-set function to X.
+
+*True by definition.* Rank \#416. MSC 54C20 (Extension of maps), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A space X is normal if any two disjoint closed subsets lie in disjoint open sets; an extension of f : A → ℝ is a continuous F : X → ℝ with F\|<sub>A</sub> = f.
+
+**Problem.** The Tietze extension theorem: a space X is normal if and only if every continuous real-valued (or bounded) function on any closed subset A ⊆ X extends continuously to all of X with the same bound.
+
+**How the definition helps.** Normal separation supplies Urysohn functions separating {f ≤ −M/3} from {f ≥ M/3} on A, cutting the remaining error by 2/3 at every step so a uniformly convergent geometric series builds the global extension F (our own). Conversely, extending the indicator 0 on C and 1 on D immediately recovers normality (our own).
+
+**Wikipedia:** [Tietze extension theorem](https://en.wikipedia.org/wiki/Tietze_extension_theorem). It says: “the Tietze extension theorem (also known as the Tietze–Urysohn–Brouwer extension theorem or Urysohn-Brouwer lemma) states that any real-valued, continuous function on a closed subset of a normal topological space can be extended to the entire space, preserving boundedness if necessary.”
+
+**Sources:**
+
+- J. R. Munkres, Topology, §35 (2000)
+
+### Point-separating unital subalgebras are uniformly dense in C(X)
+
+**Remember:** Asking a unital subalgebra of C(X) to separate points makes it uniformly dense on every compact Hausdorff space X.
+
+*Rules out counterexamples.* Rank \#429. MSC 54C40 (Algebraic properties of function spaces in general topology), 41A65, 54D30. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A family 𝒜 ⊆ C(X, ℝ) separates points if for any distinct x, y ∈ X some f ∈ 𝒜 has f(x) ≠ f(y); it is a unital subalgebra if it contains the constants and is closed under linear combinations and products.
+
+**Problem.** The Stone–Weierstrass theorem: on any compact Hausdorff space X, every point-separating unital subalgebra of C(X, ℝ) (or self-adjoint subalgebra of C(X, ℂ)) is uniformly dense in C(X).
+
+**How the definition helps.** Closure under uniform limits and polynomial approximation of \|t\| upgrades any subalgebra into a lattice closed under max and min, while separating points plus constants interpolates any two prescribed values at any pair (x, y) (our own). Compactness then glues finitely many pointwise-matching functions via min and max into a global ε-approximant (our own).
+
+**Wikipedia:** [Stone–Weierstrass theorem](https://en.wikipedia.org/wiki/Stone%E2%80%93Weierstrass_theorem), [Separating set](https://en.wikipedia.org/wiki/Separating_set). It says: “Separating sets can be used to formulate a version of the Stone–Weierstrass theorem for real-valued functions on a compact Hausdorff space X, with the topology of uniform convergence. It states that any subalgebra of this space of functions is dense if and only if it separates points.”
+
+**Sources:**
+
+- M. H. Stone, Applications of the theory of Boolean rings to general topology, Trans. AMS 41 (1937)
+
+### Uniform convergence preserves continuity and makes bounded function spaces complete
+
+**Remember:** Pulling one N(ε) outside ∀x defines uniform convergence, keeping limits of continuous maps continuous via an ε/3 argument.
+
+*Rules out counterexamples.* Rank \#1037. MSC 54C35 (Function spaces in general topology), 54E50. arXiv math.GN, math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A sequence of maps f<sub>n</sub> : X → Y into a metric space (Y, d) converges uniformly to f if sup<sub>x ∈ X</sub> d(f<sub>n</sub>(x), f(x)) → 0, i.e., one threshold N(ε) works simultaneously for every x ∈ X.
+
+**Problem.** The uniform limit of continuous functions is continuous, and the space C<sub>b</sub>(X, Y) of bounded continuous maps into a complete metric space Y is complete in the uniform metric.
+
+**How the definition helps.** Swapping ∀x ∃N to ∃N ∀x guarantees a single index n where d(f<sub>n</sub>, f) &lt; ε/3 everywhere, so continuity of that one f<sub>n</sub> transfers to f in three triangle-inequality steps (our own). Completeness of C<sub>b</sub>(X, Y) then reduces to pointwise completeness of Y plus one uniform pass to the limit (our own).
+
+**Wikipedia:** [Uniform convergence](https://en.wikipedia.org/wiki/Uniform_convergence). It says: “A sequence of functions (fn) converges uniformly to a limiting function f if, roughly speaking, they uniformly approximate the function f over the whole domain, meaning that all but finitely many of the functions of the sequence lie in a uniform error bar of the original function. For example, the uniform limit of a sequence of continuous functions is automatically continuous; the uniform limit of Riemann integrable functions is automatically Riemann integrable.”
+
+**Sources:**
+
+- J. R. Munkres, Topology, §21 (2000)
+
+### The Hilbert cube embeds every second-countable regular Hausdorff space
+
+**Remember:** Countably many shrunk intervals ∏ \[0, 1/n\] form a compact metrizable cube that embeds every second-countable T₄ space.
+
+*Makes the theorem clean to state or prove.* Rank \#1772. MSC 54C25 (Embedding), 54E35, 54D70. arXiv math.GN. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** The Hilbert cube Q = ∏<sub>n=1</sub><sup>∞</sup> \[0, 1/n\] (homeomorphic to \[0, 1\]<sup>ℕ</sup>) is the countable product of closed intervals equipped with the product topology, metrized by the ℓ² metric.
+
+**Problem.** Every second-countable regular Hausdorff (hence T₄) space embeds in the Hilbert cube—proving Urysohn's metrization theorem in one embedding—and its G\_δ subspaces are precisely the Polish spaces.
+
+**How the definition helps.** Because Q is compact and metrizable inside ℓ², any embedding X ↪︎ Q instantly hands X a metric without constructing distances by hand (our own). Countably many pairs of basic open sets with cl(U) ⊆ V supply countably many Urysohn coordinates separating points and closed sets, embedding X directly into Q (our own).
+
+**Wikipedia:** [Hilbert cube](https://en.wikipedia.org/wiki/Hilbert_cube). It says: “The Hilbert cube is best defined as the topological product of the intervals \[0,1/n\] for n=1,2,3,4,…. Every second countable T4 space is homeomorphic to a subset of the Hilbert cube. In particular, every Gδ-subset of the Hilbert cube is a Polish space, a topological space homeomorphic to a separable and complete metric space.”
+
+**Sources:**
+
+- J. R. Munkres, Topology, §34 (2000)
+
 ### Defining proper maps as universally closed makes base change automatic
 
-**Remember:** A continuous map f : X → Y is proper if every pullback along continuous g : Z → Y, projecting {(x, z) : f(x) = g(z)} to Z, maps closed sets to closed sets.
+**Remember:** Calling a map proper when every pullback of it is closed makes properness stable under base change by definition.
 
-*True by definition.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#2173. MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A continuous map f : X → Y is proper in Bourbaki's sense if it is universally closed. This means that every pullback of f sends closed sets to closed sets. The pullback along a continuous g : Z → Y is the projection to Z from the pairs (x, z) with f(x) = g(z).
 
@@ -822,27 +821,121 @@
 - [Nicolas Bourbaki, General Topology, Chapters 1–4, Elements of Mathematics, Springer (1995 reprint)](https://doi.org/10.1007/978-3-642-61701-0)
 - [Richard S. Palais, When proper maps are closed, Proc. AMS 24 (1970) 835–836](https://doi.org/10.1090/s0002-9939-1970-0254818-x)
 
-### Perfect maps pull back compactness
+### Homotoping the identity to a retraction makes a subspace homotopy equivalent
 
-**Remember:** A perfect map is a continuous, onto, closed map whose point preimages are all compact.
+**Remember:** Adding a homotopy from id<sub>X</sub> to a retraction r : X → A makes A ↪︎ X a homotopy equivalence, collapsing X's invariants to A.
 
-*Rules out counterexamples.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2209. MSC 54C15 (Retraction), 55P05. arXiv math.GN, math.AT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
-**Definition.** A perfect map is a continuous, onto, closed map whose fibres, the preimages of single points, are compact.
+**Definition.** A subspace A ⊆ X is a deformation retract of X if there is a homotopy F : X × \[0, 1\] → X with F(x, 0) = x, F(x, 1) ∈ A for all x ∈ X, and F(a, 1) = a for all a ∈ A.
 
-**Problem.** The preimage of every compact set under a perfect map is compact.
+**Problem.** Every deformation retract inclusion ι : A ↪︎ X is a homotopy equivalence, so A and X share identical fundamental groups, homology groups, and all homotopy invariants.
 
-**How the definition helps.** For each y in the compact set K, finitely many cover sets cover the fibre over y (our own). Closedness gives a neighbourhood of y whose whole preimage they still cover, and finitely many such neighbourhoods cover K (our own). The map from \[0,1\] ⊔ (0,1\] onto \[0,1\] has finite fibres but is not closed, and the preimage of \[0,1\] is not compact (our own).
+**How the definition helps.** Because r(x) = F(x, 1) satisfies r ∘ ι = id<sub>A</sub> strictly while F itself witnesses ι ∘ r ≃ id<sub>X</sub>, the two equations of a homotopy equivalence hold directly by definition (our own). Computing π₁ or H\_\* of punctured Euclidean spaces or thickened graphs reduces immediately to spheres and bouquets of circles (our own).
 
-**Wikipedia:** [Perfect map](https://en.wikipedia.org/wiki/Perfect_map). It says: “If p : X → Y is a perfect map and Y is compact, then X is compact.”
+**Wikipedia:** [Retraction (topology)](https://en.wikipedia.org/wiki/Retraction_%28topology%29). It says: “A continuous map F:X×\[0,1\]→X is a deformation retraction of a space X onto a subspace A if, for every x in X and a in A, F(x,0)=x,F(x,1)∈A,andF(a,1)=a. A deformation retraction is a special case of a homotopy equivalence.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Proper local homeomorphisms are coverings
+- A. Hatcher, Algebraic Topology, Ch. 0 (2002)
 
-**Remember:** A local homeomorphism maps a neighbourhood of each point homeomorphically onto an open set, and a map is proper if compact sets have compact preimages.
+### Pointwise convergence as the product topology unlocks Tychonoff compactness
 
-*Rules out counterexamples.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+**Remember:** Viewing pointwise convergence on Y<sup>X</sup> as the product topology makes compact-valued function families compact by Tychonoff.
+
+*True by definition.* Rank \#2242. MSC 54C35 (Function spaces in general topology), 54B10. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** The topology of pointwise convergence on a space of functions X → Y is the subspace topology inherited from the Cartesian product Y<sup>X</sup> with the product topology.
+
+**Problem.** By Tychonoff's theorem, every pointwise-closed family of functions with compact pointwise closures is compact in the pointwise topology (yielding Helly's selection theorem, Banach–Alaoglu, and C<sub>p</sub>-theory dualities).
+
+**How the definition helps.** Identifying each function f : X → Y with the tuple (f(x))<sub>x ∈ X</sub> ∈ Y<sup>X</sup> turns pointwise convergence into coordinatewise convergence, so Tychonoff's theorem applies to function spaces without inventing a new compactness proof (our own). The hard work shifts to verifying whether limit functions retain continuity or measurability (our own).
+
+**Wikipedia:** [Pointwise convergence](https://en.wikipedia.org/wiki/Pointwise_convergence). It says: “The topology of pointwise convergence is the same as convergence in the product topology on the space YX, where X is the domain and Y is the codomain. If the codomain Y is compact, then by Tychonoff's theorem, the space YX is also compact.”
+
+**Sources:**
+
+- A. V. Arhangel'skii, Topological Function Spaces (1992)
+
+### Semicontinuity guarantees extrema on compact sets and survives suprema
+
+**Remember:** Making {f &gt; t} open keeps pointwise suprema lower semicontinuous and guarantees minima on compact sets.
+
+*True by definition.* Rank \#2942. MSC 54C08 (Weak and generalized continuity), 54C30. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** An extended real-valued function f on a topological space X is lower semicontinuous if {x ∈ X : f(x) &gt; t} is open for every real t (equivalently, its epigraph is closed in X × ℝ), and upper semicontinuous if −f is lower semicontinuous.
+
+**Problem.** The pointwise supremum of any family of lower semicontinuous functions is lower semicontinuous, and every lower semicontinuous function attains a minimum on every nonempty compact space.
+
+**How the definition helps.** Because {sup<sub>i</sub> f<sub>i</sub> &gt; t} = ⋃<sub>i</sub> {f<sub>i</sub> &gt; t} is an arbitrary union of open sets, taking suprema preserves lower semicontinuity with zero extra work (our own). On a compact space, the open sets {f &gt; t} for t &gt; inf f would cover X if the infimum were not attained, contradicting a finite subcover (our own). The analytical work moves to one-sided bounds instead of full continuity (our own).
+
+**Wikipedia:** [Semi-continuity](https://en.wikipedia.org/wiki/Semi-continuity). It says: “The (pointwise) supremum of an arbitrary family (f<sub>i</sub>) of lower semicontinuous functions f<sub>i</sub> : X → ℝ̄ is lower semicontinuous. ... If C is a compact space (for instance a closed bounded interval \[a,b\]) and f : C → ℝ̄ is upper semicontinuous, then f attains a maximum on C. If f is lower semicontinuous on C, it attains a minimum on C.”
+
+**Sources:**
+
+- René Baire, Sur les fonctions de variables réelles, Ann. Mat. Pura Appl. 3 (1899), 1–123
+- Nicolas Bourbaki, General Topology, Chapter IV (1966)
+
+### Into a compact Hausdorff space, a closed graph guarantees continuity
+
+**Remember:** Requiring Gr(f) ⊆ X × Y to be closed lets compact Hausdorff codomains turn every closed-graph map continuous.
+
+*True by definition.* Rank \#4354. MSC 54C05 (Continuous maps), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A function f : X → Y has a closed graph if Gr(f) = {(x, f(x)) : x ∈ X} is closed in the product space X × Y; equivalently, whenever a net x\_α → x and f(x\_α) → y, one has y = f(x).
+
+**Problem.** Closed graph theorem for compact codomains: if Y is compact Hausdorff, then f : X → Y is continuous if and only if its graph is closed in X × Y.
+
+**How the definition helps.** Checking closedness of Gr(f) lets you assume a net f(x\_α) already converges to some y and only prove y = f(x), whereas compactness of Y supplies a convergent subnet for free (our own). Equivalently, for closed K ⊆ Y, f⁻¹(K) = π<sub>X</sub>(Gr(f) ∩ (X × K)) is closed because projection along compact Y is a closed map (our own).
+
+**Wikipedia:** [Closed graph property](https://en.wikipedia.org/wiki/Closed_graph_property). It says: “a function f : X → Y between topological spaces has a closed graph if its graph is a closed subset of the product space X × Y. and if Y is a Hausdorff compact space then we may add to this list: f is continuous.”
+
+**Sources:**
+
+- J. R. Munkres, Topology, §26 (2000)
+
+### Idempotent retractions make retracts closed and preserve fixed points
+
+**Remember:** A retraction r : X → A fixes A pointwise, making A closed in Hausdorff X and keeping extensions and fixed points.
+
+*True by definition.* Rank \#5212. MSC 54C15 (Retraction), 54H25. arXiv math.GN, math.AT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** A subspace A of a topological space X is a retract of X if there is a continuous map r : X → A whose restriction to A is the identity map on A.
+
+**Problem.** Every retract of a Hausdorff space is closed, every continuous map out of a retract extends to the ambient space, and any retract of a space with the fixed-point property keeps the fixed-point property.
+
+**How the definition helps.** Because A is the equalizer of r and id<sub>X</sub>, Hausdorffness forces A to be closed immediately (our own). Precomposing any map f : A → Y with r gives an extension f ∘ r : X → Y in one line, and any self-map g : A → A extends to g ∘ r : X → A ⊆ X whose fixed point must lie in A (our own). This reduces Brouwer's fixed-point theorem to showing the sphere is not a retract of the disk (our own).
+
+**Wikipedia:** [Retraction (topology)](https://en.wikipedia.org/wiki/Retraction_%28topology%29). It says: “a retraction is a continuous mapping from a topological space into a subspace that preserves the position of all points in that subspace. The subspace is then called a retract of the original space. ... If X is Hausdorff, then A must be a closed subset of X. ... One basic property of a retract A of X (with retraction r : X → A) is that every continuous map f : A → Y has at least one extension g : X → Y, namely g = f ∘ r.”
+
+**Sources:**
+
+- Karol Borsuk, Theory of Retracts (1967)
+- Allen Hatcher, Algebraic Topology (2002)
+
+### Replacing open preimages by Borel preimages closes functions under pointwise limits
+
+**Remember:** Asking open sets to have Borel rather than open preimages closes measurable maps under pointwise limits and suprema.
+
+*Makes the theorem clean to state or prove.* Rank \#5251. MSC 54C08 (Weak and generalized continuity), 54H05, 28A20. arXiv math.GN, math.CA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+
+**Definition.** The Borel σ-algebra ℬ(X) is the smallest σ-algebra containing all open sets of X; a map f : X → Y is Borel measurable if f⁻¹(U) ∈ ℬ(X) for every open set U ⊆ Y.
+
+**Problem.** Borel measurable functions include all continuous functions, compose cleanly, and—unlike continuous functions—remain closed under countable pointwise limits, limsup, and liminf.
+
+**How the definition helps.** Relaxing 'preimage of open is open' to 'preimage of open is Borel' passes from finite intersections to countable Boolean operations, matching the countable quantifiers in limsup f<sub>n</sub>(x) &lt; c (our own). Because preimages commute with complements and countable unions, pulling back open sets automatically pulls back all Borel sets (our own).
+
+**Wikipedia:** [Measurable function](https://en.wikipedia.org/wiki/Measurable_function), [Borel set](https://en.wikipedia.org/wiki/Borel_set). It says: “a measurable function is a function between the underlying sets of two measurable spaces that preserves the structure of the spaces: the preimage of any measurable set is measurable. This is in direct analogy to the definition that a continuous function between topological spaces preserves the topological structure: the preimage of any open set is open.”
+
+**Sources:**
+
+- W. Rudin, Real and Complex Analysis, Ch. 1 (1987)
+
+### Proper local homeomorphisms over locally compact bases are coverings
+
+**Remember:** Pairing local homeomorphisms with compact preimages makes fibers finite and gives evenly covered sheets.
+
+*Rules out counterexamples.* Rank \#5283. MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A local homeomorphism maps a neighbourhood of each point homeomorphically onto an open set. A map is proper if compact sets have compact preimages.
 
@@ -854,282 +947,99 @@
 
 **Sources:** none listed.
 
-### Equicontinuity gives compactness in spaces of continuous functions
+### Vanishing at infinity identifies C₀(X) with functions fixing ∞ in X⁺
 
-**Remember:** A family F of real functions on X is equicontinuous if for every x and ε &gt; 0 one neighbourhood U of x gives \|f(y) − f(x)\| &lt; ε for all f ∈ F and y ∈ U.
+**Remember:** Requiring {\|f\| ≥ ε} to be compact identifies C₀(X) isometrically with continuous functions on X ∪ {∞} vanishing at ∞.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54C35 (Function spaces in general topology), 54D30. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5322. MSC 54C30 (Real-valued functions in general topology), 54D35, 54D45. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** A family F of real functions on X is equicontinuous if, at each point x, one neighbourhood serves every f ∈ F at once. That is, for every ε &gt; 0 some neighbourhood U of x gives \|f(y) − f(x)\| &lt; ε for all f ∈ F and y ∈ U.
+**Definition.** A continuous function f : X → ℂ on a locally compact Hausdorff space vanishes at infinity (f ∈ C₀(X)) if for every ε &gt; 0 the set {x ∈ X : \|f(x)\| ≥ ε} is compact.
 
-**Problem.** Let X be compact Hausdorff and give its continuous real functions the uniform norm. A subset is compact exactly when it is closed, pointwise bounded and equicontinuous.
+**Problem.** C₀(X) is the uniform closure of C<sub>c</sub>(X), forms a commutative C\*-algebra isomorphic to {g ∈ C(X⁺) : g(∞) = 0} on the one-point compactification, and classifies all commutative C\*-algebras via Gelfand duality.
 
-**How the definition helps.** With one neighbourhood for all f, finitely many points of the compact X control the whole family, so a pointwise bounded family is totally bounded (our own). Equicontinuity is the extra condition that makes this a Heine–Borel test, since in C\[0,1\] closed bounded sets need not be compact. For example, the functions xⁿ are bounded, but no subsequence converges uniformly, because the pointwise limit is not continuous (our own example).
+**How the definition helps.** Making {\|f\| ≥ ε} compact means the complement {\|f\| &lt; ε} ∪ {∞} is precisely a basic open neighborhood of ∞ in the one-point compactification X⁺, so setting f(∞) = 0 is continuous by definition (our own). That instantly transfers Stone–Weierstrass and Riesz representation from compact spaces to locally compact ones (our own).
 
-**Wikipedia:** [Equicontinuity](https://en.wikipedia.org/wiki/Equicontinuity). It says: “Equicontinuity appears in the formulation of Ascoli's theorem, which states that a subset of C(X), the space of continuous functions on a compact Hausdorff space X, is compact if and only if it is closed, pointwise bounded and equicontinuous.”
-
-**Sources:** none listed.
-
-### Connected components partition a space as equivalence classes
-
-**Remember:** The connected components of a space are the equivalence classes of points that lie together in some connected subset.
-
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Call two points of a space equivalent if some connected subset contains both. The connected components of the space are the classes of this equivalence relation.
-
-**Problem.** Connected components partition the space and are exactly its maximal connected subsets.
-
-**How the definition helps.** Equivalence classes always partition a space, and two connected sets sharing a point have connected union, which gives transitivity. The class of x is the union of all connected sets containing x, so it is connected. It is maximal because it contains every connected set through x (our own).
-
-**Paper or page:** [Equivalence of Definitions of Component/Equivalence Class equals Union of Connected Sets](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Component/Equivalence_Class_equals_Union_of_Connected_Sets), [Union of Connected Sets with Common Point is Connected](https://proofwiki.org/wiki/Union_of_Connected_Sets_with_Common_Point_is_Connected). It says: “Let C′ be the equivalence class of ∼ containing x.”
-
-**Sources:** none listed.
-
-### Connected sets sharing a point have a connected union
-
-**Remember:** A space is connected if every continuous map from it to the discrete space {0, 1} is constant.
-
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
-
-**Definition.** A space is connected if every continuous map from it to the discrete two-point space {0,1} is constant.
-
-**Problem.** A union of connected subsets with a common point is connected.
-
-**How the definition helps.** Such a map is constant on each piece, and the common point forces all pieces to share the same value. So it is constant on the whole union. This test agrees with the usual one, since a nonconstant map splits the space into two disjoint nonempty open preimages (our own).
-
-**Paper or page:** [Union of Connected Sets with Common Point is Connected](https://proofwiki.org/wiki/Union_of_Connected_Sets_with_Common_Point_is_Connected), [Equivalence of Definitions of Connected Topological Space/No Union of Separated Sets implies No Continuous Surjection to Discrete Two-Point Space](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Connected_Topological_Space/No_Union_of_Separated_Sets_implies_No_Continuous_Surjection_to_Discrete_Two-Point_Space). It says: “is a connected set of T.”
-
-**Sources:** none listed.
-
-### Connectedness as no map onto two points makes continuous images connected
-
-**Remember:** A space is connected if no continuous map sends it onto discrete {0, 1}, or equivalently it is not a union of two nonempty sets each missing the other's closure.
-
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54C05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
-
-**Definition.** A space T is connected if there is no continuous map from T onto the discrete space {0, 1}. Equivalently, T is not the union of two nonempty separated sets, which are sets that each miss the closure of the other.
-
-**Problem.** The continuous image of a connected space is connected. As a corollary, a continuous real function on a closed interval has the intermediate value property.
-
-**How the definition helps.** A continuous map from the image onto {0, 1} would compose with f to give one from the connected domain (our own). Closed intervals are connected, and a real image that misses a value between two of its values splits into the parts below and above it (our own).
-
-**Paper or page:** [Equivalence of Definitions of Connected Topological Space/No Union of Separated Sets implies No Continuous Surjection to Discrete Two-Point Space](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Connected_Topological_Space/No_Union_of_Separated_Sets_implies_No_Continuous_Surjection_to_Discrete_Two-Point_Space), [Continuous Image of Connected Space is Connected/Corollary 3](https://proofwiki.org/wiki/Continuous_Image_of_Connected_Space_is_Connected/Corollary_3). It says: “Then there exists no continuous surjection from T onto a discrete two-point space.”
+**Wikipedia:** [Vanish at infinity](https://en.wikipedia.org/wiki/Vanish_at_infinity). It says: “a function is said to vanish at infinity if its values approach 0 as the input grows without bounds. both of these notions correspond to the intuitive notion of adding a point at infinity, and requiring the values of the function to get arbitrarily close to zero as one approaches it.”
 
 **Sources:**
 
-- [ProofWiki, Equivalence of Definitions of Connected Topological Space/No Union of Separated Sets implies No Continuous Surjection to Discrete Two-Point Space](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Connected_Topological_Space/No_Union_of_Separated_Sets_implies_No_Continuous_Surjection_to_Discrete_Two-Point_Space)
-- [ProofWiki, Continuous Image of Connected Space is Connected/Corollary 3](https://proofwiki.org/wiki/Continuous_Image_of_Connected_Space_is_Connected/Corollary_3)
+- G. B. Folland, Real Analysis, §4.6 (1999)
 
-### Connectedness by separations survives closures, but path-connectedness does not
+### Closed support isolates compactly supported functions for boundary-free gluing
 
-**Remember:** A space is connected if it is not the union of two disjoint nonempty open sets, and path-connected if any two points are joined by a continuous path.
+**Remember:** Defining supp(f) as cl{f ≠ 0} lets compactly supported functions extend by zero continuously on ambient spaces.
 
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#6017. MSC 54C30 (Real-valued functions in general topology), 54D45. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A space is connected if it is not the union of two disjoint nonempty open sets. A space is path-connected if any two points are joined by a continuous path.
+**Definition.** The support supp(f) of a real- or complex-valued function f on a topological space X is the closure of the set {x ∈ X : f(x) ≠ 0}; f is compactly supported if supp(f) is compact.
 
-**Problem.** The closure of a connected set is connected. Continuous images of connected spaces are connected, which gives the intermediate value theorem.
+**Problem.** Any continuous function f on an open set U with compact support supp(f) ⊆ U extends continuously by zero to all of X, and C<sub>c</sub>(X) forms the canonical domain of Radon measures and Riesz representation on locally compact Hausdorff spaces.
 
-**How the definition helps.** Both sides of a separation of the closure would meet the dense original set and so separate it. A separation of a continuous image pulls back to the domain, and an interval image missing a middle value would be separated (our own). Path-connectedness has no such test, since the closure of the graph of sin(1/x) on (0,1\] is not path-connected (our own).
+**How the definition helps.** Taking the closure (not just {f ≠ 0}) guarantees that X ∖ supp(f) is an open set where f vanishes identically, so extending by 0 agrees on the open overlap U ∖ supp(f) and glues continuously at once (our own). Compactness of supp(f) then ensures every positive linear functional is bounded on each fixed compact slice (our own).
 
-**Wikipedia:** [Connected space](https://en.wikipedia.org/wiki/Connected_space), [Locally connected space](https://en.wikipedia.org/wiki/Locally_connected_space), [Topologist's sine curve](https://en.wikipedia.org/wiki/Topologist%27s_sine_curve). It says: “The closure of a connected subset is connected. Furthermore, any subset between a connected subset and its closure is connected.”
-
-**Sources:** none listed.
-
-### Defining local connectedness by open components makes quotients locally connected
-
-**Remember:** A space is locally connected if every connected component of every open subset is open.
-
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54B15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Call a space locally connected if every connected component of every open subset is open.
-
-**Problem.** Every quotient of a locally connected space is locally connected.
-
-**How the definition helps.** The preimage of an open quotient set V has open components by local connectedness (our own). Each such component has connected image, contained in a single component of V (our own). Thus each component of V has open preimage and is open by the quotient test (our own).
-
-**nLab:** [locally connected topological space](https://ncatlab.org/nlab/show/locally+connected+topological+space). It says: “every connected component of every open subspace of X is open;”
-
-**Sources:** none listed.
-
-### In Hausdorff spaces every path can be replaced by an arc
-
-**Remember:** In a Hausdorff space distinct points have disjoint open neighbourhoods; a path is a continuous map from \[0, 1\], while an arc is an embedded copy of \[0, 1\].
-
-*Rules out counterexamples.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54F50. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A Hausdorff space gives any two distinct points disjoint open neighbourhoods. A path is any continuous map from \[0,1\], while an arc is a copy of \[0,1\] inside the space, the image of an embedding.
-
-**Problem.** If a Hausdorff space is path-connected, then any two distinct points are joined by an arc.
-
-**How the definition helps.** In a Hausdorff space the image of a path is a Peano continuum, a compact, connected, locally connected metrizable space, by the Hahn–Mazurkiewicz theorem (our own). Peano continua are arcwise connected, so the image contains an arc between distinct endpoints (our own). The indiscrete two-point space has a path between its points but contains no copy of \[0,1\] (our own).
-
-**Wikipedia:** [Connected space](https://en.wikipedia.org/wiki/Connected_space). It says: “Every Hausdorff space that is path-connected is also arc-connected; more generally this is true for a Δ-Hausdorff space, which is a space where each image of a path is closed.”
-
-**Sources:** none listed.
-
-### Local path-connectedness makes connected components path-connected
-
-**Remember:** A space is locally path-connected if every neighbourhood of each point contains an open neighbourhood where any two points are joined by a path inside it.
-
-*Rules out counterexamples.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A space is locally path-connected if every neighbourhood of each point contains a path-connected open neighbourhood U of that point. Path-connected means that any two points of U are joined by a path in U.
-
-**Problem.** In a locally path-connected space, the connected components are exactly the path components, the classes of points joined by paths.
-
-**How the definition helps.** Each path component is open, because each of its points has a path-connected open neighbourhood inside it. So a connected set cannot meet two path components, and each path component, being path-connected, is connected. The closure of the graph of sin(1/x) for 0 &lt; x ≤ 1 is connected but not path-connected (our own example).
-
-**nLab:** [locally path-connected space](https://ncatlab.org/nlab/show/locally+path-connected+space). It says: “The connected components of a locally path-connected space are the same as its path-connected components.”
-
-**Paper or page:** [Connected and Locally Path-Connected Implies Path Connected](https://proofwiki.org/wiki/Connected_and_Locally_Path-Connected_Implies_Path_Connected). It says: “Then T is path-connected.”
-
-**Sources:** none listed.
-
-### Maximal loop cancellations turn any path into an arc in Hausdorff spaces
-
-**Remember:** A loop cancellation of a path α is a union of disjoint open intervals (a, b) with α(a) = α(b), and it is maximal when no other has a strictly larger union.
-
-*Makes the theorem clean to state or prove.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54F50. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A loop cancellation of a path α is a union of disjoint open parameter intervals (a,b), each with α(a) = α(b). So each interval is a loop that can be cut out. The loop cancellation is maximal if no other loop cancellation has a strictly larger union.
-
-**Problem.** In a path-connected Hausdorff space, any two distinct points are joined by an arc, a subspace homeomorphic to the closed interval.
-
-**How the definition helps.** After the loops of a maximal loop cancellation are cut out, with each closed cancelled interval collapsed to one parameter point, no value repeats (our own). The source proves that a maximal loop cancellation exists, and that the collapsed path is injective after reparametrization (our own). For distinct endpoints, a continuous injection of \[0,1\] into a Hausdorff space is an embedding, by compactness (our own).
-
-**Paper or page:** [Constructing arcs from paths using Zorn's Lemma](https://arxiv.org/abs/2207.07242v1), [Constructing arcs from paths using Zorn's Lemma](https://arxiv.org/abs/2207.07242v1), [Constructing arcs from paths using Zorn's Lemma](https://arxiv.org/abs/2207.07242v1), [Constructing arcs from paths using Zorn's Lemma](https://arxiv.org/abs/2207.07242v1), [Constructing arcs from paths using Zorn's Lemma](https://arxiv.org/abs/2207.07242v1). It says: “If X permits loop deletion then for every path α: \[0,1\] → X, there exists a maximal loop-cancellation 𝒱 ∈ ℒ(α).”
+**Wikipedia:** [Support (mathematics)](https://en.wikipedia.org/wiki/Support_%28mathematics%29). It says: “If the domain of f is a topological space, then the support of f is instead defined as the smallest closed set containing all points not mapped to zero.”
 
 **Sources:**
 
-- [Jeremy Brazas, Constructing arcs from paths using Zorn's Lemma, Rocky Mountain Journal of Mathematics 54(4) (2024), 965–974](https://arxiv.org/abs/2207.07242v1)
+- W. Rudin, Real and Complex Analysis, Ch. 2 (1987)
 
-### The identity theorem needs a connected domain
+### Zero sets and cozero sets characterize complete regularity via continuous functions
 
-**Remember:** In complex analysis, a domain is a nonempty open connected set, meaning it is not the union of two disjoint nonempty open sets.
+**Remember:** Complements of zero sets {f = 0} form cozero sets, giving an open base iff the space is completely regular.
 
-*Rules out counterexamples.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 30B40. arXiv math.CV, math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#6063. MSC 54C50 (Topology of special sets defined by functions), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
-**Definition.** In complex analysis, a domain is a nonempty open set that is connected, meaning it is not the union of two disjoint nonempty open sets.
+**Definition.** A zero set in X is Z(f) = {x ∈ X : f(x) = 0} for some continuous f : X → ℝ; its complement X ∖ Z(f) = {x : f(x) ≠ 0} is a cozero set.
 
-**Problem.** The identity theorem: let f and g be analytic functions on a domain D. If f and g agree on a set with an accumulation point in D, then f = g on all of D.
+**Problem.** A space is completely regular if and only if its cozero sets form a base for the topology (equivalently, zero sets form a closed base), and taking the topology generated by cozero sets builds the universal completely regular reflection of any space.
 
-**How the definition helps.** In a domain, a nonempty set that is both open and closed is the whole domain (our own). The set where all derivatives of f − g vanish is closed by continuity, open by Taylor expansion, and nonempty at the accumulation point of agreement (our own). On two disjoint discs, f can be 0 on one and 1 on the other, while g is 0 and 2.
+**How the definition helps.** Zero sets are closed under finite unions (Z(fg)) and countable intersections (Z(∑ 2⁻ⁿ min(\|f<sub>n</sub>\|, 1))), encoding functional separation directly into a lattice of closed sets (our own). Generating the topology by cozero sets therefore strips out exactly the open sets invisible to continuous real functions (our own).
 
-**Wikipedia:** [Identity theorem](https://en.wikipedia.org/wiki/Identity_theorem). It says: “For example, if D consists of two disjoint open sets, f can be 0 on one open set, and 1 on another, while g is 0 on one, and 2 on another.”
+**Wikipedia:** [Tychonoff space](https://en.wikipedia.org/wiki/Tychonoff_space). It says: “A space X is completely regular if and only if every closed set can be written as the intersection of a family of zero sets in X (i.e. the zero sets form a basis for the closed sets of X). A space X is completely regular if and only if the cozero sets of X form a basis for the topology of X.”
+
+**Sources:**
+
+- L. Gillman and M. Jerison, Rings of Continuous Functions, §1.10 (1960)
+
+### Pointwise oscillation proves every function's continuity set is a G\_δ
+
+**Remember:** Defining oscillation ω<sub>f</sub>(x) = inf<sub>U ∋ x</sub> diam f(U) makes {ω<sub>f</sub> &lt; 1/n} open, so the continuity set is always a G\_δ.
+
+*True by definition.* Rank \#7712. MSC 54C08 (Weak and generalized continuity), 54C30. arXiv math.GN, math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The oscillation of f : X → ℝ on an open set U is ω<sub>f</sub>(U) = sup<sub>U</sub> f − inf<sub>U</sub> f, and its oscillation at x is ω<sub>f</sub>(x) = inf{ω<sub>f</sub>(U) : U open neighborhood of x}.
+
+**Problem.** For any function f : X → ℝ (or into a metric space), the set of points where f is continuous is a G\_δ set (a countable intersection of open sets)—forbidding a function on ℝ from being continuous precisely on ℚ.
+
+**How the definition helps.** By definition, ω<sub>f</sub>(x) &lt; 1/n holds iff some open neighborhood U of x already has ω<sub>f</sub>(U) &lt; 1/n, which automatically holds for every point of U; hence {x : ω<sub>f</sub>(x) &lt; 1/n} is open in one line (our own). Intersecting over all n ≥ 1 writes the continuity locus {ω<sub>f</sub> = 0} directly as a G\_δ set (our own).
+
+**Wikipedia:** [Oscillation (mathematics)](https://en.wikipedia.org/wiki/Oscillation_%28mathematics%29). It says: “if f:X→ℝ is a function on a topological space X (such as a metric space), then the oscillation of f on an open set U is ωf(U)=supx∈Uf(x)−infx∈Uf(x).”
+
+**Sources:**
+
+- J. Oxtoby, Measure and Category, Ch. 7 (1980)
+
+### Perfect maps pull back compactness along fibers
+
+**Remember:** A perfect map is a closed continuous surjection with compact fibers, so compact target sets have compact preimages.
+
+*Rules out counterexamples.* Rank \#10378. MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A perfect map is a continuous, onto, closed map whose fibres, the preimages of single points, are compact.
+
+**Problem.** The preimage of every compact set under a perfect map is compact.
+
+**How the definition helps.** For each y in the compact set K, finitely many cover sets cover the fibre over y (our own). Closedness gives a neighbourhood of y whose whole preimage they still cover, and finitely many such neighbourhoods cover K (our own). The map from \[0,1\] ⊔ (0,1\] onto \[0,1\] has finite fibres but is not closed, and the preimage of \[0,1\] is not compact (our own).
+
+**Wikipedia:** [Perfect map](https://en.wikipedia.org/wiki/Perfect_map). It says: “If p : X → Y is a perfect map and Y is compact, then X is compact.”
 
 **Sources:** none listed.
-
-### Maps into a Hausdorff space are fixed by a dense subset
-
-**Remember:** Hausdorff means that 'equal' is a closed condition on pairs of points.
-
-*True by definition.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A space Y is Hausdorff if the diagonal, the set of pairs (y, y) of equal points, is closed in Y × Y. Equivalently, any two distinct points have disjoint open neighbourhoods.
-
-**Problem.** Let f, g : X → Y be continuous maps that agree on a dense subset A of X. If Y is Hausdorff, then f = g.
-
-**How the definition helps.** The continuous map x ↦ (f(x),g(x)) pulls the closed diagonal back to the set where f and g agree. This closed set contains the dense subset, so it equals X.
-
-**nLab:** [Hausdorff space](https://ncatlab.org/nlab/show/Hausdorff+space). It says: “Since E is a closed subset of X and contains a dense subspace i: A ↪︎ X, it must be all of X (as a subset of itself).”
-
-**Sources:**
-
-- [Jérôme Lapuyade-Lahorgue, The epimorphisms of the category Haus are exactly the image-dense morphisms, arXiv:1810.00778 (2018)](https://arxiv.org/abs/1810.00778)
-
-### Adding T₁ to normality makes normal spaces Tychonoff
-
-**Remember:** A T₄ space is a normal space with closed single points, where normal means disjoint closed sets have disjoint open neighbourhoods.
-
-*Rules out counterexamples.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A T₄ space is a normal space, one in which disjoint closed sets have disjoint open neighbourhoods, whose single points are also closed sets.
-
-**Problem.** Every T₄ space is Tychonoff, so a point and a closed set not containing it are separated by a continuous real function. In particular, every T₄ space is Hausdorff and regular.
-
-**How the definition helps.** Because points are closed, Urysohn's lemma separates a point from a disjoint closed set by a continuous function. Preimages of disjoint neighbourhoods of 0 and 1 then give disjoint open sets (our own). The Sierpiński space, with open sets ∅, {1} and {0,1}, is normal, but its point 1 and closed set {0} have no disjoint neighbourhoods (our own).
-
-**Wikipedia:** [Normal space](https://en.wikipedia.org/wiki/Normal_space), [Separation axiom](https://en.wikipedia.org/wiki/Separation_axiom). It says: “Taking Kolmogorov quotients, we see that all normal T₁ spaces are Tychonoff.”
-
-**Sources:** none listed.
-
-### Defining Tychonoff spaces as subspaces makes the Stone–Čech embedding automatic
-
-**Remember:** A space is Tychonoff if it admits an embedding into some compact Hausdorff space.
-
-*True by definition. Confidence: medium.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54D35, 54C25. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A space is Tychonoff if it admits an embedding into some compact Hausdorff space.
-
-**Problem.** The canonical map η from X to its Stone–Čech compactification βX is an embedding exactly when X is Tychonoff. Every continuous map from X to a compact Hausdorff space factors uniquely through η by a continuous map.
-
-**How the definition helps.** Any embedding of X into a compact Hausdorff space factors continuously through η (our own). The factorization separates points and recovers every open set of X on η(X), so η is an embedding (our own). Conversely, if η embeds X, then βX itself witnesses the subspace definition (our own).
-
-**nLab:** [Tychonoff space](https://ncatlab.org/nlab/show/Tychonoff+space), [Stone-Čech compactification](https://ncatlab.org/nlab/show/Stone-%C4%8Cech+compactification). It says: “Conversely, any subspace of a compact Hausdorff space must be Tychonoff.”
-
-**Sources:**
-
-- [A. Tychonoff, Über die topologische Erweiterung von Räumen, Mathematische Annalen 102 (1930) 544–561](https://doi.org/10.1007/BF01782364)
-
-### Separating sets that miss each other's closures makes normality hereditary
-
-**Remember:** A space is completely normal when any two sets each missing the other's closure have disjoint open neighbourhoods, not just disjoint closed sets.
-
-*True by definition.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54B05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A space is completely normal if any two sets, each missing the other's closure, have disjoint open neighbourhoods. Normality asks this only for disjoint closed sets.
-
-**Problem.** Every subspace of a completely normal space is normal.
-
-**How the definition helps.** Two disjoint closed sets of a subspace A each miss the other's closure in the whole space, because closure in A is closure in the space intersected with A (our own). Complete normality separates them in the space, and intersecting the neighbourhoods with A separates them in A.
-
-**Paper or page:** [Completely Normal iff Every Subspace is Normal](https://proofwiki.org/wiki/Completely_Normal_iff_Every_Subspace_is_Normal), [Existence of Normal Space which is not Completely Normal](https://proofwiki.org/wiki/Existence_of_Normal_Space_which_is_not_Completely_Normal). It says: “every subspace of T is normal.”
-
-**Sources:** none listed.
-
-### Full normality makes it easy to see that metric spaces are paracompact
-
-**Remember:** A space is fully normal if every open cover has an open star refinement, where each member together with all members meeting it lies in one original set.
-
-*Makes the theorem clean to state or prove.* MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A space is fully normal if each open cover has an open star refinement. In a star refinement, each member together with all members meeting it lies in one original cover member.
-
-**Problem.** Stone's theorem says that every metric space is paracompact: every open cover has a locally finite open refinement. So every metric space has partitions of unity for every open cover.
-
-**How the definition helps.** Metric ball refinements give full normality, and Stone’s equivalence turns full normality into paracompactness for Hausdorff spaces. Every metric space is Hausdorff (our own). The partition-of-unity theorem for paracompact Hausdorff spaces gives a partition subordinate to each open cover (our own).
-
-**Wikipedia:** [Paracompact space](https://en.wikipedia.org/wiki/Paracompact_space). It says: “The proof that all metrizable spaces are fully normal is easy. When it was proved by A.H. Stone that for Hausdorff spaces full normality and paracompactness are equivalent, he implicitly proved that all metrizable spaces are paracompact.”
-
-**Sources:**
-
-- [Stone, A. H. (1948). Paracompactness and product spaces. Bulletin of the American Mathematical Society 54, 977–982.](https://doi.org/10.1090/S0002-9904-1948-09118-2)
-
-### Locally finite covers make the shrinking lemma work
-
-**Remember:** An open cover is locally finite if every point has a neighbourhood that meets only finitely many sets in the cover.
-
-*Rules out counterexamples.* MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** An open cover {Uᵢ} of a space X is locally finite if each point has a neighbourhood that meets only finitely many Uᵢ.
-
-**Problem.** The shrinking lemma: let X be a normal space and {Uᵢ} a locally finite open cover of X. Then there is an open cover {Vᵢ} with the closure of each Vᵢ inside Uᵢ.
-
-**How the definition helps.** Local finiteness puts each point in only finitely many members. So shrinking the members one at a time in a well-order still gives a cover at limit stages (our own). Normality does each step: it gives an open set, with closure inside the member, around the points the other current members miss (our own). A Dowker space is normal but has a countable open cover with no shrinking, so that cover is not locally finite (our own).
-
-**nLab:** [shrinking lemma](https://ncatlab.org/nlab/show/shrinking+lemma). It says: “assuming the axiom of choice, then there exists a counter-example of a countable cover on a normal spaces for which the shrinking lemma fails (a Dowker space due to Beslagic 85).”
-
-**Sources:**
-
-- [A. Bešlagić, A Dowker product, Transactions of the AMS 292 (1985) 519–530](https://doi.org/10.1090/S0002-9947-1985-0808735-X)
 
 ### Paracompact Hausdorff is exactly what local metrics need to glue
 
-**Remember:** Locally metrizable gives each point a metrizable neighbourhood; paracompact gives every open cover an open refinement where each point has a neighbourhood meeting finitely many sets.
+**Remember:** Locally finite refinements let partitions of unity glue local metrics and constructions across a paracompact space.
 
-*Rules out counterexamples.* MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#612. MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A space is locally metrizable if each point has a neighbourhood whose topology comes from a metric. A space is paracompact if every open cover has a locally finite open refinement. Locally finite means that each point has a neighbourhood that meets only finitely many members.
 
@@ -1141,27 +1051,46 @@
 
 **Sources:** none listed.
 
-### Compactness and Hausdorff separation make continuous bijections reversible
+### Adding closed points to normality unlocks Urysohn's lemma and Tychonoff
 
-**Remember:** A space is compact if every open cover has a finite subcover, and Hausdorff if distinct points have disjoint open neighbourhoods.
+**Remember:** A T₄ space pairs closed points with disjoint neighborhoods for closed sets, making Urysohn's lemma yield Tychonoff.
 
-*Rules out counterexamples.* MSC 54D30 (Compactness), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#788. MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
-**Definition.** A space is compact if every open cover of it has a finite subcover. A space is Hausdorff if distinct points have disjoint open neighbourhoods.
+**Definition.** A T₄ space is a normal space, one in which disjoint closed sets have disjoint open neighbourhoods, whose single points are also closed sets.
 
-**Problem.** A continuous bijection from a compact space to a Hausdorff space is a homeomorphism.
+**Problem.** Every T₄ space is Tychonoff, so a point and a closed set not containing it are separated by a continuous real function. In particular, every T₄ space is Hausdorff and regular.
 
-**How the definition helps.** Closed subsets of a compact space are compact, continuous images of compact sets are compact, and compact subsets of a Hausdorff space are closed. Hence a continuous map from a compact space to a Hausdorff space sends closed sets to closed sets, so a bijection has a continuous inverse. In our own counterexample, the identity maps the two-point discrete space onto the two-point space whose only open sets are the empty and whole sets. It is continuous, but its inverse is not, since a singleton is open in the domain and not in the target.
+**How the definition helps.** Because points are closed, Urysohn's lemma separates a point from a disjoint closed set by a continuous function. Preimages of disjoint neighbourhoods of 0 and 1 then give disjoint open sets (our own). The Sierpiński space, with open sets ∅, {1} and {0,1}, is normal, but its point 1 and closed set {0} have no disjoint neighbourhoods (our own).
 
-**Paper or page:** [Continuous Bijection from Compact to Hausdorff is Homeomorphism](https://proofwiki.org/wiki/Continuous_Bijection_from_Compact_to_Hausdorff_is_Homeomorphism). It says: “Then f is a homeomorphism.”
+**Wikipedia:** [Normal space](https://en.wikipedia.org/wiki/Normal_space), [Separation axiom](https://en.wikipedia.org/wiki/Separation_axiom). It says: “Taking Kolmogorov quotients, we see that all normal T₁ spaces are Tychonoff.”
 
 **Sources:** none listed.
 
-### Compactness as closed projections gives a short proof of Tychonoff's theorem
+### Countable bases unlock separability, Lindelöf, and Urysohn metrizability
 
-**Remember:** Compact means that projecting X away always keeps closed sets closed.
+**Remember:** A countable base gives separability and Lindelöf at once, and makes every regular Hausdorff space metrizable.
 
-*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 54C10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1053. MSC 54D70 (Base properties of topological spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A topological space is second-countable if its topology has a countable base, meaning a countable family of open sets whose unions produce all open sets.
+
+**Problem.** Every second-countable space is separable and Lindelöf, and by Urysohn's metrization theorem every regular Hausdorff second-countable space is metrizable.
+
+**How the definition helps.** Picking one point from each nonempty basic open set gives a countable dense set, and replacing each cover member by the basic open sets inside it extracts a countable subcover (our own). With regularity, pairs of basic open sets with closure inside another generate countably many Urysohn functions that embed the space in the Hilbert cube \[0, 1\]ᴺ (our own).
+
+**Wikipedia:** [Second-countable space](https://en.wikipedia.org/wiki/Second-countable_space). It says: “a second-countable space, also called a completely separable space, is a topological space whose topology has a countable base. ... Urysohn's metrization theorem states that every second-countable, Hausdorff regular space is metrizable.”
+
+**Sources:**
+
+- Pavel Urysohn, Zum Metrisationsproblem, Math. Ann. 94 (1925), 309–315
+- James R. Munkres, Topology (2nd ed., 2000)
+
+### Compactness as closed projections streamlines the tube lemma and Tychonoff
+
+**Remember:** Compactness means projecting X away keeps closed sets closed, turning the tube lemma directly into a definition.
+
+*Makes the theorem clean to state or prove.* Rank \#1332. MSC 54D30 (Compactness), 54C10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A space X is compact if for every space Y the projection Y × X → Y sends every closed subset to a closed set.
 
@@ -1175,99 +1104,64 @@
 
 - [Maria Manuel Clementino, Walter Tholen, Tychonoff's theorem in a category, Proc. AMS 124 (1996) 3311–3314](https://doi.org/10.1090/S0002-9939-96-03435-1)
 
-### Hausdorff separation makes compact subsets closed
+### Complete regularity as real-function initial topology tests continuity via ℝ
 
-**Remember:** A Hausdorff space gives distinct points disjoint open neighbourhoods, strengthening the T₁ condition that every single point is closed.
+**Remember:** Complete regularity lets continuous real functions generate the topology, so maps into it test by composing with ℝ.
 
-*Rules out counterexamples.* MSC 54D30 (Compactness), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#2279. MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54C05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
-**Definition.** A Hausdorff space gives distinct points disjoint open neighbourhoods, which is more than the T₁ condition that single points be closed.
+**Definition.** Call a space X completely regular if its topology is the initial topology of its continuous real functions, the coarsest one making them all continuous. So the sets f⁻¹(V), for continuous real f on X and open V ⊆ ℝ, form a subbasis.
 
-**Problem.** Every compact subset of a Hausdorff space is closed.
+**Problem.** Let X be completely regular. A map g into X is continuous if f ∘ g is continuous for every continuous real function f on X.
 
-**How the definition helps.** Separate an outside point from each point of the compact set by disjoint open neighbourhoods. Finitely many of these cover the set, and the intersection of their partners is an open neighbourhood of the point that misses the set. In our own counterexample, ℕ with the finite-complement topology is T₁ and every subset is compact, yet the even numbers are not closed.
+**How the definition helps.** Since the sets f⁻¹(V) form a subbasis, g is continuous once each g⁻¹(f⁻¹(V)) is open (our own). That set is (f ∘ g)⁻¹(V), which is open because f ∘ g is continuous (our own).
 
-**Paper or page:** [Compact Subspace of Hausdorff Space is Closed](https://proofwiki.org/wiki/Compact_Subspace_of_Hausdorff_Space_is_Closed). It says: “Then C is closed in H.”
-
-**Sources:** none listed.
-
-### One ball radius works across a compact metric space
-
-**Remember:** A Lebesgue number for an open cover of a metric space is a radius δ &gt; 0 such that every ball of radius δ lies inside some cover member.
-
-*True by definition.* MSC 54D30 (Compactness), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A Lebesgue number for an open cover of a metric space is a radius δ &gt; 0 with one property. Every ball of radius δ lies inside some member of the cover.
-
-**Problem.** Every open cover of a compact metric space has a Lebesgue number.
-
-**How the definition helps.** Compactness turns the radius that works near each point into finitely many radii, whose minimum is positive (our own). Pick at each point a ball inside a cover member, and take finitely many of the half-size balls that cover the space (our own). The smallest half-radius works by the triangle inequality, and in the empty space any radius works (our own).
-
-**nLab:** [Lebesgue number lemma](https://ncatlab.org/nlab/show/Lebesgue+number+lemma). It says: “the open ball around x of radius δ is contained in Uᵢ”
-
-**Paper or page:** [Lebesgue's Number Lemma/Compact Space](https://proofwiki.org/wiki/Lebesgue's_Number_Lemma/Compact_Space). It says: “Then there exists a Lebesgue number for every open cover of M.”
+**Wikipedia:** [Tychonoff space](https://en.wikipedia.org/wiki/Tychonoff_space). It says: “is completely regular if and only if it has the initial topology”
 
 **Sources:** none listed.
 
-### Open-cover compactness gives one tube around a whole slice
+### Separating points from closed sets gives shrinking closed neighborhood bases
 
-**Remember:** A space Y is compact when every open cover has a finite subcover, and a tube around the slice {x} × Y is U × Y for an open neighbourhood U of x.
+**Remember:** Separating each point from disjoint closed sets gives every open U ∋ x a smaller open V with x ∈ V ⊆ cl(V) ⊆ U.
 
-*Rules out counterexamples.* MSC 54D30 (Compactness), 54B10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2318. MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** A space Y is compact if every open cover has a finite subcover. A tube around the slice {x} × Y is a set U × Y with U an open neighbourhood of x.
+**Definition.** A topological space X is regular if every point p and every closed set C not containing p have disjoint open neighborhoods; equivalently, every open neighborhood U of p contains the closure cl(V) of some open neighborhood V of p.
 
-**Problem.** If Y is compact, an open set containing {x} × Y in the product contains a tube around that slice.
+**Problem.** Regularity is hereditary and productive, upgrades Lindelöf spaces to normal and paracompact, upgrades H-closed spaces to compact, and combines with second-countability (and T₁) in Urysohn's metrization theorem.
 
-**How the definition helps.** Compactness of Y gives finitely many open rectangles that cover the slice and lie in the given open set. Their first sides all contain x, so their intersection U gives a tube U × Y inside the set. In our own counterexample, Y is the positive integers with every subset open, and the union of (−1/n,1/n) × {n} contains the slice at zero but no tube.
+**How the definition helps.** The shrinking form p ∈ V ⊆ cl(V) ⊆ U is the exact engine behind almost every metrization and covering proof: it lets a countable or locally finite cover be replaced by closed pieces sitting strictly inside the original open sets (our own). Without regularity, Hausdorff spaces still admit open covers whose closures fail to stay controlled (our own).
 
-**Wikipedia:** [Tube lemma](https://en.wikipedia.org/wiki/Tube_lemma). It says: “there exists a tube in X × Y containing this slice and contained in N.”
-
-**Sources:** none listed.
-
-### Open-cover compactness makes every product of compact spaces compact
-
-**Remember:** A space is compact if every open cover has a finite subcover, and sequentially compact if every sequence has a convergent subsequence.
-
-*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 54B10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A space is compact if every cover by open sets has a finite subcover. A space is sequentially compact if every sequence in it has a convergent subsequence.
-
-**Problem.** Tychonoff's theorem says that any product of compact spaces is compact, with the product topology. The index set may be uncountable.
-
-**How the definition helps.** By Alexander's subbase theorem, it is enough to test covers by preimages of open sets in single coordinates (our own). Some coordinate's sets must cover its factor, since otherwise choice gives a point outside the whole cover, and compactness then picks finitely many (our own). The product of continuum many unit intervals is not sequentially compact, so a sequence test cannot replace this argument (our own).
-
-**Wikipedia:** [Compact space](https://en.wikipedia.org/wiki/Compact_space), [Sequentially compact space](https://en.wikipedia.org/wiki/Sequentially_compact_space), [Tychonoff's theorem](https://en.wikipedia.org/wiki/Tychonoff%27s_theorem). It says: “It was this notion of compactness that became the dominant one, because it was not only a stronger property, but it could be formulated in a more general setting with a minimum of additional technical machinery”
+**Wikipedia:** [Regular space](https://en.wikipedia.org/wiki/Regular_space). It says: “a topological space X is called a regular space if every closed subset C of X and a point p not contained in C have non-overlapping open neighborhoods. Thus p and C can be separated by neighborhoods. This condition is known as Axiom T3.”
 
 **Sources:**
 
-- [Fréchet, M. (1906). Sur quelques points du calcul fonctionnel. Rendiconti del Circolo Matematico di Palermo 22, 1–72.](https://doi.org/10.1007/BF03018603)
-- [Tychonoff, A. (1930). Über die topologische Erweiterung von Räumen. Mathematische Annalen 102, 544–561.](https://doi.org/10.1007/BF01782364)
-- [Tychonoff, A. (1935). Über einen Funktionenraum. Mathematische Annalen 111, 762–766.](https://doi.org/10.1007/BF01472255)
+- J. R. Munkres, Topology, §31 (2000)
 
-### Pseudocompactness is the extreme value theorem made into a definition
+### Countable dense subsets fix continuous maps to Hausdorff spaces
 
-**Remember:** A space is pseudocompact if every continuous real function on it is bounded.
+**Remember:** A countable dense subset fixes every continuous map to a Hausdorff space on countably many points.
 
-*True by definition.* MSC 54D30 (Compactness), 54C30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2982. MSC 54D65 (Separability of topological spaces). arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A space is pseudocompact if every continuous real function on it is bounded.
+**Definition.** A topological space is separable if it contains a countable dense subset, meaning a countable set that meets every nonempty open set.
 
-**Problem.** Every continuous real function on a nonempty pseudocompact space is bounded and attains its maximum and minimum. For metric spaces, pseudocompactness is equivalent to compactness.
+**Problem.** Every continuous function from a separable space into a Hausdorff space is uniquely determined by its values on a countable set, and a metrizable space is separable if and only if it is second-countable.
 
-**How the definition helps.** Boundedness gives a finite supremum s, and failure to attain it would make 1/(s − f) continuous and unbounded (our own). Apply the same argument to −f for the minimum (our own). The metric pseudocompactness theorem gives the separate equivalence with compactness (our own).
+**How the definition helps.** Because equalizers of continuous maps into a Hausdorff space are closed, agreement on a countable dense subset forces agreement everywhere (our own). In a metric space, rational-radius balls centered at the countable dense set form a countable base (our own). The work shifts to exhibiting one countable dense skeleton such as ℚⁿ or polynomials (our own).
 
-**Wikipedia:** [Pseudocompact space](https://en.wikipedia.org/wiki/Pseudocompact_space). It says: “a topological space is said to be pseudocompact if its image under any continuous function to R is bounded.”
+**Wikipedia:** [Separable space](https://en.wikipedia.org/wiki/Separable_space). It says: “a topological space is called separable if it contains a countable dense subset; that is, there exists a sequence (x<sub>n</sub>) of elements of the space such that every nonempty open subset of the space contains at least one element of the sequence. ... In particular, every continuous function on a separable space whose image is a subset of a Hausdorff space is determined by its values on the countable dense subset.”
 
 **Sources:**
 
-- [Hewitt, E. (1948). Rings of real-valued continuous functions. I. Transactions of the American Mathematical Society 64, 45–99.](https://doi.org/10.1090/S0002-9947-1948-0026239-9)
+- Stephen Willard, General Topology (1970)
+- Ryszard Engelking, General Topology (1989)
 
-### Closed compact sets make the one-point extension work for every space
+### Closed compact complements make the one-point extension compact for every space
 
-**Remember:** The one-point extension X\* adjoins ∞ to X with open sets being those of X plus complements in X\* of closed compact sets of X.
+**Remember:** Adjoining ∞ whose opens are complements of closed compact sets compactifies any space without Hausdorffness.
 
-*Rules out counterexamples. Confidence: medium.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#3023. MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The one-point extension X\* of a space X adjoins one point ∞ to X. Its open sets are the open sets of X, together with the complements in X\* of the closed compact subsets of X.
 
@@ -1281,43 +1175,48 @@
 
 - [P. Alexandroff, Über die Metrisation der im Kleinen kompakten topologischen Räume, Mathematische Annalen 92 (1924) 294–301](https://doi.org/10.1007/BF01448011)
 
-### Compact neighborhoods make the one-point extension Hausdorff
+### Countable subcovers make regular Lindelöf spaces normal and paracompact
 
-**Remember:** A Hausdorff space is locally compact when each point is interior to a compact set, and open neighborhoods of ∞ are complements of closed compact sets.
+**Remember:** Relaxing finite subcovers to countable subcovers makes every regular Lindelöf space normal and paracompact.
 
-*Rules out counterexamples.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30, 54D45. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4392. MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
-**Definition.** In the one-point extension, the open neighbourhoods of ∞ are the complements of closed compact subsets of the original space. A Hausdorff space is locally compact if each point lies in the interior of a compact set.
+**Definition.** A topological space is Lindelöf if every open cover of the space has a countable subcover.
 
-**Problem.** The one-point extension of a Hausdorff space is Hausdorff exactly when the original space is locally compact.
+**Problem.** Every regular Lindelöf space is normal and paracompact, and a metric space is Lindelöf if and only if it is separable.
 
-**How the definition helps.** A compact neighbourhood K of a point gives disjoint open sets around it and ∞, namely the interior of K and the complement of K. Conversely, an open set U around a point that misses a neighbourhood of ∞ lies in the compact complement of that neighbourhood. The rational line is not locally compact, since each neighbourhood contains a sequence tending to a missing irrational (our own explanation).
+**How the definition helps.** Using regularity to cover two disjoint closed sets by countably many open sets whose closures miss the opposite closed set lets one subtract earlier closures inductively to produce disjoint open neighborhoods (our own). The same countable shrinking turns any open cover into a locally finite refinement (our own). Relaxing finite to countable preserves normality while encompassing spaces like ℝⁿ (our own).
 
-**Paper or page:** [Condition for Alexandroff Extension to be T2 Space](https://proofwiki.org/wiki/Condition_for_Alexandroff_Extension_to_be_T2_Space), [Alexandroff Extension of Rational Number Space is not Hausdorff](https://proofwiki.org/wiki/Alexandroff_Extension_of_Rational_Number_Space_is_not_Hausdorff). It says: “is a locally compact Hausdorff space.”
+**Wikipedia:** [Lindelöf space](https://en.wikipedia.org/wiki/Lindel%C3%B6f_space). It says: “a Lindelöf space is a topological space in which every open cover has a countable subcover. ... Every regular Lindelöf space is normal. Every regular Lindelöf space is paracompact.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Complements of compact sets determine the one-point compactification
+- Ernst Lindelöf, Sur quelques points de la théorie des ensembles, C. R. Acad. Sci. Paris 137 (1903), 697–700
+- Ryszard Engelking, General Topology (1989)
 
-**Remember:** A one-point compactification adds a point whose open neighborhoods are complements of compact sets, yielding a compact Hausdorff space with the original as a dense subspace.
+### Locally finite covers make the shrinking lemma work in normal spaces
 
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+**Remember:** Each point meeting only finitely many cover sets lets transfinite shrinking keep open covers intact.
 
-**Definition.** A one-point compactification adds one point to make a compact Hausdorff space in which the original space is dense and keeps its topology. In the explicit construction, open neighborhoods of the added point are complements of compact subsets of the original space.
+*Rules out counterexamples.* Rank \#4433. MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
-**Problem.** Any two compactifications of a noncompact space by a single point are homeomorphic by a map that fixes the original space.
+**Definition.** An open cover {Uᵢ} of a space X is locally finite if each point has a neighbourhood that meets only finitely many Uᵢ.
 
-**How the definition helps.** In any such compactification, the complement of an open set around the added point is closed in a compact space, hence compact, and it lies in the original space. Conversely, a compact subset of the original space is closed in the Hausdorff compactification, so its complement is an open set around the added point. The original space is open there, so its topology fixes every other open set, and the explicit construction is the only one.
+**Problem.** The shrinking lemma: let X be a normal space and {Uᵢ} a locally finite open cover of X. Then there is an open cover {Vᵢ} with the closure of each Vᵢ inside Uᵢ.
 
-**nLab:** [one-point compactification](https://ncatlab.org/nlab/show/one-point+compactification). It says: “complements of closed, and hence compact closed, subsets”
+**How the definition helps.** Local finiteness puts each point in only finitely many members. So shrinking the members one at a time in a well-order still gives a cover at limit stages (our own). Normality does each step: it gives an open set, with closure inside the member, around the points the other current members miss (our own). A Dowker space is normal but has a countable open cover with no shrinking, so that cover is not locally finite (our own).
 
-**Sources:** none listed.
+**nLab:** [shrinking lemma](https://ncatlab.org/nlab/show/shrinking+lemma). It says: “assuming the axiom of choice, then there exists a counter-example of a countable cover on a normal spaces for which the shrinking lemma fails (a Dowker space due to Beslagic 85).”
 
-### For Hausdorff spaces, all definitions of local compactness agree
+**Sources:**
 
-**Remember:** A space is weakly locally compact if every point has a compact neighborhood, a compact set containing an open neighborhood of the point.
+- [A. Bešlagić, A Dowker product, Transactions of the AMS 292 (1985) 519–530](https://doi.org/10.1090/S0002-9947-1985-0808735-X)
 
-*Rules out counterexamples.* MSC 54D45 (Local compactness, σ-compactness), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+### In Hausdorff spaces, all definitions of local compactness agree
+
+**Remember:** Giving each point one compact neighborhood in a Hausdorff space automatically yields a local base of compact ones.
+
+*Rules out counterexamples.* Rank \#6101. MSC 54D45 (Local compactness, σ-compactness), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A compact neighborhood of x is a compact set containing an open neighborhood of x. A space is locally compact in the weak sense if every point has a compact neighborhood.
 
@@ -1329,11 +1228,115 @@
 
 **Sources:** none listed.
 
-### Sequential spaces are defined as the spaces where sequences suffice
+### Nested compact exhaustions characterize σ-compact locally compact spaces
 
-**Remember:** A space is sequential if every sequentially closed set is closed, where sequentially closed means containing every limit of its convergent sequences.
+**Remember:** Nested compact sets K<sub>n</sub> ⊂ int(K<sub>n+1</sub>) covering X characterize σ-compact locally compact spaces and make C(X) metrizable.
 
-*True by definition.* MSC 54D55 (Sequential spaces), 54A20. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#6136. MSC 54D45 (Local compactness, σ-compactness), 54D20. arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A space is σ-compact if it is a countable union of compact subspaces; an exhaustion by compact sets is a chain K₁ ⊆ K₂ ⊆ … of compact subsets with K<sub>n</sub> ⊆ int(K<sub>n+1</sub>) and ⋃<sub>n</sub> K<sub>n</sub> = X.
+
+**Problem.** A Hausdorff space admits an exhaustion by compact sets if and only if it is both locally compact and σ-compact—making every such space hemicompact, Lindelöf, paracompact, and giving C(X) a Fréchet metric.
+
+**How the definition helps.** Putting each K<sub>n</sub> strictly inside int(K<sub>n+1</sub>) forces the interiors to form an open cover of X, so every compact subset K ⊆ X is trapped inside some single K<sub>n</sub> (hemicompactness) in one line (our own). That immediately turns local-compactness arguments into countable inductive steps over K<sub>n</sub> (our own).
+
+**Wikipedia:** [Exhaustion by compact sets](https://en.wikipedia.org/wiki/Exhaustion_by_compact_sets), [Σ-compact space](https://en.wikipedia.org/wiki/%CE%A3-compact_space). It says: “an exhaustion by compact sets of a topological space X is a nested sequence of compact subsets Ki of X (i.e. K1⊆K2⊆K3⊆⋯), such that each Ki is contained in the interior of Ki+1, i.e. Ki⊂int(Ki+1), and X=⋃i=1∞Ki. σ-compact (weakly) locally compact, which is also equivalent to being exhaustible by compact sets.”
+
+**Sources:**
+
+- N. Bourbaki, General Topology, Ch. I §9 (1966)
+
+### Subbases reduce continuity tests to a generating family
+
+**Remember:** Because open sets are unions of finite intersections of subbase sets, continuity only checks subbase preimages.
+
+*True by definition.* Rank \#6865. MSC 54D70 (Base properties of topological spaces), 54C05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A subbase for a topology is a family of open sets that generates it. Every open set is a union of finite intersections of subbase members.
+
+**Problem.** A map is continuous if and only if the preimage of each subbasic open set is open.
+
+**How the definition helps.** Preimages commute with unions and finite intersections, so if each subbasic preimage is open, every open preimage is open (our own). The converse holds because subbasic sets are open.
+
+**nLab:** [topological base](https://ncatlab.org/nlab/show/topological+base). It says: “such that every open subset is a union of finitary intersections of subbasic ones.”
+
+**Sources:** none listed.
+
+### Half-open intervals build the Sorgenfrey line whose square breaks normality
+
+**Remember:** Taking half-open \[a, b) as a base on ℝ builds a Lindelöf paracompact space whose square fails to be Lindelöf or normal.
+
+*Rules out counterexamples.* Rank \#6899. MSC 54D80 (Special constructions of topological spaces (spaces of ultrafilters, etc.)), 54D20, 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** The Sorgenfrey line ℝ<sub>l</sub> equips ℝ with the lower limit topology generated by the basis of all half-open intervals \[a, b) with a &lt; b.
+
+**Problem.** The Sorgenfrey line is first-countable, separable, Lindelöf, and paracompact, yet the Sorgenfrey plane ℝ<sub>l</sub> × ℝ<sub>l</sub> contains an uncountable closed discrete anti-diagonal and is neither Lindelöf, paracompact, nor normal—pinning down exact limits on product theorems.
+
+**How the definition helps.** Making \[a, b) clopen breaks left-right symmetry just enough that the anti-diagonal {(x, −x)} meets \[x, x+1) × \[−x, −x+1) in a single point, creating an uncountable closed discrete set inside a separable space (our own). By Jones's lemma (2<sup>\|D\|</sup> ≤ 2<sup>d(X)</sup>), that single closed discrete set immediately kills normality and Lindelöfness (our own).
+
+**Wikipedia:** [Lower limit topology](https://en.wikipedia.org/wiki/Lower_limit_topology). It says: “It is the topology generated by the basis of all half-open intervals \[a,b), where a and b are real numbers. The resulting topological space is called the Sorgenfrey line after Robert Sorgenfrey or the arrow and is sometimes written ℝl, ℝLL or ℝbad. The product of ℝl with itself is also a useful counterexample, known as the Sorgenfrey plane.”
+
+**Sources:**
+
+- R. H. Sorgenfrey, On the topological product of paracompact spaces, Bull. AMS 53 (1947)
+
+### Local path-connectedness makes connected components path-connected
+
+**Remember:** Path-connected neighborhoods make path components open and closed, forcing them to match connected components.
+
+*Rules out counterexamples.* Rank \#9663. MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A space is locally path-connected if every neighbourhood of each point contains a path-connected open neighbourhood U of that point. Path-connected means that any two points of U are joined by a path in U.
+
+**Problem.** In a locally path-connected space, the connected components are exactly the path components, the classes of points joined by paths.
+
+**How the definition helps.** Each path component is open, because each of its points has a path-connected open neighbourhood inside it. So a connected set cannot meet two path components, and each path component, being path-connected, is connected. The closure of the graph of sin(1/x) for 0 &lt; x ≤ 1 is connected but not path-connected (our own example).
+
+**nLab:** [locally path-connected space](https://ncatlab.org/nlab/show/locally+path-connected+space). It says: “The connected components of a locally path-connected space are the same as its path-connected components.”
+
+**Paper or page:** [Connected and Locally Path-Connected Implies Path Connected](https://proofwiki.org/wiki/Connected_and_Locally_Path-Connected_Implies_Path_Connected). It says: “Then T is path-connected.”
+
+**Sources:** none listed.
+
+### Open components make local connectedness pass to quotients
+
+**Remember:** Defining local connectedness by open components of open sets makes quotient spaces locally connected in two lines.
+
+*True by definition.* Rank \#10407. MSC 54D05 (Connected and locally connected spaces (general aspects)), 54B15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Call a space locally connected if every connected component of every open subset is open.
+
+**Problem.** Every quotient of a locally connected space is locally connected.
+
+**How the definition helps.** The preimage of an open quotient set V has open components by local connectedness (our own). Each such component has connected image, contained in a single component of V (our own). Thus each component of V has open preimage and is open by the quotient test (our own).
+
+**nLab:** [locally connected topological space](https://ncatlab.org/nlab/show/locally+connected+topological+space). It says: “every connected component of every open subspace of X is open;”
+
+**Sources:** none listed.
+
+### Disjoint closed neighborhoods and functional separation refine Hausdorffness
+
+**Remember:** Disjoint closed neighborhoods (Urysohn) and real-function separation sit strictly between T₂ and T₃.
+
+*Rules out counterexamples.* Rank \#11000. MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** A space is Urysohn (T<sub>2½</sub>) if any two distinct points have disjoint closed neighborhoods, and completely Hausdorff (functionally Hausdorff) if any two distinct points are separated by a continuous real-valued function.
+
+**Problem.** Both axioms sit strictly between Hausdorff and regular/Tychonoff: completely Hausdorff spaces separate points by C(X) even when C(X) fails to generate the topology, while Urysohn separation rules out pathological Hausdorff spaces whose continuous real functions are all constant.
+
+**How the definition helps.** Strengthening disjoint open neighborhoods to disjoint closed neighborhoods (or disjoint zero sets) tests exactly how much separation of points survives without requiring points to separate from arbitrary closed sets (our own). That isolates where T₂ breaks down from where complete regularity actually begins (our own).
+
+**Wikipedia:** [Urysohn and completely Hausdorff spaces](https://en.wikipedia.org/wiki/Urysohn_and_completely_Hausdorff_spaces). It says: “an Urysohn space, or T2½ space, is a topological space in which any two distinct points can be separated by closed neighborhoods. A completely Hausdorff space, or functionally Hausdorff space, is a topological space in which any two distinct points can be separated by a continuous function.”
+
+**Sources:**
+
+- L. A. Steen and J. A. Seebach, Counterexamples in Topology (1978)
+
+### Sequential spaces are the exact class where sequences determine closed sets
+
+**Remember:** Calling a set closed when it holds all its sequence limits captures the exact class where sequences suffice.
+
+*True by definition.* Rank \#11764. MSC 54D55 (Sequential spaces), 54A20. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A set is sequentially closed if it contains every limit of every convergent sequence in it. A space is sequential if every sequentially closed set is closed.
 
@@ -1347,426 +1350,29 @@
 
 - [Franklin, S. P. (1965). Spaces in which sequences suffice. Fundamenta Mathematicae 57(1), 107–115.](https://doi.org/10.4064/fm-57-1-107-115)
 
-### A subbase gives fewer open sets to test for continuity
+### Pseudocompactness turns the extreme value theorem into a definition
 
-**Remember:** A subbase for a topology is a family of open sets that generates every open set as a union of finite intersections of its members.
+**Remember:** A space is pseudocompact when every continuous real function is bounded, testing compactness by real-valued probes.
 
-*True by definition.* MSC 54D70 (Base properties of topological spaces), 54C05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#12445. MSC 54D30 (Compactness), 54C30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
-**Definition.** A subbase for a topology is a family of open sets that generates it. Every open set is a union of finite intersections of subbase members.
+**Definition.** A space is pseudocompact if every continuous real function on it is bounded.
 
-**Problem.** A map is continuous if and only if the preimage of each subbasic open set is open.
+**Problem.** Every continuous real function on a nonempty pseudocompact space is bounded and attains its maximum and minimum. For metric spaces, pseudocompactness is equivalent to compactness.
 
-**How the definition helps.** Preimages commute with unions and finite intersections, so if each subbasic preimage is open, every open preimage is open (our own). The converse holds because subbasic sets are open.
+**How the definition helps.** Boundedness gives a finite supremum s, and failure to attain it would make 1/(s − f) continuous and unbounded (our own). Apply the same argument to −f for the minimum (our own). The metric pseudocompactness theorem gives the separate equivalence with compactness (our own).
 
-**nLab:** [topological base](https://ncatlab.org/nlab/show/topological+base). It says: “such that every open subset is a union of finitary intersections of subbasic ones.”
-
-**Sources:** none listed.
-
-### σ-locally finite bases make metrizability an if-and-only-if
-
-**Remember:** A base is σ-locally finite when it splits into countably many layers, each giving every point a neighborhood meeting only finitely many sets.
-
-*Makes the theorem clean to state or prove.* MSC 54D70 (Base properties of topological spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A base is σ-locally finite if it splits into countably many locally finite layers. In each layer, every point has a neighbourhood that meets only finitely many sets.
-
-**Problem.** Nagata–Smirnov: a space is metrizable if and only if it is regular, Hausdorff, and has a σ-locally finite base.
-
-**How the definition helps.** A metric supplies such a base: by Stone's theorem each cover by balls of radius 1/n has a locally finite open refinement (our own). Together these refinements form a base (our own), and the Nagata–Smirnov theorem gives the converse for regular Hausdorff spaces. Uncountable discrete metric spaces qualify, since their singletons form a locally finite base (our own).
-
-**Wikipedia:** [Nagata–Smirnov metrization theorem](https://en.wikipedia.org/wiki/Nagata%E2%80%93Smirnov_metrization_theorem), [Metrizable space](https://en.wikipedia.org/wiki/Metrizable_space). It says: “Unlike Urysohn's metrization theorem, which provides only a sufficient condition for metrizability, this theorem provides both a necessary and sufficient condition for a topological space to be metrizable.”
+**Wikipedia:** [Pseudocompact space](https://en.wikipedia.org/wiki/Pseudocompact_space). It says: “a topological space is said to be pseudocompact if its image under any continuous function to R is bounded.”
 
 **Sources:**
 
-- [Nagata, J. (1950). On a necessary and sufficient condition of metrizability. Journal of the Institute of Polytechnics, Osaka City University, Series A 1, 93–100.](https://core.ac.uk/download/pdf/35260599.pdf)
-- [Bing, R. H. (1951). Metrization of Topological Spaces. Canadian Journal of Mathematics 3, 175–186.](https://doi.org/10.4153/CJM-1951-022-3)
+- [Hewitt, E. (1948). Rings of real-valued continuous functions. I. Transactions of the American Mathematical Society 64, 45–99.](https://doi.org/10.1090/S0002-9947-1948-0026239-9)
 
-### A compact Hausdorff space has exactly one uniform structure
+### Defining Baire spaces by dense Gδ intersections unifies category theorems
 
-**Remember:** A uniformity on X is a filter of relations called entourages that contain the diagonal, stay closed under inversion, and each contain V ∘ V for some V.
+**Remember:** A space is Baire when countable intersections of dense opens stay dense, unifying complete and locally compact cases.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A uniformity, also called a uniform structure, on X is a filter of entourages, relations on X that say which pairs are close. Each entourage contains the diagonal, its inverse is again an entourage, and it contains V ∘ V for some entourage V.
-
-**Problem.** A compact Hausdorff space has exactly one uniform structure that gives its topology, and it is complete in it. So uniform continuity and completeness there depend only on the topology.
-
-**How the definition helps.** On a compact Hausdorff space the neighbourhoods of the diagonal in X × X form the only compatible uniformity, so the topology fixes it (our own). Compactness gives each Cauchy filter a cluster point, and the V ∘ V axiom makes that point a limit (our own).
-
-**Wikipedia:** [Uniform space](https://en.wikipedia.org/wiki/Uniform_space). It says: “In fact, for a compact Hausdorff space X the set of all neighbourhoods of the diagonal in X × X form the unique uniformity compatible with the topology.”
-
-**Sources:** none listed.
-
-### Asking for Hausdorff makes the completion of a uniform space universal
-
-**Remember:** A Hausdorff completion of X is a complete Hausdorff uniform space with a dense uniformity-inducing map from X, where Cauchy filters converge and filter limits are unique.
-
-*Rules out counterexamples.* MSC 54E15 (Uniform structures and generalizations), 54D35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** A Hausdorff completion of a uniform space X is a complete Hausdorff uniform space with a dense map from X. The map induces the uniformity of X. Complete means every Cauchy filter converges, and Hausdorff means each convergent filter has exactly one limit.
-
-**Problem.** Every uniformly continuous map from X to a complete Hausdorff uniform space factors in exactly one way through a Hausdorff completion X̄ of X. So complete Hausdorff uniform spaces form a reflective subcategory of the category of uniform spaces.
-
-**How the definition helps.** Extend a map by sending each new point to the limit of the image of a Cauchy filter from X (our own). Completeness of the target makes that limit exist, and Hausdorffness makes it unique (our own). Without Hausdorff, a constant map from ℚ to an indiscrete two-point space extends to ℝ with either value at √2 (our own).
-
-**nLab:** [uniform space](https://ncatlab.org/nlab/show/uniform+space). It says: “In short, the category of complete Hausdorff uniform spaces is a reflective subcategory of Unif.”
-
-**Sources:**
-
-- [Nicolas Bourbaki, General Topology, Chapter II: Uniform structures, Springer (1971, 1995)](https://doi.org/10.1007/978-3-642-61701-0)
-
-### Families of pseudometrics give uniform structures to all completely regular spaces
-
-**Remember:** A space is completely regular if continuous maps to \[0, 1\] separate points from closed sets; a pseudometric is a metric that can vanish on distinct points.
-
-*Makes the theorem clean to state or prove.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
-
-**Definition.** A space is completely regular if continuous functions separate points from closed sets. That is, for closed F and x ∉ F, some continuous f : X → \[0,1\] has f(x) = 0 and f = 1 on F. A pseudometric is a metric that may be zero on distinct points, and a family of pseudometrics generates a uniform structure (our own).
-
-**Problem.** A topological space has a compatible uniform structure if and only if it is completely regular.
-
-**How the definition helps.** Each continuous real f gives a pseudometric \|f(x) − f(y)\|, and together these generate a uniform structure (our own). Complete regularity puts a ball of these pseudometrics about each point inside each of its neighbourhoods, so this uniform structure induces the topology (our own). Conversely, every uniform structure comes from a family of pseudometrics (our own). If a ball B(x,r) of such a pseudometric d misses F, then min(1, d(x,·)/r) separates x from F (our own).
-
-**Wikipedia:** [Uniformizable space](https://en.wikipedia.org/wiki/Uniformizable_space), [Uniform space](https://en.wikipedia.org/wiki/Uniform_space). It says: “Showing that a space is uniformizable is much simpler than showing it is metrizable. In fact, uniformizability is equivalent to a common separation axiom: A topological space is uniformizable if and only if it is completely regular.”
-
-**Sources:** none listed.
-
-### Small diameter covers keep total boundedness after taking closure
-
-**Remember:** A set is totally bounded when finitely many sets of diameter under ε cover it for every ε &gt; 0, with diameter the supremum of distances in a set.
-
-*True by definition.* MSC 54E35 (Metric spaces, metrizability), 54E50. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A set is totally bounded if, for each ε &gt; 0, finitely many pieces of diameter less than ε cover it. The diameter of a piece is the supremum of distances between its points.
-
-**Problem.** The closure of a totally bounded subset of a metric space is totally bounded.
-
-**How the definition helps.** Close each of the finitely many pieces: the closures keep their diameters, and their union is closed and contains the set (our own). So the closures cover the closure of the set (our own). Closure keeps diameter because distances between limit points are limits of distances (our own).
-
-**Paper or page:** [Closure of Totally Bounded Subspace is Totally Bounded](https://proofwiki.org/wiki/Closure_of_Totally_Bounded_Subspace_is_Totally_Bounded). It says: “Then cl A is totally bounded.”
-
-**Sources:** none listed.
-
-### Subtracting a base point's distances embeds metric spaces isometrically in bounded functions
-
-**Remember:** The Kuratowski embedding maps x to t ↦ d(x, t) − d(p, t) for a chosen point p, where bounded functions are compared by the supremum of their absolute difference.
-
-*True by definition.* MSC 54E35 (Metric spaces, metrizability), 54C25. arXiv math.MG, math.GN. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
-
-**Definition.** The Kuratowski embedding of a metric space with a chosen point p sends each point x to the function t ↦ d(x,t) − d(p,t). The supremum distance between two bounded functions is the supremum of their absolute difference.
-
-**Problem.** The Kuratowski embedding preserves distances. So every nonempty metric space embeds isometrically into the space of bounded continuous real functions on it, with the supremum distance.
-
-**How the definition helps.** The functions of x and y differ at t by d(x,t) − d(y,t) (our own). The triangle inequality bounds this by d(x,y), and t = y attains the bound, so the functions are d(x,y) apart. The triangle inequality also bounds d(x,t) − d(p,t) by d(x,p), so each function is bounded even when the space is unbounded (our own).
-
-**Paper or page:** [Lectures on Hausdorff and Gromov-Hausdorff Distance Geometry](https://arxiv.org/abs/2012.00756v1). It says: “The mapping ν: X → C<sub>b</sub>(X) defined by the formula ν: x ↦ dₓ − dₚ is an isometric embedding.”
-
-**Sources:**
-
-- [Alexey A. Tuzhilin, Lectures on Hausdorff and Gromov-Hausdorff Distance Geometry, arXiv:2012.00756v1 (2020)](https://arxiv.org/abs/2012.00756v1)
-
-### Minimum displacement gives strictly shrinking maps a fixed point
-
-**Remember:** A metric space self-map f is strictly shrinking if d(f(x), f(y)) &lt; d(x, y) for all x ≠ y, with displacement d(x, f(x)) at x.
-
-*True by definition.* MSC 54E40 (Special maps on metric spaces), 54E45, 47H10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
-
-**Definition.** A map f of a metric space to itself is strictly shrinking if d(f(x), f(y)) &lt; d(x,y) for all distinct x and y. Its displacement at x is d(x, f(x)), the distance that x moves.
-
-**Problem.** Every strictly shrinking self-map of a nonempty compact metric space has a unique fixed point, where its displacement is zero.
-
-**How the definition helps.** The displacement is smaller at f(x) than at x unless x is fixed (our own). Displacement is continuous because f never increases distances, so on a compact space it has a minimum point, which must be fixed (our own). Two fixed points would keep their distance, which strict shrinking forbids (our own).
-
-**Wikipedia:** [Metric space](https://en.wikipedia.org/wiki/Metric_space). It says: “a map f: M → M admits a unique fixed point if d(f(x), f(y)) &lt; d(x, y)”
-
-**Sources:**
-
-- [Michael Edelstein, On Fixed and Periodic Points Under Contractive Mappings (1962)](https://doi.org/10.1112/jlms/s1-37.1.74)
-
-### One shrink factor keeps fixed points continuous in the parameter
-
-**Remember:** A family Fₛ is uniformly contractive if one factor q &lt; 1 satisfies d(Fₛ(x), Fₛ(y)) ≤ q d(x, y) for every parameter s and all points x, y.
-
-*Makes the theorem clean to state or prove.* MSC 54E40 (Special maps on metric spaces), 54E50, 47H10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A family of maps Fₛ is uniformly contractive if one factor q &lt; 1 works for all of them. That is, d(Fₛ(x), Fₛ(y)) ≤ q d(x,y) for every parameter s and all points x and y.
-
-**Problem.** Let a family of self-maps on a nonempty complete metric space depend jointly continuously on the point and parameter. If it is uniformly contractive, its unique fixed point depends continuously on the parameter.
-
-**How the definition helps.** Let x be the fixed point of F and y that of G. The triangle inequality gives d(x,y) ≤ d(F(x), G(x)) + q d(x,y), so d(x,y) ≤ d(F(x), G(x))/(1 − q) (our own). One q gives one denominator for all parameters, and continuity in the parameter makes d(F(x), G(x)) small (our own).
-
-**Paper or page:** [Uniform Contraction Mapping Theorem](https://proofwiki.org/wiki/Uniform_Contraction_Mapping_Theorem). It says: “and the mapping g: N → M is continuous.”
-
-**Sources:** none listed.
-
-### Uniform embeddings stay injective after completion
-
-**Remember:** A uniform embedding is an injective uniformly continuous map whose inverse on its image is also uniformly continuous.
-
-*Rules out counterexamples. Confidence: medium.* MSC 54E40 (Special maps on metric spaces), 54E50. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A uniform embedding is an injective map that is uniformly continuous in both directions. Both the map and its inverse on the image are uniformly continuous.
-
-**Problem.** Every uniform embedding of metric spaces extends to a uniform embedding of their completions.
-
-**How the definition helps.** The map and its inverse both extend to the completions by limits of Cauchy sequences (our own). By density the extensions stay inverse to each other, so the extension is still injective (our own). The map t ↦ exp(2πit) on (0,1) has a non-uniformly continuous inverse, and its extension glues 0 and 1 (our own).
-
-**Wikipedia:** [Uniform space](https://en.wikipedia.org/wiki/Uniform_space). It says: “whose inverse i⁻¹ : i(X) → X is also uniformly continuous”
-
-**Sources:** none listed.
-
-### Uniformly continuous maps preserve total boundedness
-
-**Remember:** A map is uniformly continuous if for every ε &gt; 0 one δ &gt; 0 makes d(x, y) &lt; δ give d(f(x), f(y)) &lt; ε; totally bounded means finite covers of diameter under ε for each ε &gt; 0.
-
-*Rules out counterexamples.* MSC 54E40 (Special maps on metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A map is uniformly continuous if each output tolerance ε &gt; 0 has one input radius δ &gt; 0 that works everywhere. That is, points less than δ apart have images less than ε apart. A metric space is totally bounded if, for each ε &gt; 0, finitely many pieces of diameter less than ε cover it.
-
-**Problem.** The image of a totally bounded metric space under a uniformly continuous map is totally bounded. Mere continuity does not suffice.
-
-**How the definition helps.** A uniformly continuous map sends every piece of diameter less than δ to a piece of diameter at most ε (our own). Cover the space by finitely many pieces of diameter less than δ, and their images are finitely many pieces of diameter at most ε (our own). Using ε/2 in place of ε gives diameters below ε (our own). The continuous map x ↦ 1/x sends the totally bounded set (0, 1) onto an unbounded set (our own).
-
-**nLab:** [uniformly continuous map](https://ncatlab.org/nlab/show/uniformly+continuous+map). It says: “the distance in Y between f(a) and f(b) is less than ε whenever the distance in X between a and b is less than δ”
-
-**Sources:** none listed.
-
-### A uniform cover radius turns sequential compactness into compactness
-
-**Remember:** A Lebesgue number for an open cover of a metric space is a radius δ &gt; 0 so every δ-ball lies in one cover set.
-
-*Makes the theorem clean to state or prove.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A Lebesgue number for an open cover of a metric space is a radius δ &gt; 0 with one property. Every ball of radius δ lies inside a single member of the cover.
-
-**Problem.** Every sequentially compact metric space is compact. That is, if every sequence has a subsequence converging in the space, every open cover has a finite subcover.
-
-**How the definition helps.** Cover the space by finitely many balls of radius δ, and replace each ball by a cover member that contains it. This gives a finite subcover, and the Lebesgue number lemma gives δ from sequential compactness. Finitely many δ-balls suffice, since otherwise some sequence has all terms at least δ apart (our own).
-
-**nLab:** [sequentially compact metric spaces are equivalently compact metric spaces](https://ncatlab.org/nlab/show/sequentially+compact+metric+spaces+are+equivalently+compact+metric+spaces). It says: “there exists a positive real number δ &gt; 0 such that for each x ∈ X there is iₓ ∈ I such that Bₓ°(δ) ⊂ Uᵢₓ.”
-
-**Sources:** none listed.
-
-### Compact sets have a positive gap from disjoint closed sets
-
-**Remember:** The distance d(A, B) between nonempty sets in a metric space is the infimum of d(a, B) over a ∈ A, where d(a, B) is the infimum of d(a, b) over b ∈ B.
-
-*Rules out counterexamples.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** The distance d(A, B) between nonempty sets A and B of a metric space is the infimum over a in A of d(a, B). Here d(a, B) is the distance from a to B, the infimum of d(a, b) over b in B.
-
-**Problem.** A nonempty compact set and a disjoint nonempty closed set have positive distance in any metric space. Two disjoint closed sets need not have positive distance.
-
-**How the definition helps.** The function a ↦ d(a, B) is continuous, and it is positive at every point outside the closed set B (our own). A positive continuous function on a compact set has a positive minimum, so d(A, B) &gt; 0 (our own). Without compactness the infimum can be zero. The horizontal axis and the graph of y = e⁻ˣ are disjoint closed sets at distance zero (our own).
-
-**Paper or page:** [Distance between Disjoint Compact Set and Closed Set in Metric Space is Positive](https://proofwiki.org/wiki/Distance_between_Disjoint_Compact_Set_and_Closed_Set_in_Metric_Space_is_Positive). It says: “Then d(A, B) &gt; 0, where d(A, B) is the distance between A and B.”
-
-**Sources:** none listed.
-
-### Finite grids explain why closed bounded Euclidean sets are compact
-
-**Remember:** A metric space is totally bounded when finitely many sets of diameter under ε cover it for every ε &gt; 0.
-
-*Rules out counterexamples.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A metric space is totally bounded if, for every ε &gt; 0, finitely many pieces of diameter less than ε cover it.
-
-**Problem.** In Euclidean space every bounded set is totally bounded, so every closed bounded set is compact. In general metric spaces a closed bounded set can fail to be compact.
-
-**How the definition helps.** A bounded set lies in a box, and a fine enough finite grid cuts the box into cubes of diameter less than ε (our own). So every bounded set is totally bounded (our own). A closed subset of Euclidean space is complete, and a complete totally bounded metric space is compact (our own). An infinite set with all distances one is closed and bounded but not totally bounded, so it is not compact (our own).
-
-**nLab:** [totally bounded space](https://ncatlab.org/nlab/show/totally+bounded+space). It says: “A subspace of a Cartesian space is totally bounded if and only if it is bounded.”
-
-**Paper or page:** [Bounded Subspace of Euclidean Space is Totally Bounded](https://proofwiki.org/wiki/Bounded_Subspace_of_Euclidean_Space_is_Totally_Bounded). It says: “Then M is totally bounded.”
-
-**Sources:** none listed.
-
-### Sequential closedness keeps closed parts of a compact metric space compact
-
-**Remember:** A metric space is sequentially compact if every sequence has a subsequence converging in it; a subset is sequentially closed if it contains all limits of its convergent sequences.
-
-*True by definition.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A metric space is sequentially compact if each sequence has a subsequence converging in the space. A subset is sequentially closed if it contains the limit of every convergent sequence of its points.
-
-**Problem.** Every closed subset of a compact metric space is compact.
-
-**How the definition helps.** A sequence in the closed subset has a subsequence converging in the whole space, and closedness keeps its limit in the subset (our own). In metric spaces these sequence tests agree with compactness and closedness (our own).
-
-**nLab:** [sequentially compact metric spaces are equivalently compact metric spaces](https://ncatlab.org/nlab/show/sequentially+compact+metric+spaces+are+equivalently+compact+metric+spaces). It says: “We need to show that it has a sub-sequence which converges.”
-
-**Paper or page:** [Closed Subspace of Compact Space is Compact](https://proofwiki.org/wiki/Closed_Subspace_of_Compact_Space_is_Compact). It says: “A closed subspace of a compact topological space is also compact.”
-
-**Sources:** none listed.
-
-### Cauchy sequence classes extend uniformly continuous maps to the completion
-
-**Remember:** A point of the completion of X is a class of Cauchy sequences up to termwise distances tending to zero, with distance equal to the limit of termwise distances.
-
-*True by definition.* MSC 54E50 (Complete metric spaces), 54E40. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A point of the completion of X is a class of Cauchy sequences in X. Two sequences are equivalent when their termwise distances tend to zero. The distance between classes is the limit of the termwise distances.
-
-**Problem.** Every uniformly continuous map into a complete metric space extends uniquely and uniformly continuously to the metric completion of its domain.
-
-**How the definition helps.** Send a class to the limit of the images of a representative (our own). Uniform continuity makes the image sequence Cauchy, so it converges in the complete target, and equivalent sequences give the same limit (our own). Halving the tolerance makes the extension uniformly continuous, and density forces any continuous extension to agree (our own).
-
-**Paper or page:** [Theorem 3.4. (Extending uniformly continuous functions)](https://venhance.github.io/napkin/Napkin.pdf). It says: “Then there exists a unique continuous function ψ̃: M → N such that”
-
-**Sources:** none listed.
-
-### Cauchy sequences supply their own limits in the completion
-
-**Remember:** A completion point is a Cauchy sequence class modulo termwise distances tending to zero, with distance the limit of termwise distances and original points as constant sequences.
-
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A point of the completion is a class of Cauchy sequences, where sequences whose termwise distances tend to zero are identified. The distance between classes is the limit of termwise distances. Each original point is the class of its constant sequence.
-
-**Problem.** The classes form a complete metric space containing the original space isometrically and densely. Each original Cauchy sequence converges to its own class.
-
-**How the definition helps.** The distance from the constant class of xₘ to the class of (xₙ) is the limit of d(xₘ, xₙ) (our own). The Cauchy condition makes it small for large m, so each sequence converges to its class, and the original points are dense (our own). For a Cauchy sequence of classes, pick an original point within 1/n of the nth class (our own). These points form a Cauchy sequence, and its class is the limit (our own).
-
-**Paper or page:** [Completion Theorem (Metric Space)/Lemma 3](https://proofwiki.org/wiki/Completion_Theorem_(Metric_Space)/Lemma_3). It says: “M̃ = (Ã, d̃) is a completion of M.”
-
-**Sources:** none listed.
-
-### Closure in a Banach space gives a complete metric completion
-
-**Remember:** The completion of nonempty metric X is the supremum-norm closure in bounded real functions on X of the maps y ↦ d(x, y) − d(x₀, y) as x varies for fixed x₀ ∈ X.
-
-*True by definition.* MSC 54E50 (Complete metric spaces), 46E15. arXiv math.GN, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** The completion of a nonempty metric space X is a closure inside the bounded real functions on X, with the supremum norm. Fix x₀ in X and send each x to the function y ↦ d(x,y) − d(x₀,y). The completion is the closure of the image of this map.
-
-**Problem.** This completion is a complete metric space that contains a dense copy of X with its original distances.
-
-**How the definition helps.** The bounded real functions with the supremum norm form a complete space, and a closed subset of a complete space is complete (our own). The image is dense in its closure (our own). The map keeps distances because the triangle inequality bounds \|d(x,y) − d(z,y)\| by d(x,z), and y = z attains the bound (our own).
-
-**Wikipedia:** [Complete metric space](https://en.wikipedia.org/wiki/Complete_metric_space), [Kuratowski embedding](https://en.wikipedia.org/wiki/Kuratowski_embedding). It says: “Let (X, d) be a complete metric space. If A ⊆ X is a closed set, then A is also complete.”
-
-**Sources:** none listed.
-
-### Completely metrizable, not complete, makes Gδ subsets Polish
-
-**Remember:** A space is completely metrizable if some complete metric induces its topology, and a Polish space is a separable completely metrizable space.
-
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces), 54H05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A space is completely metrizable if at least one complete metric gives its topology, even when the metric in hand is not complete. For example, (0, 1) is homeomorphic to ℝ. A Polish space is a separable completely metrizable space.
-
-**Problem.** A subspace of a completely metrizable space is completely metrizable if and only if it is a Gδ set, a countable intersection of open sets. So open subsets of Polish spaces, and the irrational numbers, are Polish spaces.
-
-**How the definition helps.** Alexandrov's theorem says that the subspaces with a compatible complete metric are exactly the Gδ subsets (our own). Open sets are Gδ, the irrationals are Gδ because the rationals are countable, and subspaces of separable metric spaces are separable (our own).
-
-**Wikipedia:** [Polish space](https://en.wikipedia.org/wiki/Polish_space), [Completely metrizable space](https://en.wikipedia.org/wiki/Completely_metrizable_space). It says: “The space (0,1) ⊂ R, the open unit interval, is not a complete metric space with its usual metric inherited from R, but it is completely metrizable since it is homeomorphic to R.”
-
-**Sources:** none listed.
-
-### Finite small covers give Cauchy subsequences
-
-**Remember:** A metric space is totally bounded if for every ε &gt; 0 it is covered by finitely many sets of diameter less than ε.
-
-*True by definition.* MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A metric space is totally bounded if, for every ε &gt; 0, finitely many pieces of diameter less than ε cover it.
-
-**Problem.** Every sequence in a totally bounded metric space has a Cauchy subsequence. If the space is also complete, every sequence has a convergent subsequence.
-
-**How the definition helps.** Finitely many pieces cover the space at every scale, so one piece holds infinitely many terms of any given sequence (our own). At step n, choose a piece of diameter below 1/n that holds infinitely many of the remaining terms, and keep only those terms (our own). Taking one kept term per step, with increasing indices, gives a subsequence whose tail from step n lies in one piece (our own). So it is Cauchy, and in a complete space it converges (our own).
-
-**Paper or page:** [Complete and Totally Bounded Metric Space is Sequentially Compact](https://proofwiki.org/wiki/Complete_and_Totally_Bounded_Metric_Space_is_Sequentially_Compact). It says: “Let M be complete and totally bounded. Then M is sequentially compact.”
-
-**Sources:** none listed.
-
-### Nowhere dense singletons rule out a complete metric on the rationals
-
-**Remember:** A set is nowhere dense if its closure contains no nonempty open set.
-
-*Rules out counterexamples.* MSC 54E50 (Complete metric spaces), 54E52. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A set is nowhere dense if its closure contains no nonempty open set.
-
-**Problem.** No complete metric on the rational numbers has the same open sets as the usual distance.
-
-**How the definition helps.** In the rationals each single point is nowhere dense, since it is closed and no open set is a single point (our own). So the rationals are a countable union of nowhere dense sets (our own). The Baire category theorem forbids this in a nonempty complete metric space (our own). A metric with the same open sets has the same nowhere dense sets (our own).
-
-**Wikipedia:** [Baire category theorem](https://en.wikipedia.org/wiki/Baire_category_theorem). It says: “every nonempty complete metric space with no isolated point is uncountable.”
-
-**Sources:** none listed.
-
-### Shrinking diameters force a unique point in nested closed sets
-
-**Remember:** The diameter of a nonempty subset of a metric space is the supremum of distances between its points.
-
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** The diameter of a nonempty set in a metric space is the supremum of the distances between its points.
-
-**Problem.** A metric space is complete exactly when every nested sequence of nonempty closed sets with diameters tending to zero has exactly one common point.
-
-**How the definition helps.** When nested sets have diameters tending to zero, any choice of one point from each set is a Cauchy sequence (our own). Completeness gives this sequence a limit, closedness keeps it in every set, and two common points would be at distance zero (our own). Conversely, the closures of the tails of a Cauchy sequence are nested with shrinking diameters, and their common point is its limit (our own).
-
-**Wikipedia:** [Cantor's intersection theorem](https://en.wikipedia.org/wiki/Cantor%27s_intersection_theorem). It says: “the intersection of any nested family of non-empty closed subsets whose diameters tend to zero is non-empty”
-
-**Paper or page:** [Cantor's Intersection Theorem](https://proofwiki.org/wiki/Cantor's_Intersection_Theorem). It says: “there exists a unique x ∈ A such that”
-
-**Sources:** none listed.
-
-### The extension property identifies any two metric completions
-
-**Remember:** A metric completion of a metric space X is a complete metric space containing X as a dense subset with the same distances.
-
-*True by definition.* MSC 54E50 (Complete metric spaces), 54E40. arXiv math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** A metric completion of a metric space X is a complete metric space that contains X as a dense subset with the same distances.
-
-**Problem.** Any two metric completions are related by a unique distance-preserving bijection that fixes the original points.
-
-**How the definition helps.** Each distance-preserving map from X into a complete space extends to exactly one distance-preserving map on a metric completion. The extension uses limits of original points, whose distances converge (our own). Extend the inclusion of X into each completion over the other (our own). Both composites extend the identity of X, so by uniqueness they are identities (our own).
-
-**Wikipedia:** [Complete metric space](https://en.wikipedia.org/wiki/Complete_metric_space). It says: “The space M′ is determined up to isometry by this property”
-
-**Sources:** none listed.
-
-### Two-sided norm bounds transfer completeness from Euclidean space
-
-**Remember:** Two norms on a vector space are equivalent when each is bounded by a constant multiple of the other.
-
-*True by definition.* MSC 54E50 (Complete metric spaces), 46B20. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Two norms on a vector space are equivalent if each is at most a constant times the other.
-
-**Problem.** Every finite-dimensional real or complex normed space is complete. Every finite-dimensional subspace of a normed space is therefore closed.
-
-**How the definition helps.** Equivalent norms have the same Cauchy sequences and the same convergent sequences (our own). In finite dimensions every norm is equivalent to the Euclidean norm on coordinates, which is complete, so the given norm is complete (our own). A complete subspace contains its limits, so each finite-dimensional subspace is closed (our own).
-
-**Paper or page:** [Finite Dimensional Subspace of Normed Vector Space is Closed](https://proofwiki.org/wiki/Finite_Dimensional_Subspace_of_Normed_Vector_Space_is_Closed). It says: “Then W is closed.”
-
-**Sources:** none listed.
-
-### Weighted distances make countable products of complete spaces complete
-
-**Remember:** The weighted product metric on a countable product of metric spaces sums dₙ/(1 + dₙ) with weights 1/2ⁿ over the coordinate distances dₙ.
-
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The weighted product metric on a countable product of metric spaces adds the capped coordinate distances dₙ/(1 + dₙ) with weights 1/2ⁿ. Here dₙ is the distance in the nth coordinate, and each capped distance is below one.
-
-**Problem.** A countable product of complete metric spaces is complete for this weighted product metric.
-
-**How the definition helps.** A Cauchy sequence is Cauchy in each coordinate, since d/(1 + d) tends to zero exactly when d does, so each coordinate converges (our own). The coordinates beyond N contribute at most 1/2ᴺ in total, so control the first N coordinates directly and bound the rest (our own). The triangle inequality holds because t ↦ t/(1 + t) is increasing and subadditive (our own).
-
-**Wikipedia:** [Metric space](https://en.wikipedia.org/wiki/Metric_space). It says: “a metric on the topological product of countably many metric spaces can be obtained using the metric”
-
-**Sources:** none listed.
-
-### Defining Baire spaces by their conclusion unifies two category theorems
-
-**Remember:** A topological space is Baire if every countable intersection of dense open subsets is dense.
-
-*Makes the theorem clean to state or prove.* MSC 54E52 (Baire category, Baire spaces). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#444. MSC 54E52 (Baire category, Baire spaces). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A topological space is Baire if every countable intersection of dense open subsets is dense.
 
@@ -1780,11 +1386,98 @@
 
 - [Baire, R. (1899). Sur les fonctions de variables réelles. Annali di Matematica Pura ed Applicata 3, 1–123.](https://doi.org/10.1007/BF02419243)
 
+### Small-diameter finite covers make total boundedness pass to subsets
+
+**Remember:** Covering by finitely many ε-diameter sets avoids center issues and passes total boundedness to every subset.
+
+*True by definition.* Rank \#1360. MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A metric space is totally bounded if, for every ε &gt; 0, finitely many sets of diameter less than ε cover it. The diameter of a set is the supremum of the distances within it.
+
+**Problem.** Every subset of a totally bounded metric space is totally bounded for the restricted metric.
+
+**How the definition helps.** Intersect each covering set with the subset; the pieces still cover the subset, and their diameters do not grow (our own). Sets instead of balls avoid the need for centers inside the subset (our own).
+
+**nLab:** [totally bounded space](https://ncatlab.org/nlab/show/totally+bounded+space). It says: “there is a finite open cover 𝒞 of X such that every set in 𝒞 has diameter less than ε.”
+
+**Paper or page:** [Subset of Totally Bounded Metric Space is Totally Bounded](https://proofwiki.org/wiki/Subset_of_Totally_Bounded_Metric_Space_is_Totally_Bounded). It says: “Then A is totally bounded.”
+
+**Sources:** none listed.
+
+### Intrinsic length metrics equate distance with infimal path length for Hopf–Rinow
+
+**Remember:** Setting distance equal to the infimum of curve lengths lets complete locally compact spaces realize geodesics.
+
+*Makes the theorem clean to state or prove.* Rank \#1799. MSC 54E35 (Metric spaces, metrizability), 54E45, 30L10. arXiv math.MG, math.GN. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** The intrinsic metric of a path-connected metric space sets the distance between two points to the infimum of lengths of all rectifiable paths joining them. A space whose metric equals its intrinsic metric is a length metric space, and is geodesic if the infimum is always attained.
+
+**Problem.** By the Hopf–Rinow–Cohn-Vossen theorem, every complete locally compact length metric space is proper (every closed bounded set is compact) and geodesic (any two points are joined by a shortest path).
+
+**How the definition helps.** Defining distance variationally as the infimal curve length guarantees approximate midpoints everywhere, so balls grow continuously with radius (our own). Local compactness and completeness then supply Arzelà–Ascoli limits of minimizing sequences, turning infima into genuine geodesics (our own).
+
+**Wikipedia:** [Intrinsic metric](https://en.wikipedia.org/wiki/Intrinsic_metric). It says: “The distance between two points of a metric space relative to the intrinsic metric is defined as the infimum of the lengths of all paths from the first point to the second. A metric space is a length metric space if the intrinsic metric agrees with the original metric of the space.”
+
+**Sources:**
+
+- Dmitri Burago, Yuri Burago, and Sergei Ivanov, A Course in Metric Geometry (2001)
+- Martin R. Bridson and André Haefliger, Metric Spaces of Non-Positive Curvature (1999)
+
+### Universal extension identifies any two metric completions
+
+**Remember:** Characterizing a completion as a complete metric space containing X densely makes any two completions isometric.
+
+*True by definition.* Rank \#2349. MSC 54E50 (Complete metric spaces), 54E40. arXiv math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+
+**Definition.** A metric completion of a metric space X is a complete metric space that contains X as a dense subset with the same distances.
+
+**Problem.** Any two metric completions are related by a unique distance-preserving bijection that fixes the original points.
+
+**How the definition helps.** Each distance-preserving map from X into a complete space extends to exactly one distance-preserving map on a metric completion. The extension uses limits of original points, whose distances converge (our own). Extend the inclusion of X into each completion over the other (our own). Both composites extend the identity of X, so by uniqueness they are identities (our own).
+
+**Wikipedia:** [Complete metric space](https://en.wikipedia.org/wiki/Complete_metric_space). It says: “The space M′ is determined up to isometry by this property”
+
+**Sources:** none listed.
+
+### Shrinking diameters force a unique common point in nested closed sets
+
+**Remember:** Defining set diameter as sup d(x, y) makes vanishing-diameter nested closed intersections test completeness.
+
+*Makes the theorem clean to state or prove.* Rank \#2381. MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The diameter of a nonempty set in a metric space is the supremum of the distances between its points.
+
+**Problem.** A metric space is complete exactly when every nested sequence of nonempty closed sets with diameters tending to zero has exactly one common point.
+
+**How the definition helps.** When nested sets have diameters tending to zero, any choice of one point from each set is a Cauchy sequence (our own). Completeness gives this sequence a limit, closedness keeps it in every set, and two common points would be at distance zero (our own). Conversely, the closures of the tails of a Cauchy sequence are nested with shrinking diameters, and their common point is its limit (our own).
+
+**Wikipedia:** [Cantor's intersection theorem](https://en.wikipedia.org/wiki/Cantor%27s_intersection_theorem). It says: “the intersection of any nested family of non-empty closed subsets whose diameters tend to zero is non-empty”
+
+**Paper or page:** [Cantor's Intersection Theorem](https://proofwiki.org/wiki/Cantor's_Intersection_Theorem). It says: “there exists a unique x ∈ A such that”
+
+**Sources:** none listed.
+
+### A uniform Lebesgue number turns sequential compactness into compactness
+
+**Remember:** A Lebesgue number fits every δ-ball inside one cover set, turning finite δ-nets into finite open subcovers.
+
+*Makes the theorem clean to state or prove.* Rank \#3064. MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A Lebesgue number for an open cover of a metric space is a radius δ &gt; 0 with one property. Every ball of radius δ lies inside a single member of the cover.
+
+**Problem.** Every sequentially compact metric space is compact. That is, if every sequence has a subsequence converging in the space, every open cover has a finite subcover.
+
+**How the definition helps.** Cover the space by finitely many balls of radius δ, and replace each ball by a cover member that contains it. This gives a finite subcover, and the Lebesgue number lemma gives δ from sequential compactness. Finitely many δ-balls suffice, since otherwise some sequence has all terms at least δ apart (our own).
+
+**nLab:** [sequentially compact metric spaces are equivalently compact metric spaces](https://ncatlab.org/nlab/show/sequentially+compact+metric+spaces+are+equivalently+compact+metric+spaces). It says: “there exists a positive real number δ &gt; 0 such that for each x ∈ X there is iₓ ∈ I such that Bₓ°(δ) ⊂ Uᵢₓ.”
+
+**Sources:** none listed.
+
 ### Residual sets let countably many generic properties hold at once
 
-**Remember:** A residual set contains a countable intersection of dense open sets, and a property of Cʳ(M, N) maps between manifolds is generic if it holds on a residual set.
+**Remember:** Calling sets containing dense G\_δ intersections residual lets countably many generic properties intersect.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E52 (Baire category, Baire spaces), 37C20. arXiv math.GN, math.DS. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5364. MSC 54E52 (Baire category, Baire spaces), 37C20. arXiv math.GN, math.DS. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let Cʳ(M, N) be the space of r times continuously differentiable maps between manifolds M and N. A property of such maps is generic if it holds on a residual set. A residual set is a set that contains a countable intersection of dense open sets.
 
@@ -1796,79 +1489,82 @@
 
 **Sources:** none listed.
 
-### Linear continua are exactly the connected ordered spaces
+### Weighted capped distances make countable products of complete spaces complete
 
-**Remember:** A linear continuum is a totally ordered set with more than one element that has a third element between any two and a least upper bound for any nonempty bounded-above subset.
+**Remember:** Summing 2⁻ⁿ d<sub>n</sub>/(1 + d<sub>n</sub>) puts a complete product metric on countable products of complete metric spaces.
 
-*Makes the theorem clean to state or prove.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6942. MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
-**Definition.** A linear continuum is a totally ordered set with more than one element and with no jumps and no gaps. Between any two elements lies a third, and every nonempty subset bounded above has a least upper bound.
+**Definition.** The weighted product metric on a countable product of metric spaces adds the capped coordinate distances dₙ/(1 + dₙ) with weights 1/2ⁿ. Here dₙ is the distance in the nth coordinate, and each capped distance is below one.
 
-**Problem.** A totally ordered set with more than one element is connected in its order topology exactly when it is a linear continuum. Continuous real-valued maps from a linear continuum have the intermediate value property.
+**Problem.** A countable product of complete metric spaces is complete for this weighted product metric.
 
-**How the definition helps.** A jump (two adjacent elements) or a gap (a bounded set without a supremum) splits the order into two open pieces (our own). So a connected order is a linear continuum (our own). Conversely, the proof that intervals are connected uses only density and least upper bounds, and connected images in ℝ are intervals (our own).
+**How the definition helps.** A Cauchy sequence is Cauchy in each coordinate, since d/(1 + d) tends to zero exactly when d does, so each coordinate converges (our own). The coordinates beyond N contribute at most 1/2ᴺ in total, so control the first N coordinates directly and bound the rest (our own). The triangle inequality holds because t ↦ t/(1 + t) is increasing and subadditive (our own).
 
-**Wikipedia:** [Linear continuum](https://en.wikipedia.org/wiki/Linear_continuum). It says: “we will prove that an ordered set in the order topology is connected if and only if it is a linear continuum.”
-
-**Sources:** none listed.
-
-### Upper sets make Alexandrov continuity equivalent to monotonicity
-
-**Remember:** An upper set in a preorder contains y whenever it contains x and x ≤ y, and the Alexandrov topology has exactly the upper sets as open sets.
-
-*True by definition.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 06A06. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An upper set in a preorder contains y whenever it contains x and x ≤ y. The Alexandrov topology on the preorder has exactly the upper sets as its open sets.
-
-**Problem.** A map between preorders is continuous for their Alexandrov topologies exactly when it preserves order.
-
-**How the definition helps.** An order-preserving map pulls upper sets back to upper sets, so it is continuous (our own). Conversely, the points above f(x) form an open set containing f(x) (our own). Continuity makes its preimage upper, so x ≤ y implies f(x) ≤ f(y) (our own).
-
-**nLab:** [specialization topology](https://ncatlab.org/nlab/show/specialization+topology). It says: “A function between preorders is order-preserving if and only if it is a continuous map with respect to the specialisation topology.”
-
-**Wikipedia:** [Alexandrov topology](https://en.wikipedia.org/wiki/Alexandrov_topology). It says: “A map f : X → Y between two spaces with Alexandrov topologies is continuous if and only if it is order preserving as a function between the underlying preordered sets.”
+**Wikipedia:** [Metric space](https://en.wikipedia.org/wiki/Metric_space). It says: “a metric on the topological product of countably many metric spaces can be obtained using the metric”
 
 **Sources:** none listed.
 
-### Compactness in the definition of continuum keeps nested intersections connected
+### Subtracting a base point embeds any metric space in bounded functions
 
-**Remember:** A continuum is a nonempty compact connected metric space.
+**Remember:** Shifting d(x, ·) by −d(p, ·) bounds every distance function and embeds any metric space isometrically into C<sub>b</sub>(X).
 
-*Rules out counterexamples.* MSC 54F15 (Continua and generalizations), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8247. MSC 54E35 (Metric spaces, metrizability), 54C25. arXiv math.MG, math.GN. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
-**Definition.** A continuum is a nonempty compact connected metric space.
+**Definition.** The Kuratowski embedding of a metric space with a chosen point p sends each point x to the function t ↦ d(x,t) − d(p,t). The supremum distance between two bounded functions is the supremum of their absolute difference.
 
-**Problem.** The intersection of a decreasing sequence of continua is again a continuum: nonempty, compact and connected.
+**Problem.** The Kuratowski embedding preserves distances. So every nonempty metric space embeds isometrically into the space of bounded continuous real functions on it, with the supremum distance.
 
-**How the definition helps.** Compactness keeps the intersection nonempty and extends any separation of it to a separation of some member (our own). Without compactness, the nested closed half-lines \[n, ∞) have empty intersection (our own).
+**How the definition helps.** The functions of x and y differ at t by d(x,t) − d(y,t) (our own). The triangle inequality bounds this by d(x,y), and t = y attains the bound, so the functions are d(x,y) apart. The triangle inequality also bounds d(x,t) − d(p,t) by d(x,p), so each function is bounded even when the space is unbounded (our own).
 
-**Wikipedia:** [Continuum (topology)](https://en.wikipedia.org/wiki/Continuum_%28topology%29). It says: “If {Xₙ} is a nested family of continua, i.e. Xₙ ⊇ Xₙ₊₁, then their intersection is a continuum.”
-
-**Sources:** none listed.
-
-### Peano continua are exactly the continuous images of an interval
-
-**Remember:** A Peano continuum is a nonempty compact connected metric space where every point has arbitrarily small connected neighbourhoods.
-
-*Makes the theorem clean to state or prove.* MSC 54F15 (Continua and generalizations), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A Peano continuum is a nonempty compact connected metric space that is locally connected: every point has arbitrarily small connected neighbourhoods.
-
-**Problem.** The Hahn–Mazurkiewicz theorem: a Hausdorff space is a continuous image of \[0, 1\] exactly when it is a Peano continuum.
-
-**How the definition helps.** The Hahn–Mazurkiewicz theorem builds a continuous surjection from \[0, 1\] onto every Peano continuum (our own). Conversely, a Hausdorff continuous image of \[0, 1\] is compact, connected, locally connected and second countable (our own). Compact Hausdorff spaces are metrizable exactly when they are second countable (our own).
-
-**Wikipedia:** [Space-filling curve](https://en.wikipedia.org/wiki/Space-filling_curve), [Continuum (topology)](https://en.wikipedia.org/wiki/Continuum_%28topology%29). It says: “A non-empty Hausdorff topological space is a continuous image of the unit interval if and only if it is a compact, connected, locally connected, second-countable space.”
+**Paper or page:** [Lectures on Hausdorff and Gromov-Hausdorff Distance Geometry](https://arxiv.org/abs/2012.00756v1). It says: “The mapping ν: X → C<sub>b</sub>(X) defined by the formula ν: x ↦ dₓ − dₚ is an isometric embedding.”
 
 **Sources:**
 
-- [Mazurkiewicz, S. (1920). Sur les lignes de Jordan. Fundamenta Mathematicae 1, 166–209.](https://doi.org/10.4064/fm-1-1-166-209)
+- [Alexey A. Tuzhilin, Lectures on Hausdorff and Gromov-Hausdorff Distance Geometry, arXiv:2012.00756v1 (2020)](https://arxiv.org/abs/2012.00756v1)
 
-### Defining dimension by overlaps of open covers makes it topological
+### Minimum displacement gives strictly shrinking maps on compact spaces a fixed point
 
-**Remember:** The covering dimension of nonempty X is the least n letting every open cover refine to an open cover with at most n+1 sets per point.
+**Remember:** Strict shrinking d(f(x), f(y)) &lt; d(x, y) minimizes displacement d(x, f(x)) to force a compact fixed point.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F45 (Dimension theory in general topology), 55M10. arXiv math.GN, math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8818. MSC 54E40 (Special maps on metric spaces), 54E45, 47H10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** A map f of a metric space to itself is strictly shrinking if d(f(x), f(y)) &lt; d(x,y) for all distinct x and y. Its displacement at x is d(x, f(x)), the distance that x moves.
+
+**Problem.** Every strictly shrinking self-map of a nonempty compact metric space has a unique fixed point, where its displacement is zero.
+
+**How the definition helps.** The displacement is smaller at f(x) than at x unless x is fixed (our own). Displacement is continuous because f never increases distances, so on a compact space it has a minimum point, which must be fixed (our own). Two fixed points would keep their distance, which strict shrinking forbids (our own).
+
+**Wikipedia:** [Metric space](https://en.wikipedia.org/wiki/Metric_space). It says: “a map f: M → M admits a unique fixed point if d(f(x), f(y)) &lt; d(x, y)”
+
+**Sources:**
+
+- [Michael Edelstein, On Fixed and Periodic Points Under Contractive Mappings (1962)](https://doi.org/10.1112/jlms/s1-37.1.74)
+
+### Semimetrics drop the triangle inequality to test finite Euclidean embeddings
+
+**Remember:** Dropping the triangle inequality defines semimetrics whose ℝ<sup>k</sup> embeddings reduce to testing every k + 3 points.
+
+*Makes the theorem clean to state or prove.* Rank \#10431. MSC 54E25 (Semimetric spaces), 54E35. arXiv math.GN, math.MG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A semimetric on a set X is a nonnegative symmetric function d: X × X → ℝ vanishing exactly on the diagonal, without requiring the triangle inequality.
+
+**Problem.** By Menger's congruence theorem, a semimetric space embeds isometrically into Euclidean space ℝ<sup>k</sup> if and only if every subset of at most k + 3 points embeds isometrically into ℝ<sup>k</sup>.
+
+**How the definition helps.** Dropping the triangle inequality lets arbitrary measured pairwise distances enter the theory directly before checking Euclidean realizability (our own). Cayley–Menger determinant signs then reduce global isometric embeddability to a bounded finite local test of size k + 3 (our own).
+
+**Wikipedia:** [Euclidean distance matrix](https://en.wikipedia.org/wiki/Euclidean_distance_matrix), [Distance geometry](https://en.wikipedia.org/wiki/Distance_geometry). It says: “a semimetric on finitely many points is embedabble isometrically in ℝk if and only if every k+3 points are.”
+
+**Sources:**
+
+- Karl Menger, Untersuchungen über allgemeine Metrik, Math. Ann. 100 (1928), 75–163
+- Leonard M. Blumenthal, Theory and Applications of Distance Geometry (1953)
+
+### Open-cover overlap order makes dimension a topological invariant
+
+**Remember:** Defining dimension via refinements with at most n + 1 sets per point makes dim(ℝⁿ) = n purely topological.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1377. MSC 54F45 (Dimension theory in general topology), 55M10, 57N35. arXiv math.GN, math.AT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An open refinement of a cover is a cover by open sets, each inside some original member. For nonempty X, the covering dimension is the least n letting every open cover refine to one with each point in at most n+1 sets. It is infinite if no such n exists.
 
@@ -1882,48 +1578,11 @@
 
 - [L. E. J. Brouwer, Beweis der Invarianz des n-dimensionalen Gebiets, Mathematische Annalen 71 (1912) 305–313](https://doi.org/10.1007/bf01456846)
 
-### Asking curves to be simple makes them split the plane in two
+### Five topological conditions uniquely characterize the Cantor set
 
-**Remember:** A Jordan curve is the image of a continuous injective map from the circle into the plane.
+**Remember:** Nonempty, compact, metrizable, totally disconnected, no isolated points characterize the Cantor set uniquely.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F50 (Topological spaces of dimension ≤ 1; curves, dendrites), 54D05. arXiv math.GN, math.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A Jordan curve, or simple closed curve, is the image of a continuous injective map from the circle into the plane. So it is a closed loop that never crosses itself.
-
-**Problem.** The complement of a Jordan curve in the plane has exactly two connected components. One is bounded, the other is unbounded, and the curve is the boundary of each.
-
-**How the definition helps.** The Jordan curve theorem proves the two components and their common boundary for every injective loop, not only for polygons (our own). A figure eight is not injective and leaves three components (our own).
-
-**Wikipedia:** [Jordan curve theorem](https://en.wikipedia.org/wiki/Jordan_curve_theorem). It says: “asserts that every simple closed curve in the plane (known as a Jordan curve) divides the plane into two regions”
-
-**Sources:**
-
-- [Veblen, O. (1905). Theory on plane curves in non-metrical analysis situs. Transactions of the American Mathematical Society 6(1), 83–98.](https://doi.org/10.1090/s0002-9947-1905-1500697-4)
-
-### Simple curves cannot fill a square
-
-**Remember:** A simple curve is the image of an interval or a circle under an injective continuous map.
-
-*Rules out counterexamples.* MSC 54F50 (Topological spaces of dimension ≤ 1; curves, dendrites), 54F45. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A simple curve is the image of an interval or a circle under an injective continuous map. So a simple curve does not cross itself.
-
-**Problem.** A simple curve cannot fill a region of the plane. In particular, no simple curve is the whole unit square.
-
-**How the definition helps.** Injectivity makes each compact subarc a homeomorphic copy of an interval, which has empty interior in the plane by invariance of dimension (our own). The domain is a countable union of compact subarcs, whose images are closed and nowhere dense (our own). So by the Baire category theorem they cannot fill a region (our own), and Peano's curve shows that injectivity is needed.
-
-**Wikipedia:** [Space-filling curve](https://en.wikipedia.org/wiki/Space-filling_curve), [Curve](https://en.wikipedia.org/wiki/Curve). It says: “A non-self-intersecting continuous curve cannot fill the unit square because that will make the curve a homeomorphism from the unit interval onto the unit square”
-
-**Sources:**
-
-- [G. Peano, Sur une courbe, qui remplit toute une aire plane, Mathematische Annalen 36 (1890) 157–160](https://doi.org/10.1007/BF01199438)
-- [W. F. Osgood, A Jordan curve of positive area, Trans. AMS 4 (1903) 107–112](https://doi.org/10.1090/s0002-9947-1903-1500628-5)
-
-### Five topological conditions characterize the Cantor set (Brouwer)
-
-**Remember:** Brouwer's five conditions on a space are nonempty, compact, metrizable, no isolated points, and no connected subset with two points.
-
-*Makes the theorem clean to state or prove.* MSC 54F65 (Topological characterizations of particular spaces), 54D05, 54F45. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#3724. MSC 54F65 (Topological characterizations of particular spaces), 54D05, 54F45. arXiv math.GN. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Brouwer's five conditions on a space are: nonempty, compact, metrizable, perfect (no point is isolated) and totally disconnected (no connected subset has two points).
 
@@ -1937,29 +1596,269 @@
 
 - [Brouwer, L. E. J. (1910). On the structure of perfect sets of points. Proceedings of the Koninklijke Akademie van Wetenschappen 12, 785–794.](https://dwc.knaw.nl/DL/publications/PU00013496.pdf)
 
-### Perfect sets let closed sets split as perfect plus countable
+### Countable interval products form the Hilbert cube housing every separable metric
 
-**Remember:** A perfect subset of a space is closed and has no isolated points.
+**Remember:** Taking the product \[0, 1\]<sup>ℕ</sup> builds a compact metrizable universal space containing every separable metric space.
 
-*Makes the theorem clean to state or prove.* MSC 54H05 (Descriptive set theory (topological aspects of Borel, analytic, projective, etc. sets)), 03E15. arXiv math.GN, math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#4473. MSC 54F65 (Topological characterizations of particular spaces), 54C25. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** A subset of a space is perfect if it is closed and has no isolated points, so removing its isolated points leaves it unchanged (our own).
+**Definition.** The Hilbert cube Q is the countable product of unit intervals \[0, 1\]<sup>ℕ</sup> with the product topology, equivalently the product ∏<sub>n=1</sub><sup>∞</sup> \[0, 1/n\] inside ℓ<sup>2</sup>.
 
-**Problem.** The Cantor–Bendixson theorem says that every closed subset of a Polish space is the disjoint union of a perfect set and a countable set. So no closed set of reals is a counterexample to the continuum hypothesis.
+**Problem.** By Urysohn's metrization and embedding theorem, a topological space is separable and metrizable if and only if it embeds into the Hilbert cube, and by Toruńczyk's theorem Q is characterized up to homeomorphism as a compact metric AR with the disjoint-cells property.
 
-**How the definition helps.** The perfect part is the set of points each of whose neighbourhoods meets the closed set in uncountably many points (our own). A countable base covers the rest by countably many countable pieces (our own). Nonempty perfect sets in a Polish space have the size of the continuum, so closed sets of reals are countable or that large (our own).
+**How the definition helps.** A countable base of a regular space yields countably many Urysohn functions into \[0, 1\] separating points from closed sets, whose diagonal map lands directly in \[0, 1\]<sup>ℕ</sup> (our own). Compactness and metrizability of Q then give every separable metric space a compact metrizable compactification at once (our own).
 
-**Wikipedia:** [Perfect set property](https://en.wikipedia.org/wiki/Perfect_set_property), [Perfect set](https://en.wikipedia.org/wiki/Perfect_set). It says: “any closed subset of X can be written uniquely as the disjoint union of a perfect set and a countable set.”
+**Wikipedia:** [Hilbert cube](https://en.wikipedia.org/wiki/Hilbert_cube). It says: “The Hilbert cube is best defined as the topological product of the intervals \[0,1/n\] for n=1,2,3,4,…. ... The Hilbert cube is homeomorphic to the product of countably infinitely many copies of the unit interval \[0,1\].”
 
 **Sources:**
 
-- [Bendixson, I. (1883). Quelques théorèmes de la théorie des ensembles de points. Acta Mathematica 2, 415–429.](https://doi.org/10.1007/bf02415227)
+- James R. Munkres, Topology (2000)
+- Henryk Toruńczyk, On CE-images of the Hilbert cube and characterization of Q-manifolds, Fund. Math. 106 (1980), 31–40
 
-### In topological groups and vector spaces, closed points already give Hausdorff
+### Peano continua are exactly the continuous images of an interval
 
-**Remember:** A topological group is a group with a topology making multiplication and inversion continuous.
+**Remember:** Adding local connectedness to compact connected metric spaces characterizes every continuous image of \[0, 1\].
 
-*True by definition.* MSC 54H11 (Topological groups (topological aspects)), 54D10, 46A03. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#9694. MSC 54F15 (Continua and generalizations), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A Peano continuum is a nonempty compact connected metric space that is locally connected: every point has arbitrarily small connected neighbourhoods.
+
+**Problem.** The Hahn–Mazurkiewicz theorem: a Hausdorff space is a continuous image of \[0, 1\] exactly when it is a Peano continuum.
+
+**How the definition helps.** The Hahn–Mazurkiewicz theorem builds a continuous surjection from \[0, 1\] onto every Peano continuum (our own). Conversely, a Hausdorff continuous image of \[0, 1\] is compact, connected, locally connected and second countable (our own). Compact Hausdorff spaces are metrizable exactly when they are second countable (our own).
+
+**Wikipedia:** [Space-filling curve](https://en.wikipedia.org/wiki/Space-filling_curve), [Continuum (topology)](https://en.wikipedia.org/wiki/Continuum_%28topology%29). It says: “A non-empty Hausdorff topological space is a continuous image of the unit interval if and only if it is a compact, connected, locally connected, second-countable space.”
+
+**Sources:**
+
+- [Mazurkiewicz, S. (1920). Sur les lignes de Jordan. Fundamenta Mathematicae 1, 166–209.](https://doi.org/10.4064/fm-1-1-166-209)
+
+### Upper sets make Alexandrov continuity equivalent to order monotonicity
+
+**Remember:** Taking upper sets of a preorder as open sets turns continuous maps into exactly the order-preserving maps.
+
+*True by definition.* Rank \#11019. MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 06A06. arXiv math.GN. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** An upper set in a preorder contains y whenever it contains x and x ≤ y. The Alexandrov topology on the preorder has exactly the upper sets as its open sets.
+
+**Problem.** A map between preorders is continuous for their Alexandrov topologies exactly when it preserves order.
+
+**How the definition helps.** An order-preserving map pulls upper sets back to upper sets, so it is continuous (our own). Conversely, the points above f(x) form an open set containing f(x) (our own). Continuity makes its preimage upper, so x ≤ y implies f(x) ≤ f(y) (our own).
+
+**nLab:** [specialization topology](https://ncatlab.org/nlab/show/specialization+topology). It says: “A function between preorders is order-preserving if and only if it is a continuous map with respect to the specialisation topology.”
+
+**Wikipedia:** [Alexandrov topology](https://en.wikipedia.org/wiki/Alexandrov_topology). It says: “A map f : X → Y between two spaces with Alexandrov topologies is continuous if and only if it is order preserving as a function between the underlying preordered sets.”
+
+**Sources:** none listed.
+
+### Linear continua are exactly the connected ordered spaces
+
+**Remember:** Requiring order density and least upper bounds characterizes connected linearly ordered spaces just like ℝ.
+
+*Makes the theorem clean to state or prove.* Rank \#11392. MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A linear continuum is a totally ordered set with more than one element and with no jumps and no gaps. Between any two elements lies a third, and every nonempty subset bounded above has a least upper bound.
+
+**Problem.** A totally ordered set with more than one element is connected in its order topology exactly when it is a linear continuum. Continuous real-valued maps from a linear continuum have the intermediate value property.
+
+**How the definition helps.** A jump (two adjacent elements) or a gap (a bounded set without a supremum) splits the order into two open pieces (our own). So a connected order is a linear continuum (our own). Conversely, the proof that intervals are connected uses only density and least upper bounds, and connected images in ℝ are intervals (our own).
+
+**Wikipedia:** [Linear continuum](https://en.wikipedia.org/wiki/Linear_continuum). It says: “we will prove that an ordered set in the order topology is connected if and only if it is a linear continuum.”
+
+**Sources:** none listed.
+
+### Compactness in continua keeps nested intersections connected
+
+**Remember:** Requiring a continuum to be compact and connected keeps nested decreasing intersections of continua connected.
+
+*Rules out counterexamples.* Rank \#11781. MSC 54F15 (Continua and generalizations), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A continuum is a nonempty compact connected metric space.
+
+**Problem.** The intersection of a decreasing sequence of continua is again a continuum: nonempty, compact and connected.
+
+**How the definition helps.** Compactness keeps the intersection nonempty and extends any separation of it to a separation of some member (our own). Without compactness, the nested closed half-lines \[n, ∞) have empty intersection (our own).
+
+**Wikipedia:** [Continuum (topology)](https://en.wikipedia.org/wiki/Continuum_%28topology%29). It says: “If {Xₙ} is a nested family of continua, i.e. Xₙ ⊇ Xₙ₊₁, then their intersection is a continuum.”
+
+**Sources:** none listed.
+
+### The Sorgenfrey line shows products of paracompact Lindelöf spaces can fail normality
+
+**Remember:** Generating ℝ by half-open \[a, b) stays Lindelöf and paracompact, while its square ℝ\_ℓ × ℝ\_ℓ fails both and normality.
+
+*Rules out counterexamples.* Rank \#3104. MSC 54G20 (Counterexamples in general topology), 54D20. arXiv math.GN. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The Sorgenfrey line ℝ\_ℓ is ℝ equipped with the lower limit topology generated by the basis of half-open intervals \[a, b) with a &lt; b. The Sorgenfrey plane is the product ℝ\_ℓ × ℝ\_ℓ.
+
+**Problem.** The Sorgenfrey line is separable, first-countable, Lindelöf, paracompact, and normal, whereas the Sorgenfrey plane ℝ\_ℓ × ℝ\_ℓ is neither Lindelöf, paracompact, nor normal.
+
+**How the definition helps.** In ℝ\_ℓ × ℝ\_ℓ, the anti-diagonal L = {(x, −x) : x ∈ ℝ} is an uncountable closed discrete subspace because \[x, x+1) × \[−x, −x+1) meets L only at (x, −x) (our own). Separability of ℝ\_ℓ × ℝ\_ℓ combined with Jones's lemma immediately rules out normality (our own).
+
+**Wikipedia:** [Lower limit topology](https://en.wikipedia.org/wiki/Lower_limit_topology). It says: “It is the topology generated by the basis of all half-open intervals \[a,b), where a and b are real numbers. The resulting topological space is called the Sorgenfrey line after Robert Sorgenfrey ... The product of ℝl with itself is also a useful counterexample, known as the Sorgenfrey plane.”
+
+**Sources:**
+
+- Robert H. Sorgenfrey, On the topological product of paracompact spaces, Bull. Amer. Math. Soc. 53 (1947), 631–632
+- Lynn Arthur Steen and J. Arthur Seebach, Jr., Counterexamples in Topology (1978)
+
+### The topologist's sine curve separates connectedness from path-connectedness
+
+**Remember:** Closing the graph of sin(1/x) on (0, 1\] preserves connectedness while blocking any path to the origin.
+
+*Rules out counterexamples.* Rank \#4508. MSC 54G15 (Pathological topological spaces), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The topologist's sine curve is the subspace T = {(x, sin(1/x)) : x ∈ (0, 1\]} ∪ {(0, 0)} (or its closure adding {0} × \[−1, 1\]) of ℝ<sup>2</sup> with the Euclidean subspace topology.
+
+**Problem.** The topologist's sine curve is connected (and its closure is a planar continuum) yet neither path-connected nor locally connected, proving that connectedness strictly weakens path-connectedness.
+
+**How the definition helps.** Because the graph of sin(1/x) is connected and its closure adds the vertical limit points, connectedness passes immediately to T (our own). Yet infinite oscillation near x = 0 violates the intermediate value theorem for any putative continuous path reaching (0, 0) (our own).
+
+**Wikipedia:** [Topologist's sine curve](https://en.wikipedia.org/wiki/Topologist%27s_sine_curve). It says: “It can be defined as the graph of the function sin 1x on the half-open interval (0,1\], together with the origin, under the topology induced from the Euclidean plane: T={(x,sin 1x):x∈(0,1\]}∪{(0,0)}.”
+
+**Sources:**
+
+- Lynn Arthur Steen and J. Arthur Seebach, Jr., Counterexamples in Topology (1978)
+- James R. Munkres, Topology (2000)
+
+### The long line is locally Euclidean yet non-paracompact and non-metrizable
+
+**Remember:** Gluing ω<sub>1</sub> copies of \[0, 1) lexicographically yields a locally Euclidean space that fails paracompactness and metrizability.
+
+*Rules out counterexamples.* Rank \#5398. MSC 54G15 (Pathological topological spaces), 54F05. arXiv math.GN, math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The closed long ray is the lexicographic order topology on ω<sub>1</sub> × \[0, 1) (where ω<sub>1</sub> is the first uncountable ordinal), and the long line glues two copies at the origin.
+
+**Problem.** The long line is Hausdorff, path-connected, locally homeomorphic to ℝ, and sequentially compact on rays, yet it is neither Lindelöf, separable, paracompact, nor metrizable, justifying second-countability in the definition of manifolds.
+
+**How the definition helps.** Any point lies below some countable ordinal α &lt; ω<sub>1</sub>, where the initial segment is order-isomorphic to ℝ, making the space locally Euclidean automatically (our own). Globally, ω<sub>1</sub> has uncountable cofinality, so no countable subcover or metric can exhaust the line (our own).
+
+**Wikipedia:** [Long line (topology)](https://en.wikipedia.org/wiki/Long_line_%28topology%29). It says: “It behaves locally just like the real line, but has different large-scale properties (e.g., it is neither Lindelöf nor separable). Therefore, it serves as an important counterexample in topology. Intuitively, the usual real-number line consists of a countable number of line segments \[0,1) laid end-to-end, whereas the long line is constructed from an uncountable number of such segments.”
+
+**Sources:**
+
+- Lynn Arthur Steen and J. Arthur Seebach, Jr., Counterexamples in Topology (1978)
+- John M. Lee, Introduction to Topological Manifolds (2011)
+
+### The Hawaiian earring blocks universal covers despite compact local path-connectedness
+
+**Remember:** Packing circles of radius 1/n tangent at the origin kills semilocal simple connectedness and blocks any universal cover.
+
+*Rules out counterexamples.* Rank \#6171. MSC 54G15 (Pathological topological spaces), 54F50. arXiv math.GN, math.AT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The Hawaiian earring is the compact subspace of ℝ<sup>2</sup> consisting of the union of circles of center (1/n, 0) and radius 1/n for n = 1, 2, 3, … tangent at the origin.
+
+**Problem.** The Hawaiian earring is compact, metrizable, path-connected, and locally path-connected, yet it is not semilocally simply connected at the origin and therefore admits no simply connected universal covering space.
+
+**How the definition helps.** Shrinking radii to zero makes every ε-neighborhood of the origin swallow infinitely many whole circles whose loops are non-contractible in the whole space (our own). That explicitly demonstrates why covering-space classification requires semilocal simple connectedness (our own).
+
+**Wikipedia:** [Hawaiian earring](https://en.wikipedia.org/wiki/Hawaiian_earring). It says: “The Hawaiian earring is a one-dimensional, compact, locally path-connected metrizable space. Although ℍ is locally homeomorphic to ℝ at all non-origin points, ℍ is not semi-locally simply connected at (0,0). Therefore, ℍ does not have a simply connected covering space”
+
+**Sources:**
+
+- Allen Hatcher, Algebraic Topology (2002)
+- James R. Munkres, Topology (2000)
+
+### The deleted Tychonoff plank proves normality is not hereditary
+
+**Remember:** Deleting the corner (ω<sub>1</sub>, ω) from \[0, ω<sub>1</sub>\] × \[0, ω\] leaves a Tychonoff subspace whose two edges cannot be separated.
+
+*Rules out counterexamples.* Rank \#7755. MSC 54G20 (Counterexamples in general topology), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The Tychonoff plank is the product \[0, ω<sub>1</sub>\] × \[0, ω\] of ordinal spaces, and the deleted Tychonoff plank removes the single corner point ∞ = (ω<sub>1</sub>, ω).
+
+**Problem.** Although the Tychonoff plank is compact Hausdorff (hence normal), the deleted Tychonoff plank is a Tychonoff open subspace that is not normal, proving normality is not hereditary.
+
+**How the definition helps.** Removing (ω<sub>1</sub>, ω) disconnects the right edge {ω<sub>1</sub>} × \[0, ω) from the top edge \[0, ω<sub>1</sub>) × {ω} as disjoint closed sets (our own). By pressing-down / cofinality of ω<sub>1</sub>, any open neighborhood of the right edge forces cofinally many columns into every horizontal strip, colliding with any neighborhood of the top edge (our own).
+
+**Wikipedia:** [Tychonoff plank](https://en.wikipedia.org/wiki/Tychonoff_plank). It says: “It is defined as the topological product of the two ordinal spaces \[0,ω1\] and \[0,ω\], where ω is the first infinite ordinal and ω1 the first uncountable ordinal. The deleted Tychonoff plank is obtained by deleting the point ∞=(ω1,ω).”
+
+**Sources:**
+
+- Lynn Arthur Steen and J. Arthur Seebach, Jr., Counterexamples in Topology (1978)
+- James R. Munkres, Topology (2000)
+
+### Non-Hausdorff manifolds like the line with two origins show why manifolds demand T<sub>2</sub>
+
+**Remember:** Gluing two copies of ℝ away from 0 stays locally Euclidean and T<sub>1</sub> while breaking uniqueness of limits.
+
+*Rules out counterexamples.* Rank \#8851. MSC 54G20 (Counterexamples in general topology), 54D10. arXiv math.GN, math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A non-Hausdorff manifold is a topological space that is locally homeomorphic to Euclidean space ℝ<sup>n</sup> without being Hausdorff; the canonical example is the line with two origins, obtained by gluing two copies of ℝ along ℝ ∖ {0}.
+
+**Problem.** The line with two origins is locally Euclidean, second-countable, and T<sub>1</sub>, yet sequences 1/n converge to both origins simultaneously, showing why Hausdorff separation must be explicitly required in manifold definitions.
+
+**How the definition helps.** Covering each origin by its own copy of ℝ preserves local Euclidean charts trivially while forcing every pair of neighborhoods of the two origins to overlap on punctured intervals around 0 (our own). This cleanly isolates Hausdorffness from local Euclideanity and second-countability (our own).
+
+**Wikipedia:** [Non-Hausdorff manifold](https://en.wikipedia.org/wiki/Non-Hausdorff_manifold). It says: “In geometry and topology, it is a usual axiom of a manifold to be a Hausdorff space. In general topology, this axiom is relaxed, and one studies non-Hausdorff manifolds: spaces locally homeomorphic to Euclidean space, but not necessarily Hausdorff.”
+
+**Sources:**
+
+- John M. Lee, Introduction to Topological Manifolds (2011)
+- Lynn Arthur Steen and J. Arthur Seebach, Jr., Counterexamples in Topology (1978)
+
+### Clopen bases make zero-dimensionality pass to subspaces and products
+
+**Remember:** A topology generated by clopen sets passes immediately to subspaces and products and makes T₀ spaces Tychonoff.
+
+*True by definition.* Rank \#9730. MSC 54G05 (Extremally disconnected spaces, F-spaces, etc.), 54F45. arXiv math.GN. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A topological space is zero-dimensional (in the small inductive sense) if its topology has a base consisting of clopen sets, subsets that are both closed and open.
+
+**Problem.** Every subspace and arbitrary product of zero-dimensional spaces is zero-dimensional, and every T₀ zero-dimensional space is Tychonoff.
+
+**How the definition helps.** Intersecting clopen basic sets with a subspace or pulling them back along product projections keeps them clopen, so the property survives subspaces and products directly (our own). Indicator functions of clopen sets are continuous maps to {0, 1} ⊂ \[0, 1\], separating points from closed sets with zero Urysohn construction (our own).
+
+**Wikipedia:** [Zero-dimensional space](https://en.wikipedia.org/wiki/Zero-dimensional_space). It says: “A topological space is zero-dimensional with respect to the small inductive dimension if it has a base consisting of clopen sets.”
+
+**Sources:**
+
+- Ryszard Engelking, General Topology (1989)
+- Stephen Willard, General Topology (1970)
+
+### The Arens–Fort space proves sequences miss closure in countable Hausdorff spaces
+
+**Remember:** Giving (0, 0) in ℕ × ℕ neighborhoods missing finitely many points in almost all columns defeats all nontrivial sequences.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#10463. MSC 54G20 (Counterexamples in general topology), 54D55. arXiv math.GN. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The Arens–Fort space is ℕ × ℕ with all points except (0, 0) isolated, while open neighborhoods of (0, 0) contain all but finitely many points in all but finitely many columns.
+
+**Problem.** The Arens–Fort space is countable, Hausdorff, paracompact, and normal, yet it is neither first-countable nor sequential: (0, 0) lies in the closure of the remaining points, while no sequence of distinct points converges to (0, 0).
+
+**How the definition helps.** Any sequence of distinct points either hits infinitely many columns (so deleting those finitely many column hits keeps a neighborhood of (0, 0)) or stays in finitely many columns (which can be omitted entirely) (our own). Thus sequences fail to detect closure even in a countable normal space (our own).
+
+**Wikipedia:** [Arens–Fort space](https://en.wikipedia.org/wiki/Arens%E2%80%93Fort_space). It says: “In mathematics, the Arens–Fort space is a special example in the theory of topological spaces, named for Richard Friederich Arens and M. K. Fort, Jr.”
+
+**Sources:**
+
+- Richard Arens, Note on convergence in topology, Math. Mag. 23 (1950), 229–234
+- Lynn Arthur Steen and J. Arthur Seebach, Jr., Counterexamples in Topology (1978)
+
+### Compact convex domains guarantee fixed points for all continuous self-maps (Brouwer)
+
+**Remember:** A topological space has the fixed-point property if every continuous self-map fixes a point; compact convex sets in ℝ<sup>n</sup> do.
+
+*Makes the theorem clean to state or prove.* Rank \#460. MSC 54H25 (Fixed-point and coincidence theorems (topological aspects)), 55M20. arXiv math.GN, math.AT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A topological space X has the fixed-point property if every continuous map f: X → X satisfies f(x<sub>0</sub>) = x<sub>0</sub> for some x<sub>0</sub> ∈ X.
+
+**Problem.** By Brouwer's fixed-point theorem, every nonempty compact convex subset of ℝ<sup>n</sup> (in particular the closed unit ball D<sup>n</sup>) has the fixed-point property, which is preserved by homeomorphisms and retracts.
+
+**How the definition helps.** Framing fixed-point existence as a topological invariant of the domain lets one reduce arbitrary compact convex sets to the unit ball D<sup>n</sup> via radial homeomorphism (our own). Proving that no continuous retraction maps D<sup>n</sup> onto its boundary sphere S<sup>n−1</sup> carries the algebraic-topological work (our own).
+
+**Wikipedia:** [Brouwer fixed-point theorem](https://en.wikipedia.org/wiki/Brouwer_fixed-point_theorem). It says: “Brouwer's fixed-point theorem is a fixed-point theorem in topology, named after L. E. J. Brouwer. It states that for any continuous function f mapping a nonempty compact convex set to itself, there is a point x0 such that f(x0)=x0.”
+
+**Sources:**
+
+- L. E. J. Brouwer, Über Abbildung von Mannigfaltigkeiten, Math. Ann. 71 (1911), 97–115
+- Allen Hatcher, Algebraic Topology (2002)
+
+### In topological groups, closed points already give Hausdorff separation
+
+**Remember:** Continuous group operations translate any separation at the identity to all pairs, making T₁ groups Hausdorff.
+
+*True by definition.* Rank \#4553. MSC 54H11 (Topological groups (topological aspects)), 54D10, 46A03. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A topological group is a group with a topology in which multiplication and inversion are continuous.
 
@@ -1976,133 +1875,214 @@
 - [ProofWiki, Topological Group is T1 iff T2](https://proofwiki.org/wiki/Topological_Group_is_T1_iff_T2)
 - [ProofWiki, Topological Vector Space is Hausdorff iff T1](https://proofwiki.org/wiki/Topological_Vector_Space_is_Hausdorff_iff_T1)
 
-### Defining ultrafilters by complement choice makes images of ultrafilters ultrafilters
+### Perfect sets split closed sets into perfect plus countable
 
-**Remember:** An ultrafilter is a proper filter, omitting ∅ and closed under supersets and finite intersections, picking each set or its complement; its image filter takes sets with preimage in it.
+**Remember:** Closed sets with no isolated points form the uncountable core left after stripping a countable scattered part.
 
-*True by definition.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D80. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#5430. MSC 54H05 (Descriptive set theory (topological aspects of Borel, analytic, projective, etc. sets)), 03E15. arXiv math.GN, math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** An ultrafilter on a set is a proper filter that contains each subset or its complement. A proper filter is closed under supersets and finite intersections and omits the empty set. The image filter under f holds the sets whose inverse images lie in the filter.
+**Definition.** A subset of a space is perfect if it is closed and has no isolated points, so removing its isolated points leaves it unchanged (our own).
 
-**Problem.** The image filter of an ultrafilter under any function is an ultrafilter.
+**Problem.** The Cantor–Bendixson theorem says that every closed subset of a Polish space is the disjoint union of a perfect set and a countable set. So no closed set of reals is a counterexample to the continuum hypothesis.
 
-**How the definition helps.** Inverse images send a set and its complement to a set and its complement (our own). So the ultrafilter picks one preimage, and the image filter holds the matching set (our own). Inverse images also preserve supersets, finite intersections and the empty set, so the image filter is proper (our own).
+**How the definition helps.** The perfect part is the set of points each of whose neighbourhoods meets the closed set in uncountably many points (our own). A countable base covers the rest by countably many countable pieces (our own). Nonempty perfect sets in a Polish space have the size of the continuum, so closed sets of reals are countable or that large (our own).
 
-**Paper or page:** [Image of Ultrafilter is Ultrafilter](https://proofwiki.org/wiki/Image_of_Ultrafilter_is_Ultrafilter). It says: “Then the image filter f\[ℱ\] is an ultrafilter on Y.”
-
-**Sources:** none listed.
-
-### With the complement test, ultrafilters on disjoint unions live on one summand
-
-**Remember:** An ultrafilter is a proper filter that omits ∅, closes under supersets and finite intersections, and picks each set or its complement.
-
-*True by definition.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D80. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An ultrafilter is a proper filter that contains, for each subset, either that subset or its complement. A proper filter is closed under supersets and finite intersections and omits the empty set.
-
-**Problem.** Each ultrafilter on a disjoint union X + Y comes from a unique ultrafilter on X or on Y. It is the image of that ultrafilter under the inclusion map.
-
-**How the definition helps.** X and Y are complements in X + Y, so the ultrafilter contains exactly one of them, say X. The sets of the ultrafilter that lie in X form an ultrafilter on X (our own). Its image under the inclusion is the original, since a set lies in the ultrafilter exactly when its part in X does (our own).
-
-**nLab:** [ultrafilter](https://ncatlab.org/nlab/show/ultrafilter). It says: “each ultrafilter U on X + Y must contain exactly one of X, Y”
-
-**Sources:** none listed.
-
-### Compact families have compact unions
-
-**Remember:** On nonempty compact subsets of X, the upper Vietoris topology has one basic open set per open U ⊆ X: all such subsets inside U.
-
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
-
-**Definition.** The upper Vietoris topology lives on the nonempty compact subsets of X. For each open U ⊆ X, it has a basic open set of all nonempty compact subsets that lie inside U.
-
-**Problem.** If a family of nonempty compact subsets of X is compact in the upper Vietoris topology, then its union is a compact subset of X.
-
-**How the definition helps.** Given an open cover of the union, each member of the family lies in a finite union U of cover sets (our own). The basic set for U contains that member (our own). Compactness of the family picks finitely many such U, and their cover sets together cover the union (our own).
-
-**Paper or page:** [Modulo arithmetic of function spaces: Subset hyperspaces as quotients of function spaces](https://arxiv.org/abs/2503.10803v2). It says: “If $\\mathcal{A}\\subset (K<sub>Y</sub>(X),\\tau<sub>v</sub>)$ is compact, then so is $K:=\\bigcup\_{A\\in\\mathcal{A}}A\\subset X$.”
+**Wikipedia:** [Perfect set property](https://en.wikipedia.org/wiki/Perfect_set_property), [Perfect set](https://en.wikipedia.org/wiki/Perfect_set). It says: “any closed subset of X can be written uniquely as the disjoint union of a perfect set and a countable set.”
 
 **Sources:**
 
-- [Modulo arithmetic of function spaces: Subset hyperspaces as quotients of function spaces](https://arxiv.org/abs/2503.10803v2)
+- [Bendixson, I. (1883). Quelques théorèmes de la théorie des ensembles de points. Acta Mathematica 2, 415–429.](https://doi.org/10.1007/bf02415227)
 
-### Compact misses make Fell spaces compact
+### The Sierpiński space classifies open sets and observable properties in computation
 
-**Remember:** The Fell topology on closed subsets of X is generated by closed sets meeting an open set and closed sets missing a compact set.
+**Remember:** Giving two points {0, 1} one open singleton {1} makes continuous maps X → S exactly characteristic functions of open sets.
 
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#6198. MSC 54H30 (Applications of general topology to computer science (e.g., digital topology, image processing)), 54F65. arXiv cs.LO, math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
-**Definition.** The Fell topology on the closed subsets of X has two kinds of subbasic open sets. One kind holds the closed sets that meet a given open set, and the other holds those that miss a given compact set.
+**Definition.** The Sierpiński space S is the two-point space {0, 1} whose open sets are ∅, {1}, and {0, 1}, so {1} is open while {0} is closed.
 
-**Problem.** The Fell space of all closed subsets of a locally compact Hausdorff space is compact Hausdorff.
+**Problem.** For every topological space X, continuous functions f: X → S correspond bijectively to open subsets U = f⁻¹(1) of X, making S the classifying space of open sets and semidecidable (observable) properties in domain theory.
 
-**How the definition helps.** Add the point infinity to each closed set, inside the one-point compactification X\* (our own). Then missing a compact K becomes lying inside the open set X\* ∖ K (our own). This identifies the Fell space with a closed subspace of the Vietoris space of X\*, whose tests are hitting and lying inside open sets (our own). The Vietoris space of a compact Hausdorff space is compact Hausdorff (our own).
+**How the definition helps.** Breaking symmetry between the two truth values so only 'true' is open matches semidecidable computation, where termination is observable in finite time while non-termination is not (our own). Pulling back the single nontrivial open set {1} then turns open sets into morphisms into S automatically (our own).
 
-**Wikipedia:** [Hypertopology](https://en.wikipedia.org/wiki/Hypertopology). It says: “the Fell topology is always compact”
-
-**Sources:**
-
-- [J. M. G. Fell, A Hausdorff topology for the closed subsets of a locally compact non-Hausdorff space (1962)](https://doi.org/10.1090/S0002-9939-1962-0139135-6)
-
-### Expansions give largest Hausdorff intermediates
-
-**Remember:** Hausdorff distance between nonempty compact plane sets is the least r with each within r of the other; at distance 1, Mₜ is points within t of A and 1 − t of B.
-
-*True by definition.* MSC 54B20 (Hyperspaces in general topology), 68U05. arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The Hausdorff distance between nonempty compact plane sets is the least r such that each set lies within distance r of the other. Let A and B be at Hausdorff distance one, and let 0 ≤ t ≤ 1. The intermediate set Mₜ holds the points within t of A and within 1 − t of B.
-
-**Problem.** The set Mₜ is at Hausdorff distance t from A and 1 − t from B. It contains every compact set with these two distances.
-
-**How the definition helps.** Let S be a compact set at Hausdorff distance t from A and 1 − t from B. Each point of S is within t of A and within 1 − t of B, so S lies in Mₜ (our own). For each a in A, the point a fraction t along the segment to a nearest point of B lies in Mₜ (our own). The same from B gives the bounds t and 1 − t, and the triangle inequality makes them exact (our own).
-
-**Paper or page:** [Between Shapes, Using the Hausdorff Distance](https://arxiv.org/abs/2009.14719v2). It says: “Sα is the maximal set that satisfies dH(A, Sα) = α and dH(B, Sα) = 1 − α.”
+**Wikipedia:** [Sierpiński space](https://en.wikipedia.org/wiki/Sierpi%C5%84ski_space). It says: “the Sierpiński space is a finite topological space with two points, only one of which is closed. It is the smallest example of a topological space which is neither trivial nor discrete. ... The Sierpiński space has important relations to the theory of computation and semantics, because it is the classifying space for open sets in the Scott topology.”
 
 **Sources:**
 
-- [Between Shapes, Using the Hausdorff Distance, Lemma 2](https://arxiv.org/abs/2009.14719v2)
+- Steven Vickers, Topology via Logic (1989)
+- Martin Escardó, Synthetic topology of data types and classical spaces, ENTCS 87 (2004), 21–156
 
-### Proper maps act continuously on Fell spaces
+### The transfer principle lifts first-order laws intact between ℝ and \*ℝ
 
-**Remember:** On closed subsets, the Fell topology tests meeting open sets and missing compact sets; a continuous map is proper when compact sets have compact preimages.
+**Remember:** Preserving all first-order sentences between ℝ and \*ℝ transfers finite maxima straight to infinitesimal grids.
 
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2413. MSC 54J05 (Nonstandard topology), 03H05. arXiv math.LO, math.GN. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** The Fell topology on closed subsets is generated by hit tests, meeting a given open set, and miss tests, missing a given compact set. A continuous map is proper if every compact set has compact inverse image.
+**Definition.** The transfer principle asserts that a first-order statement about standard sets, functions, and relations holds in the standard universe if and only if its \*-interpretation holds in the nonstandard extension.
 
-**Problem.** A proper map between locally compact Hausdorff spaces induces a continuous map on Fell hyperspaces by taking images of closed sets.
+**Problem.** Transfer guarantees that \*ℝ is an ordered field containing ℝ with the same elementary properties, and transfers finite theorems—such as every finite grid having a maximum—to hyperfinite grids, proving the extreme and intermediate value theorems in lines.
 
-**How the definition helps.** An image f(C) misses K exactly when C misses the compact set f⁻¹(K) (our own). It meets an open U exactly when C meets the open set f⁻¹(U) (our own). Proper maps into locally compact Hausdorff spaces are closed, so f(C) is closed and the induced map is defined (our own).
+**How the definition helps.** Because any first-order fact proved for all finite n automatically holds for infinite hyperintegers H, classical discrete arguments immediately work at infinitesimal mesh size 1/H (our own). Constructing an elementary extension via Łoś's theorem or compactness carries the logical work (our own).
 
-**Paper or page:** [Some notes on induced functions and group actions on hyperspaces](https://arxiv.org/abs/2104.12904v1). It says: “If Y is locally compact and f is proper, then f̃: CL₍F⁺₎(X) → CL₍F⁺₎(Y) is continuous.”
-
-**Sources:**
-
-- [Some notes on induced functions and group actions on hyperspaces](https://arxiv.org/abs/2104.12904v1)
-
-### Vietoris hit tests preserve image continuity
-
-**Remember:** On nonempty closed sets, the lower Vietoris topology uses hit sets meeting open U, while f sends each closed C to the closure of f(C).
-
-*Rules out counterexamples. Confidence: medium.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
-
-**Definition.** The lower Vietoris topology on nonempty closed subsets is generated by hit tests: for each open U, the closed sets that meet U. A map f induces the map that sends a closed set C to the closure of f(C).
-
-**Problem.** Suppose singletons in X are closed, and let Y be any topological space. A map from X to Y is continuous exactly when its induced map on closed sets is continuous for the lower Vietoris topologies.
-
-**How the definition helps.** The closure of f(C) meets an open U exactly when C meets f⁻¹(U), so continuous maps pull hit tests back (our own). Conversely, with closed singletons, x ↦ {x} is continuous, and x lies in f⁻¹(U) exactly when the closure of {f(x)} meets U (our own). A two-point indiscrete space shows why closed singletons matter: its identity to a discrete space is discontinuous, but the induced map is continuous (our own).
-
-**Paper or page:** [Some notes on induced functions and group actions on hyperspaces](https://arxiv.org/abs/2104.12904v1). It says: “f is continuous if and only if f̃: CLᵥ⁻(X) → CLᵥ⁻(Y) is continuous.”
+**Wikipedia:** [Hyperreal number](https://en.wikipedia.org/wiki/Hyperreal_number), [Transfer principle](https://en.wikipedia.org/wiki/Transfer_principle). It says: “The hyperreal numbers satisfy the transfer principle, a rigorous version of Leibniz's heuristic law of continuity. The transfer principle states that true first-order statements about ℝ are also valid in ∗ℝ.”
 
 **Sources:**
 
-- [Some notes on induced functions and group actions on hyperspaces](https://arxiv.org/abs/2104.12904v1)
+- Abraham Robinson, Non-standard Analysis (1966)
+- Robert Goldblatt, Lectures on the Hyperreals (1998)
 
-### A map of sheaves is an isomorphism exactly when it is a bijection on every stalk
+### Monads package a point's whole neighborhood filter into one infinitesimal cloud
 
-**Remember:** A germ at x is a section near x, where two sections count as equal if they agree on some smaller neighbourhood of x; the stalk is the set of germs at x.
+**Remember:** Intersecting all \*U over open neighborhoods U of x builds monad(x), turning openness and Hausdorffness into set inclusion.
 
-*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4587. MSC 54J05 (Nonstandard topology), 03H05. arXiv math.GN, math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** In a nonstandard extension \*X of a topological space X, the monad (or halo) of a standard point x is μ(x) = ⋂ {\*U : U is an open neighborhood of x} (in \*ℝ, monad(x) = {y ∈ \*ℝ : x − y is infinitesimal}).
+
+**Problem.** A set U ⊆ X is open iff μ(x) ⊆ \*U for every x ∈ U, X is Hausdorff iff distinct standard points have disjoint monads, and f: X → Y is continuous at x iff \*f(μ(x)) ⊆ μ(f(x)).
+
+**How the definition helps.** Collapsing an entire neighborhood filter into a single external set μ(x) eliminates alternating neighborhood quantifiers from topology (our own). Continuity, closure, and Hausdorff separation become one-line inclusion or disjointness statements between monads, with saturation doing the logical work (our own).
+
+**Wikipedia:** [Monad (nonstandard analysis)](https://en.wikipedia.org/wiki/Monad_%28nonstandard_analysis%29). It says: “In nonstandard analysis, a monad or also a halo is the set of points infinitesimally close to a given point. Given a hyperreal number x in R∗, the monad of x is the set monad(x)={y∈ℝ∗∣x−y is infinitesimal}.”
+
+**Sources:**
+
+- Abraham Robinson, Non-standard Analysis (1966)
+- Robert Goldblatt, Lectures on the Hyperreals (1998)
+
+### The standard part function rounds finite hyperreals to unique real shadows
+
+**Remember:** Rounding each finite hyperreal x to its unique infinitely close real shadow st(x) turns limits into algebraic evaluation.
+
+*True by definition.* Rank \#5465. MSC 54J05 (Nonstandard topology), 26E35, 12L15. arXiv math.GN, math.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A hyperreal x ∈ \*ℝ is finite (limited) if \|x\| &lt; n for some standard integer n. The standard part function st maps each finite hyperreal x to the unique standard real number x<sub>0</sub> ∈ ℝ such that x − x<sub>0</sub> is infinitesimal.
+
+**Problem.** The standard part map is a surjective order-preserving ring homomorphism from finite hyperreals onto ℝ whose kernel is the ideal of infinitesimals, turning sequence limits, function limits, derivatives, and compact extrema into single st-evaluations.
+
+**How the definition helps.** Modding out infinitesimals converts approximate hyperreal calculations into exact real numbers in one homomorphism step without ε–δ inequalities (our own). Existence and uniqueness of st(x) simply package Dedekind completeness of ℝ once and for all (our own).
+
+**Wikipedia:** [Standard part function](https://en.wikipedia.org/wiki/Standard_part_function). It says: “Briefly, the standard part function "rounds off" a finite hyperreal to the nearest real. It associates to every such hyperreal x, the unique real x0 infinitely close to it, i.e. x−x0 is infinitesimal. ... This concept plays a key role in defining the concepts of the calculus, such as continuity, the derivative, and the integral, in nonstandard analysis.”
+
+**Sources:**
+
+- H. Jerome Keisler, Foundations of Infinitesimal Calculus (1976)
+- Abraham Robinson, Non-standard Analysis (1966)
+
+### Character and Lindelöf degree bound every Hausdorff space by 2<sup>χ(X)L(X)</sup>
+
+**Remember:** Measuring local base size χ(X) and cover reduction L(X) bounds every Hausdorff space by \|X\| ≤ 2<sup>χ(X)L(X)</sup>.
+
+*Makes the theorem clean to state or prove.* Rank \#3285. MSC 54A25 (Cardinality properties (cardinal functions and inequalities, discrete subsets)), 54D20. arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The character χ(X) of a space X is the supremum over x ∈ X of the smallest cardinality of a local neighborhood base at x; the Lindelöf number L(X) is the smallest infinite cardinal κ such that every open cover has a subcover of size ≤ κ.
+
+**Problem.** Arhangel'skii's theorem: every Hausdorff space X satisfies \|X\| ≤ 2<sup>χ(X)L(X)</sup>. In particular, every first-countable compact (or Lindelöf) Hausdorff space has cardinality at most the continuum 2<sup>ℵ₀</sup>.
+
+**How the definition helps.** Defining χ(X) and L(X) as cardinal functions lets a transfinite closure-and-covering induction of length (χ(X)L(X))⁺ saturate all points of X in at most 2<sup>χ(X)L(X)</sup> steps (our own). The hard work lies in the elementary-submodel or transfinite closing-off construction showing the resulting subset is already all of X (our own).
+
+**Wikipedia:** [Alexander Arhangelskii](https://en.wikipedia.org/wiki/Alexander_Arhangelskii), [Cardinal function](https://en.wikipedia.org/wiki/Cardinal_function). It says: “Solving a problem posed in 1923 by Alexandrov and Urysohn, he proved that a first-countable, compact Hausdorff space must have a cardinality no greater than the continuum. Specifically, he showed that for any Hausdorff space X, \|X\|≤2χ(X)L(X) where χ(X) is the character, and L(X) is the Lindelöf number.”
+
+**Sources:**
+
+- A. V. Arhangel'skii, On the cardinality of bicompacta satisfying the first axiom of countability, Soviet Math. Dokl. 10 (1969)
+
+### Suslin lines isolate ccc versus separability as a ZFC-independent test
+
+**Remember:** Replacing separability by ccc in Cantor's axioms for ℝ defines Suslin lines, showing the gap is independent of ZFC.
+
+*Makes the theorem clean to state or prove.* Rank \#6406. MSC 54A35 (Consistency and independence results in general topology), 54F05, 03E35. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** A Suslin line is a nonempty dense, Dedekind-complete linear order without endpoints whose order topology satisfies the countable chain condition (every disjoint family of open intervals is countable) yet fails to be separable.
+
+**Problem.** Suslin's hypothesis—that no Suslin line exists, so ccc characterizes ℝ among complete dense endpointless orders—is independent of ZFC (Solovay–Tennenbaum, Jech, Tennenbaum, Jensen).
+
+**How the definition helps.** Weakening Cantor's separability axiom for ℝ to ccc pinpoints the exact boundary between topological axioms provable in ZFC and those controlled by set-theoretic principles like MA and ◊ (our own). The hard work lies in translating Suslin lines into Suslin trees and building models with and without them (our own).
+
+**Wikipedia:** [Suslin's problem](https://en.wikipedia.org/wiki/Suslin%27s_problem). It says: “Suslin's problem asks: Given a non-empty totally ordered set R with the four properties R does not have a least nor a greatest element; the order on R is dense (between any two distinct elements there is another); the order on R is complete, in the sense that every non-empty bounded subset has a supremum and an infimum; and every collection of mutually disjoint non-empty open intervals in R is countable (this is the countable chain condition for the order topology of R), is R necessarily order-isomorphic to the real line R?”
+
+**Sources:**
+
+- R. M. Solovay and S. Tennenbaum, Iterated Cohen extensions and Souslin's problem, Ann. of Math. 94 (1971)
+
+### Dropping openness from bases defines networks that survive continuous maps
+
+**Remember:** Dropping openness from bases defines networks, letting continuous surjections preserve countable weight.
+
+*True by definition.* Rank \#9926. MSC 54A25 (Cardinality properties (cardinal functions and inequalities, discrete subsets)), 54D70. arXiv math.GN. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A network of a topological space X is a family 𝒩 of (not necessarily open) subsets such that every open set in X is a union of members of 𝒩. The network weight nw(X) is the smallest cardinality of a network.
+
+**Problem.** Continuous surjections never increase network weight (nw(f(X)) ≤ nw(X)), and for compact Hausdorff spaces network weight equals weight (w(X) = nw(X)), giving immediate metrizability of continuous Hausdorff images of compact metric spaces.
+
+**How the definition helps.** Because network members need not be open, images f(N) of members of a network 𝒩 on X immediately form a network on f(X) whenever f is continuous and onto—unlike bases, which fail unless f is open (our own). The hard work is proving that compactness upgrades a small network into an open base of the same size (our own).
+
+**Wikipedia:** [Alexander Arhangelskii](https://en.wikipedia.org/wiki/Alexander_Arhangelskii). It says: “In 1959, in the thesis he wrote for his specialist degree, he introduced the concept of a network of a topological space. Now considered a fundamental topological notion, a network is a collection of subsets that is similar to a basis, without the requirement that the sets be open.”
+
+**Sources:**
+
+- R. Engelking, General Topology, §3.1 (1989)
+
+### Regular open bases define semiregularizations isolating minimal Hausdorff spaces
+
+**Remember:** Taking regular open sets as a base coarsens any space to its semiregularization without losing Hausdorff separation.
+
+*Rules out counterexamples.* Rank \#11193. MSC 54A10 (Several topologies on one set (change of topology, comparison of topologies, lattices of topologies)), 54D25. arXiv math.GN. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A space is semiregular if its regular open sets—sets equal to the interior of their closure—form a base for the topology. Replacing a topology by the coarser topology generated by its regular open sets gives its semiregularization.
+
+**Problem.** Every regular space is semiregular, semiregularity is preserved under arbitrary products, and a Hausdorff space admits no strictly coarser Hausdorff topology (is minimal Hausdorff) exactly when it is semiregular and H-closed.
+
+**How the definition helps.** Passing to regular open sets strips away thin open perturbations that do not alter closures of open sets, keeping disjoint open neighborhoods of distinct points disjoint (our own). Hence any minimal Hausdorff topology must already equal its own semiregularization, separating genuine topological rigidity from spurious extra open sets (our own).
+
+**Wikipedia:** [Semiregular space](https://en.wikipedia.org/wiki/Semiregular_space). It says: “A semiregular space is a topological space whose regular open sets (sets that equal the interiors of their closures) form a base for the topology. Every regular space is semiregular. The product of an arbitrary family of semiregular spaces is semiregular.”
+
+**Sources:**
+
+- R. Engelking, General Topology (1989)
+
+### Dropping idempotence gives Čech preclosure spaces for graphs and neighborhoods
+
+**Remember:** Dropping cl(cl(A)) = cl(A) from Kuratowski's axioms models one-step graph adjacency while keeping continuity intact.
+
+*Makes the theorem clean to state or prove.* Rank \#11519. MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A preclosure operator (or Čech closure operator) on a set X maps each subset A to cl(A) such that cl(∅) = ∅, A ⊆ cl(A), and cl(A ∪ B) = cl(A) ∪ cl(B), without requiring idempotence cl(cl(A)) = cl(A).
+
+**Problem.** Preclosure spaces unify topological spaces with graphs and one-step neighborhood relations, while retaining continuous maps as functions satisfying f(cl(A)) ⊆ cl(f(A)) and recovering topologies by transfinite iteration.
+
+**How the definition helps.** Omission of idempotence lets cl(A) record immediate neighbors (such as vertices at graph distance ≤ 1) instead of whole connected components, yet additivity and extensivity still define neighborhoods and continuity identically to Kuratowski spaces (our own). The hard work moves to tracking how many iterations reach closure stability (our own).
+
+**Wikipedia:** [Preclosure operator](https://en.wikipedia.org/wiki/Preclosure_operator). It says: “In topology, a preclosure operator or Čech closure operator is a map between subsets of a set, similar to a topological closure operator, except that it is not required to be idempotent. That is, a preclosure operator obeys only three of the four Kuratowski closure axioms.”
+
+**Sources:**
+
+- E. Čech, Topological Spaces (1966)
+
+### Countable chain condition survives arbitrary products of separable spaces
+
+**Remember:** Forbidding uncountable disjoint open families generalizes separability and survives arbitrary separable products.
+
+*Makes the theorem clean to state or prove.* Rank \#11906. MSC 54A25 (Cardinality properties (cardinal functions and inequalities, discrete subsets)). arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A topological space satisfies the countable chain condition (c.c.c., or Suslin's condition) if every pairwise disjoint family of nonempty open subsets is countable.
+
+**Problem.** Every separable space has the c.c.c., every arbitrary product of separable spaces has the c.c.c., and a metric space has the c.c.c. if and only if it is separable.
+
+**How the definition helps.** Whereas separability fails for products beyond continuum-many factors, replacing a countable dense set by countable disjoint open families allows the Δ-system lemma to restrict any uncountable family of basic product opens to finitely many coordinates, where separability forbids disjointness (our own). The work shifts from tracking points to controlling finite coordinate supports (our own).
+
+**Wikipedia:** [Countable chain condition](https://en.wikipedia.org/wiki/Countable_chain_condition). It says: “A topological space is said to satisfy the countable chain condition, or Suslin's Condition, if the partially ordered set of non-empty open subsets of X satisfies the countable chain condition, i.e. every pairwise disjoint collection of non-empty open subsets of X is countable. ... Every separable topological space has the ccc. Furthermore, a product space of an arbitrary number of separable spaces has the ccc.”
+
+**Sources:**
+
+- Edward Marczewski, Séparabilité et multiplication cartésienne des espaces topologiques, Fund. Math. 34 (1947), 127–143
+- István Juhász, Cardinal Functions in Topology—Ten Years Later (1980)
+
+### Stalk bijections detect sheaf isomorphisms locally at every point
+
+**Remember:** Collecting germs into stalks lets a sheaf map be an isomorphism iff it is a bijection at every point.
+
+*True by definition.* Rank \#1525. MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let F be a presheaf on a space X: it gives a set F(U) of sections for each open set U, with restriction maps to smaller open sets. A germ of F at a point x is a section over some open neighbourhood of x, where two sections give the same germ if they agree on some smaller neighbourhood of x. The stalk F<sub>x</sub> is the set of germs at x. A map φ : F → G gives a map φ<sub>x</sub> : F<sub>x</sub> → G<sub>x</sub> for each x. A sheaf is a presheaf in which sections that agree on overlaps glue in exactly one way.
 
@@ -2118,11 +2098,30 @@
 
 - [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
 
-### A sheaf is determined by its sections over a basis of open sets, and a presheaf is not
+### Point-free locales make Tychonoff's theorem constructive without Choice
 
-**Remember:** A presheaf restricts sections to smaller open sets; a sheaf also glues sections that agree on overlaps, in exactly one way.
+**Remember:** Treating complete distributive open-set lattices as spaces makes Tychonoff hold constructively without Choice.
 
-*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1959. MSC 54B30 (Categorical methods in general topology), 06D22. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A frame is a complete lattice in which finite meets distribute over arbitrary joins, and frame homomorphisms preserve finite meets and arbitrary joins. The category of locales is the opposite of the category of frames.
+
+**Problem.** Every arbitrary product of compact locales is compact constructively, without invoking the Axiom of Choice or ultrafilters.
+
+**How the definition helps.** Working directly on the algebraic lattice of opens avoids choosing points or ultrafilters altogether: the coproduct of frames is generated algebraically by finite basic rectangles, and compactness becomes an algebraic finiteness condition preserved by frame coproducts (our own). Choice enters classical Tychonoff only when extracting spatial points from the product locale (our own).
+
+**Wikipedia:** [Pointless topology](https://en.wikipedia.org/wiki/Pointless_topology). It says: “The basic concept is that of a frame, a complete lattice satisfying the general distributive law ... The opposite category of the category of frames is known as the category of locales. ... Some important facts of classical topology depending on choice principles become choice-free (that is, constructive, which is, in particular, appealing for computer science). Thus for instance, arbitrary products of compact locales are compact constructively”
+
+**Sources:**
+
+- Peter T. Johnstone, Stone Spaces (1982)
+- Jorge Picado and Aleš Pultr, Frames and Locales: Topology without Points (2012)
+
+### Gluing axioms let a basis of open sets determine every sheaf
+
+**Remember:** Unique gluing of compatible local sections lets values on any open basis reconstruct the whole sheaf.
+
+*True by definition.* Rank \#2592. MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A presheaf F of sets on a topological space X gives a set F(U) for each open set U and a restriction map F(U) → F(V) for each open V ⊆ U. Restriction from U to U is the identity, and two restrictions in a row equal the direct one. The elements of F(U) are called sections over U. F is a sheaf if, for every cover of an open set U by open sets U<sub>i</sub>, sections s<sub>i</sub> in F(U<sub>i</sub>) that agree on all overlaps U<sub>i</sub> ∩ U<sub>j</sub> come from exactly one section over U. Bounded continuous functions on ℝ form a presheaf that is not a sheaf: the function x is bounded on each interval (−n, n), but it is not bounded on ℝ.
 
@@ -2136,79 +2135,138 @@
 
 **Sources:** none listed.
 
-### Defining proper maps by compact preimages makes them extend to one-point compactifications
+### Étalé-space sheafification universally turns every presheaf into a sheaf
 
-**Remember:** A continuous map is proper if the inverse image of every compact set is compact.
+**Remember:** Topologizing the disjoint union of stalks by local sections builds the universal sheafification of any presheaf.
 
-*True by definition.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2625. MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.GN, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
-**Definition.** A continuous map is proper if the inverse image of every compact set is compact.
+**Definition.** Given a presheaf ℱ on X, its étalé space E = ⊔<sub>x ∈ X</sub> ℱ<sub>x</sub> takes as basic open sets the germ images {s<sub>x</sub> : x ∈ U} of sections s ∈ ℱ(U); the sheafification aℱ is the sheaf of continuous sections of E → X.
 
-**Problem.** Every proper map between locally compact Hausdorff spaces extends continuously between their one-point compactifications, sending infinity to infinity.
+**Problem.** Sheafification a : PSh(X) → Sh(X) is left adjoint to the inclusion of sheaves in presheaves, providing a universal approximation i : ℱ → aℱ that induces bijections on all stalks and makes quotients and colimits of sheaves exist.
 
-**How the definition helps.** A basic neighbourhood of infinity is infinity together with the complement of a compact K (our own). Its preimage is infinity together with the complement of the compact set f⁻¹(K), so it is open (our own). On the original domain the extension is the given continuous map (our own).
+**How the definition helps.** Replacing abstract presheaf data by continuous sections of the local homeomorphism E → X enforces locality and gluing automatically, because equality and continuity of functions are purely local properties (our own). The universal property follows immediately because any morphism into a sheaf 𝒢 factors through stalks and glues uniquely (our own).
 
-**Wikipedia:** [Proper map](https://en.wikipedia.org/wiki/Proper_map). It says: “a function between topological spaces is called proper if inverse images of compact subsets are compact.”
-
-**Sources:** none listed.
-
-### Proper maps make the space of ends a functor
-
-**Remember:** An end of X picks one connected component of the closure of X ∖ K compatibly as compact K ⊆ X grows; a continuous map is proper if compact sets have compact preimages.
-
-*Rules out counterexamples. Confidence: medium.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 55P57. arXiv math.GN, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** An end of X picks, for each compact K ⊆ X, one connected component of the closure of X ∖ K, compatibly as K grows. The end space e(X) is the set of ends, as a subspace of the product of these discrete sets of components (our own). A continuous map is proper if every compact set has compact preimage.
-
-**Problem.** A proper map f : X → Y induces a continuous map e(X) → e(Y), and this respects composition. So the space of ends is a functor on spaces and proper maps.
-
-**How the definition helps.** Given an end of X and a compact K in Y, take its component outside the compact set f⁻¹(K) (our own). By continuity it lands in one component of the closure of Y ∖ K, giving a continuous map that respects composition (our own). The constant map ℝ → {0} is not proper, and ℝ has two ends while a point has none (our own).
-
-**nLab:** [proper homotopy theory](https://ncatlab.org/nlab/show/proper+homotopy+theory). It says: “The assignment sending X to e(X) cannot be functorial on the category of spaces and continuous maps, since the contracting map ℝ → {0} is continuous”
+**Wikipedia:** [Sheaf (mathematics)](https://en.wikipedia.org/wiki/Sheaf_%28mathematics%29). It says: “The sheaf aℱ can be constructed using the étalé space E of ℱ, namely as the sheaf of sections of the map E→X. The idea that the sheaf aℱ is the best possible approximation to ℱ by a sheaf is made precise using the following universal property: there is a natural morphism of presheaves i:ℱ→aℱ so that for any sheaf 𝒢 and any morphism of presheaves f:ℱ→𝒢, there is a unique morphism of sheaves f\~:aℱ→𝒢 such that f=f\~i.”
 
 **Sources:**
 
-- [Hans Freudenthal, Über die Enden topologischer Räume und Gruppen, Mathematische Zeitschrift 33 (1931) 692–713](https://doi.org/10.1007/BF01174375)
+- G. E. Bredon, Sheaf Theory (1997)
 
-### Compact tests make evaluation continuous
+### Inverse limits of nonempty compact Hausdorff spaces stay nonempty and compact
 
-**Remember:** The compact-open topology on continuous maps X → Y has subbasic open sets {f ∣ f(K) ⊆ U} for compact K ⊆ X and open U ⊆ Y.
+**Remember:** Compatible threads in a product keep inverse limits of nonempty compact Hausdorff spaces nonempty and compact.
 
-*Rules out counterexamples.* MSC 54C35 (Function spaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3947. MSC 54B35 (Spectra in general topology), 54D30. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** The compact-open topology on continuous maps X → Y has subbasic sets {f ∣ f(K) ⊆ U} for compact K and open U. So one test controls a whole compact set of inputs.
+**Definition.** Given a directed inverse system (X<sub>i</sub>, f<sub>ij</sub>) of topological spaces, its inverse limit lim← X<sub>i</sub> is the subspace of ∏ X<sub>i</sub> consisting of compatible tuples (x<sub>i</sub>) with f<sub>ij</sub>(x<sub>j</sub>) = x<sub>i</sub> for all i ≤ j.
 
-**Problem.** If X is locally compact Hausdorff, the evaluation map (x, f) ↦ f(x) is continuous for the compact-open topology on the continuous maps X → Y.
+**Problem.** Any inverse limit of nonempty compact Hausdorff spaces is itself nonempty, compact, and Hausdorff—constructing p-adic integers, solenoids, profinite groups, and Čech spectra cleanly.
 
-**How the definition helps.** When f(x) lies in an open U, local compactness gives a compact neighbourhood K of x inside f⁻¹(U) (our own). Every g with g(K) ⊆ U sends the interior of K into U, so evaluation is continuous at (x, f) (our own). Pointwise tests constrain only finitely many inputs, and a function can vanish at them yet spike next to them (our own).
+**How the definition helps.** Because each bonding condition f<sub>ij</sub>(x<sub>j</sub>) = x<sub>i</sub> cuts out a closed subset of the Tychonoff product when the spaces are Hausdorff, the inverse limit is immediately closed and hence compact Hausdorff (our own). Nonemptiness follows in two lines from the finite intersection property applied to the finite-stage constraint sets (our own).
 
-**nLab:** [compact-open topology](https://ncatlab.org/nlab/show/compact-open+topology). It says: “given by (x,f) ↦ f(x) is continuous”
+**Wikipedia:** [Inverse limit](https://en.wikipedia.org/wiki/Inverse_limit). It says: “an inverse limit (also called a projective limit) is a construction that allows one to "glue together" several related objects, the precise gluing process being specified by morphisms between the objects. The p-adic solenoid is the inverse limit of the topological groups ℝ/pnℤ with the index set being the natural numbers with the usual order, and the morphisms being "take remainder".”
 
 **Sources:**
 
-- [Ralph H. Fox, On topologies for function spaces (1945)](https://doi.org/10.1090/S0002-9904-1945-08370-0)
+- R. Engelking, General Topology, §2.5 (1989)
 
-### Hemicompactness metrizes compact-open function spaces
+### Reflective subcategories unify Stone–Čech, Hausdorff, and Kolmogorov quotients
 
-**Remember:** A Hausdorff space is hemicompact if it has compact sets K₁, K₂, … such that every compact subset lies inside some Kₙ.
+**Remember:** A full subcategory with a left adjoint reflector builds universal approximations like βX while closing under all limits.
 
-*Rules out counterexamples.* MSC 54C35 (Function spaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#4796. MSC 54B30 (Categorical methods in general topology), 18A40, 08C05. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
-**Definition.** A Hausdorff space is hemicompact if it has compact subsets K₁, K₂, … such that every compact subset lies inside some Kₙ.
+**Definition.** A full subcategory 𝒟 ↪︎ 𝒞 is reflective if its inclusion functor admits a left adjoint R : 𝒞 → 𝒟 (the reflector), providing a universal morphism η<sub>X</sub> : X → R(X) through which every morphism from X to an object of 𝒟 uniquely factors.
 
-**Problem.** Continuous maps from a hemicompact space to a metric space form a metrizable space in the compact-open topology.
+**Problem.** Compact Hausdorff spaces, Tychonoff spaces, Hausdorff spaces, T₀ spaces, and realcompact spaces are all reflective subcategories of Top, automatically closed under arbitrary products and equalizers (limits) in Top.
 
-**How the definition helps.** Every compact set lies in some Kₙ, so uniform convergence on each Kₙ is uniform convergence on all compact sets (our own). Sum the supremum distances on the sets Kₙ, capped at one and weighted by 2⁻ⁿ, with empty Kₙ counting zero (our own). This metric gives uniform convergence on compact sets, which is the compact-open topology (our own). The rationals are not hemicompact: points xₙ outside Kₙ within 1/n of zero, with zero, form a compact set in no Kₙ (our own).
+**How the definition helps.** Because the inclusion is a right adjoint, it preserves all limits immediately—explaining in one categorical stroke why Tychonoff, Hausdorff, compact Hausdorff, and realcompact properties survive arbitrary products and closed/equalizer subspaces (our own). Constructing the reflector itself uses the adjoint functor theorem or explicit cube embeddings (our own).
 
-**Wikipedia:** [Hemicompact space](https://en.wikipedia.org/wiki/Hemicompact_space). It says: “defines a metric on C(X,M) which induces the compact-open topology.”
+**Wikipedia:** [Reflective subcategory](https://en.wikipedia.org/wiki/Reflective_subcategory). It says: “a reflective subcategory of a category 𝒞 is a full subcategory 𝒟 whose inclusion functor 𝒟↪︎𝒞 has a left adjoint, called the reflector (or localization). Informally, 𝒟 is reflective when every object of 𝒞 can be approximated by an object of 𝒟 without losing information about morphisms to objects of 𝒟.”
 
-**Sources:** none listed.
+**Sources:**
 
-### With the compact-open topology, a homotopy of maps out of a locally compact Hausdorff space is a path in the space of maps
+- H. Herrlich and G. E. Strecker, Category Theory (1973)
 
-**Remember:** On C(Y, Z), the compact-open topology is generated by {g ∣ g(K) ⊆ U} for compact K and open U; a homotopy is a continuous Y × \[0, 1\] → Z matching the two maps at 0 and 1.
+### Final topologies on direct limits glue CW complexes stage by stage
 
-*True by definition.* MSC 54C35 (Function spaces in general topology), 54D45, 55Q05. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+**Remember:** Giving a set-theoretic direct limit the final topology makes maps out continuous iff they are continuous on each stage.
+
+*True by definition.* Rank \#6441. MSC 54B35 (Spectra in general topology), 54B15. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** For a directed system (X<sub>i</sub>, f<sub>ij</sub>) of topological spaces, the direct limit lim→ X<sub>i</sub> equips the set-theoretic colimit with the final topology: a subset is open (or closed) iff its preimage in every X<sub>i</sub> is open (or closed).
+
+**Problem.** A map from a direct limit (such as an infinite CW complex or ℝ<sup>∞</sup> = lim→ ℝ<sup>n</sup>) to any space Y is continuous if and only if its restriction to every stage X<sub>i</sub> is continuous and compatible with the bonding maps.
+
+**How the definition helps.** The final topology puts the exact continuity test into the definition of open sets, so stagewise continuity lifts immediately to the colimit without metric estimates (our own). Subtle properties like compact subsets landing in a single stage require the extra hypothesis of closed T₁ inclusions (our own).
+
+**Wikipedia:** [Direct limit](https://en.wikipedia.org/wiki/Direct_limit). It says: “Direct limits in the category of topological spaces are given by placing the final topology on the underlying set-theoretic direct limit. The weak topology of a CW complex is defined as a direct limit.”
+
+**Sources:**
+
+- J. Dugundji, Topology, Appendix Two (1966)
+
+### Hit-and-miss opens make the Vietoris hyperspace compact Hausdorff
+
+**Remember:** Basic opens of closed sets contained in U and meeting each Vᵢ make the Vietoris hyperspace compact Hausdorff.
+
+*True by definition.* Rank \#9039. MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** The Vietoris topology on the set CL(X) of nonempty closed subsets of X is generated by subbasic open sets of closed sets contained in an open set U and closed sets meeting an open set V.
+
+**Problem.** The Vietoris hyperspace CL(X) is compact if and only if X is compact, and Hausdorff if and only if X is regular; hence CL(X) is compact Hausdorff whenever X is compact Hausdorff.
+
+**How the definition helps.** By Alexander's subbase theorem, checking compactness of CL(X) reduces directly to covers by hit and miss subbasic sets, which translate into open covers of X itself (our own). Separating two distinct closed sets reduces to separating a point of one from the other closed set, which is precisely regularity of X (our own).
+
+**Wikipedia:** [Hypertopology](https://en.wikipedia.org/wiki/Hypertopology). It says: “These sets form a basis for a topology on CL(X), called the Vietoris or finite topology, named for Leopold Vietoris. ... On the other hand, the Vietoris topology is compact if and only if X is compact and Hausdorff if and only if X is regular.”
+
+**Sources:**
+
+- Leopold Vietoris, Bereiche zweiter Ordnung, Monatsh. Math. Phys. 32 (1922), 258–280
+- Ernest Michael, Topologies on spaces of subsets, Trans. Amer. Math. Soc. 71 (1951), 152–182
+
+### Initial lifts for all sources make topological functors complete and cocomplete
+
+**Remember:** Lifting every family of maps to an initial structure automatically gives final lifts, limits, and colimits.
+
+*True by definition.* Rank \#9960. MSC 54B30 (Categorical methods in general topology), 18F60. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** A faithful functor U : 𝒜 → 𝒳 is topological if every structured source (f<sub>i</sub> : X → U(A<sub>i</sub>))<sub>i ∈ I</sub> (even over a proper class I) admits a unique U-initial lift on X.
+
+**Problem.** Every topological functor over Set is automatically self-dual (admitting all final lifts too), lifts all limits and colimits uniquely from Set, and makes Top, Unif, and Conv obey identical structural theorems.
+
+**How the definition helps.** Requiring initial lifts for arbitrary-sized sources guarantees final lifts by taking the initial lift of all maps factoring through a sink—mirroring how a complete meet-lattice automatically has all joins (our own). Limits and colimits then simply take the Set limit/colimit with the initial/final lift (our own).
+
+**Wikipedia:** [Topological functor](https://en.wikipedia.org/wiki/Topological_functor). It says: “a topological functor is one which has similar properties to the forgetful functor from the category of topological spaces. The domain of a topological functor admits construction similar to initial topology (and equivalently the final topology) of a family of functions.”
+
+**Sources:**
+
+- J. Adámek, H. Herrlich, and G. E. Strecker, Abstract and Concrete Categories (1990)
+
+### Compact misses make Fell hyperspaces compact for every space
+
+**Remember:** Replacing closed misses by compact misses makes the Fell topology on closed subsets compact for any space X.
+
+*True by definition.* Rank \#12160. MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** The Fell topology on the closed subsets of X has two kinds of subbasic open sets. One kind holds the closed sets that meet a given open set, and the other holds those that miss a given compact set.
+
+**Problem.** The Fell space of all closed subsets of a locally compact Hausdorff space is compact Hausdorff.
+
+**How the definition helps.** Add the point infinity to each closed set, inside the one-point compactification X\* (our own). Then missing a compact K becomes lying inside the open set X\* ∖ K (our own). This identifies the Fell space with a closed subspace of the Vietoris space of X\*, whose tests are hitting and lying inside open sets (our own). The Vietoris space of a compact Hausdorff space is compact Hausdorff (our own).
+
+**Wikipedia:** [Hypertopology](https://en.wikipedia.org/wiki/Hypertopology). It says: “the Fell topology is always compact”
+
+**Sources:**
+
+- [J. M. G. Fell, A Hausdorff topology for the closed subsets of a locally compact non-Hausdorff space (1962)](https://doi.org/10.1090/S0002-9939-1962-0139135-6)
+
+### Compact-open topology turns homotopies out of locally compact spaces into paths
+
+**Remember:** Testing maps by sending compact sets into open sets equates homotopies on locally compact spaces with paths.
+
+*True by definition.* Rank \#887. MSC 54C35 (Function spaces in general topology), 54D45, 55Q05. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let C(Y, Z) be the set of continuous maps Y → Z. For a compact subset K of Y and an open subset U of Z, let V(K, U) be the set of maps g with g(K) ⊆ U. The compact-open topology on C(Y, Z) is the topology generated by the sets V(K, U): its open sets are the unions of finite intersections of such sets. A homotopy between two maps Y → Z is a continuous map Y × \[0, 1\] → Z that equals one map at time 0 and the other at time 1.
 
@@ -2222,29 +2280,48 @@
 
 - [R. H. Fox, On topologies for function spaces, Bulletin of the American Mathematical Society 51 (1945) 429–432](https://doi.org/10.1090/S0002-9904-1945-08370-0)
 
-### Retracts preserve neighborhood extension
+### Maximal ideals of C(X) recover every compact Hausdorff space up to homeomorphism
 
-**Remember:** Absolute neighborhood extensors extend maps on closed metric sets to open neighborhoods; metrizable absolute neighborhood retracts are neighborhood retracts in closed metric embeddings.
+**Remember:** Topologizing maximal ideals of C(X) via evaluation turns points into ideals, recovering compact Hausdorff X algebraically.
 
-*True by definition.* MSC 54C55 (Absolute neighborhood extensor, absolute extensor, absolute neighborhood retract (ANR), absolute retract spaces (general properties)). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#1547. MSC 54C40 (Algebraic properties of function spaces in general topology), 46J10, 54D30. arXiv math.GN, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
-**Definition.** A space Y is an absolute neighbourhood extensor for metric spaces if it satisfies one extension condition. Every continuous map into Y from a closed subset A of a metric space extends continuously over some open neighbourhood of A. An absolute neighbourhood retract is a metrizable space that is a retract of a neighbourhood in every metric space containing it as a closed subset.
+**Definition.** For compact Hausdorff X, the maximal ideal space Δ of the Banach algebra C(X) is the set of maximal ideals (equivalently nonzero algebra homomorphisms C(X) → ℂ) given the weak-\* / initial topology from evaluations f̂(φ) = φ(f).
 
-**Problem.** A retract of a metrizable absolute neighbourhood extensor is an absolute neighbourhood extensor. So a retract of a metrizable absolute neighbourhood retract is again an absolute neighbourhood retract.
+**Problem.** Gelfand–Kolmogorov theorem: points x ∈ X correspond bijectively to maximal ideals M<sub>x</sub> = {f : f(x) = 0} of C(X), and X ≅ Δ canonically, so two compact Hausdorff spaces are homeomorphic iff their rings C(X) and C(Y) are isomorphic.
 
-**How the definition helps.** Regard a map into the retract as a map into Y, extend it over a neighbourhood, and compose with the retraction (our own). Dugundji's theorem says that for metrizable spaces the neighbourhood retracts are exactly the neighbourhood extensors, which gives the second claim (our own).
+**How the definition helps.** Compactness forces every proper ideal of C(X) to vanish at some common point (otherwise a finite sum of \|f<sub>i</sub>\|² would be invertible), while Urysohn separation makes distinct points give distinct maximal ideals (our own). Evaluating f ∈ C(X) on Δ then produces a continuous bijection between compact Hausdorff spaces, hence a homeomorphism (our own).
 
-**Wikipedia:** [Absolute neighborhood retract](https://en.wikipedia.org/wiki/Absolute_neighborhood_retract). It says: “For each metric space X and closed subset A ⊂ X, each A → Y extends to a neighborhood of A”
+**Wikipedia:** [Space of continuous functions on a compact space](https://en.wikipedia.org/wiki/Space_of_continuous_functions_on_a_compact_space), [Gelfand representation](https://en.wikipedia.org/wiki/Gelfand_representation). It says: “Let Δ be the space of maximal ideals in 𝒞(X). Then there is a one-to-one correspondence between Δ and the points of X. Furthermore, Δ can be identified with the collection of all complex homomorphisms 𝒞(X)→ℂ. Equip Δwith the initial topology with respect to this pairing with 𝒞(X) (that is, the Gelfand transform). Then X is homeomorphic to Δ equipped with this topology.”
 
 **Sources:**
 
-- [James Dugundji, An extension of Tietze’s theorem (1951)](https://doi.org/10.2140/pjm.1951.1.353)
+- W. Rudin, Functional Analysis, §11.13 (1991)
+- L. Gillman and M. Jerison, Rings of Continuous Functions (1960)
 
-### Michael's selection theorem makes gluing paracompact spaces easy
+### Counting (n, ε)-separated orbits makes topological entropy computable and variational
 
-**Remember:** A map F to subsets of a Banach space is lower semicontinuous if {x ∣ F(x) meets U} is open for all open U; a continuous selection is a continuous s with s(x) ∈ F(x).
+**Remember:** Counting (n, ε)-separated orbits in d<sub>n</sub>(x, y) = max<sub>i&lt;n</sub> d(fⁱx, fⁱy) computes entropy and yields the variational principle.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54C65 (Selections in general topology), 54D20, 54B17. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#3314. MSC 54C70 (Entropy in general topology), 37B40. arXiv math.GN, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** On a compact metric space (X, d) with continuous f : X → X, define d<sub>n</sub>(x, y) = max<sub>0 ≤ i &lt; n</sub> d(fⁱ(x), fⁱ(y)); a set is (n, ε)-separated if distinct points have d<sub>n</sub> ≥ ε, and Bowen–Dinaburg entropy is h(f) = lim<sub>ε → 0</sub> limsup<sub>n → ∞</sub> (1/n) log N(n, ε).
+
+**Problem.** Bowen–Dinaburg entropy equals open-cover topological entropy on compact metric spaces, extends to uniformly continuous maps on noncompact spaces, and satisfies the variational principle h(f) = sup<sub>μ ∈ M(X, f)</sub> h\_μ(f).
+
+**How the definition helps.** Replacing the supremum over all open covers by concrete orbit separation in the dynamical metric d<sub>n</sub> turns entropy calculations for shifts, toral automorphisms, and Lipschitz maps into direct counting estimates (our own). In the variational principle, averaging Dirac masses along a maximal (n, ε)-separated set directly manufactures invariant measures approaching h(f) (our own).
+
+**Wikipedia:** [Topological entropy](https://en.wikipedia.org/wiki/Topological_entropy). It says: “A subset E of X is said to be (n, ε)-separated if each pair of distinct points of E is at least ε apart in the metric dn. Denote by N(n, ε) the maximum cardinality of an (n, ε)-separated set. The topological entropy of the map f is defined by h(f)=limϵ→0(lim supn→∞1nlogN(n,ϵ)). the variational principle for entropy states that h(f)=supμ∈M(X,f)hμ(f).”
+
+**Sources:**
+
+- R. Bowen, Entropy for group endomorphisms and homogeneous spaces, Trans. AMS 153 (1971)
+
+### Lower hemicontinuous convex-valued maps admit continuous selections
+
+**Remember:** Open hit preimages with closed convex Banach values let paracompact partitions of unity glue Michael selections.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3991. MSC 54C65 (Selections in general topology), 54D20, 54B17. arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let F send each point x of X to a subset F(x) of a Banach space. F is lower semicontinuous if, for every open U, the points x where F(x) meets U form an open set. A continuous selection is a continuous s with s(x) ∈ F(x) for every x.
 
@@ -2258,128 +2335,241 @@
 
 - [Ernest Michael, Continuous selections I, Annals of Mathematics 63 (1956) 361–382](https://doi.org/10.2307/1969615)
 
-### Components defined by clopen sets give compact Hausdorff component spaces clopen bases
+### Tychonoff cubes classify every Tychonoff space as a compact-cube subspace
 
-**Remember:** The quasicomponent of x is the set of points lying in the exact same clopen sets as x.
+**Remember:** Evaluating all continuous X → \[0, 1\] embeds any Tychonoff space into a compact cube \[0, 1\]<sup>κ</sup>, building βX.
 
-*True by definition. Confidence: medium.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54B15. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4026. MSC 54C25 (Embedding), 54D15, 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** The quasicomponent of x is the set of points that lie in exactly the same clopen sets, sets both closed and open, as x.
+**Definition.** For any cardinal κ, the Tychonoff cube \[0, 1\]<sup>κ</sup> is the product of κ copies of \[0, 1\] with the product topology.
 
-**Problem.** Collapse each connected component of a compact Hausdorff space to a point. The resulting quotient space has a basis of clopen sets.
+**Problem.** A space is Tychonoff if and only if it embeds into a Tychonoff cube \[0, 1\]<sup>κ</sup> (with κ = w(X)), and taking the closure of X inside \[0, 1\]<sup>C(X, \[0, 1\])</sup> constructs the Stone–Čech compactification βX directly.
 
-**How the definition helps.** In a compact Hausdorff space each quasicomponent is a connected component. So recording membership in each clopen set maps the quotient injectively into a product of two-point discrete spaces (our own). This map is continuous, so compactness makes it an embedding into the Hausdorff product (our own). Basic sets of the product fix finitely many coordinates and are clopen, so they give a clopen basis (our own).
+**How the definition helps.** By Tychonoff's theorem every cube \[0, 1\]<sup>κ</sup> is compact Hausdorff, while complete regularity supplies enough \[0, 1\]-valued functions to separate points and closed sets (our own). The evaluation map into the cube is therefore an embedding automatically, turning compactification into simple closure inside a cube (our own).
 
-**Paper or page:** [Quasicomponent of Compact Hausdorff Space is Connected](https://proofwiki.org/wiki/Quasicomponent_of_Compact_Hausdorff_Space_is_Connected). It says: “Let C be a quasicomponent of ⟨X, τ⟩. Then C is connected.”
-
-**Sources:** none listed.
-
-### Defining sober spaces as spaces of points of locales makes products sober
-
-**Remember:** A sober space is homeomorphic to the points of a complete lattice where finite meets distribute over arbitrary joins: maps to {0, 1} preserving both, with opens {p ∣ p(a) = 1}.
-
-*True by definition.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 18F70, 54B10. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
-
-**Definition.** A space is sober if it is homeomorphic to the space of points of some locale. A locale is given by a frame, a complete lattice in which finite meets distribute over arbitrary joins. Its points are the maps to {0,1} preserving finite meets and arbitrary joins, with one open set {p ∣ p(a) = 1} per element a.
-
-**Problem.** Every product of sober spaces is sober.
-
-**How the definition helps.** Taking points is right adjoint to taking open sets, so it preserves products (our own). So a product of point spaces is the point space of the product locale, and hence sober (our own).
-
-**nLab:** [sober topological space](https://ncatlab.org/nlab/show/sober+topological+space). It says: “thus sober spaces are precisely those spaces that are the spaces of points of some locale”
-
-**Sources:** none listed.
-
-### Defining complete regularity by the initial topology makes real tests detect continuity
-
-**Remember:** A space is completely regular when its topology is the coarsest making its continuous real functions continuous, with subbasis f⁻¹(V) for open V ⊆ ℝ.
-
-*True by definition.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54C05. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
-
-**Definition.** Call a space X completely regular if its topology is the initial topology of its continuous real functions, the coarsest one making them all continuous. So the sets f⁻¹(V), for continuous real f on X and open V ⊆ ℝ, form a subbasis.
-
-**Problem.** Let X be completely regular. A map g into X is continuous if f ∘ g is continuous for every continuous real function f on X.
-
-**How the definition helps.** Since the sets f⁻¹(V) form a subbasis, g is continuous once each g⁻¹(f⁻¹(V)) is open (our own). That set is (f ∘ g)⁻¹(V), which is open because f ∘ g is continuous (our own).
-
-**Wikipedia:** [Tychonoff space](https://en.wikipedia.org/wiki/Tychonoff_space). It says: “is completely regular if and only if it has the initial topology”
-
-**Sources:** none listed.
-
-### Defining perfect normality by zero sets makes it pass to subspaces
-
-**Remember:** A space is perfectly normal if every closed set is the zero set of some continuous real function.
-
-*True by definition.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54B05. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
-
-**Definition.** Call a space perfectly normal if every closed set is a zero set, the set where some continuous real function is zero.
-
-**Problem.** Every subspace of a perfectly normal space is perfectly normal.
-
-**How the definition helps.** A closed set of a subspace A is A ∩ F with F closed in the whole space (our own). If F is the zero set of f, then A ∩ F is the zero set of f restricted to A (our own).
-
-**Wikipedia:** [Normal space](https://en.wikipedia.org/wiki/Normal_space). It says: “Equivalently, X is perfectly normal if and only if every closed set is the zero set of a continuous function.”
-
-**Sources:** none listed.
-
-### Regularity makes H-closed spaces compact
-
-**Remember:** A Hausdorff space is H-closed if every open cover has finitely many members whose closures cover the space.
-
-*Rules out counterexamples.* MSC 54D25 (\`\`P-minimal'' and \`\`P-closed'' spaces). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A Hausdorff space is H-closed if every open cover has finitely many members whose closures cover the space.
-
-**Problem.** A regular Hausdorff H-closed space is compact.
-
-**How the definition helps.** Regularity gives an open cover whose members have closures inside members of the original cover (our own). H-closedness gives finitely many of these closures covering the space, so the matching original members form a finite subcover (our own). The unit interval with the rationals also made open is H-closed, not regular and not compact (our own).
-
-**Wikipedia:** [H-closed space](https://en.wikipedia.org/wiki/H-closed_space). It says: “Every regular Hausdorff H-closed space is compact.”
-
-**Sources:** none listed.
-
-### Compact Hausdorff spaces are the algebras of the ultrafilter monad
-
-**Remember:** An ultrafilter closes under supersets and finite intersections with just one of each set-complement pair; it converges to x holding all neighborhoods of x, and a β-algebra maps βX → X.
-
-*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 54A20, 18C15. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** An ultrafilter on X is a family of subsets, closed under supersets and finite intersections, that contains exactly one of each subset and its complement. It converges to a point x of a space X if it contains every neighbourhood of x. A β-algebra is a set X with a map from its set βX of ultrafilters to X, obeying two laws that we omit.
-
-**Problem.** Compact Hausdorff spaces are the same as β-algebras, where the map βX → X sends each ultrafilter to its limit. Continuous maps are exactly the maps that commute with these limit maps.
-
-**How the definition helps.** A space is compact exactly when every ultrafilter has a limit, and Hausdorff exactly when no ultrafilter has two limits. So in a compact Hausdorff space, taking limits is a map βX → X (our own). Manes's theorem shows that these limit maps are exactly the β-algebras, and that continuous maps are exactly the algebra homomorphisms (our own).
-
-**nLab:** [compact Hausdorff space](https://ncatlab.org/nlab/show/compact+Hausdorff+space), [relational beta-module](https://ncatlab.org/nlab/show/relational+beta-module), [ultrafilter](https://ncatlab.org/nlab/show/ultrafilter). It says: “compactness is equivalent to having every ultrafilter converge to some point, and Hausdorffness to having that point be unique.”
+**Wikipedia:** [Tychonoff cube](https://en.wikipedia.org/wiki/Tychonoff_cube), [Tychonoff space](https://en.wikipedia.org/wiki/Tychonoff_space). It says: “the Tychonoff cube is the generalization of the unit cube from the product of a finite number of unit intervals to the product of an infinite, even uncountable number of unit intervals. A topological space is Tychonoff if and only if it can be embedded in a Tychonoff cube.”
 
 **Sources:**
 
-- [Michael Barr, Relational algebras, in: Reports of the Midwest Category Seminar IV, Lecture Notes in Mathematics 137, Springer 1970, 39–55](https://www.math.mcgill.ca/barr/papers/relalgs.pdf)
-- [Saunders Mac Lane, Categories for the Working Mathematician, Section VI.9, Graduate Texts in Mathematics 5, Springer (1971; Crossref gives 1978 for this DOI)](https://doi.org/10.1007/978-1-4757-4721-8)
+- R. Engelking, General Topology, §2.3 (1989)
 
-### Compact spaces are small relative to closed inclusions of T₁-spaces
+### Locally convex targets extend metric closed-subset maps into the convex hull
 
-**Remember:** T₁ spaces have closed points; a closed chain's union has a set closed if closed in each stage, and Y is small relative to closed T₁ inclusions if continuous maps from Y land in one stage.
+**Remember:** Weighted convex averages over a canonical open cover of X ∖ A extend any metric closed-set map into a locally convex space.
 
-*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 18C35, 18N40. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4838. MSC 54C20 (Extension of maps), 54E35, 46A03. arXiv math.GN, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
-**Definition.** Take a transfinite chain of closed inclusions of T₁ spaces, spaces whose points are closed. Its union has the topology in which a set is closed when it meets each stage in a closed set. A space Y is small relative to closed T₁ inclusions if every continuous map from Y into such a union lands in some stage.
+**Definition.** A topological vector space L is locally convex if every neighborhood of 0 contains a convex neighborhood; a Dugundji extension extends f : A → L continuously from closed A ⊆ X to F : X → conv(f(A)).
 
-**Problem.** Every compact space is small relative to closed T₁ inclusions. So every continuous map from a compact space into a CW complex lands in some skeleton.
+**Problem.** Dugundji's extension theorem: every continuous map from a closed subset A of a metrizable space X into a locally convex space L extends continuously to X with image inside the convex hull of f(A), making every convex subset of L an absolute extensor for metric spaces.
 
-**How the definition helps.** Suppose the image of a compact Y lies in no stage of a countable chain, and pick an image point xₙ outside stage n (our own). Each stage holds finitely many of these points, so every set of them is closed in the union, because points are closed (our own). So the compact image has an infinite closed discrete subset, which is impossible, and transfinite chains are similar (our own). A CW complex is the union of its skeleta, a chain of closed inclusions of T₁ spaces, so the second claim follows (our own).
+**How the definition helps.** Choosing a locally finite cover of X ∖ A by small balls shrinking near A and assigning each ball a nearest point a<sub>U</sub> ∈ A lets a partition of unity form convex combinations ∑ φ<sub>U</sub>(x) f(a<sub>U</sub>) directly inside conv(f(A)) (our own). Local convexity ensures that nearby convex combinations of values near f(a) stay inside every convex neighborhood of f(a) (our own).
 
-**nLab:** [compact object](https://ncatlab.org/nlab/show/compact+object). It says: “If Y ∈ Top is a compact topological space, then hom(Y,-) preserves colimits of functors mapping out of limit ordinals, provided that the arrows of the cocone diagram, X\_α → X\_β, are closed inclusions of T₁-spaces”
+**Wikipedia:** [Dugundji extension theorem](https://en.wikipedia.org/wiki/Dugundji_extension_theorem). It says: “Let X be a metrizable space, A a closed subset of X, and L a locally convex topological vector space. Then: Every continuous map f:A→L admits a continuous extension F:X→L such that the image F(X) is contained in the convex hull of f(A).”
 
 **Sources:**
 
-- [Mark Hovey, Model Categories, Mathematical Surveys and Monographs 63, AMS (1999)](https://doi.org/10.1090/surv/063)
+- J. Dugundji, An extension of Tietze's theorem, Pacific J. Math. 1 (1951)
 
-### Defining βX by its extension property makes it map onto every compactification
+### Bounded extension (C\*-embedding) characterizes βX among compactifications
 
-**Remember:** For Tychonoff X, a subspace of a compact Hausdorff space, Stone–Čech βX is compact Hausdorff, contains X densely, and uniquely extends continuous maps to compact Hausdorff spaces.
+**Remember:** Defining S ⊆ X as C\*-embedded when every bounded continuous f : S → ℝ extends uniquely characterizes X ⊆ βX.
 
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54C20. arXiv math.GN. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#5695. MSC 54C45 (C- and C<sup>\*-embedding</sup>), 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** A subspace S of a topological space X is C\*-embedded in X if every bounded continuous real-valued function on S extends to a continuous function on X.
+
+**Problem.** Among all Hausdorff compactifications K of a Tychonoff space X, K equals the Stone–Čech compactification βX if and only if X is C\*-embedded in K; moreover, S ⊆ X is C\*-embedded iff completely separated sets in S stay completely separated in X (Urysohn's extension theorem).
+
+**How the definition helps.** Using bounded real functions as coordinates turns extension of every f ∈ C\*(X) into extension of every continuous map into a compact cube \[a, b\]<sup>I</sup>, which immediately yields the full universal property of βX (our own). The hard work in Urysohn's extension theorem is the dyadic Tietze-style iteration building an extension from complete separation (our own).
+
+**Wikipedia:** [Stone–Čech compactification](https://en.wikipedia.org/wiki/Stone%E2%80%93%C4%8Cech_compactification). It says: “A primary motivation for the Stone–Čech compactification is to ensure that arbitrary bounded continuous functions on the original space can be extended to the compactification. embedding the space into a high-dimensional product space—with one coordinate for every possible bounded continuous function—allows all such functions to extend.”
+
+**Sources:**
+
+- L. Gillman and M. Jerison, Rings of Continuous Functions, Ch. 1 &amp; 6 (1960)
+
+### Upper and lower hemicontinuity split set-valued continuity into two dual tests
+
+**Remember:** Splitting set-valued preimages into containment (upper) and hit (lower) separates closed graphs from selections.
+
+*Makes the theorem clean to state or prove.* Rank \#5731. MSC 54C60 (Set-valued maps in general topology), 47H04. arXiv math.GN, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** A set-valued map F : X ⇉ Y is upper hemicontinuous if {x : F(x) ⊆ U} is open for every open U ⊆ Y, and lower hemicontinuous if {x : F(x) ∩ U ≠ ∅} is open for every open U ⊆ Y.
+
+**Problem.** Upper hemicontinuity with compact values is equivalent to a closed graph into compact Hausdorff Y (driving Kakutani's fixed-point theorem), while lower hemicontinuity is the exact condition needed for Michael continuous selections.
+
+**How the definition helps.** For single-valued maps, f(x) ∈ U means both {f(x)} ⊆ U and {f(x)} ∩ U ≠ ∅, so the two conditions coincide; for set-valued maps they diverge into outer-closure stability (upper) versus inner-approximation stability (lower) (our own). Separating them lets each theorem demand only the half it actually uses (our own).
+
+**Wikipedia:** [Hemicontinuity](https://en.wikipedia.org/wiki/Hemicontinuity), [Closed graph property](https://en.wikipedia.org/wiki/Closed_graph_property). It says: “upper hemicontinuity and lower hemicontinuity are extensions of the notions of upper and lower semicontinuity of single-valued functions to set-valued functions. A set-valued function that is both upper and lower hemicontinuous is said to be continuous in an analogy to the property of the same name for single-valued functions.”
+
+**Sources:**
+
+- C. Berge, Topological Spaces (1963)
+
+### Pointwise limits of continuous maps have continuity points on every closed set
+
+**Remember:** Defining Baire class 1 as pointwise limits of continuous maps makes every restriction to a closed set have continuity points.
+
+*Makes the theorem clean to state or prove.* Rank \#5766. MSC 54C08 (Weak and generalized continuity), 26A21, 54E52. arXiv math.GN, math.CA. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A function f : X → ℝ is of Baire class 1 if it is the pointwise limit of a sequence of continuous functions; higher Baire classes α iterate pointwise limits transfinitely.
+
+**Problem.** Baire's characterization theorem: on a Polish (or Banach) space X, f : X → ℝ is Baire class 1 if and only if for every nonempty closed subset K ⊆ X, the restriction f\|<sub>K</sub> has a point of continuity (and continuity points form a dense G\_δ).
+
+**How the definition helps.** Stratifying discontinuous functions by how many pointwise-limit steps separate them from continuity puts derivatives and indicator functions of closed sets into class 1 (our own). Baire category on each closed subspace K then forces every class-1 limit to stabilize on an open subset of K, yielding points of continuity (our own).
+
+**Wikipedia:** [Baire function](https://en.wikipedia.org/wiki/Baire_function). It says: “The Baire class 1 functions are those functions which are the pointwise limit of a sequence of Baire class 0 functions. The Baire Characterisation Theorem states that a real valued function f defined on a Banach space X is a Baire-1 function if and only if for every non-empty closed subset K of X, the restriction of f to K has a point of continuity relative to the topology of K.”
+
+**Sources:**
+
+- A. S. Kechris, Classical Descriptive Set Theory, §24 (1995)
+
+### Absolute retracts equate closed-embedding retraction with global extension
+
+**Remember:** Requiring X to retract from every closed metric embedding equates AR spaces with global extensors for closed subsets.
+
+*True by definition.* Rank \#6487. MSC 54C55 (Absolute neighborhood extensor, absolute extensor, absolute neighborhood retract (ANR), absolute retract spaces (general properties)), 54C15, 54C20. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** A metric space X is an absolute retract (AR) if for every closed embedding X ↪︎ Y into a metric space Y, the image of X is a retract of Y.
+
+**Problem.** A metric space is an absolute retract if and only if it is an absolute extensor (every continuous map from a closed subset of any metric space into X extends globally), generalizing Tietze's theorem from ℝ to all convex sets and Hilbert cubes.
+
+**How the definition helps.** Given an extensor X, extending id<sub>X</sub> from X ↪︎ Y gives the retraction at once; conversely, embedding any AR space X as a closed subset of a normed space (via Kuratowski–Wojdysławski) lets Dugundji's theorem extend into the normed space and then retract back onto X (our own).
+
+**Wikipedia:** [Absolute neighborhood retract](https://en.wikipedia.org/wiki/Absolute_neighborhood_retract). It says: “Given a class 𝔠 of topological spaces, an absolute retract for 𝔠 is a topological space X in 𝔠 such that for each closed embedding X↪︎Y into a space Y in 𝔠, X (that is, the image of X) is a retract of Y.”
+
+**Sources:**
+
+- K. Borsuk, Theory of Retracts (1967)
+
+### Weakly measurable closed-valued maps into Polish spaces admit measurable selections
+
+**Remember:** Asking hit-sets {ω : ψ(ω) ∩ U ≠ ∅} to be measurable lets countable Polish meshes inductively pick a measurable selection.
+
+*Makes the theorem clean to state or prove.* Rank \#6529. MSC 54C65 (Selections in general topology), 28B20. arXiv math.GN, math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A multifunction ψ from a measurable space (Ω, ℱ) to nonempty closed subsets of a space X is ℱ-weakly measurable if {ω ∈ Ω : ψ(ω) ∩ U ≠ ∅} ∈ ℱ for every open set U ⊆ X; a selection satisfies f(ω) ∈ ψ(ω) for all ω.
+
+**Problem.** Kuratowski–Ryll-Nardzewski measurable selection theorem: every weakly measurable multifunction from (Ω, ℱ) into nonempty closed subsets of a Polish space X admits an ℱ-ℬ(X)-measurable selection.
+
+**How the definition helps.** Weak measurability is the exact measurable counterpart of lower hemicontinuity: given a countable dense set {x<sub>k</sub>} in a complete metric on X, choosing the least index k whose 2⁻ⁿ-ball meets ψ(ω) near the previous pick is manifestly ℱ-measurable at each stage (our own). Completeness and closed values guarantee the Cauchy sequence converges to a measurable point inside ψ(ω) (our own).
+
+**Wikipedia:** [Kuratowski and Ryll-Nardzewski measurable selection theorem](https://en.wikipedia.org/wiki/Kuratowski_and_Ryll-Nardzewski_measurable_selection_theorem). It says: “Let X be a Polish space, ℬ(X) the Borel σ-algebra of X, (Ω,ℱ) a measurable space and ψ a multifunction on Ω taking values in the set of nonempty closed subsets of X. Suppose that ψ is ℱ-weakly measurable, that is, for every open subset U of X, we have {ω:ψ(ω)∩U≠∅}∈ℱ. Then ψ has a selection that is ℱ-ℬ(X)-measurable.”
+
+**Sources:**
+
+- K. Kuratowski and C. Ryll-Nardzewski, A general theorem on selectors, Bull. Acad. Polon. Sci. 13 (1965)
+
+### Compact preimages make proper maps extend to one-point compactifications
+
+**Remember:** Defining proper maps by compact preimages matches neighborhoods of ∞ so maps extend over compactifications.
+
+*True by definition.* Rank \#7156. MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A continuous map is proper if the inverse image of every compact set is compact.
+
+**Problem.** Every proper map between locally compact Hausdorff spaces extends continuously between their one-point compactifications, sending infinity to infinity.
+
+**How the definition helps.** A basic neighbourhood of infinity is infinity together with the complement of a compact K (our own). Its preimage is infinity together with the complement of the compact set f⁻¹(K), so it is open (our own). On the original domain the extension is the given continuous map (our own).
+
+**Wikipedia:** [Proper map](https://en.wikipedia.org/wiki/Proper_map). It says: “a function between topological spaces is called proper if inverse images of compact subsets are compact.”
+
+**Sources:** none listed.
+
+### Generating a σ-algebra from compactly supported maps keeps Baire measures regular
+
+**Remember:** Restricting from all Borel sets to the σ-algebra generated by C<sub>c</sub>(X) makes every finite Baire measure automatically regular.
+
+*Rules out counterexamples.* Rank \#7194. MSC 54C50 (Topology of special sets defined by functions), 28C15. arXiv math.GN, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** On a locally compact Hausdorff space X, the Baire σ-algebra is the smallest σ-algebra making every compactly supported continuous function f ∈ C<sub>c</sub>(X) measurable (equivalently generated by compact G\_δ sets).
+
+**Problem.** Every finite Baire measure on a locally compact Hausdorff space is automatically regular (approximated by compact G\_δ sets inside and open σ-compact sets outside) and extends uniquely to a regular Borel measure.
+
+**How the definition helps.** On non-second-countable spaces like ω₁ + 1, arbitrary closed sets can evade continuous functions and produce non-regular Borel measures (our own). Restricting the σ-algebra to sets carved out by C<sub>c</sub>(X) ensures every measurable set inherits countable approximability from continuous functions (our own).
+
+**Wikipedia:** [Baire set](https://en.wikipedia.org/wiki/Baire_set). It says: “the Baire sets of a locally compact Hausdorff space form the smallest σ-algebra such that all compactly supported continuous functions are measurable. Baire sets avoid some pathological properties of Borel sets on spaces without a countable base for the topology.”
+
+**Sources:**
+
+- P. R. Halmos, Measure Theory, Ch. X (1950)
+
+### Unbounded extension (C-embedding) characterizes Hewitt realcompactification
+
+**Remember:** Defining S ⊆ X as C-embedded when all continuous f : S → ℝ extend isolates Hewitt's realcompactification νX inside βX.
+
+*True by definition.* Rank \#9078. MSC 54C45 (C- and C<sup>\*-embedding</sup>), 54D60. arXiv math.GN. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** A subspace S ⊆ X is C-embedded in X if every continuous (not necessarily bounded) function f : S → ℝ extends continuously to X. Inside βX, the Hewitt realcompactification νX consists of all points where every f ∈ C(X) extends to a finite real value.
+
+**Problem.** A Tychonoff space X is C-embedded in νX, every continuous map from X into a realcompact space extends uniquely to νX, and X is realcompact iff it admits no strictly larger Tychonoff superspace in which it is dense and C-embedded.
+
+**How the definition helps.** Requiring unbounded functions (not just bounded ones) to extend forces an extension point p ∈ βX to give a real residue field C(X)/M<sub>p</sub> ≅ ℝ rather than hyperreal infinities (our own). Thus νX is literally the largest dense C-embedded superspace of X, mirroring how βX is the largest dense C\*-embedded compact superspace (our own).
+
+**Wikipedia:** [Realcompact space](https://en.wikipedia.org/wiki/Realcompact_space). It says: “a topological space is said to be realcompact if it is completely regular Hausdorff and it contains every point of its Stone–Čech compactification that is real (meaning that the quotient field at that point of the ring of real functions is the reals). The (Hewitt) realcompactification υX of a topological space X consists of the real points of its Stone–Čech compactification βX.”
+
+**Sources:**
+
+- L. Gillman and M. Jerison, Rings of Continuous Functions, Ch. 8 (1960)
+
+### Hemicompactness metrizes compact-open function spaces
+
+**Remember:** A countable compact cofinal family K<sub>n</sub> turns compact-open convergence into a countable family of sup norms.
+
+*Rules out counterexamples.* Rank \#9117. MSC 54C35 (Function spaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A Hausdorff space is hemicompact if it has compact subsets K₁, K₂, … such that every compact subset lies inside some Kₙ.
+
+**Problem.** Continuous maps from a hemicompact space to a metric space form a metrizable space in the compact-open topology.
+
+**How the definition helps.** Every compact set lies in some Kₙ, so uniform convergence on each Kₙ is uniform convergence on all compact sets (our own). Sum the supremum distances on the sets Kₙ, capped at one and weighted by 2⁻ⁿ, with empty Kₙ counting zero (our own). This metric gives uniform convergence on compact sets, which is the compact-open topology (our own). The rationals are not hemicompact: points xₙ outside Kₙ within 1/n of zero, with zero, form a compact set in no Kₙ (our own).
+
+**Wikipedia:** [Hemicompact space](https://en.wikipedia.org/wiki/Hemicompact_space). It says: “defines a metric on C(X,M) which induces the compact-open topology.”
+
+**Sources:** none listed.
+
+### Absolute neighborhood retracts preserve local extension from closed subsets
+
+**Remember:** Being a neighborhood retract in closed metric embeddings extends closed-subset maps to open neighborhoods.
+
+*True by definition.* Rank \#10659. MSC 54C55 (Absolute neighborhood extensor, absolute extensor, absolute neighborhood retract (ANR), absolute retract spaces (general properties)). arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A space Y is an absolute neighbourhood extensor for metric spaces if it satisfies one extension condition. Every continuous map into Y from a closed subset A of a metric space extends continuously over some open neighbourhood of A. An absolute neighbourhood retract is a metrizable space that is a retract of a neighbourhood in every metric space containing it as a closed subset.
+
+**Problem.** A retract of a metrizable absolute neighbourhood extensor is an absolute neighbourhood extensor. So a retract of a metrizable absolute neighbourhood retract is again an absolute neighbourhood retract.
+
+**How the definition helps.** Regard a map into the retract as a map into Y, extend it over a neighbourhood, and compose with the retraction (our own). Dugundji's theorem says that for metrizable spaces the neighbourhood retracts are exactly the neighbourhood extensors, which gives the second claim (our own).
+
+**Wikipedia:** [Absolute neighborhood retract](https://en.wikipedia.org/wiki/Absolute_neighborhood_retract). It says: “For each metric space X and closed subset A ⊂ X, each A → Y extends to a neighborhood of A”
+
+**Sources:**
+
+- [James Dugundji, An extension of Tietze’s theorem (1951)](https://doi.org/10.2140/pjm.1951.1.353)
+
+### Proper maps make the space of ends a functor
+
+**Remember:** Requiring compact preimages pulls back complements of compact sets, making the space of ends functorial.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#11222. MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 55P57. arXiv math.GN, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** An end of X picks, for each compact K ⊆ X, one connected component of the closure of X ∖ K, compatibly as K grows. The end space e(X) is the set of ends, as a subspace of the product of these discrete sets of components (our own). A continuous map is proper if every compact set has compact preimage.
+
+**Problem.** A proper map f : X → Y induces a continuous map e(X) → e(Y), and this respects composition. So the space of ends is a functor on spaces and proper maps.
+
+**How the definition helps.** Given an end of X and a compact K in Y, take its component outside the compact set f⁻¹(K) (our own). By continuity it lands in one component of the closure of Y ∖ K, giving a continuous map that respects composition (our own). The constant map ℝ → {0} is not proper, and ℝ has two ends while a point has none (our own).
+
+**nLab:** [proper homotopy theory](https://ncatlab.org/nlab/show/proper+homotopy+theory). It says: “The assignment sending X to e(X) cannot be functorial on the category of spaces and continuous maps, since the contracting map ℝ → {0} is continuous”
+
+**Sources:**
+
+- [Hans Freudenthal, Über die Enden topologischer Räume und Gruppen, Mathematische Zeitschrift 33 (1931) 692–713](https://doi.org/10.1007/BF01174375)
+
+### Universal extension makes Stone–Čech βX map onto every compactification
+
+**Remember:** Defining βX by universal continuous extension forces it to map onto every compact Hausdorff compactification of X.
+
+*True by definition.* Rank \#361. MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54C20, 40H05. arXiv math.GN, math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Stone–Čech compactification of a Tychonoff space X is a compact Hausdorff space βX that contains X as a dense subspace. Every continuous map from X to a compact Hausdorff space must extend uniquely to a continuous map on βX. Tychonoff means that X is a subspace of some compact Hausdorff space.
 
@@ -2393,117 +2583,11 @@
 
 - [Eduard Čech, On Bicompact Spaces (1937)](https://doi.org/10.2307/1968839)
 
-### Discrete Stone–Čech compactifications are projective
-
-**Remember:** Compact Hausdorff P is projective when continuous P → Y lift along compact Hausdorff surjections; compact Hausdorff βX holds discrete X densely, uniquely extending maps to such spaces.
-
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A compact Hausdorff space P is projective if every continuous map P → Y lifts along every continuous surjection Z → Y of compact Hausdorff spaces. The Stone–Čech compactification βX of a discrete space X is a compact Hausdorff space that contains X as a dense subspace. Every function from X into a compact Hausdorff space extends uniquely to a continuous map on βX.
-
-**Problem.** The Stone–Čech compactification of every discrete space is projective among compact Hausdorff spaces.
-
-**How the definition helps.** Restrict the map to X and choose, for each point of X, a preimage of its value under the surjection (our own). This lift is continuous because X is discrete, so it extends over βX (our own). The extension composed with the surjection agrees with the original map on X, hence everywhere by uniqueness of extension (our own).
-
-**nLab:** [Stone-Čech compactification](https://ncatlab.org/nlab/show/Stone-%C4%8Cech+compactification). It says: “is an extremally disconnected topological space. By a theorem by Gleason, these are precisely the projective objects”
-
-**Sources:**
-
-- [Andrew M. Gleason, Projective topological spaces (1958)](https://doi.org/10.1215/ijm/1255454110)
-
-### Discretizing the dual gives locally compact abelian groups their Bohr compactification
-
-**Remember:** G's Bohr compactification is a universal continuous homomorphism to a compact Hausdorff group; Pontryagin duals are continuous homomorphisms to the circle with compact-open topology.
-
-*True by definition. Confidence: medium.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 43A40, 22B05. arXiv math.GN, math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** The Bohr compactification of a topological group G is a continuous homomorphism b from G into a compact Hausdorff group. Every continuous homomorphism from G into a compact Hausdorff group must factor uniquely through b. The Pontryagin dual of a locally compact abelian group is its group of continuous homomorphisms to the circle, with the compact-open topology.
-
-**Problem.** Let G be a locally compact Hausdorff abelian group, and let H be its Pontryagin dual with the discrete topology. Then the dual of H, with the evaluation map from G, is the Bohr compactification of G.
-
-**How the definition helps.** A continuous homomorphism from G into a compact abelian group K dualizes to a homomorphism from the dual of K to H (our own). The dual of K is discrete, so this homomorphism is continuous, whatever the topology on H (our own). Dualizing back extends the map over the dual of H, uniquely because G has dense image there (our own). A compact target need not be abelian, but the closure of the image of G in it is abelian (our own).
-
-**Wikipedia:** [Pontryagin duality](https://en.wikipedia.org/wiki/Pontryagin_duality), [Bohr compactification](https://en.wikipedia.org/wiki/Bohr_compactification). It says: “is a morphism into a compact group which is easily shown to satisfy the requisite universal property.”
-
-**Sources:** none listed.
-
-### Pseudocompact products preserve Stone–Čech products
-
-**Remember:** A space is pseudocompact if every continuous real function is bounded, while βX is a compact Hausdorff space containing X densely to which every bounded continuous real function extends.
-
-*Makes the theorem clean to state or prove.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** For a subspace X of a compact Hausdorff space, the Stone–Čech compactification βX is a compact Hausdorff space that contains X as a dense subspace. Every bounded continuous real function on X extends continuously to βX. A space is pseudocompact if every continuous real function on it is bounded.
-
-**Problem.** Let X and Y be infinite subspaces of compact Hausdorff spaces. The natural map β(X × Y) → βX × βY is a homeomorphism exactly when X × Y is pseudocompact.
-
-**How the definition helps.** The natural map is a homeomorphism exactly when bounded continuous functions on X × Y extend over βX × βY (our own). Glicksberg’s theorem shows that this happens exactly when X × Y is pseudocompact. For X = Y = ℕ, the indicator of the diagonal does not extend continuously to any point (p, p) with p outside ℕ (our own).
-
-**Paper or page:** [Functions on products of pseudocompact spaces](https://arxiv.org/abs/2109.09716v2). It says: “If X is pseudocompact and Φ is continuous, then Φ extends to a continuous function Φ̂: X̂ → ℝ.”
-
-**Sources:**
-
-- [Functions on products of pseudocompact spaces](https://arxiv.org/abs/2109.09716v2)
-- [Irving Glicksberg, Stone-Čech compactifications of products (1959)](https://doi.org/10.1090/S0002-9947-1959-0105667-4)
-
-### Wallman filters yield compactness
-
-**Remember:** Wallman extension points are maximal closed-set filters—nonempty closed sets closed under finite intersections and closed supersets—with closed sets generated by F\* = {p ∣ F ∈ p}.
-
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** The Wallman extension of a space X has as points the maximal closed-set filters on X. A closed-set filter is a family of nonempty closed sets, closed under finite intersections and under taking larger closed sets. For each closed F, the set F\* of points containing F is closed, and these sets generate the closed sets.
-
-**Problem.** For any nonempty space with closed singletons, its Wallman extension is compact.
-
-**How the definition helps.** By Alexander’s subbase theorem, it is enough that basic closed sets F\* with the finite intersection property share a point (our own). Then the sets F themselves have the finite intersection property, because F\* ∩ G\* = (F ∩ G)\* and ∅\* is empty (our own). A maximal closed-set filter containing all these F is a point of every F\* (our own).
-
-**Wikipedia:** [Wallman compactification](https://en.wikipedia.org/wiki/Wallman_compactification). It says: “The points of the Wallman compactification ωX of a space X are the maximal proper filters in the poset of closed subsets of X.”
-
-**Sources:**
-
-- [Henry Wallman, Lattices and Topological Spaces (1938)](https://doi.org/10.2307/1968717)
-
-### Exponentiable spaces are exactly the core-compact spaces
-
-**Remember:** A space is core-compact if each point in an open set U has an open neighborhood V ≪ U, meaning every open cover of U finitely covers V.
-
-*Makes the theorem clean to state or prove.* MSC 54D45 (Local compactness, σ-compactness), 18F60, 06B35. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** Open V is way below open U, written V ≪ U, if every open cover of U has a finite subfamily covering V. A space is core-compact if every point x in every open U has an open neighborhood V with V ≪ U.
-
-**Problem.** A space X is exponentiable exactly when it is core-compact. Exponentiable means that the functor X × (−) on topological spaces has a right adjoint, the function space Y ↦ Yˣ.
-
-**How the definition helps.** For core-compact X, the sets {f ∣ V ≪ f⁻¹(W)} generate a suitable topology on the continuous maps X → Y (our own). Here V ≪ f⁻¹(W) replaces the compact-open test that f sends a compact set into W (our own). The Day–Kelly theorem shows that X × (−) has a right adjoint exactly when X is core-compact (our own).
-
-**nLab:** [exponential law for spaces](https://ncatlab.org/nlab/show/exponential+law+for+spaces), [locally compact topological space](https://ncatlab.org/nlab/show/locally+compact+topological+space), [locally compact locale](https://ncatlab.org/nlab/show/locally+compact+locale). It says: “An object X of Top is exponentiable if and only if it is core-compact.”
-
-**Sources:**
-
-- [Karl H. Hofmann, Jimmie D. Lawson, The spectral theory of distributive continuous lattices, Trans. AMS 246 (1978) 285–310](https://doi.org/10.1090/S0002-9947-1978-0515540-7)
-- [J. M. E. Hyland, Function spaces in the category of locales, in: Continuous Lattices, Lecture Notes in Mathematics 871, Springer (1981) 264–281](https://doi.org/10.1007/BFb0089910)
-
-### Compact tests survive quotients
-
-**Remember:** A space is compactly generated when a set is open whenever its preimage under every continuous map from a compact Hausdorff space is open.
-
-*True by definition.* MSC 54D50 (k-spaces). arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** Here a space is compactly generated if a set is open whenever its preimage under every continuous map from a compact Hausdorff space is open.
-
-**Problem.** Every quotient of a compactly generated space is compactly generated.
-
-**How the definition helps.** A continuous map from a compact Hausdorff space into X, followed by the quotient map q, is such a map into the quotient (our own). So if V has open preimage under all such maps into the quotient, then q⁻¹(V) has open preimage under all such maps into X (our own). Then q⁻¹(V) is open, so V is open by the definition of a quotient (our own).
-
-**Wikipedia:** [Compactly generated space](https://en.wikipedia.org/wiki/Compactly_generated_space). It says: “A quotient space of a CG-2 space is CG-2.”
-
-**Sources:** none listed.
-
 ### Compactly generated spaces make the exponential law hold for all spaces
 
-**Remember:** A space is compactly generated if a set is open exactly when its preimage under every continuous map from a compact Hausdorff space is open.
+**Remember:** Testing openness on compact Hausdorff probes builds a convenient category where C(X × Y, Z) ≅ C(X, C(Y, Z)).
 
-*Makes the theorem clean to state or prove.* MSC 54D50 (k-spaces), 18F60, 55U40. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#526. MSC 54D50 (k-spaces), 18F60, 55U40. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A space X is compactly generated if continuous maps from compact Hausdorff spaces detect its open sets. Specifically, U ⊆ X is open exactly when every such map into X has open preimage of U.
 
@@ -2518,45 +2602,205 @@
 - [Norman E. Steenrod, A convenient category of topological spaces, Michigan Mathematical Journal 14 (1967) 133–152](https://doi.org/10.1307/mmj/1028999711)
 - [David Gale, Compact sets of functions and function rings, Proc. AMS 1 (1950) 303–308](https://doi.org/10.2307/2032373)
 
-### Products of CW complexes are CW complexes with the compactly generated product
+### σ-locally finite bases give an exact metrization theorem
 
-**Remember:** In the compactly generated product of Hausdorff spaces, a set is closed exactly when it meets every compact subset of the ordinary product in a closed set.
+**Remember:** Stratifying a base into countably many locally finite layers makes Nagata–Smirnov metrizability an if-and-only-if.
 
-*True by definition.* MSC 54D50 (k-spaces), 18F60, 55U40. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#908. MSC 54D70 (Base properties of topological spaces), 54E35. arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** Let X and Y be Hausdorff spaces. The compactly generated product is the set X × Y with a topology finer than the ordinary product topology. A subset is closed exactly when it meets every compact subset of the ordinary product in a closed set.
+**Definition.** A base is σ-locally finite if it splits into countably many locally finite layers. In each layer, every point has a neighbourhood that meets only finitely many sets.
 
-**Problem.** The compactly generated product of two CW complexes is a CW complex whose cells are the products of their cells.
+**Problem.** Nagata–Smirnov: a space is metrizable if and only if it is regular, Hausdorff, and has a σ-locally finite base.
 
-**How the definition helps.** Compact subsets of a product of CW complexes lie in products of finite subcomplexes, and those products are compact (our own). So closed on compact pieces means closed on each product of finite subcomplexes (our own). There the ordinary product topology and cell structure apply, so this is the weak topology of the product cells (our own).
+**How the definition helps.** A metric supplies such a base: by Stone's theorem each cover by balls of radius 1/n has a locally finite open refinement (our own). Together these refinements form a base (our own), and the Nagata–Smirnov theorem gives the converse for regular Hausdorff spaces. Uncountable discrete metric spaces qualify, since their singletons form a locally finite base (our own).
 
-**nLab:** [CW complex](https://ncatlab.org/nlab/show/CW+complex), [convenient category of topological spaces](https://ncatlab.org/nlab/show/convenient+category+of+topological+spaces), [compactly generated topological space](https://ncatlab.org/nlab/show/compactly+generated+topological+space). It says: “need not be a CW complex in the usual product topology, but it is in the compactly generated topology.”
+**Wikipedia:** [Nagata–Smirnov metrization theorem](https://en.wikipedia.org/wiki/Nagata%E2%80%93Smirnov_metrization_theorem), [Metrizable space](https://en.wikipedia.org/wiki/Metrizable_space). It says: “Unlike Urysohn's metrization theorem, which provides only a sufficient condition for metrizability, this theorem provides both a necessary and sufficient condition for a topological space to be metrizable.”
 
 **Sources:**
 
-- [Allen Hatcher, Algebraic Topology, Cambridge University Press (2002), Appendix](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [Nagata, J. (1950). On a necessary and sufficient condition of metrizability. Journal of the Institute of Polytechnics, Osaka City University, Series A 1, 93–100.](https://core.ac.uk/download/pdf/35260599.pdf)
+- [Bing, R. H. (1951). Metrization of Topological Spaces. Canadian Journal of Mathematics 3, 175–186.](https://doi.org/10.4153/CJM-1951-022-3)
 
-### Fréchet–Urysohn spaces have sequential subspaces
+### Compact Hausdorff spaces are the algebras of the ultrafilter monad
 
-**Remember:** A space is Fréchet–Urysohn when every closure point of a set is a sequence limit from it, and sequential when sets containing all convergent sequence limits are closed.
+**Remember:** Mapping each ultrafilter to its unique limit turns compact Hausdorff spaces into algebraic modules over β.
 
-*True by definition.* MSC 54D55 (Sequential spaces). arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#3343. MSC 54D30 (Compactness), 54A20, 18C15. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** A space is Fréchet–Urysohn if every point in the closure of a set is the limit of a sequence from that set. A space is sequential if a set is closed whenever it contains the limits of all its convergent sequences.
+**Definition.** An ultrafilter on X is a family of subsets, closed under supersets and finite intersections, that contains exactly one of each subset and its complement. It converges to a point x of a space X if it contains every neighbourhood of x. A β-algebra is a set X with a map from its set βX of ultrafilters to X, obeying two laws that we omit.
 
-**Problem.** A space is Fréchet–Urysohn exactly when all of its subspaces are sequential.
+**Problem.** Compact Hausdorff spaces are the same as β-algebras, where the map βX → X sends each ultrafilter to its limit. Continuous maps are exactly the maps that commute with these limit maps.
 
-**How the definition helps.** A sequence that reaches a closure point still converges in any subspace containing its terms and limit, so subspaces stay Fréchet–Urysohn and hence sequential (our own). Conversely, if x is in the closure of A but not in A, then A is not closed in the subspace A ∪ {x} (our own). Sequentiality there gives a sequence in A with a limit outside A, which can only be x (our own).
+**How the definition helps.** A space is compact exactly when every ultrafilter has a limit, and Hausdorff exactly when no ultrafilter has two limits. So in a compact Hausdorff space, taking limits is a map βX → X (our own). Manes's theorem shows that these limit maps are exactly the β-algebras, and that continuous maps are exactly the algebra homomorphisms (our own).
 
-**Wikipedia:** [Fréchet–Urysohn space](https://en.wikipedia.org/wiki/Fr%C3%A9chet%E2%80%93Urysohn_space). It says: “Every subspace of X is a sequential space.”
+**nLab:** [compact Hausdorff space](https://ncatlab.org/nlab/show/compact+Hausdorff+space), [relational beta-module](https://ncatlab.org/nlab/show/relational+beta-module), [ultrafilter](https://ncatlab.org/nlab/show/ultrafilter). It says: “compactness is equivalent to having every ultrafilter converge to some point, and Hausdorffness to having that point be unique.”
+
+**Sources:**
+
+- [Michael Barr, Relational algebras, in: Reports of the Midwest Category Seminar IV, Lecture Notes in Mathematics 137, Springer 1970, 39–55](https://www.math.mcgill.ca/barr/papers/relalgs.pdf)
+- [Saunders Mac Lane, Categories for the Working Mathematician, Section VI.9, Graduate Texts in Mathematics 5, Springer (1971; Crossref gives 1978 for this DOI)](https://doi.org/10.1007/978-1-4757-4721-8)
+
+### Right-continuous addition on the ultrafilter space βℕ guarantees idempotents
+
+**Remember:** Right-continuous addition on compact βℕ guarantees an idempotent p + p = p by Ellis–Numakura, proving Hindman.
+
+*Makes the theorem clean to state or prove.* Rank \#3386. MSC 54D80 (Special constructions of topological spaces (spaces of ultrafilters, etc.)), 54D35, 05D10. arXiv math.GN, math.CO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The ultrafilter space βℕ equips all ultrafilters on ℕ with basic clopen sets {p : A ∈ p} (A ⊆ ℕ); extending addition by A ∈ p + q iff {n : A − n ∈ q} ∈ p makes (βℕ, +) a compact right-topological semigroup.
+
+**Problem.** By the Ellis–Numakura lemma, every compact nonempty semigroup with one-sided continuous multiplication has an idempotent p + p = p; applying this to βℕ proves Hindman's finite-sums theorem (every finite coloring of ℕ has a monochromatic IP set) in five lines.
+
+**How the definition helps.** Compactness and Zorn's lemma yield a minimal nonempty compact subsemigroup M ⊆ βℕ; right-continuity makes M + p a compact subsemigroup, forcing M + p = M and pinning down an idempotent p + p = p (our own). Every set in an idempotent ultrafilter then shifts back into itself repeatedly, producing an infinite finite-sums set effortlessly (our own).
+
+**Wikipedia:** [Ellis–Numakura lemma](https://en.wikipedia.org/wiki/Ellis%E2%80%93Numakura_lemma), [IP set](https://en.wikipedia.org/wiki/IP_set). It says: “the Ellis–Numakura lemma states that if S is a non-empty semigroup with a topology such that S is a compact space and the product is semi-continuous, then S has an idempotent element p, (that is, with pp = p). Applying this lemma to the Stone–Čech compactification βN of the natural numbers shows that there are idempotent elements in βN.”
+
+**Sources:**
+
+- N. Hindman and D. Strauss, Algebra in the Stone–Čech Compactification (1998)
+
+### Stone–Čech remainders of σ-compact locally compact spaces are sub-Stonean
+
+**Remember:** Isolating the corona βX ∖ X captures behavior at infinity; for σ-compact locally compact X it is compact and sub-Stonean.
+
+*Makes the theorem clean to state or prove.* Rank \#7231. MSC 54D40 (Remainders in general topology), 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The Stone–Čech remainder (or corona) of a Tychonoff space X is the complement X\* = βX ∖ X inside its Stone–Čech compactification βX.
+
+**Problem.** X\* is compact if and only if X is locally compact; when X is σ-compact and locally compact Hausdorff, its corona βX ∖ X is a compact sub-Stonean space (disjoint open σ-compact sets have disjoint closures), and under CH the remainder ℕ\* = βℕ ∖ ℕ is the unique Parovičenko space.
+
+**How the definition helps.** Because a locally compact space is open in every Hausdorff compactification, its remainder βX ∖ X is closed and therefore compact, packaging all non-convergent asymptotic directions into a compact space (our own). The C\*-embedding of X into βX then translates asymptotic separation on X into clopen separation on the corona (our own).
+
+**Wikipedia:** [Stone–Čech remainder](https://en.wikipedia.org/wiki/Stone%E2%80%93%C4%8Cech_remainder), [Stone–Čech compactification](https://en.wikipedia.org/wiki/Stone%E2%80%93%C4%8Cech_compactification). It says: “the Stone–Čech remainder of a topological space X, also called the corona or corona set, is the complement βX \\ X of the space in its Stone–Čech compactification βX. The Stone–Čech remainder of a σ-compact and locally compact Hausdorff space is a sub-Stonean space, i.e., any two open σ-compact disjoint subsets have disjoint compact closures.”
+
+**Sources:**
+
+- R. C. Walker, The Stone–Čech Compactification (1974)
+- K. Grove and G. K. Pedersen, Sub-Stonean spaces and corona sets, J. Funct. Anal. 56 (1984)
+
+### Full normality via star refinements proves metric spaces are paracompact
+
+**Remember:** Star refinements encode local finiteness in one cover axiom, proving metric spaces are paracompact (Stone).
+
+*Makes the theorem clean to state or prove.* Rank \#7965. MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54D15. arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A space is fully normal if each open cover has an open star refinement. In a star refinement, each member together with all members meeting it lies in one original cover member.
+
+**Problem.** Stone's theorem says that every metric space is paracompact: every open cover has a locally finite open refinement. So every metric space has partitions of unity for every open cover.
+
+**How the definition helps.** Metric ball refinements give full normality, and Stone’s equivalence turns full normality into paracompactness for Hausdorff spaces. Every metric space is Hausdorff (our own). The partition-of-unity theorem for paracompact Hausdorff spaces gives a partition subordinate to each open cover (our own).
+
+**Wikipedia:** [Paracompact space](https://en.wikipedia.org/wiki/Paracompact_space). It says: “The proof that all metrizable spaces are fully normal is easy. When it was proved by A.H. Stone that for Hausdorff spaces full normality and paracompactness are equivalent, he implicitly proved that all metrizable spaces are paracompact.”
+
+**Sources:**
+
+- [Stone, A. H. (1948). Paracompactness and product spaces. Bulletin of the American Mathematical Society 54, 977–982.](https://doi.org/10.1090/S0002-9904-1948-09118-2)
+
+### Components outside compact sets define ends and Freudenthal's end compactification
+
+**Remember:** Compatible connected components outside growing compact sets K<sub>n</sub> define ends and Freudenthal's compactification.
+
+*Makes the theorem clean to state or prove.* Rank \#8004. MSC 54D40 (Remainders in general topology), 54D35, 55P57. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Given an exhaustion K₁ ⊆ K₂ ⊆ … of a space X by compact sets, an end of X is a nested sequence U₁ ⊇ U₂ ⊇ … where each U<sub>n</sub> is a connected component of X ∖ K<sub>n</sub>. Adding the space of ends yields the Freudenthal end compactification.
+
+**Problem.** The number and topology of ends do not depend on the chosen exhaustion; the end compactification is the maximal compactification with zero-dimensional remainder, and a finitely generated group has 0, 1, 2, or infinitely many ends (Freudenthal–Hopf, Stallings).
+
+**How the definition helps.** Quoting components outside every compact K<sub>n</sub> filters out all local wiggliness and counts purely the distinct connected routes to infinity (our own). Because any two compact exhaustions cofinally interleave each other, the resulting inverse limit of discrete component sets is canonical and automatically totally disconnected (our own).
+
+**Wikipedia:** [End (topology)](https://en.wikipedia.org/wiki/End_%28topology%29). It says: “the ends of a topological space are, roughly speaking, the connected components of the "ideal boundary" of the space. That is, each end represents a topologically distinct way to move to infinity within the space. Adding a point at each end yields a compactification of the original space, known as the end compactification.”
+
+**Sources:**
+
+- H. Freudenthal, Über die Enden topologischer Räume und Gruppen, Math. Z. 33 (1931)
+
+### Discretizing the dual builds the Bohr compactification of LCA groups
+
+**Remember:** Defining Bohr compactification universally lets Pontryagin duality build it by discretizing the character group.
+
+*True by definition. Confidence: medium.* Rank \#8041. MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 43A40, 22B05. arXiv math.GN, math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** The Bohr compactification of a topological group G is a continuous homomorphism b from G into a compact Hausdorff group. Every continuous homomorphism from G into a compact Hausdorff group must factor uniquely through b. The Pontryagin dual of a locally compact abelian group is its group of continuous homomorphisms to the circle, with the compact-open topology.
+
+**Problem.** Let G be a locally compact Hausdorff abelian group, and let H be its Pontryagin dual with the discrete topology. Then the dual of H, with the evaluation map from G, is the Bohr compactification of G.
+
+**How the definition helps.** A continuous homomorphism from G into a compact abelian group K dualizes to a homomorphism from the dual of K to H (our own). The dual of K is discrete, so this homomorphism is continuous, whatever the topology on H (our own). Dualizing back extends the map over the dual of H, uniquely because G has dense image there (our own). A compact target need not be abelian, but the closure of the image of G in it is abelian (our own).
+
+**Wikipedia:** [Pontryagin duality](https://en.wikipedia.org/wiki/Pontryagin_duality), [Bohr compactification](https://en.wikipedia.org/wiki/Bohr_compactification). It says: “is a morphism into a compact group which is easily shown to satisfy the requisite universal property.”
 
 **Sources:** none listed.
 
-### Bounded realcompact coordinates give compactness
+### Core-compactness characterizes all exponentiable topological spaces
 
-**Remember:** A space is realcompact if it embeds as a closed subset of a product of real lines, and pseudocompact if every continuous real function on it is bounded.
+**Remember:** Way-below open neighborhoods V ≪ U capture exactly the spaces Y for which (−) × Y preserves all quotient maps.
 
-*Rules out counterexamples.* MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9151. MSC 54D45 (Local compactness, σ-compactness), 18F60, 06B35. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** Open V is way below open U, written V ≪ U, if every open cover of U has a finite subfamily covering V. A space is core-compact if every point x in every open U has an open neighborhood V with V ≪ U.
+
+**Problem.** A space X is exponentiable exactly when it is core-compact. Exponentiable means that the functor X × (−) on topological spaces has a right adjoint, the function space Y ↦ Yˣ.
+
+**How the definition helps.** For core-compact X, the sets {f ∣ V ≪ f⁻¹(W)} generate a suitable topology on the continuous maps X → Y (our own). Here V ≪ f⁻¹(W) replaces the compact-open test that f sends a compact set into W (our own). The Day–Kelly theorem shows that X × (−) has a right adjoint exactly when X is core-compact (our own).
+
+**nLab:** [exponential law for spaces](https://ncatlab.org/nlab/show/exponential+law+for+spaces), [locally compact topological space](https://ncatlab.org/nlab/show/locally+compact+topological+space), [locally compact locale](https://ncatlab.org/nlab/show/locally+compact+locale). It says: “An object X of Top is exponentiable if and only if it is core-compact.”
+
+**Sources:**
+
+- [Karl H. Hofmann, Jimmie D. Lawson, The spectral theory of distributive continuous lattices, Trans. AMS 246 (1978) 285–310](https://doi.org/10.1090/S0002-9947-1978-0515540-7)
+- [J. M. E. Hyland, Function spaces in the category of locales, in: Continuous Lattices, Lecture Notes in Mathematics 871, Springer (1981) 264–281](https://doi.org/10.1007/BFb0089910)
+
+### Defining sober spaces as points of locales makes products sober
+
+**Remember:** Viewing sober spaces as points of locales makes sobriety a right-adjoint image, closed under products.
+
+*True by definition.* Rank \#9191. MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 18F70, 54B10. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** A space is sober if it is homeomorphic to the space of points of some locale. A locale is given by a frame, a complete lattice in which finite meets distribute over arbitrary joins. Its points are the maps to {0,1} preserving finite meets and arbitrary joins, with one open set {p ∣ p(a) = 1} per element a.
+
+**Problem.** Every product of sober spaces is sober.
+
+**How the definition helps.** Taking points is right adjoint to taking open sets, so it preserves products (our own). So a product of point spaces is the point space of the product locale, and hence sober (our own).
+
+**nLab:** [sober topological space](https://ncatlab.org/nlab/show/sober+topological+space). It says: “thus sober spaces are precisely those spaces that are the spaces of points of some locale”
+
+**Sources:** none listed.
+
+### Quasicomponents give compact Hausdorff component quotients clopen bases
+
+**Remember:** Grouping points by shared clopen sets matches connected components in compact Hausdorff spaces.
+
+*True by definition. Confidence: medium.* Rank \#9229. MSC 54D05 (Connected and locally connected spaces (general aspects)), 54B15. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** The quasicomponent of x is the set of points that lie in exactly the same clopen sets, sets both closed and open, as x.
+
+**Problem.** Collapse each connected component of a compact Hausdorff space to a point. The resulting quotient space has a basis of clopen sets.
+
+**How the definition helps.** In a compact Hausdorff space each quasicomponent is a connected component. So recording membership in each clopen set maps the quotient injectively into a product of two-point discrete spaces (our own). This map is continuous, so compactness makes it an embedding into the Hausdorff product (our own). Basic sets of the product fix finitely many coordinates and are clopen, so they give a clopen basis (our own).
+
+**Paper or page:** [Quasicomponent of Compact Hausdorff Space is Connected](https://proofwiki.org/wiki/Quasicomponent_of_Compact_Hausdorff_Space_is_Connected). It says: “Let C be a quasicomponent of ⟨X, τ⟩. Then C is connected.”
+
+**Sources:** none listed.
+
+### Regularity makes every H-closed Hausdorff space compact
+
+**Remember:** H-closed covers admit finitely many sets with dense union, which regularity upgrades to a finite subcover.
+
+*Rules out counterexamples.* Rank \#9993. MSC 54D25 (\`\`P-minimal'' and \`\`P-closed'' spaces). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A Hausdorff space is H-closed if every open cover has finitely many members whose closures cover the space.
+
+**Problem.** A regular Hausdorff H-closed space is compact.
+
+**How the definition helps.** Regularity gives an open cover whose members have closures inside members of the original cover (our own). H-closedness gives finitely many of these closures covering the space, so the matching original members form a finite subcover (our own). The unit interval with the rationals also made open is H-closed, not regular and not compact (our own).
+
+**Wikipedia:** [H-closed space](https://en.wikipedia.org/wiki/H-closed_space). It says: “Every regular Hausdorff H-closed space is compact.”
+
+**Sources:** none listed.
+
+### Pseudocompactness plus realcompactness forces compactness
+
+**Remember:** Bounding every real coordinate traps a closed subspace of ℝ<sup>I</sup> inside a Tychonoff cube, making it compact.
+
+*Rules out counterexamples.* Rank \#10693. MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A space is realcompact if it embeds as a closed subset of a product of real lines. A space is pseudocompact if every continuous real function on it is bounded.
 
@@ -2570,11 +2814,43 @@
 
 - [Edwin Hewitt, Rings of real-valued continuous functions. I (1948)](https://doi.org/10.1090/S0002-9947-1948-0026239-9)
 
-### Closed embeddings in powers of ℝ make products of realcompact spaces realcompact
+### Fréchet–Urysohn spaces keep every subspace sequential
 
-**Remember:** A space is realcompact when it is homeomorphic to a closed subspace of a product of copies of the real line.
+**Remember:** Requiring every closure point to be a sequence limit passes to subsets, making every subspace sequential.
 
-*True by definition.* MSC 54D60 (Realcompactness and realcompactification), 54B10. arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#11935. MSC 54D55 (Sequential spaces). arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A space is Fréchet–Urysohn if every point in the closure of a set is the limit of a sequence from that set. A space is sequential if a set is closed whenever it contains the limits of all its convergent sequences.
+
+**Problem.** A space is Fréchet–Urysohn exactly when all of its subspaces are sequential.
+
+**How the definition helps.** A sequence that reaches a closure point still converges in any subspace containing its terms and limit, so subspaces stay Fréchet–Urysohn and hence sequential (our own). Conversely, if x is in the closure of A but not in A, then A is not closed in the subspace A ∪ {x} (our own). Sequentiality there gives a sequence in A with a limit outside A, which can only be x (our own).
+
+**Wikipedia:** [Fréchet–Urysohn space](https://en.wikipedia.org/wiki/Fr%C3%A9chet%E2%80%93Urysohn_space). It says: “Every subspace of X is a sequential space.”
+
+**Sources:** none listed.
+
+### Defining perfect normality by zero sets makes it hereditary
+
+**Remember:** Making every closed set a continuous zero set restricts cleanly to keep every subspace perfectly normal.
+
+*True by definition.* Rank \#12183. MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54B05. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** Call a space perfectly normal if every closed set is a zero set, the set where some continuous real function is zero.
+
+**Problem.** Every subspace of a perfectly normal space is perfectly normal.
+
+**How the definition helps.** A closed set of a subspace A is A ∩ F with F closed in the whole space (our own). If F is the zero set of f, then A ∩ F is the zero set of f restricted to A (our own).
+
+**Wikipedia:** [Normal space](https://en.wikipedia.org/wiki/Normal_space). It says: “Equivalently, X is perfectly normal if and only if every closed set is the zero set of a continuous function.”
+
+**Sources:** none listed.
+
+### Closed embeddings in powers of ℝ keep realcompactness under products
+
+**Remember:** Defining realcompact spaces as closed subspaces of ℝᴵ makes products and closed subspaces realcompact immediately.
+
+*True by definition.* Rank \#12542. MSC 54D60 (Realcompactness and realcompactification), 54B10. arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Call a space realcompact if it is homeomorphic to a closed subspace of a product of copies of the real line.
 
@@ -2588,48 +2864,153 @@
 
 - [Edwin Hewitt, Rings of real-valued continuous functions. I (1948)](https://doi.org/10.1090/s0002-9947-1948-0026239-9)
 
-### Countable covers detect realcompactness
+### Maximal closed-set filters build the Wallman compactification of T₁ spaces
 
-**Remember:** A completely regular Hausdorff space is realcompact if every maximal family of continuous real zero sets with the finite intersection property meets when all countable subfamilies do.
+**Remember:** Using maximal closed-set filters as points yields a compact T₁ extension for any T₁ space, even non-Tychonoff ones.
 
-*True by definition.* MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12706. MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** A zero set is a set where a continuous real function vanishes. A z-ultrafilter is a maximal family of zero sets with the finite intersection property. A completely regular Hausdorff space is realcompact if every z-ultrafilter whose countable subfamilies all have common points has a common point.
+**Definition.** The Wallman extension of a space X has as points the maximal closed-set filters on X. A closed-set filter is a family of nonempty closed sets, closed under finite intersections and under taking larger closed sets. For each closed F, the set F\* of points containing F is closed, and these sets generate the closed sets.
 
-**Problem.** Assume the axiom of choice. A completely regular Hausdorff space in which every open cover has a countable subcover is realcompact.
+**Problem.** For any nonempty space with closed singletons, its Wallman extension is compact.
 
-**How the definition helps.** Suppose a z-ultrafilter has no common point, so the complements of its members form an open cover (our own). A countable subcover gives a countable subfamily with no common point (our own). So a z-ultrafilter whose countable subfamilies all have common points has a common point (our own). Hewitt’s theorem identifies this test with a closed embedding in a product of real lines (our own).
+**How the definition helps.** By Alexander’s subbase theorem, it is enough that basic closed sets F\* with the finite intersection property share a point (our own). Then the sets F themselves have the finite intersection property, because F\* ∩ G\* = (F ∩ G)\* and ∅\* is empty (our own). A maximal closed-set filter containing all these F is a point of every F\* (our own).
 
-**Paper or page:** [Characterizations of ℕ-compactness and realcompactness via ultrafilters in the absence of the axiom of choice](https://arxiv.org/abs/2408.01461v1). It says: “CMC implies that every Tychonoff Lindelöf space is realcompact.”
-
-**Sources:**
-
-- [Characterizations of ℕ-compactness and realcompactness via ultrafilters in the absence of the axiom of choice](https://arxiv.org/abs/2408.01461v1)
-- [Edwin Hewitt, Rings of real-valued continuous functions. I (1948)](https://doi.org/10.1090/S0002-9947-1948-0026239-9)
-
-### Proximity relations classify the compactifications of a Tychonoff space
-
-**Remember:** A compatible separated proximity classifies subset pairs as near or far like touching closures, keeps distinct points far, and has x ∈ cl(A) exactly when {x} is near A.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E05 (Proximity structures and generalizations), 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A proximity on a set says which pairs of subsets are near, and calls all other pairs far. Its axioms, which we omit, copy the properties of the relation 'the closures meet' in a compact Hausdorff space. A proximity is separated if distinct points are far, and compatible with a topology if x ∈ cl(A) exactly when {x} is near A.
-
-**Problem.** The Hausdorff compactifications of a Tychonoff space correspond one-to-one, up to equivalence, with the separated proximities compatible with its topology. Two sets are near exactly when their closures meet in the compactification.
-
-**How the definition helps.** A compactification gives a separated compatible proximity by calling two sets near when their closures meet in it. Smirnov’s theorem rebuilds a unique compactification, up to equivalence, from every separated compatible proximity (our own).
-
-**Wikipedia:** [Proximity space](https://en.wikipedia.org/wiki/Proximity_space). It says: “Given a compact Hausdorff space, there is a unique proximity space whose corresponding topology is the given topology: A is near B if and only if their closures intersect. More generally, proximities classify the compactifications”
+**Wikipedia:** [Wallman compactification](https://en.wikipedia.org/wiki/Wallman_compactification). It says: “The points of the Wallman compactification ωX of a space X are the maximal proper filters in the poset of closed subsets of X.”
 
 **Sources:**
 
-- [Wallace, A. D. (1941). Separation Spaces. Annals of Mathematics 42(3), 687–697.](https://doi.org/10.2307/1969257)
+- [Henry Wallman, Lattices and Topological Spaces (1938)](https://doi.org/10.2307/1968717)
+
+### Complete metrizability, not a fixed metric, makes Gδ subsets Polish
+
+**Remember:** Requiring only some complete metric lets Gδ subsets be re-metrized completely, keeping Polish spaces Gδ-closed.
+
+*Makes the theorem clean to state or prove.* Rank \#694. MSC 54E50 (Complete metric spaces), 54H05. arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A space is completely metrizable if at least one complete metric gives its topology, even when the metric in hand is not complete. For example, (0, 1) is homeomorphic to ℝ. A Polish space is a separable completely metrizable space.
+
+**Problem.** A subspace of a completely metrizable space is completely metrizable if and only if it is a Gδ set, a countable intersection of open sets. So open subsets of Polish spaces, and the irrational numbers, are Polish spaces.
+
+**How the definition helps.** Alexandrov's theorem says that the subspaces with a compatible complete metric are exactly the Gδ subsets (our own). Open sets are Gδ, the irrationals are Gδ because the rationals are countable, and subspaces of separable metric spaces are separable (our own).
+
+**Wikipedia:** [Polish space](https://en.wikipedia.org/wiki/Polish_space), [Completely metrizable space](https://en.wikipedia.org/wiki/Completely_metrizable_space). It says: “The space (0,1) ⊂ R, the open unit interval, is not a complete metric space with its usual metric inherited from R, but it is completely metrizable since it is homeomorphic to R.”
+
+**Sources:** none listed.
+
+### Gromov–Hausdorff distance compares compact metric spaces up to isometry
+
+**Remember:** Infimizing Hausdorff distance over all ambient isometric embeddings puts a complete metric on compact metric spaces.
+
+*Makes the theorem clean to state or prove.* Rank \#1986. MSC 54E45 (Compact (locally compact) metric spaces), 54E35, 54B20. arXiv math.MG, math.GN. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** The Gromov–Hausdorff distance d<sub>GH</sub>(X, Y) between two compact metric spaces is the infimum of the Hausdorff distances d<sub>H</sub>(f(X), g(Y)) over all metric spaces Z and isometric embeddings f: X → Z and g: Y → Z.
+
+**Problem.** Gromov–Hausdorff distance is a complete metric on isometry classes of compact metric spaces, and by Gromov's precompactness theorem a family is precompact if and only if its spaces have uniformly bounded diameters and ε-covering numbers.
+
+**How the definition helps.** Minimizing over all common ambient embeddings mods out arbitrary positions and gauges so distance zero means genuine isometry (our own). Uniform ε-net bounds then approximate spaces by finite graphs and yield convergent subsequences via diagonalization (our own).
+
+**Wikipedia:** [Gromov–Hausdorff convergence](https://en.wikipedia.org/wiki/Gromov%E2%80%93Hausdorff_convergence). It says: “This distance measures how far two compact metric spaces are from being isometric. If X and Y are two compact metric spaces, then dGH (X, Y) is defined to be the infimum of all numbers dH(f(X), g(Y)) for all (compact) metric spaces”
+
+**Sources:**
+
+- Mikhail Gromov, Metric Structures for Riemannian and Non-Riemannian Spaces (1999)
+- Dmitri Burago, Yuri Burago, and Sergei Ivanov, A Course in Metric Geometry (2001)
+
+### Gromov's four-point inequality captures large-scale negative curvature cleanly
+
+**Remember:** Relaxing the tree four-point law by an additive δ defines Gromov hyperbolicity, invariant under quasi-isometry.
+
+*Makes the theorem clean to state or prove.* Rank \#2657. MSC 54E35 (Metric spaces, metrizability), 54E40. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** With the Gromov product (y, z)<sub>x</sub> = (d(x, y) + d(x, z) − d(y, z))/2, a metric space X is δ-hyperbolic if (x, z)<sub>w</sub> ≥ min((x, y)<sub>w</sub>, (y, z)<sub>w</sub>) − δ for all x, y, z, w ∈ X (equivalently, geodesic triangles are thin in geodesic spaces).
+
+**Problem.** Gromov hyperbolicity is invariant under quasi-isometries of geodesic spaces, characterizes spaces whose asymptotic cones are real trees, and equips X with a canonical metrizable boundary at infinity ∂X.
+
+**How the definition helps.** Allowing a bounded additive slack δ replaces rigid Riemannian sectional curvature by a purely metric tree-approximation test that survives coarse distortions (our own). Proving the Morse lemma that quasi-geodesics stay close to geodesics carries the geometric load (our own).
+
+**Wikipedia:** [Hyperbolic metric space](https://en.wikipedia.org/wiki/Hyperbolic_metric_space). It says: “Gromov's definition of a hyperbolic metric space is then as follows: X is δ-hyperbolic if and only if all x,y,z,w∈X satisfy the four-point condition (x,z)w≥min⁡((x,y)w,(y,z)w)−δ”
+
+**Sources:**
+
+- Mikhail Gromov, Hyperbolic groups, in Essays in Group Theory (1987), 75–263
+- Martin R. Bridson and André Haefliger, Metric Spaces of Non-Positive Curvature (1999)
+
+### Quasi-isometries ignore bounded local noise to preserve large-scale geometry
+
+**Remember:** Allowing additive error alongside linear distortion makes large-scale metric geometry an equivalence relation.
+
+*Makes the theorem clean to state or prove.* Rank \#3431. MSC 54E40 (Special maps on metric spaces), 54E35. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A map f: X → Y between metric spaces is a quasi-isometry if there exist A ≥ 1 and B, C ≥ 0 such that A⁻¹ d(x, x') − B ≤ d(f(x), f(x')) ≤ A d(x, x') + B for all x, x' ∈ X and every point of Y lies within distance C of f(X).
+
+**Problem.** Quasi-isometry is an equivalence relation under which any two finite generating sets give quasi-isometric Cayley graphs, and by the Švarc–Milnor lemma a group acting properly cocompactly by isometries on a proper geodesic space is quasi-isometric to it.
+
+**How the definition helps.** Permitting bounded additive slack B and coarse surjectivity C erases micro-scale irregularities and discreteness while preserving growth, ends, and hyperbolicity (our own). Checking equivalence shifts the work to building a coarse inverse via the C-net property (our own).
+
+**Wikipedia:** [Quasi-isometry](https://en.wikipedia.org/wiki/Quasi-isometry). It says: “a quasi-isometry is a function between two metric spaces that respects large-scale geometry of these spaces and ignores their small-scale details. Two metric spaces are quasi-isometric if there exists a quasi-isometry between them.”
+
+**Sources:**
+
+- Mikhail Gromov, Asymptotic invariants of infinite groups (1993)
+- Pierre de la Harpe, Topics in Geometric Group Theory (2000)
+
+### Pseudometric families give uniform structures to completely regular spaces
+
+**Remember:** Generating entourages from pseudometric families shows uniformizable spaces are exactly completely regular ones.
+
+*Makes the theorem clean to state or prove.* Rank \#4884. MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** A space is completely regular if continuous functions separate points from closed sets. That is, for closed F and x ∉ F, some continuous f : X → \[0,1\] has f(x) = 0 and f = 1 on F. A pseudometric is a metric that may be zero on distinct points, and a family of pseudometrics generates a uniform structure (our own).
+
+**Problem.** A topological space has a compatible uniform structure if and only if it is completely regular.
+
+**How the definition helps.** Each continuous real f gives a pseudometric \|f(x) − f(y)\|, and together these generate a uniform structure (our own). Complete regularity puts a ball of these pseudometrics about each point inside each of its neighbourhoods, so this uniform structure induces the topology (our own). Conversely, every uniform structure comes from a family of pseudometrics (our own). If a ball B(x,r) of such a pseudometric d misses F, then min(1, d(x,·)/r) separates x from F (our own).
+
+**Wikipedia:** [Uniformizable space](https://en.wikipedia.org/wiki/Uniformizable_space), [Uniform space](https://en.wikipedia.org/wiki/Uniform_space). It says: “Showing that a space is uniformizable is much simpler than showing it is metrizable. In fact, uniformizability is equivalent to a common separation axiom: A topological space is uniformizable if and only if it is completely regular.”
+
+**Sources:** none listed.
+
+### Countable entourage bases characterize metrizable Hausdorff uniformities
+
+**Remember:** Defining metrizable uniformities via metric entourages makes Hausdorff uniformities metrizable iff countably based.
+
+*Makes the theorem clean to state or prove.* Rank \#4924. MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A uniformity describes closeness by entourages, which are sets of pairs of points. A base is a family of entourages such that every entourage contains one of them. A uniformity is metrizable if, for some metric d, the sets of pairs with d(x,y) &lt; ε form a base.
+
+**Problem.** A Hausdorff uniformity, one whose entourages share only the pairs (x, x), is metrizable exactly when it has a countable base.
+
+**How the definition helps.** A metric gives the countable base of sets with d(x,y) &lt; 1/n (our own). The uniform metrization theorem gives the converse for a Hausdorff uniformity (our own). The test concerns the uniformity, not its topology, and a metrizable topology can carry a uniformity that is not metrizable.
+
+**Paper or page:** [Uniform Space whose Topology is Metrizable is not necessarily Metrizable](https://proofwiki.org/wiki/Uniform_Space_whose_Topology_is_Metrizable_is_not_necessarily_Metrizable). It says: “Then it is not necessarily the case that 𝒰 is itself a metrizable uniformity.”
+
+**Sources:** none listed.
+
+### Hyperconvexity of closed balls characterizes injective metric spaces
+
+**Remember:** Requiring pairwise-meeting closed balls to share a point characterizes metric spaces that extend all 1-Lipschitz maps.
+
+*True by definition.* Rank \#4961. MSC 54E35 (Metric spaces, metrizability), 54E40. arXiv math.MG, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A metric space X is hyperconvex if every family of closed balls B(x<sub>i</sub>, r<sub>i</sub>) satisfying d(x<sub>i</sub>, x<sub>j</sub>) ≤ r<sub>i</sub> + r<sub>j</sub> has nonempty total intersection. It is injective if every 1-Lipschitz map from a subspace A ⊆ Y into X extends to a 1-Lipschitz map on Y.
+
+**Problem.** By the Aronszajn–Panitchpakdi theorem, a metric space is injective if and only if it is hyperconvex, and every metric space embeds isometrically into a unique minimal injective hull (tight span).
+
+**How the definition helps.** Extending a 1-Lipschitz map one point y at a time requires choosing f(y) inside the intersection of closed balls B(f(a), d(a, y)) whose pairwise distance bounds match the triangle inequality automatically (our own). Hyperconvexity guarantees that intersection is nonempty, so Zorn's lemma completes the extension (our own).
+
+**Wikipedia:** [Injective metric space](https://en.wikipedia.org/wiki/Injective_metric_space). It says: “hyperconvexity involves the intersection properties of closed balls in the space, while injectivity involves the isometric embeddings of the space into larger spaces. However it is a theorem of Aronszajn &amp; Panitchpakdi (1956) that these two different types of definitions are equivalent.”
+
+**Sources:**
+
+- Nachman Aronszajn and Prom Panitchpakdi, Extension of uniformly continuous transformations and hyperconvex metric spaces, Pacific J. Math. 6 (1956), 405–439
+- John R. Isbell, Six theorems about injective metric spaces, Comment. Math. Helv. 39 (1964), 65–76
 
 ### Cauchy ultrafilters make complete totally bounded uniform spaces compact
 
-**Remember:** A uniform space is complete if every Cauchy filter converges and totally bounded if every ultrafilter is Cauchy, meaning it contains some A with A×A ⊆ U for each entourage U.
+**Remember:** Total boundedness makes every ultrafilter Cauchy, so completeness instantly forces every ultrafilter to converge.
 
-*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54D30, 54A20. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5803. MSC 54E15 (Uniform structures and generalizations), 54D30, 54A20. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A filter on a uniform space is Cauchy if, for every entourage U, it contains a U-small set A, one with A×A ⊆ U. The space is complete if every Cauchy filter converges. It is totally bounded if every ultrafilter is Cauchy.
 
@@ -2641,11 +3022,101 @@
 
 **Sources:** none listed.
 
-### Closeness under ultrametric pseudometrics is an equivalence relation at every scale
+### Asking for Hausdorff makes the completion of a uniform space universal
 
-**Remember:** An ultrametric pseudometric is a symmetric function d ≥ 0 with d(x,x) = 0, allowing d(x,y) = 0 for distinct points, that obeys d(x,z) ≤ max(d(x,y), d(y,z)).
+**Remember:** Requiring unique filter limits makes uniform completion a universal extension for uniformly continuous maps.
 
-*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54E35. arXiv math.GN, math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#6574. MSC 54E15 (Uniform structures and generalizations), 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** A Hausdorff completion of a uniform space X is a complete Hausdorff uniform space with a dense map from X. The map induces the uniformity of X. Complete means every Cauchy filter converges, and Hausdorff means each convergent filter has exactly one limit.
+
+**Problem.** Every uniformly continuous map from X to a complete Hausdorff uniform space factors in exactly one way through a Hausdorff completion X̄ of X. So complete Hausdorff uniform spaces form a reflective subcategory of the category of uniform spaces.
+
+**How the definition helps.** Extend a map by sending each new point to the limit of the image of a Cauchy filter from X (our own). Completeness of the target makes that limit exist, and Hausdorffness makes it unique (our own). Without Hausdorff, a constant map from ℚ to an indiscrete two-point space extends to ℝ with either value at √2 (our own).
+
+**nLab:** [uniform space](https://ncatlab.org/nlab/show/uniform+space). It says: “In short, the category of complete Hausdorff uniform spaces is a reflective subcategory of Unif.”
+
+**Sources:**
+
+- [Nicolas Bourbaki, General Topology, Chapter II: Uniform structures, Springer (1971, 1995)](https://doi.org/10.1007/978-3-642-61701-0)
+
+### Modulo meager sets, almost-open sets form a σ-algebra for the Baire property
+
+**Remember:** Allowing a meager symmetric difference from an open set gives the Baire-property sets a σ-algebra containing all Borel sets.
+
+*True by definition.* Rank \#6610. MSC 54E52 (Baire category, Baire spaces), 54H05, 26A21. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A subset A of a topological space X has the property of Baire (is almost open) if there exists an open set U ⊆ X such that the symmetric difference A △ U is meager (a countable union of nowhere dense sets).
+
+**Problem.** The subsets with the property of Baire form the smallest σ-algebra containing all open sets and all meager sets (hence all Borel sets), yielding Pettis's theorem and automatic continuity of Baire-measurable group homomorphisms.
+
+**How the definition helps.** Quotienting out meager sets turns open sets—which are not closed under complements or countable intersections—into a full σ-algebra cleanly, since closures differ from opens by nowhere dense boundaries (our own). Applying the Baire category theorem to open approximations then drives Pettis's theorem (our own).
+
+**Wikipedia:** [Property of Baire](https://en.wikipedia.org/wiki/Property_of_Baire). It says: “A subset A of a topological space X has the property of Baire (Baire property, named after René-Louis Baire), or is called an almost open set, if it differs from an open set by a meager set; that is, if there is an open set U⊆X such that A△U is meager (where △ denotes the symmetric difference).”
+
+**Sources:**
+
+- John C. Oxtoby, Measure and Category (1980)
+- Alexander S. Kechris, Classical Descriptive Set Theory (1995)
+
+### Compact Hausdorff spaces carry a unique compatible uniform structure
+
+**Remember:** On compact Hausdorff spaces, all diagonal neighborhoods form the sole uniformity, making continuous maps uniform.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7270. MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A uniformity, also called a uniform structure, on X is a filter of entourages, relations on X that say which pairs are close. Each entourage contains the diagonal, its inverse is again an entourage, and it contains V ∘ V for some entourage V.
+
+**Problem.** A compact Hausdorff space has exactly one uniform structure that gives its topology, and it is complete in it. So uniform continuity and completeness there depend only on the topology.
+
+**How the definition helps.** On a compact Hausdorff space the neighbourhoods of the diagonal in X × X form the only compatible uniformity, so the topology fixes it (our own). Compactness gives each Cauchy filter a cluster point, and the V ∘ V axiom makes that point a limit (our own).
+
+**Wikipedia:** [Uniform space](https://en.wikipedia.org/wiki/Uniform_space). It says: “In fact, for a compact Hausdorff space X the set of all neighbourhoods of the diagonal in X × X form the unique uniformity compatible with the topology.”
+
+**Sources:** none listed.
+
+### Uniform ball-halving bounds define doubling spaces for Assouad's embedding
+
+**Remember:** Bounding how many half-radius balls cover any ball defines doubling spaces and embeds snowflakes into ℝ<sup>d</sup>.
+
+*Makes the theorem clean to state or prove.* Rank \#7304. MSC 54E35 (Metric spaces, metrizability), 54E40. arXiv math.MG, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A metric space (X, d) is doubling if there is a constant M &gt; 0 such that every ball B(x, r) can be covered by at most M balls of radius r/2.
+
+**Problem.** By Assouad's embedding theorem, for every doubling metric space (X, d) and every 0 &lt; ε &lt; 1, the snowflaked metric space (X, d<sup>ε</sup>) admits a bi-Lipschitz embedding into some Euclidean space ℝ<sup>d</sup>.
+
+**How the definition helps.** A scale-invariant covering bound M captures finite-dimensional geometry without coordinates, measures, or manifold charts (our own). Constructing the bi-Lipschitz map shifts the hard work to multiscale separated nets and colorings at dyadic scales (our own).
+
+**Wikipedia:** [Doubling space](https://en.wikipedia.org/wiki/Doubling_space). It says: “a metric space X with metric d is said to be doubling if there is some doubling constant M &gt; 0 such that for any x ∈ X and r &gt; 0, it is possible to cover the ball B(x, r) = {y \| d(x, y) &lt; r} with the union of at most M balls of radius r/2.”
+
+**Sources:**
+
+- Patrice Assouad, Plongements lipschitziens dans ℝⁿ, Bull. Soc. Math. France 111 (1983), 429–448
+- Juha Heinonen, Lectures on Analysis on Metric Spaces (2001)
+
+### Coarse structures dualize uniformities to axiomatize large-scale geometry
+
+**Remember:** Axiomatizing controlled subsets of X × X mirrors uniform entourages to capture large-scale geometry without metrics.
+
+*Makes the theorem clean to state or prove.* Rank \#8467. MSC 54E15 (Uniform structures and generalizations), 54E35. arXiv math.MG, math.GN. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A coarse structure on a set X is a collection of subsets (entourages) of X × X containing the diagonal and closed under subsets, finite unions, inverses, and relational composition, encoding which pairs of points stay uniformly close at large scale.
+
+**Problem.** Coarse structures provide a metric-free framework in which boundedness, coarse equivalence, asymptotic dimension, and Higson coronas behave functorially across both metric and non-metrizable spaces.
+
+**How the definition helps.** Replacing small entourages that shrink toward the diagonal by large controlled entourages turns Roe's coarse geometry into the exact large-scale dual of Weil's uniform spaces (our own). Extracting invariants such as coarse cohomology carries the geometric work (our own).
+
+**Wikipedia:** [Coarse structure](https://en.wikipedia.org/wiki/Coarse_structure). It says: “a coarse structure on a set X is a collection of subsets of the cartesian product X × X with certain properties which allow the large-scale structure of metric spaces and topological spaces to be defined. ... Properly, a coarse structure is not the large-scale analog of a topological structure, but of a uniform structure.”
+
+**Sources:**
+
+- John Roe, Lectures on Coarse Geometry (2003)
+
+### Strong triangle inequality turns ultrametric closeness into equivalence classes
+
+**Remember:** Replacing d ≤ d₁ + d₂ by d ≤ max(d₁, d₂) turns every ε-closeness relation into an equivalence partition.
+
+*True by definition.* Rank \#9264. MSC 54E15 (Uniform structures and generalizations), 54E35. arXiv math.GN, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An ultrametric pseudometric on X is a symmetric function d ≥ 0 on pairs of points with d(x,x) = 0. It satisfies the strong triangle inequality d(x,z) ≤ max(d(x,y), d(y,z)). Distinct points may have distance 0.
 
@@ -2659,111 +3130,11 @@
 
 - [Daniel Windisch, Equivalent characterizations of non-Archimedean uniform spaces, arXiv:2111.09722v1 (2021)](https://arxiv.org/abs/2111.09722v1)
 
-### Describing uniformities by pseudometrics gives every uniform space a separated quotient
-
-**Remember:** A pseudometric uniformity uses basic entourages of finitely many bounds d(x,y) &lt; ε, and is separated when every pair of distinct points has positive distance in some pseudometric.
-
-*True by definition. Confidence: medium.* MSC 54E15 (Uniform structures and generalizations), 54B15. arXiv math.GN. Level 3: graduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** Here a uniformity on X is given by a family of pseudometrics, and its basic entourages impose finitely many bounds d(x,y) &lt; ε. The space is separated if each pair of distinct points has positive distance in some pseudometric of the family.
-
-**Problem.** Every uniform space has a separated quotient that is universal. Each uniformly continuous map into a separated uniform space factors uniquely through it.
-
-**How the definition helps.** Identify points that have distance zero in every pseudometric of the family (our own). The triangle inequality makes each pseudometric well defined on classes, so the quotient is separated (our own). A uniformly continuous map into a separated space sends identified points to one point, so it factors uniquely and uniformly continuously through the quotient (our own). Every uniformity is given by such a family, so this covers all uniform spaces.
-
-**nLab:** [uniform space](https://ncatlab.org/nlab/show/uniform+space). It says: “Every uniform space embeds uniformly in a product of pseudometric spaces.”
-
-**Sources:** none listed.
-
-### Diagonal entourages make continuous maps on compact Hausdorff domains uniformly continuous
-
-**Remember:** On a compact Hausdorff space X, entourages are the neighborhoods of the diagonal {(x,x)} in X × X, and f is uniformly continuous if (f × f)⁻¹ pulls entourages back to entourages.
-
-*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54D30. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The uniformity of a compact Hausdorff space X has as entourages exactly the neighbourhoods of the diagonal in X × X. The diagonal is the set of pairs (x, x). A map f is uniformly continuous if (f × f)⁻¹ of every entourage is an entourage.
-
-**Problem.** Give a compact Hausdorff space its unique uniformity that induces its topology. Then every continuous map from it to a uniform space is uniformly continuous.
-
-**How the definition helps.** Entourages of the domain are just neighbourhoods of the diagonal, and continuity pulls those back from the target (our own). Every target entourage contains an open neighbourhood of the diagonal (our own). Its preimage under f × f is open and contains the source diagonal, so it is an entourage (our own).
-
-**nLab:** [uniform space](https://ncatlab.org/nlab/show/uniform+space). It says: “It follows then that if X, Y are uniform spaces with X compact Hausdorff and if f: X → Y is continuous, then f is uniformly continuous.”
-
-**Sources:** none listed.
-
-### Finite uniform subcovers make compact uniform spaces totally bounded
-
-**Remember:** A cover is uniform if one entourage U puts every point's U-ball inside some member, and a uniform space is totally bounded when every uniform cover has a finite subcover.
-
-*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54D30. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A cover is uniform if a single entourage U makes the U-ball around each point fit inside some member. Here a space is totally bounded if every uniform cover has a finite subcover.
-
-**Problem.** Every compact uniform space is totally bounded.
-
-**How the definition helps.** Each point's U-ball is a neighbourhood inside some member, so the interiors of the members form an open cover (our own). Compactness gives finitely many interiors covering the space, and their members form a finite subcover.
-
-**nLab:** [totally bounded space](https://ncatlab.org/nlab/show/totally+bounded+space). It says: “A uniform space X is totally bounded if every uniform cover of X has a finite subcover.”
-
-**Sources:** none listed.
-
-### Metric topologies can hide nonmetrizable uniformities
-
-**Remember:** A uniformity of point-pair entourages is metrizable when for some metric d the sets {(x,y) : d(x,y) &lt; ε} form a base, so every entourage contains one.
-
-*Makes the theorem clean to state or prove.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A uniformity describes closeness by entourages, which are sets of pairs of points. A base is a family of entourages such that every entourage contains one of them. A uniformity is metrizable if, for some metric d, the sets of pairs with d(x,y) &lt; ε form a base.
-
-**Problem.** A Hausdorff uniformity, one whose entourages share only the pairs (x, x), is metrizable exactly when it has a countable base.
-
-**How the definition helps.** A metric gives the countable base of sets with d(x,y) &lt; 1/n (our own). The uniform metrization theorem gives the converse for a Hausdorff uniformity (our own). The test concerns the uniformity, not its topology, and a metrizable topology can carry a uniformity that is not metrizable.
-
-**Paper or page:** [Uniform Space whose Topology is Metrizable is not necessarily Metrizable](https://proofwiki.org/wiki/Uniform_Space_whose_Topology_is_Metrizable_is_not_necessarily_Metrizable). It says: “Then it is not necessarily the case that 𝒰 is itself a metrizable uniformity.”
-
-**Sources:** none listed.
-
-### Product Cauchy tests are coordinatewise
-
-**Remember:** A net is Cauchy if for any entourage U all pairs from some index on are U-close, and product basic entourages restrict finitely many coordinates by one entourage each.
-
-*True by definition.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A net is Cauchy if, for each entourage U, all pairs of terms are U-close from some index on. The product uniformity has basic entourages that impose one entourage condition on each of finitely many coordinates.
-
-**Problem.** A net in a product of uniform spaces is Cauchy exactly when each coordinate net is Cauchy.
-
-**How the definition helps.** A basic product entourage tests only finitely many coordinates, and each gives a starting index (our own). Directedness gives one index above all of them, after which every test holds (our own). Conversely, each projection is uniformly continuous, so the coordinate nets of a Cauchy net are Cauchy (our own).
-
-**Paper or page:** [Lebesgue Property and G-completeness in Generalized Quasi-uniform Spaces](https://arxiv.org/abs/2311.02325v1). It says: “Then a net (Rₙ)₍ₙ∈D₎ in X is Cauchy if and only if for each i ∈ I, the net (πᵢ(Rₙ))₍ₙ∈D₎ in Xᵢ is Cauchy.”
-
-**Sources:**
-
-- [Lebesgue Property and G-completeness in Generalized Quasi-uniform Spaces](https://arxiv.org/abs/2311.02325v1)
-
-### Uniform scales become partitions
-
-**Remember:** A uniformity is non-Archimedean if every entourage contains an equivalence-relation entourage, and a cover is uniform if some entourage U puts each point's U-neighbors in one set.
-
-*True by definition.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A uniformity is non-Archimedean if every entourage contains an entourage that is an equivalence relation. A cover is uniform if, for some entourage U, the U-neighbours of each point fit inside one member.
-
-**Problem.** A uniformity is non-Archimedean exactly when every uniform cover has a finer uniform cover made of disjoint blocks.
-
-**How the definition helps.** The classes of an entourage that is an equivalence relation form a uniform partition (our own). Conversely, the relation 'in the same block' of a uniform partition is an equivalence relation and an entourage (our own). The usual translation between uniform covers and entourages makes these partitions refine every uniform cover, and these relations lie inside every entourage (our own).
-
-**Paper or page:** [Equivalent characterizations of non-Archimedean uniform spaces](https://arxiv.org/abs/2111.09722v1). It says: “The maps in remark 2.1.1 restrict to bijections of non-Archimedean diagonal uniformities and covering uniformities having a basis consisting of partitions.”
-
-**Sources:**
-
-- [Equivalent characterizations of non-Archimedean uniform spaces](https://arxiv.org/abs/2111.09722v1)
-
 ### Short maps and infinite distances make the category of metric spaces complete
 
-**Remember:** A Lawvere metric assigns each ordered pair a distance d(x,y) ∈ \[0, ∞\] with d(x,x) = 0 and d(x,z) ≤ d(x,y) + d(y,z), and a short map satisfies d(f(x),f(y)) ≤ d(x,y).
+**Remember:** Allowing ∞ and asymmetry in Lawvere metrics with short maps gives Met arbitrary products and all limits.
 
-*Rules out counterexamples.* MSC 54E35 (Metric spaces, metrizability), 54E40, 18D20. arXiv math.CT, math.MG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#9307. MSC 54E35 (Metric spaces, metrizability), 54E40, 18D20. arXiv math.CT, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Lawvere metric on X assigns to each ordered pair a distance d(x,y) in \[0,∞\], where ∞ is allowed. It satisfies d(x,x) = 0 and d(x,z) ≤ d(x,y) + d(y,z). A short map f satisfies d(f(x),f(y)) ≤ d(x,y) for every pair.
 
@@ -2777,47 +3148,179 @@
 
 - [F. William Lawvere, Metric spaces, generalized logic, and closed categories, Rendiconti del Seminario Matematico e Fisico di Milano 43 (1973) 135–166](https://doi.org/10.1007/BF02924844)
 
-### Generalized ordered spaces are subspaces of ordered spaces, by an embedding theorem
+### Regular developable spaces define Moore spaces at the edge of metrization
 
-**Remember:** A generalized ordered space is totally ordered Hausdorff with a subbasis of open upper and lower sets; a linearly ordered topological space takes the open-ray order topology.
+**Remember:** Combining regularity with a countable open-cover development isolates Moore spaces at the metrization threshold.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54C25. arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9347. MSC 54E30 (Moore spaces), 54E18. arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A generalized ordered space is a totally ordered Hausdorff space whose topology has a subbasis of open upper and lower sets. A linearly ordered topological space carries the order topology, generated by the open rays.
+**Definition.** A Moore space is a regular Hausdorff topological space that is developable, meaning it admits a countable sequence of open covers whose stars at each point separate the point from any closed set not containing it.
 
-**Problem.** The generalized ordered spaces are exactly the subspaces of linearly ordered topological spaces, with the induced order.
+**Problem.** Every metrizable space is a Moore space, a Moore space is metrizable if and only if it is collectionwise normal (Bing), and whether every normal Moore space is metrizable is independent of ZFC (Fleissner–Nyikos).
 
-**How the definition helps.** An open ray meets a subspace in an open upper or lower set, so every subspace of a linearly ordered space is a generalized ordered space (our own). The embedding theorem gives the converse: each generalized ordered space embeds, in order and in topology, in a linearly ordered space.
+**How the definition helps.** Splitting metrizability into regularity plus a development isolates exactly the topological power of shrinking balls without requiring a triangle inequality (our own). The hard work shifts to set-theoretic normality obstructions such as the Moore plane and product-measure axioms (our own).
 
-**Paper or page:** [GO-Space Embeds Densely into Linearly Ordered Space](https://proofwiki.org/wiki/GO-Space_Embeds_Densely_into_Linearly_Ordered_Space). It says: “there is a linearly ordered space (X, ⪯′, τ′) and a mapping from Y to X which is a order embedding and a topological embedding.”
-
-**Sources:**
-
-- [ProofWiki, GO-Space Embeds Densely into Linearly Ordered Space](https://proofwiki.org/wiki/GO-Space_Embeds_Densely_into_Linearly_Ordered_Space)
-
-### Metric continua with exactly two non-cut points are arcs
-
-**Remember:** A continuum is a nonempty compact connected metric space, and its cut points disconnect it when removed while its non-cut points leave it connected.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F15 (Continua and generalizations), 54F50. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A cut point of a connected space is a point whose removal leaves it disconnected, and a non-cut point leaves it connected. A continuum here is a nonempty compact connected metric space.
-
-**Problem.** Every continuum with more than one point has at least two non-cut points. A continuum with exactly two non-cut points is homeomorphic to \[0, 1\].
-
-**How the definition helps.** With exactly two non-cut points a and b, every other point is a cut point that separates a from b (our own). Order the points by which one separates the other from a, which gives a linear order that induces the topology (our own). A separable, connected, compact linear order with two end points is isomorphic to \[0, 1\] (our own). The first claim is Moore's non-cut point theorem (our own).
-
-**Wikipedia:** [Cut point](https://en.wikipedia.org/wiki/Cut_point), [Continuum (topology)](https://en.wikipedia.org/wiki/Continuum_%28topology%29). It says: “Every continuum with exactly two noncut-points is homeomorphic to the unit interval.”
+**Wikipedia:** [Moore space (topology)](https://en.wikipedia.org/wiki/Moore_space_%28topology%29). It says: “a Moore space is a developable regular Hausdorff space. ... Moore spaces are generally interesting in mathematics because they may be applied to prove interesting metrization theorems.”
 
 **Sources:**
 
-- [Moore, R. L. (1920). Concerning simple continuous curves. Transactions of the American Mathematical Society 21, 333–347.](https://doi.org/10.1090/s0002-9947-1920-1501148-4)
+- R. L. Moore, Foundations of Point Set Theory (1932)
+- Franklin D. Tall, Normality versus collectionwise normality, in Handbook of Set-Theoretic Topology (1984)
 
-### Covering dimension n gives an embedding in Euclidean space of dimension 2n+1
+### Developments of open covers bridge metrizability and generalized metric spaces
 
-**Remember:** A space has covering dimension at most n when every finite open cover has an open refinement of order at most n + 1, putting each point in at most n + 1 sets.
+**Remember:** A countable sequence of open covers separating points from closed sets defines developable spaces cleanly.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F45 (Dimension theory in general topology), 54C25. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#10020. MSC 54E18 (p-spaces, M-spaces, σ-spaces, etc.), 54E30. arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A development for a topological space X is a countable collection F<sub>1</sub>, F<sub>2</sub>, … of open covers of X such that for every closed set C and point p ∉ C, some cover F<sub>j</sub> has no member containing p that meets C. A space admitting a development is called developable.
+
+**Problem.** Every developable space admits a nested development (Vickery's theorem), and a topological space is metrizable if and only if it is developable and collectionwise normal (Bing's theorem).
+
+**How the definition helps.** Encoding shrinking neighborhoods through a countable sequence of open covers mimics balls of radius 1/n without a distance function (our own). Intersecting earlier covers upgrades any development to a nested one, while Bing's metrization theorem isolates collectionwise normality as the exact extra ingredient needed for a metric (our own).
+
+**Wikipedia:** [Development (topology)](https://en.wikipedia.org/wiki/Development_%28topology%29). It says: “A development for X is a countable collection F1,F2,… of open coverings of X, such that for any closed subset C⊂X and any point p in the complement of C, there exists a cover Fj such that no element of Fj which contains p intersects C. A space with a development is called developable.”
+
+**Sources:**
+
+- R. H. Bing, Metrization of topological spaces, Canad. J. Math. 3 (1951), 175–186
+- Gary Gruenhage, Generalized metric spaces, in Handbook of Set-Theoretic Topology (1984)
+
+### Menger metric convexity yields geodesics in complete spaces without coordinates
+
+**Remember:** Requiring a between-point with d(x, z) + d(z, y) = d(x, y) forces metric segments in every complete metric space.
+
+*Makes the theorem clean to state or prove.* Rank \#10055. MSC 54E45 (Compact (locally compact) metric spaces), 54E35, 51K05. arXiv math.MG, math.GN. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** A metric space (X, d) is Menger-convex if for every pair of distinct points x, y ∈ X there exists a third point z ∈ X ∖ {x, y} satisfying the triangle equality d(x, z) + d(z, y) = d(x, y).
+
+**Problem.** By Menger's convexity theorem, every two points in a complete Menger-convex metric space are joined by an isometric copy of the real interval \[0, d(x, y)\].
+
+**How the definition helps.** Asking only for a single between-point replaces vector-space linear combinations with pure distance equality (our own). Completeness then lets transfinite or dyadic bisection of between-points close up into a continuous isometric geodesic (our own).
+
+**Wikipedia:** [Convex metric space](https://en.wikipedia.org/wiki/Convex_metric_space). It says: “A point z in X is said to be between x and y if all three points are distinct, and d(x,z)+d(z,y)=d(x,y), that is, the triangle inequality becomes an equality. A metric space is called convex (or Menger-convex or M-convex) if, for any two distinct points x and y in X, there exists a third point z in X lying between x and y.”
+
+**Sources:**
+
+- Karl Menger, Untersuchungen über allgemeine Metrik, Math. Ann. 100 (1928), 75–163
+- Athanase Papadopoulos, Metric Spaces, Convexity and Non-Positive Curvature (2005)
+
+### Set-to-set nearness axioms generalize topologies and uniformities in one frame
+
+**Remember:** Axiomatizing nearness directly between subsets generalizes point-to-set closure to unify topologies and uniformities.
+
+*Makes the theorem clean to state or prove.* Rank \#11546. MSC 54E17 (Nearness spaces), 54E05. arXiv math.GN. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** A nearness (or proximity) structure axiomatizes when subsets or collections of subsets of X are near to one another, extending point-to-set closure to set-to-set nearness subject to symmetry, nonempty-set, intersection, union, and strong separation axioms.
+
+**Problem.** Nearness structures form a topological category containing symmetric topological spaces, proximity spaces, and uniform spaces as full subcategories, in which completions correspond to maximal near collections (clusters).
+
+**How the definition helps.** Replacing point-to-set adherence by set-to-set nearness captures uniform and compactification data directly in the axioms without choosing metrics (our own). Recovering the induced topology takes x ∈ cl(A) iff {x} is near A, while the hard work shifts to classifying clusters and strict extensions (our own).
+
+**Wikipedia:** [Proximity space](https://en.wikipedia.org/wiki/Proximity_space). It says: “In topology, a proximity space, also called a nearness space, is an axiomatization of the intuitive notion of "nearness" that applies set-to-set, as opposed to the better-known point-to-set notion that characterizes topological spaces.”
+
+**Sources:**
+
+- Horst Herrlich, A concept of nearness, General Topology and Its Applications 4 (1974), 191–212
+- S. A. Naimpally and B. D. Warrack, Proximity Spaces (1970)
+
+### Countable networks define cosmic spaces as continuous separable-metric images
+
+**Remember:** Relaxing a countable open base to a countable network characterizes continuous images of separable metric spaces.
+
+*True by definition.* Rank \#11574. MSC 54E20 (Stratifiable spaces, cosmic spaces, etc.), 54E35. arXiv math.GN. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A network for a topological space X is a family of subsets (not necessarily open) such that every open set is a union of members of the family. A regular T<sub>1</sub> space is cosmic if it is the continuous image of a separable metric space, equivalently if it has a countable network.
+
+**Problem.** Cosmic spaces are hereditarily separable, hereditarily Lindelöf, and closed under subspaces and countable products, providing the natural countable-network class strictly wider than separable metrizable spaces.
+
+**How the definition helps.** Dropping openness from the members of a countable base preserves how continuous surjections carry bases forward into networks while staying invariant under arbitrary subspaces and countable products (our own). Rebuilding a separable metric preimage from a countable network carries the work via a finer topology (our own).
+
+**Wikipedia:** [Cosmic space](https://en.wikipedia.org/wiki/Cosmic_space). It says: “a cosmic space is any topological space that is a continuous image of some separable metric space. Equivalently (for regular T1 spaces but not in general), a space is cosmic if and only if it has a countable network; namely a countable collection of subsets of the space such that any open set is the union of a subcollection of these sets.”
+
+**Sources:**
+
+- Ernest Michael, ℵ₀-spaces, J. Math. Mech. 15 (1966), 983–1002
+- Gary Gruenhage, Generalized metric spaces, in Handbook of Set-Theoretic Topology (1984)
+
+### Menger covering selection generalizes σ-compactness via finite diagonal picks
+
+**Remember:** Picking finitely many sets from each cover in any sequence defines Menger spaces, cleanly generalizing σ-compactness.
+
+*Makes the theorem clean to state or prove.* Rank \#11964. MSC 54E18 (p-spaces, M-spaces, σ-spaces, etc.), 54D20. arXiv math.GN. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A topological space X is a Menger space if for every sequence of open covers U<sub>1</sub>, U<sub>2</sub>, … of X there exist finite subfamilies F<sub>n</sub> ⊂ U<sub>n</sub> such that the union ⋃<sub>n</sub> F<sub>n</sub> covers X.
+
+**Problem.** Every σ-compact space is Menger and every Menger space is Lindelöf, and by Hurewicz's theorem a metrizable space is Menger if and only if every continuous image of it in Baire space ω<sup>ω</sup> is not dominating.
+
+**How the definition helps.** Replacing a single cover's countable subcover with a diagonal finite choice across infinitely many covers captures σ-compactness combinatorially without naming compact pieces (our own). The hard work moves to characterizing Menger spaces via topological games and bounding cardinals in ω<sup>ω</sup> (our own).
+
+**Wikipedia:** [Menger space](https://en.wikipedia.org/wiki/Menger_space). It says: “A Menger space is a space in which for every sequence of open covers 𝒰1,𝒰2,… of the space there are finite sets ℱ1⊂𝒰1,ℱ2⊂𝒰2,… such that the family ℱ1∪ℱ2∪⋯ covers the space.”
+
+**Sources:**
+
+- Karl Menger, Einige Überdeckungssätze der Punktmengenlehre, Sitzungsber. Akad. Wiss. Wien 133 (1924), 421–444
+- Witold Hurewicz, Über eine Verallgemeinerung des Borelschen Theorems, Math. Z. 24 (1925), 401–421
+
+### Bitopologies pair asymmetric quasimetric opens to restore Urysohn separation
+
+**Remember:** Keeping both forward and conjugate topologies (X, σ, τ) restores Urysohn and Tietze separation for quasimetrics.
+
+*Makes the theorem clean to state or prove.* Rank \#11989. MSC 54E55 (Bitopologies), 54E25. arXiv math.GN. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** A bitopological space is a triple (X, σ, τ) consisting of a set X equipped with two topologies σ and τ, canonically induced by a quasimetric d(x, y) and its conjugate d'(x, y) = d(y, x).
+
+**Problem.** In a pairwise normal bitopological space, Kelly's pairwise Urysohn lemma separates a σ-closed set from a disjoint τ-closed set by a function that is σ-upper and τ-lower semicontinuous.
+
+**How the definition helps.** Instead of forcing an asymmetric quasimetric to be symmetric or discarding one direction, pairing σ and τ keeps the duality between forward and backward balls intact (our own). Classical dyadic Urysohn interpolation then runs step for step between σ-closed and τ-open sets (our own).
+
+**Wikipedia:** [Bitopological space](https://en.wikipedia.org/wiki/Bitopological_space). It says: “a bitopological space is a set endowed with two topologies. Typically, if the set is X and the topologies are σ and τ then the bitopological space is referred to as (X,σ,τ). The notion was introduced by J. C. Kelly in the study of quasimetrics, i.e. distance functions that are not required to be symmetric.”
+
+**Sources:**
+
+- J. C. Kelly, Bitopological spaces, Proc. London Math. Soc. (3) 13 (1963), 71–89
+
+### Proximity relations classify all Hausdorff compactifications of a space
+
+**Remember:** Axiomatizing when subsets are near bijects compatible proximities with all Hausdorff compactifications of X.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12322. MSC 54E05 (Proximity structures and generalizations), 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** A proximity on a set says which pairs of subsets are near, and calls all other pairs far. Its axioms, which we omit, copy the properties of the relation 'the closures meet' in a compact Hausdorff space. A proximity is separated if distinct points are far, and compatible with a topology if x ∈ cl(A) exactly when {x} is near A.
+
+**Problem.** The Hausdorff compactifications of a Tychonoff space correspond one-to-one, up to equivalence, with the separated proximities compatible with its topology. Two sets are near exactly when their closures meet in the compactification.
+
+**How the definition helps.** A compactification gives a separated compatible proximity by calling two sets near when their closures meet in it. Smirnov’s theorem rebuilds a unique compactification, up to equivalence, from every separated compatible proximity (our own).
+
+**Wikipedia:** [Proximity space](https://en.wikipedia.org/wiki/Proximity_space). It says: “Given a compact Hausdorff space, there is a unique proximity space whose corresponding topology is the given topology: A is near B if and only if their closures intersect. More generally, proximities classify the compactifications”
+
+**Sources:**
+
+- [Wallace, A. D. (1941). Separation Spaces. Annals of Mathematics 42(3), 687–697.](https://doi.org/10.2307/1969257)
+
+### Spectral space axioms characterize prime spectra of commutative rings
+
+**Remember:** Compact open bases closed under finite intersection plus sobriety characterize spaces homeomorphic to Spec R.
+
+*True by definition.* Rank \#2683. MSC 54F65 (Topological characterizations of particular spaces), 13A15, 14A05. arXiv math.AC, math.GN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A topological space X is spectral if it is quasi-compact (every open cover has a finite subcover), its quasi-compact open sets form a basis and are closed under finite intersections, and it is sober: every nonempty closed set that is not the union of two smaller closed sets is the closure of exactly one point. A spectral map is a continuous map under which the preimage of a quasi-compact open set is quasi-compact.
+
+**Problem.** For a commutative ring R, the prime spectrum Spec(R), with the basic open sets D(f) = {p : f ∉ p}, is a spectral space. Its quasi-compact open sets are exactly the finite unions D(f₁) ∪ … ∪ D(fₙ).
+
+**How the definition helps.** A spectral space is defined by axioms, not as the spectrum of some ring. The axioms can be checked on the basic sets D(f), because they form a basis and D(f) ∩ D(g) = D(fg) (our own). Each D(f) is quasi-compact: if D(f) lies in the union of the D(gᵢ), then f lies in every prime that contains all the gᵢ, so a power of f lies in the ideal generated by the gᵢ, and this power uses only finitely many gᵢ (our own). So the quasi-compact open sets are the finite unions of basic sets, and they are closed under intersection by the rule for D(f) ∩ D(g). An irreducible closed set is V(p), the set of primes containing a prime p, and p is its only generic point (our own). The work is the fact that the radical of an ideal is the intersection of the primes that contain it, which uses Zorn's lemma. Hochster proved the converse: every spectral space is Spec(R) for some ring R.
+
+**Wikipedia:** [Spectrum of a ring](https://en.wikipedia.org/wiki/Spectrum_of_a_ring). It says: “(M. Hochster) A topological space is homeomorphic to the prime spectrum of a commutative ring (i.e., a spectral space) if and only if it is compact, quasi-separated and sober.”
+
+**Sources:**
+
+- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/s0002-9947-1969-0251026-x)
+
+### Covering dimension n embeds every compact metric space into ℝ<sup>2n+1</sup>
+
+**Remember:** Refining finite open covers to order ≤ n + 1 puts every n-dimensional compact metric space inside ℝ<sup>2n+1</sup>.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2714. MSC 54F45 (Dimension theory in general topology), 54C25. arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An open cover has order n + 1 if some point lies in n + 1 of its sets but no point lies in more. A space has covering dimension at most n if every finite open cover has an open refinement of order at most n + 1.
 
@@ -2832,29 +3335,161 @@
 - [Nöbeling, G. (1931). Über eine n-dimensionale Universalmenge im R²ⁿ⁺¹. Mathematische Annalen 104, 71–80.](https://doi.org/10.1007/bf01457921)
 - [Lebesgue, H. (1921). Sur les correspondances entre les points de deux espaces. Fundamenta Mathematicae 2, 256–285.](https://doi.org/10.4064/fm-2-1-256-285)
 
-### Giving the empty set dimension −1 starts the inductive dimension
+### Countable discrete powers define Baire space ω<sup>ω</sup> as the universal Polish model
 
-**Remember:** Only ∅ has small inductive dimension −1, and ind X ≤ n for n ≥ 0 means every point has arbitrarily small open neighborhoods with boundaries of dimension at most n − 1.
+**Remember:** Endowing ℕ<sup>ℕ</sup> with the discrete product topology gives the unique nowhere-locally-compact zero-dimensional Polish space.
 
-*True by definition.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#4060. MSC 54F65 (Topological characterizations of particular spaces), 54H05. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
-**Definition.** Only the empty space has small inductive dimension −1. For integers n ≥ 0, ind X ≤ n means each point has arbitrarily small open neighborhoods with boundaries of dimension at most n−1.
+**Definition.** Baire space ω<sup>ω</sup> (or ℕ<sup>ℕ</sup>) is the countable product of countably infinite discrete spaces ℕ with the product topology, equivalently the space of infinite branches of the tree ℕ<sup>&lt;ℕ</sup> (homeomorphic to the irrationals).
 
-**Problem.** A nonempty space has inductive dimension 0 exactly when it has a base of sets that are both open and closed. For example, the rational numbers have dimension 0.
+**Problem.** By the Alexandroff–Urysohn theorem, a nonempty Polish space is homeomorphic to ω<sup>ω</sup> if and only if it is zero-dimensional and nowhere locally compact, and every nonempty Polish space is a continuous image of ω<sup>ω</sup>.
 
-**How the definition helps.** At n=0 the boundary must be empty, so each basic neighborhood is closed as well as open (our own). Conversely, a clopen basis gives the required empty boundaries (our own). In ℚ, intervals with irrational endpoints give such a basis (our own).
+**How the definition helps.** Representing points as infinite sequences of natural numbers turns open sets into finite-prefix cones and closed sets into pruned trees on ℕ<sup>&lt;ℕ</sup> (our own). That tree representation makes Lusin schemes, continuous surjections onto all Polish spaces, and analytic projections immediate (our own).
 
-**Wikipedia:** [Inductive dimension](https://en.wikipedia.org/wiki/Inductive_dimension), [Lebesgue covering dimension](https://en.wikipedia.org/wiki/Lebesgue_covering_dimension). It says: “We want the dimension of a point to be 0, and a point has empty boundary, so we start with ind(∅)=Ind(∅)=−1.”
+**Wikipedia:** [Baire space (set theory)](https://en.wikipedia.org/wiki/Baire_space_%28set_theory%29). It says: “The Baire space is defined to be the product of countably infinitely many copies of the set of natural numbers, and is given the product topology (where each copy of the set of natural numbers is given the discrete topology). The Baire space is often represented using the tree of finite sequences of natural numbers.”
 
 **Sources:**
 
-- [Urysohn, P. (1925). Mémoire sur les multiplicités Cantoriennes. Fundamenta Mathematicae 7, 30–137.](https://doi.org/10.4064/fm-7-1-30-137)
+- Pavel Alexandroff and Pavel Urysohn, Über nulldimensionale Punktmengen, Math. Ann. 98 (1928), 89–106
+- Alexander S. Kechris, Classical Descriptive Set Theory (1995)
 
-### Small inductive dimension is hereditary
+### Higher-dimensional local connectedness characterizes finite-dimensional ANRs
 
-**Remember:** Small inductive dimension starts at −1 for the empty space, and is at most n when every point has arbitrarily small open neighborhoods with boundaries of dimension at most n − 1.
+**Remember:** Requiring small spheres up to dimension n to fill locally characterizes n-dimensional metric ANRs exactly.
 
-*True by definition.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7341. MSC 54F35 (Higher-dimensional local connectedness), 54C55. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A topological space X is locally k-connected (LC<sup>k</sup>) if every neighborhood U of a point contains a smaller neighborhood V such that every continuous map S<sup>j</sup> → V (0 ≤ j ≤ k) extends continuously over the ball B<sup>j+1</sup> inside U.
+
+**Problem.** By the Kuratowski–Lefschetz theorem, an n-dimensional metric space is an absolute neighborhood retract (ANR) if and only if it is locally connected up to dimension n (LC<sup>n</sup>).
+
+**How the definition helps.** Stratifying local contractibility sphere by sphere up to dimension n matches the inductive skeleton-by-skeleton extension of maps from a closed subset of an n-dimensional space (our own). Extending maps cell by cell over a nerve cover carries the proof (our own).
+
+**Wikipedia:** [Absolute neighborhood retract](https://en.wikipedia.org/wiki/Absolute_neighborhood_retract). It says: “An n-dimensional metric space is an ANR if and only if it is locally connected up to dimension n in the sense of Lefschetz.”
+
+**Sources:**
+
+- Kazimierz Kuratowski, Sur les espaces localement connexes et péaniens en dimension n, Fund. Math. 24 (1935), 269–287
+- Sze-Tsen Hu, Theory of Retracts (1965)
+
+### The Menger sponge builds a universal one-dimensional compact metric curve
+
+**Remember:** Iteratively drilling middle-third tunnels from the unit cube yields a compact 1D curve containing every 1D compactum.
+
+*Makes the theorem clean to state or prove.* Rank \#7380. MSC 54F50 (Topological spaces of dimension ≤ 1; curves, dendrites), 54F45. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The Menger sponge (or Menger universal curve) is the compact one-dimensional subspace of \[0, 1\]<sup>3</sup> obtained by repeatedly subdividing each remaining subcube into 27 congruent cubes and deleting the central cube and the 6 face-centered cubes.
+
+**Problem.** By the Menger–Nöbeling–Anderson theorem, every compact metric space of covering dimension at most 1 embeds topologically into the Menger sponge, which is the unique homogeneous locally connected 1-dimensional continuum without local cut points or planar open sets.
+
+**How the definition helps.** Drilling tunnels at every scale forces covering dimension down to 1 while preserving enough three-dimensional room to route arbitrary 1-dimensional graph nerves without self-intersection (our own). Constructing the embedding via Baire category in the space of maps into the sponge carries the proof (our own).
+
+**Wikipedia:** [Menger sponge](https://en.wikipedia.org/wiki/Menger_sponge). It says: “the Menger sponge (also known as the Menger cube, Menger universal curve, Sierpiński cube, or Sierpiński sponge) is a fractal curve. ... It was first described by Karl Menger in 1926, in his studies of the concept of topological dimension.”
+
+**Sources:**
+
+- Karl Menger, Allgemeine Räume und Cartesische Räume, Proc. Akad. Wet. Amsterdam 29 (1926), 476–482
+- R. D. Anderson, One-dimensional continuous curves and a homogeneity theorem, Ann. of Math. 68 (1958), 1–16
+
+### Metric continua with exactly two non-cut points are homeomorphic to \[0, 1\]
+
+**Remember:** Defining cut points by disconnection upon removal characterizes arcs as continua with only two non-cut points.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8084. MSC 54F15 (Continua and generalizations), 54F50. arXiv math.GN. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A cut point of a connected space is a point whose removal leaves it disconnected, and a non-cut point leaves it connected. A continuum here is a nonempty compact connected metric space.
+
+**Problem.** Every continuum with more than one point has at least two non-cut points. A continuum with exactly two non-cut points is homeomorphic to \[0, 1\].
+
+**How the definition helps.** With exactly two non-cut points a and b, every other point is a cut point that separates a from b (our own). Order the points by which one separates the other from a, which gives a linear order that induces the topology (our own). A separable, connected, compact linear order with two end points is isomorphic to \[0, 1\] (our own). The first claim is Moore's non-cut point theorem (our own).
+
+**Wikipedia:** [Cut point](https://en.wikipedia.org/wiki/Cut_point), [Continuum (topology)](https://en.wikipedia.org/wiki/Continuum_%28topology%29). It says: “Every continuum with exactly two noncut-points is homeomorphic to the unit interval.”
+
+**Sources:**
+
+- [Moore, R. L. (1920). Concerning simple continuous curves. Transactions of the American Mathematical Society 21, 333–347.](https://doi.org/10.1090/s0002-9947-1920-1501148-4)
+
+### Large inductive dimension separates closed sets by lower-dimensional boundaries
+
+**Remember:** Separating arbitrary closed sets by boundaries of dimension ≤ n − 1 defines Ind(X) to match dim(X) on metric spaces.
+
+*Makes the theorem clean to state or prove.* Rank \#8118. MSC 54F45 (Dimension theory in general topology), 54F50, 55M10. arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Starting with Ind(∅) = −1, a normal space X has large inductive dimension Ind(X) ≤ n if every closed set F inside an open set U lies in an open set V with F ⊆ V ⊆ U whose boundary satisfies Ind(∂V) ≤ n − 1.
+
+**Problem.** On every separable metric space X, large inductive dimension, small inductive dimension, and Lebesgue covering dimension coincide (ind X = Ind X = dim X), and Katětov–Morita proved Ind X = dim X for all metric spaces.
+
+**How the definition helps.** Upgrading point separation (ind) to closed-set separation (Ind) mirrors normality directly, letting dimension obey the countable closed sum theorem and agree with covering dimension even on non-separable metric spaces (our own). Constructing separating partitions carries the inductive work (our own).
+
+**Wikipedia:** [Inductive dimension](https://en.wikipedia.org/wiki/Inductive_dimension). It says: “the inductive dimension of a topological space X is either of two values, the small inductive dimension ind(X) or the large inductive dimension Ind(X). ... For "sufficiently nice" spaces, the three measures of dimension are equal.”
+
+**Sources:**
+
+- Witold Hurewicz and Henry Wallman, Dimension Theory (1941)
+- Ryszard Engelking, Theory of Dimensions Finite and Infinite (1995)
+
+### Closed partial-order graphs define pospaces generalizing Hausdorff separation
+
+**Remember:** Requiring the order graph {(x, y) : x ≤ y} to be closed in X × X generalizes Hausdorffness and preserves limits.
+
+*True by definition.* Rank \#8503. MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54H12, 06F30. arXiv math.GN. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A partially ordered space (pospace) is a topological space X equipped with a partial order ≤ whose graph {(x, y) ∈ X × X : x ≤ y} is a closed subset of X × X.
+
+**Problem.** Every pospace is Hausdorff, inequalities x\_α ≤ y\_α pass automatically to net limits x ≤ y, and every compact pospace is normally ordered (Nachbin's order-separation theorem).
+
+**How the definition helps.** Taking the partial order to be equality recovers the closed-diagonal characterization of Hausdorff spaces verbatim, while keeping ≤ closed forces disjoint upper and lower open neighborhoods whenever x ≰ y (our own). Proving continuous monotone separation on compact pospaces then parallels Urysohn's lemma (our own).
+
+**Wikipedia:** [Partially ordered space](https://en.wikipedia.org/wiki/Partially_ordered_space). It says: “a partially ordered space (or pospace) is a topological space X equipped with a closed partial order ≤, i.e. a partial order whose graph {(x,y)∈X2∣x≤y} is a closed subset of X2. ... Every pospace is a Hausdorff space.”
+
+**Sources:**
+
+- Leopoldo Nachbin, Topology and Order (1965)
+
+### Locally connected continua without simple closed curves define dendrites
+
+**Remember:** Forbidding embedded circles in a Peano continuum defines dendrites, forcing unique arcs and the fixed-point property.
+
+*Rules out counterexamples.* Rank \#8539. MSC 54F50 (Topological spaces of dimension ≤ 1; curves, dendrites), 54H25. arXiv math.GN. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A dendrite is a locally connected continuum (Peano continuum) that contains no subspace homeomorphic to a circle (no simple closed curve).
+
+**Problem.** In every dendrite, any two points are joined by a unique arc, every subcontinuum is a retract, and every continuous self-map has a fixed point (Schain–Whyburn theorem).
+
+**How the definition helps.** Banning simple closed curves removes all topological loops from a Peano continuum, making it a topological tree where retractions onto arcs work without obstruction (our own). Applying the intermediate value theorem along the unique arc from x to f(x) then produces a fixed point directly (our own).
+
+**Wikipedia:** [Dendrite (mathematics)](https://en.wikipedia.org/wiki/Dendrite_%28mathematics%29). It says: “a dendrite is a certain type of topological space that may be characterized either as a locally connected dendroid or equivalently as a locally connected continuum that contains no simple closed curves.”
+
+**Sources:**
+
+- Gordon T. Whyburn, Analytic Topology (1942)
+- Sam B. Nadler, Jr., Continuum Theory: An Introduction (1992)
+
+### Indecomposable continua resist splitting into two proper subcontinua
+
+**Remember:** Forbidding any decomposition into two proper subcontinua splits a continuum into uncountably many dense composants.
+
+*Rules out counterexamples.* Rank \#9382. MSC 54F15 (Continua and generalizations), 54G15. arXiv math.GN, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A continuum (nonempty compact connected metric space) is indecomposable if it cannot be written as the union of two proper subcontinua.
+
+**Problem.** Every nondegenerate indecomposable continuum partitions into uncountably many pairwise disjoint dense composants (unions of proper subcontinua containing a point), and arises naturally as boundaries of Lakes of Wada and chaotic attractors.
+
+**How the definition helps.** Ruling out any two-piece subcontinuum cover prevents proper subcontinua from ever having nonempty interior, forcing each composant to be a meager dense union (our own). The Baire category theorem then immediately yields uncountably many disjoint composants (our own).
+
+**Wikipedia:** [Indecomposable continuum](https://en.wikipedia.org/wiki/Indecomposable_continuum). It says: “an indecomposable continuum is a continuum that is indecomposable, i.e. that cannot be expressed as the union of any two of its proper subcontinua. In 1910, L. E. J. Brouwer was the first to describe an indecomposable continuum.”
+
+**Sources:**
+
+- Sam B. Nadler, Jr., Continuum Theory: An Introduction (1992)
+- L. E. J. Brouwer, Zur Analysis Situs, Math. Ann. 68 (1910), 422–434
+
+### Small inductive dimension passes down hereditarily to every metric subspace
+
+**Remember:** Bounding point-neighborhood boundary dimensions inductively makes small inductive dimension hereditary on metric spaces.
+
+*True by definition.* Rank \#9422. MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A space has small inductive dimension at most n if every point has arbitrarily small open neighbourhoods whose boundaries have dimension at most n−1. The induction starts with the empty space, which has dimension −1.
 
@@ -2868,11 +3503,86 @@
 
 - [Ryszard Engelking, Dimension Theory (1978)](https://www.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf)
 
-### Sphere extensions glue dimension bounds
+### Generalized ordered spaces are exactly subspaces of linearly ordered spaces
 
-**Remember:** The sphere test for n extends closed-set continuous maps to Sⁿ on a normal space; covering dimension ≤ n refines finite open covers to finite open ones with ≤ n + 1 sets per point.
+**Remember:** Allowing order-convex open bases defines GO-spaces as the exact subspaces of linearly ordered topological spaces.
 
-*True by definition.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10092. MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54C25. arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A generalized ordered space is a totally ordered Hausdorff space whose topology has a subbasis of open upper and lower sets. A linearly ordered topological space carries the order topology, generated by the open rays.
+
+**Problem.** The generalized ordered spaces are exactly the subspaces of linearly ordered topological spaces, with the induced order.
+
+**How the definition helps.** An open ray meets a subspace in an open upper or lower set, so every subspace of a linearly ordered space is a generalized ordered space (our own). The embedding theorem gives the converse: each generalized ordered space embeds, in order and in topology, in a linearly ordered space.
+
+**Paper or page:** [GO-Space Embeds Densely into Linearly Ordered Space](https://proofwiki.org/wiki/GO-Space_Embeds_Densely_into_Linearly_Ordered_Space). It says: “there is a linearly ordered space (X, ⪯′, τ′) and a mapping from Y to X which is a order embedding and a topological embedding.”
+
+**Sources:**
+
+- [ProofWiki, GO-Space Embeds Densely into Linearly Ordered Space](https://proofwiki.org/wiki/GO-Space_Embeds_Densely_into_Linearly_Ordered_Space)
+
+### Hypertopologies embed X into its closed subsets so subcontinua become points
+
+**Remember:** Topologizing nonempty closed subsets CL(X) so x ↦ {x} embeds turns subcontinua into points of a compact hyperspace.
+
+*Makes the theorem clean to state or prove.* Rank \#10129. MSC 54F16 (Hyperspaces of continua), 54B20. arXiv math.GN. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** A hyperspace of a topological space X is the collection CL(X) of nonempty closed subsets of X equipped with a hypertopology (such as the Vietoris topology or Hausdorff metric) for which the singleton map x ↦ cl({x}) is an embedding.
+
+**Problem.** For a metric continuum X, the hyperspace C(X) of all subcontinua of X is itself a compact connected arcwise-connected metric continuum (the Kelley–Vietoris theorem), letting Baire category and Whitney levels classify continua.
+
+**How the definition helps.** Lifting subsets to points of CL(X) while preserving X inside it via singletons turns geometric families of subcontinua into continuous paths and compact spaces (our own). Proving arcwise connectedness of C(X) moves the work to building monotone order arcs of subcontinua (our own).
+
+**Wikipedia:** [Hypertopology](https://en.wikipedia.org/wiki/Hypertopology). It says: “a hyperspace (or a space equipped with a hypertopology) is a topological space, which consists of the set CL(X) of all non-empty closed subsets of another topological space X, equipped with a topology so that the canonical map i:x↦{x}‾, is a homeomorphism onto its image.”
+
+**Sources:**
+
+- Sam B. Nadler, Jr., Hyperspaces of Sets (1978)
+- Alejandro Illanes and Sam B. Nadler, Jr., Hyperspaces: Fundamentals and Recent Advances (1999)
+
+### Upper hemicontinuous bonding maps generalize inverse limits to set-valued continua
+
+**Remember:** Requiring closed-graph upper hemicontinuity makes set-valued inverse limits of compact continua stay compact.
+
+*Makes the theorem clean to state or prove.* Rank \#10724. MSC 54F17 (Inverse limits of set-valued functions), 54B35. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A set-valued map F: X → 2<sup>Y</sup> is upper hemicontinuous if whenever x<sub>n</sub> → x and y<sub>n</sub> ∈ F(x<sub>n</sub>) converges to y, one has y ∈ F(x) (equivalently, its graph is closed for compact Hausdorff Y). The inverse limit of a sequence of set-valued bonding maps consists of threads (x<sub>1</sub>, x<sub>2</sub>, …) with x<sub>n</sub> ∈ F<sub>n</sub>(x<sub>n+1</sub>).
+
+**Problem.** By Ingram–Mahavier theory, the inverse limit of upper hemicontinuous nonempty-valued bonding functions on compact Hausdorff spaces is always nonempty and compact, producing rich continua from simple interval relations.
+
+**How the definition helps.** Closedness of the graph of each bonding relation makes the thread condition x<sub>n</sub> ∈ F<sub>n</sub>(x<sub>n+1</sub>) define a closed subset of the Tychonoff product ∏ X<sub>n</sub> automatically (our own). Compactness and nonemptiness then follow in one step from Tychonoff's theorem and the finite intersection property (our own).
+
+**Wikipedia:** [Hemicontinuity](https://en.wikipedia.org/wiki/Hemicontinuity), [Inverse limit](https://en.wikipedia.org/wiki/Inverse_limit). It says: “Upper hemicontinuity requires that, for any convergent sequence a in a domain, and for any convergent sequence b that corresponds to a, the image of the limit of a contains the limit of b.”
+
+**Sources:**
+
+- W. T. Ingram and William S. Mahavier, Inverse limits of upper semi-continuous set valued functions, Houston J. Math. 32 (2006), 119–130
+- W. T. Ingram, An Introduction to Inverse Limits with Set-Valued Functions (2012)
+
+### Unicoherence forces overlapping closed connected covers to intersect connectedly
+
+**Remember:** Requiring A ∩ B to be connected whenever closed connected A ∪ B = X captures no-loop separation without paths.
+
+*Makes the theorem clean to state or prove.* Rank \#10754. MSC 54F55 (Unicoherence, multicoherence), 54F15. arXiv math.GN. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A connected topological space X is unicoherent if whenever X = A ∪ B for closed connected subsets A and B, their intersection A ∩ B is connected.
+
+**Problem.** Closed intervals, spheres S<sup>n</sup> (n ≥ 2), and dendrites are unicoherent while the circle S<sup>1</sup> is not; by the Phragmén–Brouwer theorem, a locally connected continuum is unicoherent if and only if no union of two disjoint closed sets separates two points unless one of them already does.
+
+**How the definition helps.** Testing whether two closed connected halves meet in a single piece detects one-dimensional holes purely point-set topologically, even in continua with no paths or homology (our own). For Peano continua, Mayer–Vietoris and Phragmén–Brouwer duality equate unicoherence with vanishing first Čech cohomology (our own).
+
+**Wikipedia:** [Unicoherent space](https://en.wikipedia.org/wiki/Unicoherent_space). It says: “a unicoherent space is a topological space X that is connected and in which the following property holds: For any closed, connected A,B⊂X with X=A∪B, the intersection A∩B is connected. ... The Phragmen–Brouwer theorem states that, for locally connected spaces, unicoherence is equivalent to a separation property of the closed sets of the space.”
+
+**Sources:**
+
+- Kazimierz Kuratowski, Topology, Vol. II (1968)
+- Gordon T. Whyburn, Analytic Topology (1942)
+
+### Sphere extensions characterize covering dimension and glue closed bounds
+
+**Remember:** Testing dim X ≤ n by extending closed-subset maps into Sⁿ lets finite closed unions paste dimension bounds at once.
+
+*True by definition.* Rank \#11246. MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A normal space passes the sphere test for n if every continuous map from a closed subset into the n-sphere extends over the whole space. Covering dimension at most n means every finite open cover has a finite open refinement with at most n + 1 sets through each point.
 
@@ -2886,29 +3596,11 @@
 
 - [Ryszard Engelking, Dimension Theory (1978)](https://www.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf)
 
-### Checking the axioms on the basic sets D(f) shows that Spec R is a spectral space
+### Quasi-compact opens equate specialization-closed sets with Thomason subsets
 
-**Remember:** A spectral space is quasi-compact with quasi-compact opens as a basis closed under finite ∩ and each irreducible closed set one point's closure; spectral maps continuously preserve them.
+**Remember:** Unions of closed sets with quasi-compact complements match specialization-closed sets in Noetherian spaces.
 
-*True by definition.* MSC 54F65 (Topological characterizations of particular spaces), 13A15, 14A05. arXiv math.AC, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A topological space X is spectral if it is quasi-compact (every open cover has a finite subcover), its quasi-compact open sets form a basis and are closed under finite intersections, and it is sober: every nonempty closed set that is not the union of two smaller closed sets is the closure of exactly one point. A spectral map is a continuous map under which the preimage of a quasi-compact open set is quasi-compact.
-
-**Problem.** For a commutative ring R, the prime spectrum Spec(R), with the basic open sets D(f) = {p : f ∉ p}, is a spectral space. Its quasi-compact open sets are exactly the finite unions D(f₁) ∪ … ∪ D(fₙ).
-
-**How the definition helps.** A spectral space is defined by axioms, not as the spectrum of some ring. The axioms can be checked on the basic sets D(f), because they form a basis and D(f) ∩ D(g) = D(fg) (our own). Each D(f) is quasi-compact: if D(f) lies in the union of the D(gᵢ), then f lies in every prime that contains all the gᵢ, so a power of f lies in the ideal generated by the gᵢ, and this power uses only finitely many gᵢ (our own). So the quasi-compact open sets are the finite unions of basic sets, and they are closed under intersection by the rule for D(f) ∩ D(g). An irreducible closed set is V(p), the set of primes containing a prime p, and p is its only generic point (our own). The work is the fact that the radical of an ideal is the intersection of the primes that contain it, which uses Zorn's lemma. Hochster proved the converse: every spectral space is Spec(R) for some ring R.
-
-**Wikipedia:** [Spectrum of a ring](https://en.wikipedia.org/wiki/Spectrum_of_a_ring). It says: “(M. Hochster) A topological space is homeomorphic to the prime spectrum of a commutative ring (i.e., a spectral space) if and only if it is compact, quasi-separated and sober.”
-
-**Sources:**
-
-- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/s0002-9947-1969-0251026-x)
-
-### In a space where every open set is quasi-compact, every specialization-closed set is a Thomason subset
-
-**Remember:** In a spectral space, a Thomason subset is a union of closed sets with quasi-compact complements, and a specialization-closed set contains the closure of each of its points.
-
-*Rules out counterexamples. Confidence: medium.* MSC 54F65 (Topological characterizations of particular spaces), 13A15, 18G80. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#11604. MSC 54F65 (Topological characterizations of particular spaces), 13A15, 18G80. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A spectral space is a quasi-compact (every open cover has a finite subcover) sober (every irreducible closed set is the closure of one point) space whose quasi-compact open sets form a basis closed under finite intersections. In a spectral space X, a subset V is a Thomason subset if it is a union of closed sets Z whose complements X ∖ Z are quasi-compact. Equivalently, V is open in the Hochster dual of X, the space with the same points whose basic open sets are the complements of the quasi-compact open sets of X. A subset is closed under specialization if it contains the closure of each of its points.
 
@@ -2923,11 +3615,106 @@
 - [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997)](https://doi.org/10.1023/a:1017932514274)
 - [J. Kock and W. Pitsch, Hochster duality in derived categories and point-free reconstruction of schemes, Trans. Amer. Math. Soc. 369 (2017)](https://doi.org/10.1090/tran/6773)
 
-### Defining extremally disconnected spaces as projective makes their retracts extremally disconnected
+### Iterated derived sets vanish at an ordinal rank precisely on scattered spaces
 
-**Remember:** A compact Hausdorff space E is extremally disconnected if every continuous map E → Y lifts along every continuous surjection Z → Y of compact Hausdorff spaces.
+**Remember:** Peeling isolated points transfinitely reaches ∅ iff scattered, forcing scattered Polish spaces to be countable.
 
-*True by definition.* MSC 54G05 (Extremally disconnected spaces, F-spaces, etc.), 54B30. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8573. MSC 54G12 (Scattered spaces), 54H05. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A topological space X is scattered if every nonempty subset A ⊆ X contains a point isolated in A (equivalently, X contains no nonempty dense-in-itself subset). Transfinitely iterating the derived set S<sup>(α)</sup> of limit points peels away isolated points at each stage.
+
+**Problem.** A space is scattered if and only if its transfinite Cantor–Bendixson derived sets eventually reach the empty set S<sup>(α)</sup> = ∅; every scattered Polish space is countable, and every countable compact Hausdorff space is classified up to homeomorphism by its ordinal rank and finite top degree (Mazurkiewicz–Sierpiński).
+
+**How the definition helps.** Defining scatteredness by forbidding dense-in-itself subsets guarantees the derived-set process strictly shrinks every nonempty closed set until nothing remains (our own). In a second-countable space, only countably many isolated points can be peeled in total, proving countability immediately (our own).
+
+**Wikipedia:** [Scattered space](https://en.wikipedia.org/wiki/Scattered_space), [Perfect set property](https://en.wikipedia.org/wiki/Perfect_set_property). It says: “a scattered space is a topological space X that contains no nonempty dense-in-itself subset. Equivalently, every nonempty subset A of X contains a point isolated in A. ... if a subset S⊆X of a Polish space X is such that its derived sets eventually reach the empty set, that is, S(α)=∅ for some ordinal α, then S is countable.”
+
+**Sources:**
+
+- Stefan Mazurkiewicz and Wacław Sierpiński, Contribution à la topologie des ensembles dénombrables, Fund. Math. 1 (1920), 17–27
+- Alexander S. Kechris, Classical Descriptive Set Theory (1995)
+
+### The Moore plane exhibits a separable Tychonoff Moore space failing normality
+
+**Remember:** Tangent-disk neighborhoods on the x-axis build a separable Tychonoff Moore space that is neither normal nor metrizable.
+
+*Rules out counterexamples.* Rank \#8609. MSC 54G20 (Counterexamples in general topology), 54E30. arXiv math.GN. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The Moore plane (Niemytzki plane) is the closed upper half-plane {(x, y) ∈ ℝ<sup>2</sup> : y ≥ 0} with Euclidean neighborhoods for y &gt; 0 and tangent open disks plus the tangency point for y = 0.
+
+**Problem.** The Moore plane is separable, Tychonoff, and a Moore space, yet it is neither normal nor metrizable, and its x-axis is an uncountable closed discrete subspace showing separability is not hereditary.
+
+**How the definition helps.** Tangent disks at radius 1/n give a countable development while isolating every point on the x-axis from the rest of the axis (our own). Having an uncountable closed discrete subset inside a separable space then breaks normality by Jones's cardinality lemma (our own).
+
+**Wikipedia:** [Moore plane](https://en.wikipedia.org/wiki/Moore_plane). It says: “the Moore plane, also sometimes called Niemytzki plane (or Nemytskii plane, Nemytskii's tangent disk topology), is a topological space. It is a completely regular Hausdorff space (that is, a Tychonoff space) that is not normal. It is an example of a Moore space that is not metrizable.”
+
+**Sources:**
+
+- Lynn Arthur Steen and J. Arthur Seebach, Jr., Counterexamples in Topology (1978)
+- Ryszard Engelking, General Topology (1989)
+
+### The Knaster–Kuratowski fan shatters into total disconnectedness without its apex
+
+**Remember:** Rational and irrational heights along rays to a Cantor set build a connected space shattered by deleting one point.
+
+*Rules out counterexamples.* Rank \#10167. MSC 54G15 (Pathological topological spaces), 54G05. arXiv math.GN. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The Knaster–Kuratowski fan (Cantor's leaky tent) is the subspace of the cone over the Cantor set from an apex p taking rational heights on endpoint rays and irrational heights on all other Cantor-set rays.
+
+**Problem.** The Knaster–Kuratowski fan is connected, yet removing the single dispersion point p leaves a totally disconnected (in fact hereditarily disconnected) space that is not totally separated.
+
+**How the definition helps.** Every nontrivial separation of the fan would isolate points on a dense G\_δ set of rays, which Baire category forbids unless it splits the apex from everything (our own). Deleting the apex immediately severs all rays by horizontal rational/irrational cuts, collapsing every connected component to a singleton (our own).
+
+**Wikipedia:** [Knaster–Kuratowski fan](https://en.wikipedia.org/wiki/Knaster%E2%80%93Kuratowski_fan). It says: “the Knaster–Kuratowski fan (named after Polish mathematicians Bronisław Knaster and Kazimierz Kuratowski) is a specific connected topological space with the property that the removal of a single point makes it totally disconnected.”
+
+**Sources:**
+
+- Bronisław Knaster and Kazimierz Kuratowski, Sur les ensembles connexes, Fund. Math. 2 (1921), 206–255
+- Lynn Arthur Steen and J. Arthur Seebach, Jr., Counterexamples in Topology (1978)
+
+### Sub-Stonean spaces capture disjoint σ-compact separation in Stone–Čech remainders
+
+**Remember:** Disjoint open σ-compact sets having disjoint compact closures characterizes Stone–Čech coronas and F-space behavior.
+
+*Makes the theorem clean to state or prove.* Rank \#10787. MSC 54G05 (Extremally disconnected spaces, F-spaces, etc.), 54D35. arXiv math.GN, math.OA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A locally compact Hausdorff space is sub-Stonean (a compact F-space when compact) if any two disjoint open σ-compact subsets have disjoint compact closures.
+
+**Problem.** The Stone–Čech remainder (corona) βX ∖ X of every σ-compact locally compact Hausdorff space X is a compact sub-Stonean F-space, so every countable subset of βℕ ∖ ℕ or βℝ ∖ ℝ is C\*-embedded and no nontrivial sequence converges.
+
+**How the definition helps.** Relaxing clopen closures to disjoint closures of disjoint open σ-compact sets survives passing to the remainder βX ∖ X even when extremal disconnectedness fails (our own). Extending bounded functions across disjoint cozero sets via βX carries the proof (our own).
+
+**Wikipedia:** [Stone–Čech remainder](https://en.wikipedia.org/wiki/Stone%E2%80%93%C4%8Cech_remainder). It says: “The Stone–Čech remainder of a σ-compact and locally compact Hausdorff space is a sub-Stonean space, i.e., any two open σ-compact disjoint subsets have disjoint compact closures.”
+
+**Sources:**
+
+- Karsten Grove and Gert K. Pedersen, Sub-Stonean spaces and corona sets, J. Funct. Anal. 56 (1984), 124–143
+- Leonard Gillman and Melvin Henriksen, Rings of continuous functions in which every finitely generated ideal is principal, Trans. Amer. Math. Soc. 82 (1956), 366–391
+
+### Basically disconnected (Rickart) spaces dualize Boolean σ-algebras cleanly
+
+**Remember:** Requiring open σ-compact sets to have compact open closures dualizes Boolean σ-algebras and monotone σ-complete C\*-algebras.
+
+*True by definition.* Rank \#11271. MSC 54G05 (Extremally disconnected spaces, F-spaces, etc.), 54H10. arXiv math.GN, math.OA. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A Rickart space (or basically disconnected space) is a locally compact Hausdorff space in which every open σ-compact subset (equivalently every cozero set in the compact case) has a compact open closure.
+
+**Problem.** Under Stone and Gelfand duality, compact Rickart spaces correspond precisely to Boolean σ-algebras and to commutative monotone σ-complete (Rickart) C\*-algebras, sitting strictly between Stonean and general Stone spaces.
+
+**How the definition helps.** Weakening extremal disconnectedness from arbitrary open sets to countably generated open σ-compact sets matches countable joins in a Boolean σ-algebra exactly (our own). Taking closures of countable unions of clopens computes countable suprema inside the clopen algebra in one step (our own).
+
+**Wikipedia:** [Rickart space](https://en.wikipedia.org/wiki/Rickart_space). It says: “a Rickart space (after Charles Earl Rickart), also called a basically disconnected space, is a topological space in which open σ-compact subsets have compact open closures. ... Rickart spaces were also studied by Paul Halmos under the name Boolean σ-spaces, as they correspond to Boolean σ-algebras via Stone duality.”
+
+**Sources:**
+
+- Karsten Grove and Gert K. Pedersen, Sub-Stonean spaces and corona sets, J. Funct. Anal. 56 (1984), 124–143
+- Leonard Gillman and Meyer Jerison, Rings of Continuous Functions (1960)
+
+### Projectivity keeps retracts of extremally disconnected spaces extremally disconnected
+
+**Remember:** Defining extremally disconnected compact Hausdorff spaces as projective lets retracts inherit lifting instantly.
+
+*True by definition.* Rank \#11635. MSC 54G05 (Extremally disconnected spaces, F-spaces, etc.), 54B30. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Call a compact Hausdorff space E extremally disconnected if it is projective among compact Hausdorff spaces. That is, every continuous map from E to Y lifts along every continuous surjection Z → Y of compact Hausdorff spaces.
 
@@ -2941,11 +3728,48 @@
 
 - [Andrew M. Gleason, Projective topological spaces (1958)](https://doi.org/10.1215/ijm/1255454110)
 
-### Scattered spaces force point masses
+### P-points localize prime-equals-maximal ideals inside rings of continuous functions
 
-**Remember:** A space is scattered when every nonempty subset has an isolated point, one with a neighborhood meeting the subset in that point alone.
+**Remember:** Requiring countable neighborhood intersections to stay neighborhoods at p makes every prime ideal at p maximal.
 
-*Rules out counterexamples. Confidence: medium.* MSC 54G12 (Scattered spaces), 28C15. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#12338. MSC 54G10 (P-spaces), 54C40. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A point p in a Tychonoff space X is a P-point if every countable intersection of neighborhoods of p is again a neighborhood of p (equivalently, every prime ideal of C(X) contained in the maximal ideal at p is maximal).
+
+**Problem.** A space is a Gillman–Henriksen P-space if and only if every point is a P-point; in βℕ ∖ ℕ, P-points exist under the Continuum Hypothesis (Rudin) yet their existence is independent of ZFC (Shelah), separating ultrafilter homogeneity.
+
+**How the definition helps.** Localizing the P-space condition to a single point p lets topologists isolate points where continuous functions are locally constant even in non-P-spaces like βℕ ∖ ℕ (our own). In βℕ ∖ ℕ, P-points translate into ultrafilters meeting every countable partition finitely on some member (our own).
+
+**Wikipedia:** [P-space](https://en.wikipedia.org/wiki/P-space). It says: “Gillman and Henriksen also define a P-point as a point at which any prime ideal of the ring of real-valued continuous functions is maximal, and a P-space is a space in which every point is a P-point.”
+
+**Sources:**
+
+- Walter Rudin, Homogeneity problems in the theory of Čech compactifications, Duke Math. J. 23 (1956), 409–419
+- Leonard Gillman and Melvin Henriksen, Concerning rings of continuous functions, Trans. Amer. Math. Soc. 77 (1954), 340–362
+
+### Resolvable spaces split into two disjoint dense sets separating generic topologies
+
+**Remember:** Splitting into two disjoint dense sets defines resolvability, holding on crowded compacta yet failing on maximal spaces.
+
+*Makes the theorem clean to state or prove.* Rank \#12559. MSC 54G12 (Scattered spaces), 54G15. arXiv math.GN. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A topological space X is resolvable if it can be partitioned into two disjoint dense subsets (such as ℚ and ℝ ∖ ℚ inside ℝ), and irresolvable otherwise.
+
+**Problem.** By Hewitt's theorem, every locally compact Hausdorff space without isolated points and every first-countable crowded space is resolvable, whereas maximal dense-in-itself topologies built via Zorn's lemma are irresolvable.
+
+**How the definition helps.** Requiring two disjoint dense sets directly witnesses that the topology is not pushed to the extremal limit where dense sets form an ultrafilter (our own). Constructing maximal topologies shows that resolvability is genuinely nontrivial even without isolated points (our own).
+
+**Wikipedia:** [Resolvable space](https://en.wikipedia.org/wiki/Resolvable_space). It says: “a topological space is said to be resolvable if it is expressible as the union of two disjoint dense subsets. For instance, the real numbers form a resolvable topological space because the rationals and irrationals are disjoint dense subsets.”
+
+**Sources:**
+
+- Edwin Hewitt, A problem of set-theoretic topology, Duke Math. J. 10 (1943), 309–333
+
+### Scattered spaces force every regular Borel measure to be atomic
+
+**Remember:** Requiring an isolated point in every nonempty subset peels points away, forcing Radon measures to be atomic.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#12724. MSC 54G12 (Scattered spaces), 28C15. arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A space is scattered if every nonempty subset has an isolated point, one with a neighbourhood that meets the subset in that point alone. Total disconnectedness is weaker: it asks only that the connected components be single points.
 
@@ -2957,27 +3781,163 @@
 
 **Sources:** none listed.
 
-### Closed subgroups give metrizable quotients
+### Open Gδ sets make zero sets clopen in Gillman–Henriksen P-spaces
 
-**Remember:** For a subgroup H of a topological group G, the coset space G/H has left cosets gH as points and takes a set of cosets to be open when its preimage in G is open.
+**Remember:** Closing opens under countable intersections forces zero sets to be clopen and C(X) to be von Neumann regular.
 
-*Rules out counterexamples.* MSC 54H11 (Topological groups (topological aspects)), 54E35. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#13065. MSC 54G10 (P-spaces), 54C40. arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
-**Definition.** For a subgroup H of a topological group G, the coset space G/H has the left cosets gH as points. A set of cosets is open when its preimage in G is open.
+**Definition.** A P-space (in the sense of Gillman and Henriksen) is a topological space in which every countable intersection of open sets is open, equivalently every Gδ set is open.
 
-**Problem.** The coset space of a closed subgroup of a first-countable topological group is metrizable. First countable means that each point has a countable neighborhood base.
+**Problem.** In a Tychonoff P-space, every continuous real function is locally constant on its zero set, every zero set is clopen, and every prime ideal of the ring C(X) is maximal.
 
-**How the definition helps.** A compatible right-invariant pseudometric on G, from Birkhoff–Kakutani, gives a distance between cosets that is positive on distinct cosets because cosets are closed (our own). Its balls are images of balls in G, so it induces the quotient topology (our own). For ℚ in ℝ, which is not closed, ℝ/ℚ is indiscrete (our own).
+**How the definition helps.** Because the zero set f⁻¹(0) = ⋂<sub>n</sub> f⁻¹(−1/n, 1/n) is a Gδ set, declaring all Gδ sets open makes every zero set open as well as closed in one line (our own). Consequently any continuous f vanishes on a clopen set and has a continuous inverse off it, yielding von Neumann regularity of C(X) directly (our own).
 
-**Paper or page:** [The quotient spaces of topological groups with a q-point](https://arxiv.org/abs/2311.08814v1). It says: “Let H be a closed subgroup of a first-countable topological group G (without any separator axiom on G). Then the quotient space G/H is metrizable.”
+**Wikipedia:** [P-space](https://en.wikipedia.org/wiki/P-space). It says: “A P-space in the sense of Gillman–Henriksen is a topological space in which every countable intersection of open sets is open. An equivalent condition is that countable unions of closed sets are closed. In other words, Gδ sets are open and Fσ sets are closed.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Group uniformities make Hausdorff topological groups completely regular
+- Leonard Gillman and Melvin Henriksen, Concerning rings of continuous functions, Trans. Amer. Math. Soc. 77 (1954), 340–362
+- Leonard Gillman and Meyer Jerison, Rings of Continuous Functions (1960)
 
-**Remember:** A topological group's left uniformity calls x, y U-close if x⁻¹y ∈ U for neighborhoods U of 1; complete regularity separates points from disjoint closed sets by continuous maps to \[0, 1\].
+### Stone spaces dualize Boolean algebras into compact topological spaces
 
-*True by definition.* MSC 54H11 (Topological groups (topological aspects)), 54D15, 54E15. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+**Remember:** Compact Hausdorff totally disconnected spaces dualize Boolean algebras via ultrafilters and clopen sets.
+
+*Makes the theorem clean to state or prove.* Rank \#1173. MSC 54H10 (Topological representations of algebraic systems), 54G05. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** A Stone space (or profinite space) is a compact, Hausdorff, totally disconnected topological space.
+
+**Problem.** Stone's representation theorem gives a contravariant equivalence between the category of Boolean algebras and the category of Stone spaces, matching each Boolean algebra with the clopen sets of its ultrafilter space.
+
+**How the definition helps.** Compactness and total disconnectedness ensure that clopen sets form a basis and that every ultrafilter of clopen sets converges to a unique point, so passing to clopen sets and back to ultrafilters are mutual inverses (our own). Algebraic questions about Boolean algebras and propositional logic immediately translate into topological questions on compact Hausdorff spaces (our own).
+
+**Wikipedia:** [Stone space](https://en.wikipedia.org/wiki/Stone_space). It says: “a Stone space, also known as a profinite space, profinite set, or Boolean space, is a compact Hausdorff totally disconnected space. ... Stone's representation theorem for Boolean algebras states that every Boolean algebra is isomorphic to the Boolean algebra of clopen sets of the Stone space S(B); and furthermore, every Stone space X is homeomorphic to the Stone space belonging to the Boolean algebra of clopen sets of X.”
+
+**Sources:**
+
+- Marshall H. Stone, The theory of representations for Boolean algebras, Trans. Amer. Math. Soc. 40 (1936), 37–111
+- Peter T. Johnstone, Stone Spaces (1982)
+
+### First-countability at 1 metrizes Hausdorff topological groups left-invariantly
+
+**Remember:** Translating a countable neighborhood base at 1 gives any first-countable Hausdorff group a left-invariant metric.
+
+*Makes the theorem clean to state or prove.* Rank \#1572. MSC 54H11 (Topological groups (topological aspects)), 22A05. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A metric d on a topological group G is left-invariant if d(ax, ay) = d(x, y) for all a, x, y ∈ G, so left translations act as isometries.
+
+**Problem.** By the Birkhoff–Kakutani theorem, a Hausdorff topological group is metrizable if and only if it is first-countable at the identity, and in that case it admits a compatible left-invariant metric.
+
+**How the definition helps.** Group translation clones a single countable neighborhood base at the identity uniformly across the entire space, replacing general metrization axioms with a single local condition (our own). Building dyadic symmetric neighborhoods U<sub>n+1</sub><sup>2</sup> ⊆ U<sub>n</sub> and taking an infimal chain sum constructs the invariant metric (our own).
+
+**Wikipedia:** [Topological group](https://en.wikipedia.org/wiki/Topological_group). It says: “The Birkhoff–Kakutani theorem (named after mathematicians Garrett Birkhoff and Shizuo Kakutani) states that the following three conditions on a topological group G are equivalent: G is (Hausdorff and) first countable (equivalently: the identity element 1 is closed in G, and there is a countable basis of neighborhoods for 1 in G). G is metrisable (as a topological space). There is a left-invariant metric on G that induces the given topology on G.”
+
+**Sources:**
+
+- Garrett Birkhoff, A note on topological groups, Compositio Math. 3 (1936), 427–430
+- Shizuo Kakutani, Über die Metrisation der topologischen Gruppen, Proc. Imp. Acad. Tokyo 12 (1936), 82–84
+
+### Continuous Polish images close Borel sets under projections
+
+**Remember:** Defining analytic sets as continuous images of Polish spaces keeps projections closed and yields Suslin's theorem.
+
+*Makes the theorem clean to state or prove.* Rank \#2013. MSC 54H05 (Descriptive set theory (topological aspects of Borel, analytic, projective, etc. sets)), 03E15, 28A05. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A subset of a Polish space is analytic (or Suslin) if it is empty or the continuous image of a Polish space (equivalently, the projection of a Borel subset of a product of Polish spaces).
+
+**Problem.** Analytic sets are closed under continuous images, projections, and countable unions and intersections, and by Suslin's theorem a set is Borel if and only if both it and its complement are analytic.
+
+**How the definition helps.** Because projections of Borel sets need not be Borel, widening to continuous images of Polish spaces repairs closure under projection by definition (our own). Lusin's separation theorem separates disjoint analytic sets by a Borel set, from which Suslin's characterization Δ¹₁ = Borel follows immediately (our own). The hard work moves to coding Polish spaces via trees on Baire space ω<sup>ω</sup> (our own).
+
+**Wikipedia:** [Analytic set](https://en.wikipedia.org/wiki/Analytic_set). It says: “a subset of a Polish space X is an analytic set if it is a continuous image of a Polish space. ... Suslin proved that if the complement of an analytic set is analytic then the set is Borel.”
+
+**Sources:**
+
+- Mikhail Suslin, Sur une définition des ensembles mesurables B sans nombres transfinis, C. R. Acad. Sci. Paris 164 (1917), 88–91
+- Alexander S. Kechris, Classical Descriptive Set Theory (1995)
+
+### Standard Borel spaces forget the Polish metric so uncountable models are unique
+
+**Remember:** Keeping only the Borel σ-algebra of a Polish space makes every uncountable Polish space Borel-isomorphic.
+
+*Makes the theorem clean to state or prove.* Rank \#2751. MSC 54H05 (Descriptive set theory (topological aspects of Borel, analytic, projective, etc. sets)), 28A05, 60B05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A standard Borel space is a measurable space (X, B) whose σ-algebra B is the Borel σ-algebra generated by some Polish (separable, completely metrizable) topology on X.
+
+**Problem.** By Kuratowski's Borel isomorphism theorem, two standard Borel spaces are Borel isomorphic if and only if they have the same cardinality; in particular, every uncountable standard Borel space is isomorphic to ℝ and to Cantor space.
+
+**How the definition helps.** Discarding the specific metric while remembering that a Polish topology exists erases homeomorphism obstructions (like dimension or connectedness) while preserving Lusin–Suslin injectivity (our own). Embedding into Cantor space and applying Schröder–Bernstein on Borel maps completes the classification (our own).
+
+**Wikipedia:** [Standard Borel space](https://en.wikipedia.org/wiki/Standard_Borel_space), [Polish space](https://en.wikipedia.org/wiki/Polish_space). It says: “a standard Borel space is the Borel space associated with a Polish space. Except in the case of discrete Polish spaces, the standard Borel space is unique, up to isomorphism of measurable spaces.”
+
+**Sources:**
+
+- Kazimierz Kuratowski, Topology, Vol. I (1966)
+- Alexander S. Kechris, Classical Descriptive Set Theory (1995)
+
+### The Borel hierarchy stratifies Borel sets by countable rank for transfinite induction
+
+**Remember:** Alternating countable unions and complements from open sets stratifies all Borel sets into transfinite ranks.
+
+*Makes the theorem clean to state or prove.* Rank \#3470. MSC 54H05 (Descriptive set theory (topological aspects of Borel, analytic, projective, etc. sets)), 03E15. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Starting with Σ<sup>0</sup><sub>1</sub> = open sets and Π<sup>0</sup><sub>1</sub> = closed sets of a Polish space, the Borel hierarchy defines Σ<sup>0\_α</sup> as countable unions of sets in ⋃<sub>β&lt;α</sub> Π<sup>0\_β</sup> and Π<sup>0\_α</sup> as their complements for every countable ordinal α &lt; ω<sub>1</sub>.
+
+**Problem.** Every Borel subset of a Polish space appears at some countable rank α &lt; ω<sub>1</sub>, enabling transfinite induction across all Borel sets, and in every uncountable Polish space every level Σ<sup>0\_α</sup> is strictly larger than all earlier levels.
+
+**How the definition helps.** Replacing the implicit 'smallest σ-algebra' definition with an explicit transfinite generation tower lets properties of open sets propagate by countable induction to all Borel sets (our own). Diagonalizing against universal Σ<sup>0\_α</sup> sets proves the hierarchy never collapses before ω<sub>1</sub> (our own).
+
+**Wikipedia:** [Borel hierarchy](https://en.wikipedia.org/wiki/Borel_hierarchy). It says: “the Borel hierarchy is a stratification of the Borel algebra generated by the open subsets of a Polish space. Elements of this algebra are called Borel sets; each Borel set is assigned a unique countable ordinal number called its rank. ... One common use of the Borel hierarchy is to prove facts about the Borel sets using transfinite induction on rank.”
+
+**Sources:**
+
+- Alexander S. Kechris, Classical Descriptive Set Theory (1995)
+- S. M. Srivastava, A Course on Borel Sets (1998)
+
+### Scott-open sets equate topological continuity with preserving directed suprema
+
+**Remember:** Taking upper sets inaccessible by directed joins as open makes Scott continuity mean preserving directed suprema.
+
+*True by definition.* Rank \#4090. MSC 54H30 (Applications of general topology to computer science (e.g., digital topology, image processing)), 54F05, 22A26. arXiv math.GN, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** On a poset P, a subset U is Scott-open if it is an upper set and every directed subset D whose supremum lies in U already meets U. The Scott topology consists of all Scott-open sets.
+
+**Problem.** A function between posets is continuous for the Scott topology if and only if it is Scott-continuous, meaning it preserves all directed suprema.
+
+**How the definition helps.** Inaccessibility by directed joins directly encodes the finite-approximation idea of computation: reaching a limit inside an open property requires reaching it at a finite stage (our own). Pulling back Scott-open sets then enforces monotonicity and directed-supremum preservation simultaneously, turning Kleene's fixed-point theorem into domain topology (our own).
+
+**Wikipedia:** [Scott continuity](https://en.wikipedia.org/wiki/Scott_continuity). It says: “A subset U of a partially ordered set P is called Scott-open if it is an upper set and if it is inaccessible by directed joins, i.e. if all directed sets D with supremum in U have non-empty intersection with U. The Scott-open subsets of a partially ordered set P form a topology on P, the Scott topology. A function between partially ordered sets is Scott-continuous if and only if it is continuous with respect to the Scott topology.”
+
+**Sources:**
+
+- Dana S. Scott, Continuous lattices, Lecture Notes in Math. 274 (1972), 97–136
+- G. Gierz, K. H. Hofmann, K. Keimel, J. D. Lawson, M. Mislove, and D. S. Scott, Continuous Lattices and Domains (2003)
+
+### I-adic topologies use ideal powers as neighborhoods to equate ring completions
+
+**Remember:** Taking powers I<sup>n</sup> of an ideal as a neighborhood base of 0 makes algebraic completion lim R/I<sup>n</sup> topological.
+
+*True by definition.* Rank \#5829. MSC 54H13 (Topological fields, rings, etc. (topological aspects)), 13J10. arXiv math.AC, math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Given an ideal I in a commutative ring R (or a module M over R), the I-adic topology makes the cosets x + I<sup>n</sup> (or x + I<sup>n</sup> M) for n ≥ 0 a fundamental system of open neighborhoods of x, making R a topological ring.
+
+**Problem.** The I-adic topology is Hausdorff if and only if ⋂<sub>n</sub> I<sup>n</sup> = 0 (Krull's intersection theorem for Noetherian local rings), and its topological completion equals the inverse limit lim<sub>n</sub> R/I<sup>n</sup> (such as the p-adic integers ℤ<sub>p</sub>).
+
+**How the definition helps.** Declaring ideal powers open immediately makes addition and multiplication continuous and yields an ultrametric where Cauchy sequences are simply compatible sequences modulo I<sup>n</sup> (our own). Proving Hausdorffness and exactness of completion moves the work to the Artin–Rees lemma (our own).
+
+**Wikipedia:** [I-adic topology](https://en.wikipedia.org/wiki/I-adic_topology), [Topological ring](https://en.wikipedia.org/wiki/Topological_ring). It says: “In commutative algebra, the mathematical study of commutative rings, adic topologies are a family of topologies on the underlying set of a module, generalizing the p-adic topologies on the integers.”
+
+**Sources:**
+
+- M. F. Atiyah and I. G. Macdonald, Introduction to Commutative Algebra (1969)
+- Nicolas Bourbaki, Commutative Algebra, Ch. III (1972)
+
+### Group uniformities make every Hausdorff topological group completely regular
+
+**Remember:** Translating identity neighborhoods gives every topological group a uniformity, making Hausdorff groups Tychonoff.
+
+*True by definition.* Rank \#7423. MSC 54H11 (Topological groups (topological aspects)), 54D15, 54E15. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The left uniformity of a topological group calls x and y U-close when x⁻¹y ∈ U, for each neighbourhood U of the identity. Completely regular means continuous functions into \[0, 1\] separate each point from each closed set that misses it.
 
@@ -2991,11 +3951,159 @@
 
 **Sources:** none listed.
 
-### Pseudotopological spaces form a quasitopos that contains Top
+### Continuous posets build every element as a directed supremum of approximations
 
-**Remember:** A pseudotopological space gives each ultrafilter limits with each principal ultrafilter at x having limit x, and continuous maps push ultrafilters to preserve those limits.
+**Remember:** Requiring every element to be the directed supremum of way-below approximations turns lattices into topological domains.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 18F60. arXiv math.GN, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#7470. MSC 54H12 (Topological lattices, etc. (topological aspects)), 06B35. arXiv math.GN, cs.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** In a poset P, x is way below y (x ≪ y) if every directed set D with sup D ≥ y already contains an element d ≥ x. A poset is continuous if for every y, the set {x : x ≪ y} is directed with supremum y.
+
+**Problem.** Continuous lattices are precisely the injective T<sub>0</sub> spaces with respect to subspace embeddings (Scott's theorem), and their Scott-open sets have a basis of way-above cones ↑↑x = {y : x ≪ y}.
+
+**How the definition helps.** Encoding finite approximation directly via the order relation x ≪ y makes every element a canonical directed limit of simpler elements (our own). Interpolation inside a continuous poset then produces open bases and continuous retractions automatically (our own).
+
+**Wikipedia:** [Continuous poset](https://en.wikipedia.org/wiki/Continuous_poset). It says: “In order theory, a continuous poset is a partially ordered set in which every element is the directed supremum of elements approximating it.”
+
+**Sources:**
+
+- Dana S. Scott, Continuous lattices, Lecture Notes in Math. 274 (1972), 97–136
+- G. Gierz, K. H. Hofmann, K. Keimel, J. D. Lawson, M. Mislove, and D. S. Scott, Continuous Lattices and Domains (2003)
+
+### Closed subgroups of first-countable topological groups give metrizable quotients
+
+**Remember:** Giving left cosets G/H the quotient topology makes coset spaces of closed subgroups metrizable when G is first-countable.
+
+*Rules out counterexamples.* Rank \#9457. MSC 54H11 (Topological groups (topological aspects)), 54E35. arXiv math.GN. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** For a subgroup H of a topological group G, the coset space G/H has the left cosets gH as points. A set of cosets is open when its preimage in G is open.
+
+**Problem.** The coset space of a closed subgroup of a first-countable topological group is metrizable. First countable means that each point has a countable neighborhood base.
+
+**How the definition helps.** A compatible right-invariant pseudometric on G, from Birkhoff–Kakutani, gives a distance between cosets that is positive on distinct cosets because cosets are closed (our own). Its balls are images of balls in G, so it induces the quotient topology (our own). For ℚ in ℝ, which is not closed, ℝ/ℚ is indiscrete (our own).
+
+**Paper or page:** [The quotient spaces of topological groups with a q-point](https://arxiv.org/abs/2311.08814v1). It says: “Let H be a closed subgroup of a first-countable topological group G (without any separator axiom on G). Then the quotient space G/H is metrizable.”
+
+**Sources:** none listed.
+
+### Esakia spaces add clopen down-closures to dualize Heyting algebras topologically
+
+**Remember:** Requiring down-closures ↓C of clopens to stay clopen in a Priestley space dualizes Heyting algebras topologically.
+
+*True by definition.* Rank \#9491. MSC 54H10 (Topological representations of algebraic systems), 06D20. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** An Esakia space is a Priestley space (X, τ, ≤) in which the downward closure ↓C = {y ∈ X : y ≤ x for some x ∈ C} is clopen for every clopen subset C ⊆ X.
+
+**Problem.** Esakia duality establishes a contravariant equivalence between Heyting algebras (intuitionistic propositional logics) and Esakia spaces with continuous order-preserving p-morphisms.
+
+**How the definition helps.** Because Heyting implication U → V on clopen up-sets is the complement of ↓(U ∖ V), forcing ↓C to stay clopen makes clopen up-sets closed under Heyting implication by definition (our own). Morphisms preserving ↓ then correspond directly to Heyting homomorphisms (our own).
+
+**Wikipedia:** [Esakia space](https://en.wikipedia.org/wiki/Esakia_space). It says: “An Esakia space is a Priestley space (X,τ,≤) such that for each clopen subset C of the topological space (X,τ), the set ↓C is also clopen. ... Esakia spaces play a fundamental role in the study of Heyting algebras, primarily by virtue of the Esakia duality—the dual equivalence between the category of Heyting algebras and the category of Esakia spaces.”
+
+**Sources:**
+
+- Leo Esakia, Topological Kripke models, Soviet Math. Dokl. 15 (1974), 147–151
+- Leo Esakia, Heyting Algebras: Duality Theory (2019)
+
+### Near-standardness makes Robinson's compactness theorem turn Tychonoff coordinatewise
+
+**Remember:** X is compact iff every point of \*X lies in a standard monad, turning Tychonoff's theorem into a coordinate check.
+
+*Makes the theorem clean to state or prove.* Rank \#3515. MSC 54J05 (Nonstandard topology), 54D30. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A point y ∈ \*X is near-standard if it belongs to the monad μ(x) of some standard point x ∈ X (in \*ℝ, infinitely close to a real number x ∈ X).
+
+**Problem.** By Robinson's compactness theorem, a topological space X is compact if and only if every point of \*X is near-standard; Tychonoff's theorem then follows immediately because a point in \*(∏ X<sub>i</sub>) is near-standard iff each coordinate is near-standard.
+
+**How the definition helps.** Translating 'every open cover has a finite subcover' into 'no point of \*X escapes all standard monads' turns a global cover quantifier into a single-point test (our own). In a product topology, monads factor coordinatewise, making Tychonoff's theorem three lines once a saturated enlargement is fixed (our own).
+
+**Wikipedia:** [Nonstandard calculus](https://en.wikipedia.org/wiki/Nonstandard_calculus). It says: “A set A is compact if and only if its natural extension A\* has the following property: every point in A\* is infinitely close to a point of A. Thus, the open interval (0,1) is not compact because its natural extension contains positive infinitesimals which are not infinitely close to any positive real number.”
+
+**Sources:**
+
+- Abraham Robinson, Non-standard Analysis (1966)
+- Martin Davis, Applied Nonstandard Analysis (1977)
+
+### Ultrapowers build nonstandard spaces where Łoś's theorem delivers transfer directly
+
+**Remember:** Quotienting ℝ<sup>ℕ</sup> by a nonprincipal ultrafilter builds \*ℝ explicitly so Łoś's theorem gives transfer immediately.
+
+*Makes the theorem clean to state or prove.* Rank \#4120. MSC 54J05 (Nonstandard topology), 03C20. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** Given a nonprincipal ultrafilter U on ℕ, the ultrapower \*ℝ = ℝ<sup>ℕ</sup> / U identifies two real sequences (a<sub>n</sub>) and (b<sub>n</sub>) if {n ∈ ℕ : a<sub>n</sub> = b<sub>n</sub>} ∈ U, with operations and relations defined coordinatewise modulo U.
+
+**Problem.** By Łoś's theorem, a first-order formula holds in the ultrapower \*ℝ if and only if it holds on an index set in U, delivering the transfer principle, infinitesimals like \[(1/n)\], and ℵ<sub>1</sub>-saturation from one concrete quotient construction.
+
+**How the definition helps.** A nonprincipal ultrafilter votes decisively on every coordinate subset while ignoring every finite set of exceptions, turning sequences into an ordered field containing genuine infinitesimals (our own). Structural induction on formulas then yields Łoś's theorem and transfer directly (our own).
+
+**Wikipedia:** [Ultraproduct](https://en.wikipedia.org/wiki/Ultraproduct). It says: “An ultraproduct is the quotient set of the direct product of a family of structures. ... A special case of this is the ultrapower of the real numbers, which satisfies the conditions for the hyperreal numbers. ... the Robinson–Zakon presentation of the use of superstructures and their monomorphisms to construct nonstandard models of analysis”
+
+**Sources:**
+
+- Jerzy Łoś, Quelques remarques, théorèmes et problèmes sur les classes définissables d'algèbres (1955)
+- Robert Goldblatt, Lectures on the Hyperreals (1998)
+
+### Overspill pushes any internal property on all standard naturals to an infinite index
+
+**Remember:** Because ℕ is external inside \*ℕ, any internal set containing ℕ must spill over to an infinite hyperinteger.
+
+*True by definition.* Rank \#6646. MSC 54J05 (Nonstandard topology), 03H05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The overspill principle states that if an internal subset A ⊆ \*ℕ contains every standard natural number n ∈ ℕ, then A must contain an unlimited (infinite) hypernatural number H ∈ \*ℕ ∖ ℕ.
+
+**Problem.** Overspill immediately equates microcontinuity with ε–δ continuity, turns asymptotic limits into single infinite-index statements, and produces hyperfinite approximations of arbitrary internal sequences.
+
+**How the definition helps.** If A contained only standard naturals then A = ℕ would be internal, contradicting that ℕ is external (since ℕ is closed under +1 yet not all of \*ℕ) (our own). That one-line contradiction produces explicit infinite witnesses H or appreciable thresholds δ &gt; 0 on demand (our own).
+
+**Wikipedia:** [Overspill](https://en.wikipedia.org/wiki/Overspill). It says: “overspill (referred to as overflow by Goldblatt (1998, p. 129)) is a widely used proof technique. It is based on the fact that the set of standard natural numbers N is not an internal subset of the internal set \*N of hypernatural numbers. ... If an internal set contains N it contains an unlimited (infinite) element of \*N.”
+
+**Sources:**
+
+- Robert Goldblatt, Lectures on the Hyperreals (1998)
+- Abraham Robinson, Non-standard Analysis (1966)
+
+### Internal sets demarcate the exact universe where transfer and induction remain valid
+
+**Remember:** Restricting transfer and induction to internal sets inside the model prevents paradoxes from external sets like ℕ or monads.
+
+*Rules out counterexamples.* Rank \#7512. MSC 54J05 (Nonstandard topology), 03H05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** An internal set is a set that belongs to the nonstandard superstructure (equivalently, an element of \*S for some standard set S, or an ultraproduct of a sequence of standard sets). Subsets outside this class, such as ℕ ⊂ \*ℕ or a monad μ(x), are external.
+
+**Problem.** Induction, least-upper-bound completeness, and the transfer principle hold for all internal sets and fail precisely on external sets, resolving why \*ℝ contains infinitesimals without contradicting the Archimedean property.
+
+**How the definition helps.** Narrowing second-order quantifiers from arbitrary subsets to internal subsets lets the transferred completeness axiom remain true in \*ℝ while allowing external bounded sets like the infinitesimals to lack a least upper bound (our own). Recognizing which sets are internal is the core discipline of nonstandard proofs (our own).
+
+**Wikipedia:** [Internal set](https://en.wikipedia.org/wiki/Internal_set). It says: “an internal set is a set that is a member of a model. The concept of internal sets is a tool in formulating the transfer principle ... at the set-theoretic level, the propositions in such a language are interpreted to apply only to internal sets rather than to all sets”
+
+**Sources:**
+
+- Martin Davis, Applied Nonstandard Analysis (1977)
+- Robert Goldblatt, Lectures on the Hyperreals (1998)
+
+### Syntopogenous orders unify topologies, proximities, and uniformities in one framework
+
+**Remember:** Directed families of topogenous orders A ≺ B capture topologies, proximities, and uniformities in a single axiom system.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12483. MSC 54A15 (Syntopogeneous structures), 54E05, 54E15. arXiv math.GN. Level 4: research. Mechanism: Keep Derived Higher Data.
+
+**Definition.** A topogenous order on X is a relation ≺ on subsets refining inclusion and closed under finite unions and intersections; a syntopogenous structure (Császár) is a directed family of topogenous orders satisfying a square-root interpolation axiom.
+
+**Problem.** Topologies, proximity spaces, and uniform spaces all arise as special cases of syntopogenous spaces (single order, single symmetric order, or symmetric family), unifying continuity, proximity maps, uniform continuity, and compactification/completion constructions.
+
+**How the definition helps.** Encoding 'A lies strictly inside B' as a binary relation A ≺ B abstracts neighborhood inclusion (topology), non-nearness A ≺ X ∖ B (proximity), and uniform entourages U\[A\] ⊆ B (uniformity) simultaneously (our own). Morphisms, subspaces, products, and completions then work uniformly once for all three theories, while the hard work moves to checking symmetry and idempotence specializations (our own).
+
+**Wikipedia:** [Ákos Császár](https://en.wikipedia.org/wiki/%C3%81kos_Cs%C3%A1sz%C3%A1r). It says: “He introduced the notion of syntopogeneous spaces, a generalization of topological spaces.”
+
+**Sources:**
+
+- Á. Császár, Foundations of General Topology (1963)
+
+### Pseudotopological spaces form a quasitopos containing Top
+
+**Remember:** Axiomatizing ultrafilter limits embeds Top in a locally Cartesian closed quasitopos with all function spaces.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13023. MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 18F60. arXiv math.GN, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** Classically, a pseudotopological space assigns each ultrafilter on its underlying set a set of limits. For every x, the principal ultrafilter at x must have x among its limits. A map is continuous if it sends each convergent ultrafilter to an ultrafilter converging to the image of each original limit (our own).
 
@@ -3010,81 +4118,11 @@
 - [Mike Shulman, Pseudotopological spaces and the Stone-Čech compactification (notes, 2008)](https://home.sandiego.edu/~shulman/papers/pstonecech.pdf)
 - [Gustave Choquet, Convergences, Annales de l'université de Grenoble 23 (1947–1948) 57–112](https://www.numdam.org/item/AUG_1947-1948__23__57_0/)
 
-### Sequential nets give sequence arguments without countable choice
+### Patch topologies keep inverse limits of spectral spaces compact
 
-**Remember:** A sequential net assigns a nonempty set of values to each positive integer, and is Cauchy if every ε &gt; 0 gives N so any values at m, n ≥ N are less than ε apart.
+**Remember:** Adjoining complements of compact opens turns spectral spaces into Stone spaces, keeping spectral limits compact.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 03F60, 54D55. arXiv math.GN, math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
-
-**Definition.** A sequential net in X assigns a nonempty set of possible values in X to each positive integer. It is Cauchy if every ε&gt;0 admits N such that any values at indices m,n ≥ N are less than ε apart (our own).
-
-**Problem.** Without weak countable choice, a Dedekind real need not be the limit of a Cauchy sequence of rationals. But every located Dedekind real is represented by a sequential Cauchy net of rationals.
-
-**How the definition helps.** Use all rationals within 1/n of the located real x as the values at index n (our own). Each set is inhabited, and no simultaneous choice is needed (our own). Two values at indices m,n differ by less than 1/m+1/n, and all values approach x (our own).
-
-**nLab:** [sequential net](https://ncatlab.org/nlab/show/sequential+net), [sequence](https://ncatlab.org/nlab/show/sequence). It says: “Without weak countable choice, many of the usual properties of metric spaces and other sequential spaces fail, but they continue to hold using sequential nets in the place of sequences.”
-
-**Sources:** none listed.
-
-### Subsequential spaces form a quasitopos that keeps CW complexes intact
-
-**Remember:** A subsequential space assigns sequence limits: constants converge to themselves, subsequences keep limits, and x is a limit if every subsequence has a further one converging to x.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54B30, 18F60. arXiv math.GN, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
-
-**Definition.** A subsequential space specifies limits of sequences, subject to three rules. A constant sequence converges to its value, and every subsequence retains each limit of the original sequence. If every subsequence has a further subsequence converging to x, the original sequence converges to x.
-
-**Problem.** Subsequential spaces form a locally presentable quasitopos, so the category has all limits and colimits, and function spaces over any base. It contains the sequential spaces, such as metrizable spaces and CW complexes, and it keeps the colimits that build CW complexes.
-
-**How the definition helps.** Every sequential space satisfies the three rules, and its continuous maps are exactly the maps that preserve convergence (our own). The quasitopos theorem for subsequential spaces gives the function spaces, and local presentability gives all limits and colimits (our own). The CW colimit comparison shows that attaching cells gives the same result in both categories.
-
-**nLab:** [subsequential space](https://ncatlab.org/nlab/show/subsequential+space). It says: “thus it makes no difference whether you carry out the construction of a CW complex in Top and then regard the result as a subsequential space, or carry out the construction in SeqPsTop to begin with.”
-
-**Sources:**
-
-- [Matías Menni, Alex Simpson, Topological and limit-space subcategories of countably-based equilogical spaces, Mathematical Structures in Computer Science 12 (2002) 739–770](https://doi.org/10.1017/S0960129502003699)
-
-### Openness of a surjection matches openness of its map on closed sets
-
-**Remember:** The Vietoris hyperspace 2ˣ of compact Hausdorff X holds nonempty closed sets, with basic opens of those inside U₁ ∪ … ∪ Uₙ meeting every Uᵢ, and 2ᶠ maps each closed set to its f-image.
-
-*True by definition. Confidence: medium.* MSC 54B20 (Hyperspaces in general topology), 54C10. arXiv math.DS, math.GN. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The Vietoris hyperspace 2ˣ of a compact Hausdorff space X is the set of nonempty closed subsets. Its basic open set for open U₁,…,Uₙ holds the closed sets that lie in U₁ ∪ … ∪ Uₙ and meet each Uᵢ. A map f gives 2ᶠ, which sends each closed set to its image.
-
-**Problem.** Let f be a continuous surjection between compact Hausdorff spaces. Then f is open exactly when 2ᶠ is open for the Vietoris topologies.
-
-**How the definition helps.** If f is open, 2ᶠ maps the basic set for U₁,…,Uₙ onto the basic set for f(U₁),…,f(Uₙ), so 2ᶠ is open (our own). To reach a target B, cover it by images of finitely many compact neighbourhoods, each inside some Uᵢ (our own). Intersect their union with f⁻¹(B), and add one point of f⁻¹(B) in each Uᵢ (our own). Conversely, singletons in the image of the basic set for U show that f(U) is open (our own).
-
-**Paper or page:** [Characterizations of open and semi-open maps of compact Hausdorff spaces by induced maps](https://arxiv.org/abs/2404.12727v2). It says: “Then f is open iff 2ᶠ: 2ˣ → 2ʸ is open.”
-
-**Sources:**
-
-- [Xiongping Dai, Yuxun Xie, Characterizations of open and semi-open maps of compact Hausdorff spaces by induced maps, arXiv:2404.12727 (2024)](https://arxiv.org/abs/2404.12727v2)
-
-### Pointwise quotients yield Vietoris hit tests
-
-**Remember:** Pointwise topology on sequences puts finitely many terms in open sets for basic opens; lower Vietoris topology on closed sets takes subbasic opens holding those meeting an open set.
-
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The pointwise topology on sequences in X has basic open sets that put finitely many terms in given open sets. The lower Vietoris topology on closed sets has subbasic open sets, each holding the closed sets that meet a given open set.
-
-**Problem.** Give sequences the pointwise topology and closed sets the lower Vietoris topology. Then the map sending a sequence to the closure of its range is a quotient map onto the nonempty closed sets with countable dense subsets.
-
-**How the definition helps.** The closure of a sequence's range meets an open U exactly when some term lies in U, so the map is continuous (our own). A basic set of sequences maps onto the closed sets, with countable dense subsets, that meet each of its open sets (our own). To reach such a closed set, put one of its points at each tested term and a dense sequence elsewhere (our own). So the map is an open continuous surjection, hence a quotient map (our own).
-
-**Paper or page:** [Modulo arithmetic of function spaces: Subset hyperspaces as quotients of function spaces](https://arxiv.org/abs/2503.10803v2). It says: “the map $q:(\\mathcal{F},\\tau<sub>p</sub>)\\rightarrow (Cl<sub>Y</sub>(X),\\tau<sub>v</sub><sup>-</sup>)$ is a quotient map”
-
-**Sources:**
-
-- [Modulo arithmetic of function spaces: Subset hyperspaces as quotients of function spaces](https://arxiv.org/abs/2503.10803v2)
-
-### Patch topologies keep spectral limits compact
-
-**Remember:** The patch topology on a spectral space is generated by its compact open sets and their complements.
-
-*True by definition.* MSC 54B35 (Spectra in general topology). arXiv math.GN. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12813. MSC 54B35 (Spectra in general topology). arXiv math.GN. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A spectral space is compact, has a base of compact open sets closed under finite intersections, and is sober, a condition we omit. Its patch topology is generated by the compact open sets and their complements. A spectral map is a continuous map that pulls compact open sets back to compact open sets.
 
@@ -3098,137 +4136,67 @@
 
 - [The Stacks Project, Lemma 5.24.1](https://stacks.math.columbia.edu/tag/0A2V)
 
-### Spectral maps preserve patch continuity
+### Shape theory replaces maps by ANR neighborhood systems to classify wild continua
 
-**Remember:** A spectral map is a continuous map under which preimages of compact open sets stay compact open.
+**Remember:** Approximating a compactum by inverse systems of ANR neighborhoods extends homotopy theory to spaces like the Warsaw circle.
 
-*True by definition.* MSC 54B35 (Spectra in general topology). arXiv math.GN. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#10433. MSC 54C56 (Shape theory in general topology), 55P55, 57N25. arXiv math.GN, math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
 
-**Definition.** A spectral space is compact, has a base of compact open sets closed under finite intersections, and is sober, a condition we omit. Its patch topology is generated by the compact open sets and their complements. A spectral map is a continuous map that pulls compact open sets back to compact open sets.
+**Definition.** In Borsuk's shape theory, a compact metric space X is studied via its fundamental sequences (or inverse systems of ANR neighborhoods inside the Hilbert cube) rather than direct continuous maps into X.
 
-**Problem.** A continuous map between spectral spaces is patch-continuous exactly when it is spectral.
+**Problem.** Shape equivalence agrees with homotopy equivalence on all ANRs and finite polyhedra, yet distinguishes spaces with trivial homotopy groups like the Warsaw circle (which has the shape of S¹) and pairs naturally with Čech homology.
 
-**How the definition helps.** Preimages preserve complements, so a spectral map pulls both kinds of patch generators back to patch-open sets (our own). Conversely, if f is patch-continuous, the preimage of a compact open set is patch-closed, because that set is patch-closed (our own). The patch theorem makes the patch topology compact, so the preimage is patch-compact, hence compact in the coarser original topology (our own). It is open because f is continuous (our own).
+**How the definition helps.** Because wild continua like the Warsaw circle block continuous paths across their oscillating seam, direct maps miss their global loop; shifting morphisms to compatible homotopy classes between arbitrarily tight ANR neighborhoods lets paths bridge the seam at every finite scale (our own). The hard work is proving independence of the ambient embedding and ANR system (our own).
 
-**Paper or page:** [Lemma 5.23.4.](https://stacks.math.columbia.edu/tag/0G1J). It says: “Then f is spectral if and only if f is continuous in the constructible topology.”
-
-**Sources:**
-
-- [The Stacks Project, Lemma 5.23.4](https://stacks.math.columbia.edu/tag/0G1J)
-
-### A weaker filter condition shows core-compact well-filtered spaces are sober
-
-**Remember:** A space is open well-filtered if an open set containing the intersection of a nonempty ≪-filtered open family contains a member, where U ≪ V means any open cover of V finitely covers U.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 06B35. arXiv math.GN. Level 4: research. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** For open sets, U is way below V, written U ≪ V, if every open cover of V has a finite subfamily covering U. A family of open sets is ≪-filtered if it is nonempty and any two members have a third member way below both. A space is open well-filtered if, whenever an open W contains the intersection of a ≪-filtered family, W contains a member.
-
-**Problem.** Let X be a T₀, open well-filtered, core-compact space, where core-compact means each open set is a union of open sets way below it. Then X is sober: every nonempty closed set that is not a union of two smaller closed sets is the closure of exactly one point.
-
-**How the definition helps.** Let A be such a closed set, so any two open sets that meet A have an intersection that meets A (our own). Core-compactness then makes the open sets that meet A a ≪-filtered family, and no member lies in the complement of A (our own). So open well-filteredness gives a point x of A in every member, and then A is the closure of x (our own). The T₀ condition makes x unique (our own).
-
-**Paper or page:** [On open well-filtered spaces](https://arxiv.org/abs/2001.07397v4). It says: “Every core-compact open well-filtered space is sober.”
+**Wikipedia:** [Shape theory (mathematics)](https://en.wikipedia.org/wiki/Shape_theory_%28mathematics%29). It says: “Shape theory is a branch of topology that provides a more global view of the topological spaces than homotopy theory. The two coincide on compacta dominated homotopically by finite polyhedra. Shape theory associates with the Čech homology theory while homotopy theory associates with the singular homology theory.”
 
 **Sources:**
 
-- [Chong Shen, Xiaoyong Xi, Xiaoquan Xu, Dongsheng Zhao, On open well-filtered spaces, Logical Methods in Computer Science 16(4) (2020); arXiv:2001.07397](https://arxiv.org/abs/2001.07397v4)
+- S. Mardešić and J. Segal, Shape Theory (1982)
 
-### Separation axioms stated as lifting properties are stable under colimits
+### Hereditarily indecomposable chainability uniquely pins down the pseudo-arc
 
-**Remember:** A map i : A → B has the left lifting property against p : E → F when each square pu = vi admits a continuous diagonal h : B → E with hi = u and ph = v.
+**Remember:** Demanding every subcontinuum be indecomposable in a chainable continuum uniquely characterizes the generic pseudo-arc.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 54D15, 18A32. arXiv math.GN, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#10466. MSC 54F15 (Continua and generalizations), 54F50. arXiv math.GN. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** A map i:A→B has the left lifting property against p:E→F if each square pu=vi admits a continuous diagonal. For u:A→E and v:B→F, this means some h:B→E satisfies hi=u and ph=v.
+**Definition.** The pseudo-arc is a nondegenerate chainable (arc-like) continuum that is hereditarily indecomposable, meaning every nondegenerate subcontinuum of it is indecomposable.
 
-**Problem.** Any class of maps defined by a left lifting property is closed under pushouts, transfinite composition and retracts. So the union of a transfinite chain of closed inclusions of hereditarily normal spaces, spaces whose subspaces are all normal, is hereditarily normal.
+**Problem.** By Bing's theorems, all nondegenerate hereditarily indecomposable chainable continua are homeomorphic to the pseudo-arc, which is homogeneous and forms a dense G\_δ (generic) set in the hyperspace of continua in ℝ<sup>n</sup> (n ≥ 2).
 
-**How the definition helps.** A diagonal for a pushout comes from the universal property, for a transfinite composite from extending step by step, and for a retract by composition (our own). The lifting characterization of hereditary normality applies to closed inclusions into hereditarily normal spaces. Applying stability to the chain therefore gives hereditary normality of the union (our own).
+**How the definition helps.** Replacing smooth local arcs with crooked ε-chains at every scale forbids non-trivial subarcs while making any two finite crooked chains match up by back-and-forth refinement (our own). That back-and-forth construction simultaneously proves uniqueness and homogeneity (our own).
 
-**nLab:** [separation axioms in terms of lifting properties](https://ncatlab.org/nlab/show/separation+axioms+in+terms+of+lifting+properties). It says: “It is easy to check that a closed inclusion into a heridarily normal space has the same lifting property. As left lifting property is stable under colimits”
-
-**Sources:**
-
-- [M. Gavrilovich, Point-set topology as diagram chasing computations: Lifting property as negation, The De Morgan Gazette 5(4) (2014), arXiv:1408.6710](https://arxiv.org/abs/1408.6710)
-
-### Slow oscillation controls Higson extensions
-
-**Remember:** A map oscillates slowly if f(B(x, r)) has diameter &lt; ε outside a bounded set for all r, ε &gt; 0; the Higson compactification closes proper X in a \[0, 1\]-product for continuous such maps.
-
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 4: research. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A map f on a metric space oscillates slowly if it varies little on far-away balls of each fixed radius. Precisely, for each radius r and each ε &gt; 0, f(B(x,r)) has diameter below ε for all x outside some bounded set. The Higson compactification of a proper metric space X is its closure in a product of intervals, one for each continuous slowly oscillating map to \[0,1\].
-
-**Problem.** Let X be a proper metric space, one whose closed balls are compact. A continuous map from X into a compact metric space extends continuously over the Higson compactification exactly when it oscillates slowly.
-
-**How the definition helps.** Embed the compact target in a product of intervals by uniformly continuous coordinates (our own). Each coordinate of a slowly oscillating map oscillates slowly, so it extends over the Higson compactification by definition (our own). The extension lands in the closed image of the target because the space is dense (our own). Conversely, every function that extends is slowly oscillating, and finitely many coordinates control the target metric (our own).
-
-**Paper or page:** [Embedding of Higson compactification into the product of adelic solenoids](https://arxiv.org/abs/2205.03698v1). It says: “a continuous map f: X → C to a compact metric space C extends continuously to the Higson corona if and only if f is slowly oscillating.”
+**Wikipedia:** [Pseudo-arc](https://en.wikipedia.org/wiki/Pseudo-arc). It says: “the pseudo-arc is the simplest nondegenerate hereditarily indecomposable continuum. The pseudo-arc is an arc-like homogeneous continuum, and played a central role in the classification of homogeneous planar continua. R. H. Bing proved that, in a certain well-defined sense, most continua in ℝn, n ≥ 2, are homeomorphic to the pseudo-arc.”
 
 **Sources:**
 
-- [Embedding of Higson compactification into the product of adelic solenoids](https://arxiv.org/abs/2205.03698v1)
+- R. H. Bing, A homogeneous indecomposable plane continuum, Duke Math. J. 15 (1948), 729–742
+- R. H. Bing, Concerning hereditarily indecomposable continua, Pacific J. Math. 1 (1951), 43–51
 
-### Closed graphs preserve realcompact inverse images
+### Borel determinacy turns infinite Gale–Stewart games into automatic regularity proofs
 
-**Remember:** A realcompact space embeds as a closed subset of some product of copies of the real line ℝ.
+**Remember:** Winning strategies in infinite Gale–Stewart games with Borel payoffs deliver unified proofs of Borel regularity.
 
-*True by definition.* MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#1835. MSC 54H05 (Descriptive set theory (topological aspects of Borel, analytic, projective, etc. sets)), 03E60. arXiv math.LO, math.GN. Level 4: research. Mechanism: Certify by Explicit Witness.
 
-**Definition.** A realcompact space is one that embeds as a closed subset of a product of copies of the real line ℝ.
+**Definition.** In a Gale–Stewart game on a payoff set A ⊆ ω<sup>ω</sup>, two players alternate choosing natural numbers to build an infinite sequence x ∈ ω<sup>ω</sup>; Player I wins if x ∈ A, and the game is determined if one player has a winning strategy.
 
-**Problem.** Let f map a realcompact space X continuously into a Hausdorff space Y. If B is a realcompact subspace of Y, then f⁻¹\[B\] is realcompact.
+**Problem.** By Martin's Borel determinacy theorem, every Gale–Stewart game with a Borel payoff set is determined, yielding immediate game-theoretic proofs that all Borel sets have the perfect set property, Baire property, and Lebesgue measurability.
 
-**How the definition helps.** The inverse image f⁻¹\[B\] is homeomorphic to the set of pairs (x, b) in X × B with f(x) = b (our own). That set is closed because Y is Hausdorff (our own). X × B embeds as a closed subset of a product of real lines, so this closed set does too (our own).
+**How the definition helps.** Encoding regularity properties as Banach–Mazur or unfolding games turns existence of a perfect subset or open approximation into reading off a winning strategy (our own). Martin's proof shifts the immense work to unraveling Borel games into clopen games using iterated power-set coverings (our own).
 
-**Paper or page:** [Characterizations of ℕ-compactness and realcompactness via ultrafilters in the absence of the axiom of choice](https://arxiv.org/abs/2408.01461v1). It says: “the subspace f⁻¹\[B\] of X is E-compact.”
-
-**Sources:**
-
-- [Characterizations of ℕ-compactness and realcompactness via ultrafilters in the absence of the axiom of choice](https://arxiv.org/abs/2408.01461v1)
-
-### The upper topology is the coarsest making a preorder lower continuous
-
-**Remember:** For a preorder ≾, the upper topology is generated by complements of ↓x = {y ∣ y ≾ x}, the lower by complements of ↑x = {y ∣ x ≾ y}; lower continuity closes every ↓x, continuity both.
-
-*True by definition. Confidence: medium.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54H12, 91B08. arXiv econ.TH, math.GN. Level 4: research. Mechanism: Define by Universal Property.
-
-**Definition.** The upper topology of a preorder ≾ is generated by the complements of the sets ↓x = {y ∣ y ≾ x}. The lower topology is generated by the complements of the sets ↑x = {y ∣ x ≾ y}. The preorder is lower continuous for a topology if every ↓x is closed, and continuous if every ↑x is closed too.
-
-**Problem.** A preorder is lower continuous for a topology τ exactly when τ contains its upper topology. It is continuous for τ exactly when τ contains both its upper and its lower topology.
-
-**How the definition helps.** A topology makes every ↓x closed exactly when it contains every complement of ↓x, hence exactly when it contains the topology these complements generate (our own). The same argument for the sets ↑x gives the criterion for full continuity (our own).
-
-**Paper or page:** [Intergenerational Preferences and Continuity: Reconciling Order and Topology](https://arxiv.org/abs/2402.01699v1). It says: “it clarifies which topology is the smallest one among those that make the preorder continuous.”
+**Wikipedia:** [Borel determinacy theorem](https://en.wikipedia.org/wiki/Borel_determinacy_theorem). It says: “the Borel determinacy theorem states that any Gale–Stewart game whose payoff set is a Borel set is determined, meaning that one of the two players will have a winning strategy for the game. ... It was proved by Donald A. Martin in 1975, and is applied in descriptive set theory to show that Borel sets in Polish spaces have regularity properties such as the perfect set property.”
 
 **Sources:**
 
-- [Asier Estevan, Roberto Maura, Oscar Valero, Intergenerational Preferences and Continuity: Reconciling Order and Topology, arXiv:2402.01699v1 (2024)](https://arxiv.org/abs/2402.01699v1)
+- Donald A. Martin, Borel determinacy, Ann. of Math. 102 (1975), 363–371
+- Alexander S. Kechris, Classical Descriptive Set Theory (1995)
 
-### Clopen bases preserve product dimension zero
+### Palais properness yields slices for Lie actions without local compactness
 
-**Remember:** A nonempty space has small inductive dimension zero when its topology has a base of clopen sets, both closed and open.
+**Remember:** Requiring compact transporter closures for small neighborhood pairs yields local slices without local compactness.
 
-*Rules out counterexamples.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 4: research. Mechanism: Close Under Key Operations.
-
-**Definition.** A nonempty space has small inductive dimension zero when its clopen sets, those both closed and open, form a base for its topology.
-
-**Problem.** Every nonempty product of spaces of small inductive dimension zero has small inductive dimension zero. Covering dimension zero, where every finite open cover has a finite disjoint open refinement, is not kept by products.
-
-**How the definition helps.** A box that restricts finitely many coordinates to clopen sets is clopen in the product, and these boxes form a base (our own). The Sorgenfrey line, with clopen base intervals \[a, b), has covering dimension zero (our own). Sipacheva proves that its square has infinite covering dimension.
-
-**Paper or page:** [The Covering Dimension of the Sorgenfrey Plane](https://arxiv.org/abs/2110.08867v2). It says: “dim S × S = ∞.”
-
-**Sources:**
-
-- [The Covering Dimension of the Sorgenfrey Plane](https://arxiv.org/abs/2110.08867v2)
-
-### Palais's stronger properness gives slices without local compactness
-
-**Remember:** A continuous Lie group G-action is Palais proper if each x has a neighborhood U such that every y has a neighborhood V where {g ∈ G ∣ gU meets V} has compact closure.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54H15 (Transformation groups and semigroups (topological aspects)), 57S20, 55R10. arXiv math.GN, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12673. MSC 54H15 (Transformation groups and semigroups (topological aspects)), 57S20, 55R10. arXiv math.GN, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous action of a Lie group G on a space X is Palais proper if each point x has a neighborhood U as follows. Every point y has a neighborhood V such that the elements g with gU meeting V form a subset of G with compact closure.
 

@@ -1,10 +1,24 @@
 // The list on "Definitions that make theorems easy". The build writes a small index of every entry (data/entries.json)
 // and the Markdown of each subject (data/md/<subject>.md) next to the page. This draws the list with its filters and
-// keeps the filters in the address. An entry's full text loads from its subject page when the reader first opens it,
-// so the page itself stays small. "Copy as notes" fetches the Markdown of only the subjects it needs.
-// The order is the index order: subject, then level, then the finer code, then the title. Every filter keeps it.
+// keeps the filters in the address. Rows materialize lazily in scroll-triggered batches so 13,000+ entries render
+// instantaneously. An entry's full text loads from its subject page when the reader first opens it, so the page itself
+// stays small. "Copy as notes" fetches the Markdown of only the subjects it needs.
+// Unfiltered, entries are ranked globally by understanding and theorem-proving leverage (#1 first). When any filter
+// is active, the list automatically switches to order to learn (prerequisites to advanced), with a manual sort toggle.
 
-type Entry = [subject: number, title: string, remember: string, kind: number, level: number, msc: string, arxiv: string, sources: number, mechanism?: number];
+type Entry = [
+  subject: number,
+  title: string,
+  remember: string,
+  kind: number,
+  level: number,
+  msc: string,
+  arxiv: string,
+  sources: number,
+  mechanism?: number,
+  rank?: number,
+  learn?: number,
+];
 
 interface Data {
   subjects: [id: string, title: string][];
@@ -17,14 +31,17 @@ interface Data {
 
 interface Row {
   entry: Entry;
-  item: HTMLLIElement;
-  details: HTMLDetailsElement;
   // The place of the entry among its subject's entries: its h2 on the subject page, and its chunk in the Markdown.
   place: number;
+  rank: number;
+  learn: number;
   words: string;
+  item?: HTMLLIElement;
+  details?: HTMLDetailsElement;
   loaded: boolean;
 }
 
+const BATCH = 150;
 const KINDS = [
   { label: "By definition", title: "True by definition" },
   { label: "Counterexamples", title: "Rules out counterexamples" },
@@ -50,15 +67,22 @@ const RULES = `
 .defs-count { margin: 8px 0 4px; font-size: var(--small); color: var(--ink); }
 .defs-order { margin: 0 0 16px; font-size: var(--small); color: var(--muted); }
 .defs-mech-note { margin: -8px 0 16px; font-size: var(--small); color: var(--ink); }
+.defs-pick { margin: 0 0 16px; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--chip); }
+.defs-pick-label { margin: 0 0 4px; font-size: var(--small); color: var(--muted); }
 .defs-list { list-style: none; padding: 0; margin: 0; }
 .defs-list > li { border-bottom: 1px solid var(--line); content-visibility: auto; contain-intrinsic-size: auto 72px; }
 .defs-list > li.defs-subject { border-bottom: 0; padding: 28px 0 6px; font-weight: 550; contain-intrinsic-size: auto 56px; }
-.defs-list summary { list-style: none; cursor: pointer; padding: 10px 0; display: grid; grid-template-columns: 14px 1fr; column-gap: 6px; }
-.defs-list summary::-webkit-details-marker { display: none; }
-.defs-list summary .defs-dot { grid-column: 1; margin-top: 0.55em; }
-.defs-list summary b { grid-column: 2; font-weight: 550; }
-.defs-list summary span:not(.defs-dot) { grid-column: 2; font-size: var(--small); line-height: var(--leading); color: var(--muted); }
+.defs-rank { font-variant-numeric: tabular-nums; color: var(--muted); font-weight: 450; margin-right: 6px; }
+.defs-sort-group { display: inline-flex; gap: 4px; }
+.defs-sort[data-active=true] { background: var(--gray3); border-color: var(--gray7); color: var(--ink); }
+.defs-sort[data-active=false] { color: var(--muted); }
+.defs-list summary, .defs-pick summary { list-style: none; cursor: pointer; padding: 10px 0; display: grid; grid-template-columns: 14px 1fr; column-gap: 6px; }
+.defs-list summary::-webkit-details-marker, .defs-pick summary::-webkit-details-marker { display: none; }
+.defs-list summary .defs-dot, .defs-pick summary .defs-dot { grid-column: 1; margin-top: 0.55em; }
+.defs-list summary b, .defs-pick summary b { grid-column: 2; font-weight: 550; }
+.defs-list summary span:not(.defs-dot), .defs-pick summary span:not(.defs-dot) { grid-column: 2; font-size: var(--small); line-height: var(--leading); color: var(--muted); }
 .defs-body { padding: 0 0 16px 20px; }
+.defs-more-wrap { margin: 16px 0 8px; }
 .defs-notes { width: 100%; min-height: 160px; font: 12px/1.5 ui-monospace, monospace; }
 .defs [hidden] { display: none !important; }
 `;
@@ -184,59 +208,98 @@ async function wire(figure: HTMLElement): Promise<void> {
     button.append(make("span", `defs-dot defs-k${i}`), document.createTextNode(k.label));
     return button;
   });
+  const sortGroup = make("span", "defs-sort-group");
+  sortGroup.setAttribute("role", "group");
+  sortGroup.setAttribute("aria-label", "Sort order");
+  const sortRankBtn = make("button", "button defs-sort", "Rank");
+  sortRankBtn.type = "button";
+  sortRankBtn.title = "Sort by maximal understanding and theorem-proving leverage (#1 first)";
+  const sortLearnBtn = make("button", "button defs-sort", "Order to learn");
+  sortLearnBtn.type = "button";
+  sortLearnBtn.title = "Sort in order to learn (prerequisites to advanced)";
+  sortGroup.append(sortRankBtn, sortLearnBtn);
   const random = make("button", "button", "Random");
   random.type = "button";
   const copy = make("button", "button", "Copy as notes");
   copy.type = "button";
-  copy.title = "Copy the entries that match, in page order, as Markdown notes";
-  tools.append(search, ...(mechanisms.length > 0 ? [mech] : []), msc, arxiv, level, source, ...kinds, random, copy);
+  copy.title = "Copy the matching entries, in the current display order, as Markdown notes";
+  tools.append(search, ...(mechanisms.length > 0 ? [mech] : []), msc, arxiv, level, source, ...kinds, sortGroup, random, copy);
   const shown = make("p", "defs-count");
   shown.setAttribute("aria-live", "polite");
-  const order = make("p", "defs-order", "Sorted by MSC subject, then level, then the finer MSC code, then title. Every filter keeps this order.");
+  const order = make("p", "defs-order", "");
   const mechNote = make("p", "defs-mech-note");
   mechNote.hidden = true;
   const notes = make("textarea", "defs-notes");
   notes.hidden = true;
   notes.readOnly = true;
   notes.setAttribute("aria-label", "Notes to copy");
+  const pickBox = make("div", "defs-pick");
+  pickBox.hidden = true;
 
-  // The rows, with a heading for each subject.
+  // Lightweight JS index; DOM rows materialize lazily in BATCH-sized slices.
   const list = make("ol", "defs-list");
-  const heads: HTMLLIElement[] = data.subjects.map(([, title]) => make("li", "defs-subject", title));
+  const moreWrap = make("div", "defs-more-wrap");
+  const moreBtn = make("button", "button", "Show more");
+  moreBtn.type = "button";
+  moreWrap.append(moreBtn);
+  moreWrap.hidden = true;
+
+  const detailsToRow = new WeakMap<HTMLDetailsElement, Row>();
   const rows: Row[] = [];
   const places = new Map<number, number>();
-  let last = -1;
-  for (const entry of data.entries) {
+  for (let i = 0; i < data.entries.length; i++) {
+    const entry = data.entries[i]!;
     const subject = entry[0];
-    if (subject !== last) {
-      const head = heads[subject];
-      if (head) list.append(head);
-      last = subject;
-    }
     const place = places.get(subject) ?? 0;
     places.set(subject, place + 1);
-    const item = make("li");
+    const rank = entry[9] ?? i + 1;
+    const learn = entry[10] ?? i + 1;
+    const subjTitle = data.subjects[subject]?.[1] ?? "";
+    const mechName = entry[8] === undefined ? "" : mechanisms[entry[8]]?.[1] ?? "";
+    const words = clean(`${entry[1]} ${entry[2]} ${entry[5]} ${entry[6]} ${subjTitle} ${mechName} #${rank}`);
+    rows.push({ entry, place, rank, learn, words, loaded: false });
+  }
+  box.replaceChildren(tools, shown, order, mechNote, notes, pickBox, list, moreWrap);
+
+  function buildDetails(row: Row): HTMLDetailsElement {
+    const entry = row.entry;
+    const subjTitle = data.subjects[entry[0]]?.[1] ?? "";
     const details = make("details");
     const summary = make("summary");
+    const titleEl = make("b");
+    titleEl.append(make("span", "defs-rank", `#${row.rank}`), document.createTextNode(entry[1]));
     const remember = make("span");
     remember.append(...scripted(entry[2]));
-    summary.append(make("span", `defs-dot defs-k${entry[3]}`), make("b", "", entry[1]), remember, make("span", "",`MSC ${entry[5].replaceAll(" ", ", ")} · ${entry[6].replaceAll(" ", ", ")} · Level ${entry[4]}`));
+    summary.append(
+      make("span", `defs-dot defs-k${entry[3]}`),
+      titleEl,
+      remember,
+      make("span", "", `${subjTitle} · MSC ${entry[5].replaceAll(" ", ", ")} · ${entry[6].replaceAll(" ", ", ")} · Level ${entry[4]}`),
+    );
     details.append(summary, make("div", "defs-body"));
-    item.append(details);
-    list.append(item);
-    const mechName = entry[8] === undefined ? "" : mechanisms[entry[8]]?.[1] ?? "";
-    const words = clean(`${entry[1]} ${entry[2]} ${entry[5]} ${entry[6]} ${data.subjects[subject]?.[1] ?? ""} ${mechName}`);
-    rows.push({ entry, item, details, place, words, loaded: false });
+    detailsToRow.set(details, row);
+    return details;
   }
-  box.replaceChildren(tools, shown, order, mechNote, notes, list);
 
-  // The filters, read from and written to the address.
+  function materialize(row: Row): HTMLLIElement {
+    if (row.item) return row.item;
+    const item = make("li");
+    const details = buildDetails(row);
+    item.append(details);
+    row.item = item;
+    row.details = details;
+    return item;
+  }
+
+  // The filters and optional manual sort override, read from and written to the address.
   const params = new URLSearchParams(location.search);
   search.value = params.get("q") ?? "";
   for (const [select, key] of [[mech, "mech"], [msc, "msc"], [arxiv, "arxiv"], [level, "level"], [source, "src"]] as const) {
     const value = params.get(key) ?? "";
     if ([...select.options].some((o) => o.value === value)) select.value = value;
   }
+  const initSort = params.get("sort");
+  let manualSort: "" | "rank" | "learn" = initSort === "rank" || initSort === "learn" ? initSort : "";
   const hide = params.get("hide") ?? "";
   const off = new Set(hide === "" ? [] : hide.split(",").map(Number).filter((n) => Number.isInteger(n) && n >= 0 && n < KINDS.length));
   function paintKinds(): void {
@@ -247,29 +310,118 @@ async function wire(figure: HTMLElement): Promise<void> {
   }
   paintKinds();
 
+  let currentVisible: Row[] = [];
+  let activeSort: "rank" | "learn" = "rank";
+  let renderedCount = 0;
+  let lastRenderedLevel = -1;
+  let showLevelHeads = false;
+
   function visible(): Row[] {
-    return rows.filter((row) => !row.item.hidden);
+    return currentVisible;
+  }
+
+  function isFiltered(): boolean {
+    return (
+      search.value.trim() !== "" ||
+      mech.value !== "" ||
+      msc.value !== "" ||
+      arxiv.value !== "" ||
+      level.value !== "" ||
+      source.value !== "" ||
+      off.size > 0
+    );
+  }
+
+  function paintSort(): void {
+    sortRankBtn.dataset.active = String(activeSort === "rank");
+    sortRankBtn.setAttribute("aria-pressed", String(activeSort === "rank"));
+    sortLearnBtn.dataset.active = String(activeSort === "learn");
+    sortLearnBtn.setAttribute("aria-pressed", String(activeSort === "learn"));
+  }
+
+  function renderMore(): void {
+    if (renderedCount >= currentVisible.length) {
+      moreWrap.hidden = true;
+      return;
+    }
+    const end = Math.min(currentVisible.length, renderedCount + BATCH);
+    const frag = document.createDocumentFragment();
+    for (let i = renderedCount; i < end; i++) {
+      const row = currentVisible[i]!;
+      if (showLevelHeads && row.entry[4] !== lastRenderedLevel) {
+        lastRenderedLevel = row.entry[4];
+        const lvName = data.levels[String(lastRenderedLevel)] ?? "";
+        frag.append(make("li", "defs-subject", `Level ${lastRenderedLevel} — ${lvName}`));
+      }
+      frag.append(materialize(row));
+    }
+    list.append(frag);
+    renderedCount = end;
+    if (renderedCount < currentVisible.length) {
+      moreBtn.textContent = `Show more (${renderedCount.toLocaleString("en-US")} of ${currentVisible.length.toLocaleString("en-US")} shown)`;
+      moreWrap.hidden = false;
+    } else {
+      moreWrap.hidden = true;
+    }
+  }
+
+  moreBtn.addEventListener("click", renderMore);
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) renderMore();
+      },
+      { rootMargin: "600px" },
+    );
+    io.observe(moreBtn);
   }
 
   function apply(): void {
     const words = clean(search.value).split(" ").filter((w) => w !== "");
     const bit = SOURCES.find((s) => s.key === source.value)?.bit ?? 0;
     const mechIdx = mech.value === "" ? -1 : mechanisms.findIndex(([id]) => id === mech.value);
-    const open = new Set<number>();
-    let n = 0;
+    const filtered = isFiltered();
+    activeSort = manualSort !== "" ? manualSort : filtered ? "learn" : "rank";
+    paintSort();
+
+    const openSubjects = new Set<number>();
+    const matched: Row[] = [];
     for (const row of rows) {
       const e = row.entry;
       const show = !off.has(e[3]) && (mechIdx < 0 || e[8] === mechIdx) && (level.value === "" || String(e[4]) === level.value) && (bit === 0 || (e[7] & bit) !== 0)
         && (msc.value === "" || mscCodes(e).includes(msc.value)) && (arxiv.value === "" || e[6].split(" ").includes(arxiv.value))
         && words.every((w) => row.words.includes(w));
-      row.item.hidden = !show;
       if (show) {
-        n++;
-        open.add(e[0]);
+        matched.push(row);
+        openSubjects.add(e[0]);
       }
     }
-    heads.forEach((head, i) => (head.hidden = !open.has(i)));
-    shown.textContent = n === rows.length ? `All ${count(n, "entry", "entries")}.` : `${count(n, "entry", "entries")} of ${rows.length.toLocaleString("en-US")} match, in ${count(open.size, "subject", "subjects")}.`;
+
+    if (activeSort === "rank") {
+      matched.sort((a, b) => a.rank - b.rank);
+    } else {
+      matched.sort((a, b) => a.learn - b.learn);
+    }
+    currentVisible = matched;
+    renderedCount = 0;
+    lastRenderedLevel = -1;
+    showLevelHeads = activeSort === "learn" && new Set(matched.map((r) => r.entry[4])).size > 1;
+    pickBox.hidden = true;
+    pickBox.replaceChildren();
+    list.replaceChildren();
+    renderMore();
+
+    const n = matched.length;
+    shown.textContent = n === rows.length ? `All ${count(n, "entry", "entries")}.` : `${count(n, "entry", "entries")} of ${rows.length.toLocaleString("en-US")} match, in ${count(openSubjects.size, "subject", "subjects")}.`;
+    if (activeSort === "rank") {
+      order.textContent = filtered
+        ? "Sorted by Rank (maximal understanding and theorem-proving leverage). Switch to Order to learn for prerequisite sequence."
+        : "Ranked globally by maximal understanding and theorem-proving leverage (#1 first). Filtering automatically switches to order to learn.";
+    } else {
+      order.textContent = filtered
+        ? "Sorted in order to learn (prerequisites to advanced) because a filter is active. Switch to Rank to sort by leverage."
+        : "Sorted in order to learn (prerequisites to advanced). Switch to Rank to sort by leverage.";
+    }
     const activeMech = mechIdx >= 0 ? mechanisms[mechIdx] : undefined;
     if (activeMech) {
       mechNote.replaceChildren(make("strong", "", `${activeMech[1]}: `), document.createTextNode(activeMech[2]));
@@ -287,6 +439,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     if (level.value !== "") next.set("level", level.value);
     if (source.value !== "") next.set("src", source.value);
     if (off.size > 0) next.set("hide", [...off].sort().join(","));
+    if (manualSort !== "") next.set("sort", manualSort);
     const query = next.toString();
     history.replaceState(null, "", `${location.pathname}${query === "" ? "" : `?${query}`}${location.hash}`);
   }
@@ -294,17 +447,34 @@ async function wire(figure: HTMLElement): Promise<void> {
   let typing: ReturnType<typeof setTimeout> | undefined;
   search.addEventListener("input", () => {
     clearTimeout(typing);
-    typing = setTimeout(apply, 120);
+    typing = setTimeout(() => {
+      manualSort = "";
+      apply();
+    }, 120);
   });
-  for (const select of [mech, msc, arxiv, level, source]) select.addEventListener("change", apply);
+  for (const select of [mech, msc, arxiv, level, source]) {
+    select.addEventListener("change", () => {
+      manualSort = "";
+      apply();
+    });
+  }
   kinds.forEach((button, i) =>
     button.addEventListener("click", () => {
       if (off.has(i)) off.delete(i);
       else off.add(i);
+      manualSort = "";
       paintKinds();
       apply();
     }),
   );
+  sortRankBtn.addEventListener("click", () => {
+    manualSort = isFiltered() ? "rank" : "";
+    apply();
+  });
+  sortLearnBtn.addEventListener("click", () => {
+    manualSort = isFiltered() ? "" : "learn";
+    apply();
+  });
 
   // An entry's full text: the h2 at its place on the subject page and everything up to the next h2.
   const pages = new Map<number, Promise<Document>>();
@@ -321,11 +491,10 @@ async function wire(figure: HTMLElement): Promise<void> {
     return page;
   }
 
-  async function load(row: Row): Promise<void> {
-    if (row.loaded) return;
-    row.loaded = true;
-    const body = row.details.querySelector<HTMLElement>(".defs-body");
-    if (!body) return;
+  async function loadInto(row: Row, details: HTMLDetailsElement): Promise<void> {
+    const body = details.querySelector<HTMLElement>(".defs-body");
+    if (!body || body.dataset.loaded === "true") return;
+    body.dataset.loaded = "true";
     const href = `${post}${data.subjects[row.entry[0]]?.[0] ?? ""}/`;
     body.replaceChildren(make("p", "muted", "Loading…"));
     try {
@@ -339,8 +508,9 @@ async function wire(figure: HTMLElement): Promise<void> {
       const foot = make("p", "muted");
       foot.append(link);
       body.replaceChildren(...parts, foot);
+      row.loaded = true;
     } catch {
-      row.loaded = false;
+      body.dataset.loaded = "false";
       const link = make("a", "", "its subject page");
       link.href = href;
       const p = make("p", "muted", "This entry did not load. Read it on ");
@@ -349,22 +519,37 @@ async function wire(figure: HTMLElement): Promise<void> {
     }
   }
 
-  list.addEventListener("toggle", (event) => {
+  function handleToggle(event: Event): void {
     const details = event.target;
     if (!(details instanceof HTMLDetailsElement) || !details.open) return;
-    const row = rows.find((r) => r.details === details);
-    if (row) void load(row);
-  }, true);
+    const row = detailsToRow.get(details);
+    if (row) void loadInto(row, details);
+  }
+  list.addEventListener("toggle", handleToggle, true);
+  pickBox.addEventListener("toggle", handleToggle, true);
 
   random.addEventListener("click", () => {
     const pool = visible();
-    const row = pool[Math.floor(Math.random() * pool.length)];
+    const idx = Math.floor(Math.random() * pool.length);
+    const row = pool[idx];
     if (!row) return;
-    row.details.open = true;
-    row.details.scrollIntoView({ block: "start" });
+    if (idx < renderedCount && row.details) {
+      pickBox.hidden = true;
+      pickBox.replaceChildren();
+      row.details.open = true;
+      void loadInto(row, row.details);
+      row.details.scrollIntoView({ block: "start" });
+      return;
+    }
+    const details = buildDetails(row);
+    details.open = true;
+    pickBox.replaceChildren(make("p", "defs-pick-label", "Random pick from matching entries:"), details);
+    pickBox.hidden = false;
+    void loadInto(row, details);
+    pickBox.scrollIntoView({ block: "start" });
   });
 
-  // Notes: the Markdown of each matching entry, grouped under its subject, in page order.
+  // Notes: the Markdown of each matching entry, in the current display order.
   const markdown = new Map<number, Promise<string[]>>();
   function subjectNotes(subject: number): Promise<string[]> {
     let chunks = markdown.get(subject);
@@ -396,14 +581,9 @@ async function wire(figure: HTMLElement): Promise<void> {
       const subjects = [...new Set(pool.map((row) => row.entry[0]))];
       const chunks = new Map<number, string[]>();
       await Promise.all(subjects.map(async (s) => chunks.set(s, await subjectNotes(s))));
-      const lines = [`# Definitions that make theorems easy`, "", `${count(pool.length, "entry", "entries")}: ${describe()}.`, `From ${location.href}`, ""];
-      let subject = -1;
+      const lines = [`# Definitions that make theorems easy`, "", `${count(pool.length, "entry", "entries")}: ${describe()} (${activeSort === "rank" ? "ranked by understanding and proof leverage" : "in order to learn"}).`, `From ${location.href}`, ""];
       for (const row of pool) {
-        if (row.entry[0] !== subject) {
-          subject = row.entry[0];
-          lines.push(`## ${data.subjects[subject]?.[1] ?? ""}`, "");
-        }
-        lines.push(chunks.get(subject)?.[row.place] ?? `### ${row.entry[1]}`, "");
+        lines.push(chunks.get(row.entry[0])?.[row.place] ?? `### ${row.entry[1]}`, "");
       }
       const text = `${lines.join("\n").trim()}\n`;
       try {

@@ -1,24 +1,44 @@
-### Equal truth functions let equivalent formulas replace each other
+### Semantic consequence defines entailment across all interpretations
 
-**Remember:** Two formulas are logically equivalent when every truth assignment to their letters gives both the same truth value.
+**Remember:** Γ ⊨ φ holds when every interpretation making all of Γ true also makes φ true, separating logic from facts.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#377. MSC 03A05 (Philosophical and critical aspects of logic and foundations), 03B10. arXiv math.LO. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
-**Definition.** Two formulas are logically equivalent when they give the same truth value under every assignment of true or false to their letters. In other words, they compute the same truth function.
+**Definition.** A sentence φ is a semantic logical consequence of a set of sentences Γ (written Γ ⊨ φ) if every interpretation of the nonlogical symbols that makes every sentence in Γ true also makes φ true.
 
-**Problem.** Replacing any subformula by a logically equivalent one leaves the whole propositional formula logically equivalent to the original.
+**Problem.** Logical validity becomes independent of contingent facts, allowing soundness and completeness theorems to equate formal derivability (Γ ⊢ φ) with semantic consequence (Γ ⊨ φ).
 
-**How the definition helps.** Each connective sees only the truth values of its inputs, so replacing an input by one with the same values keeps the output. Repeating this step from the replaced part up to the whole formula proves the theorem (our own argument).
+**How the definition helps.** Quantifying over all possible interpretations strips away accidental truth in any single domain, isolating what follows from logical form alone (our own). Without a domain-independent definition of ⊨, Gödel's completeness theorem could not even be stated (our own).
 
-**Wikipedia:** [Logical equivalence](https://en.wikipedia.org/wiki/Logical_equivalence). It says: “if they have the same truth value in every model.”
+**Wikipedia:** [Logical consequence](https://en.wikipedia.org/wiki/Logical_consequence). It says: “A sentence is said to be a logical consequence of a set of sentences, for a given language, if, using only logic (i.e., without regard to any personal interpretations of the sentences) the sentence must be true if every sentence in the set is true.”
 
-**Sources:** none listed.
+**Sources:**
+
+- Tarski, A. (1936). On the concept of logical consequence. In Logic, Semantics, Metamathematics (1956).
+
+### Popperian falsifiability makes universal laws refutable by one observation
+
+**Remember:** Requiring a scientific theory to logically forbid some basic observation makes modus tollens refute it cleanly.
+
+*Makes the theorem clean to state or prove.* Rank \#9290. MSC 03A10 (Logic in the philosophy of science), 03A05. arXiv math.LO. Level 1: early undergraduate. Mechanism: Test Against Probes.
+
+**Definition.** A statement or theory is falsifiable if its logical structure entails the negation of at least one singular basic observation statement, called a potential falsifier.
+
+**Problem.** While an unrestricted universal law ∀x P(x) cannot be verified by finitely many positive instances, a single observed counterexample ¬P(a) deductively refutes it by modus tollens.
+
+**How the definition helps.** Defining empirical content by the nonempty class of forbidden observation statements exploits the logical asymmetry between universal verification and existential refutation (our own). In practice, Duhem–Quine holism shows auxiliary hypotheses share the blame when a prediction fails.
+
+**Wikipedia:** [Falsifiability](https://en.wikipedia.org/wiki/Falsifiability). It says: “A statement is falsifiable if it belongs to a language or logical structure capable of describing an empirical observation that contradicts it.”
+
+**Sources:**
+
+- Popper, The Logic of Scientific Discovery (1934)
 
 ### False rows build conjunctive normal form
 
-**Remember:** A conjunctive normal form is an AND of clauses, where each clause is an OR of letters or negated letters.
+**Remember:** CNF is an AND of OR-clauses of literals; one clause kills each false row, so every formula has a CNF.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5956. MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A conjunctive normal form is an AND of clauses. Each clause is an OR of letters or negated letters.
 
@@ -32,27 +52,29 @@
 
 **Sources:** none listed.
 
-### Finite truth tables decide propositional validity
+### Prenex normal form pulls all quantifiers to the front for uniform proofs
 
-**Remember:** A truth table lists every true-or-false assignment to a formula's finitely many letters alongside the formula's value.
+**Remember:** Putting all quantifiers into a front prefix over a quantifier-free matrix makes Skolemization and hierarchies direct.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#5987. MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
-**Definition.** A truth table lists every assignment of true or false to the finitely many letters in a formula, with the formula's value in each row.
+**Definition.** A first-order formula is in prenex normal form if it consists of a string of quantifiers and bound variables (the prefix) followed by a quantifier-free formula (the matrix).
 
-**Problem.** A propositional formula is valid, or true under every assignment, exactly when every row of its truth table is true. Checking these finitely many rows decides validity.
+**Problem.** Every classical first-order formula is logically equivalent to a formula in prenex normal form.
 
-**How the definition helps.** Any assignment agrees with exactly one row on the formula's letters and gives the formula that row's value. Induction on how the formula is built shows that other letters do not matter (our own argument).
+**How the definition helps.** After renaming bound variables to avoid capture, structural induction pulls quantifiers past ¬, ∧, ∨, and → by classical quantifier equivalences (our own). Once in prenex form, Skolemization and quantifier-alternation counts (Σₙ, Πₙ) apply immediately.
 
-**Paper or page:** [Propositional Logic: Syntax And Semantics](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “Suppose that v₁ and v₂ are valuations that agree on the propositional variables occurring in A”
+**Wikipedia:** [Prenex normal form](https://en.wikipedia.org/wiki/Prenex_normal_form). It says: “A formula of the predicate calculus is in prenex normal form (PNF) if it is written as a string of quantifiers and bound variables, called the prefix, followed by a quantifier-free part, called the matrix.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Material implication turns a premise into an antecedent
+- Enderton, A Mathematical Introduction to Logic (2001)
 
-**Remember:** A → B is false only when A is true and B is false, and a conclusion follows when no assignment makes all premises true and it false.
+### Material implication turns valid entailment into a tautology
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+**Remember:** Defining A → B as false only when A is true and B is false makes A ⊨ B equivalent to ⊨ A → B.
+
+*True by definition.* Rank \#6858. MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The implication A → B is false exactly when A is true and B is false. A conclusion follows from premises when no assignment makes all the premises true and the conclusion false.
 
@@ -64,150 +86,29 @@
 
 **Sources:** none listed.
 
-### True rows give a unique full disjunctive normal form
+### Explicit brackets make every formula parse uniquely
 
-**Remember:** A full disjunctive normal form is an OR of distinct AND-terms using every letter once, plain or negated, in fixed order.
+**Remember:** Requiring parentheses around every binary connective forces unique parsing, enabling structural induction.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#10426. MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
-**Definition.** A full disjunctive normal form is an OR of distinct terms. Each term is an AND that uses every letter once, plain or negated, in a fixed order. An empty AND means true, and an empty OR means false.
+**Definition.** Formulas are the strings built from propositional variables, ⊥ and ⊤ by two rules. From B form ¬B, and from B and C form (B ◦ C), where ◦ is ∧, ∨, → or ↔︎. Each binary step adds its own pair of brackets.
 
-**Problem.** Every rule assigning true or false to each row of a finite truth table has exactly one full disjunctive normal form, up to term order.
+**Problem.** Unique readability: every formula is built by these rules in exactly one way. So definitions by recursion on formulas, such as the truth value under a valuation, are well defined.
 
-**How the definition helps.** Each term is true on exactly one row, so the OR of the terms for the true rows has the given truth table. Adding or omitting a term changes its row's value, so no other set of terms works (our own argument).
+**How the definition helps.** The brackets ensure that no formula is a proper prefix of another, so the first operand, then the connective and the second operand, are fixed (our own argument). Induction then fixes the whole parse. Without brackets, p ∧ q ∨ r has two parses (our own example).
 
-**Wikipedia:** [Disjunctive normal form](https://en.wikipedia.org/wiki/Disjunctive_normal_form). It says: “The full DNF of a formula can be read off its truth table.”
-
-**Paper or page:** [Existence of Disjunctive Normal Form of Statement](https://proofwiki.org/wiki/Existence_of_Disjunctive_Normal_Form_of_Statement). It says: “Any propositional formula can be expressed in disjunctive normal form (DNF).”
-
-**Sources:** none listed.
-
-### Universal statements about S conflict only when S is nonempty
-
-**Remember:** Modern logic reads 'all S are P' as ∀x (S(x) ⟹ P(x)) and 'no S are P' as ∀x (S(x) ⟹ ¬P(x)); contraries cannot both be true, nor subcontraries both false.
-
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** The modern reading takes 'all S are P' as ∀x (S(x) ⟹ P(x)) and 'no S are P' as ∀x (S(x) ⟹ ¬P(x)). Two statements are contrary if they cannot both be true, and subcontrary if they cannot both be false.
-
-**Problem.** Under the modern reading, 'all S are P' and 'no S are P' are contrary exactly when something is S. Likewise, 'some S are P' and 'some S are not P' are subcontrary exactly when something is S.
-
-**How the definition helps.** Any element of S satisfies P or fails P, so it falsifies one universal statement and makes one particular statement true (our own argument). If S is empty, both universals are true and both particulars are false.
-
-**Paper or page:** [Universal Affirmative and Universal Negative are Contrary iff First Predicate is not Vacuous](https://proofwiki.org/wiki/Universal_Affirmative_and_Universal_Negative_are_Contrary_iff_First_Predicate_is_not_Vacuous), [Particular Affirmative and Particular Negative are Subcontrary iff First Predicate is not Vacuous](https://proofwiki.org/wiki/Particular_Affirmative_and_Particular_Negative_are_Subcontrary_iff_First_Predicate_is_not_Vacuous). It says: “Using the symbology of predicate logic: ∃x: S(x) ⟺ ¬((∀x: S(x) ⟹ P(x)) ∧ (∀x: S(x) ⟹ ¬P(x)))”
+**Paper or page:** [Open Logic Project: Propositional Logic: Syntax And Semantics](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Propositional Logic: Syntax And Semantics](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Lambda Calculus: Syntax](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “No proper initial segment of a formula is a formula.”
 
 **Sources:**
 
-- [ProofWiki, Universal Affirmative and Universal Negative are Contrary iff First Predicate is not Vacuous](https://proofwiki.org/wiki/Universal_Affirmative_and_Universal_Negative_are_Contrary_iff_First_Predicate_is_not_Vacuous)
-- [ProofWiki, Particular Affirmative and Particular Negative are Subcontrary iff First Predicate is not Vacuous](https://proofwiki.org/wiki/Particular_Affirmative_and_Particular_Negative_are_Subcontrary_iff_First_Predicate_is_not_Vacuous)
+- [The Open Logic Project, The Open Logic Text (complete build)](https://builds.openlogicproject.org/open-logic-complete.pdf)
 
-### Without existential import, all-S-are-P and some-S-are-not-P are exact opposites
+### Indicator functions turn Cantor's diagonal into a single bit flip
 
-**Remember:** In modern logic, 'all S are P' means ∀x (S(x) ⟹ P(x)), carrying no existential import since it never asserts that some S exists.
+**Remember:** Viewing subsets of A as 0–1 functions makes any map A → P(A) a table whose flipped diagonal misses every row.
 
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** In modern logic, 'all S are P' means ∀x (S(x) ⟹ P(x)). This reading has no existential import: it does not claim that some S exists.
-
-**Problem.** With the modern reading, 'all S are P' and 'some S is not P' are contradictory: exactly one is true. The traditional rule 'all S are P, so some S is P' holds only when some S exists.
-
-**How the definition helps.** Under this reading 'all S are P' is the exact negation of 'some S is not P', by the usual rules for negating quantifiers. With existential import, both would be false when there is no S (our own point). When nothing is S, 'all S are P' is true and 'some S is P' is false, so the traditional rule needs some S to exist.
-
-**Paper or page:** [Universal Affirmative and Particular Negative are Contradictory](https://proofwiki.org/wiki/Universal_Affirmative_and_Particular_Negative_are_Contradictory), [Universal Affirmative implies Particular Affirmative iff First Predicate is not Vacuous](https://proofwiki.org/wiki/Universal_Affirmative_implies_Particular_Affirmative_iff_First_Predicate_is_not_Vacuous), [Universal Negative implies Particular Negative iff First Predicate is not Vacuous](https://proofwiki.org/wiki/Universal_Negative_implies_Particular_Negative_iff_First_Predicate_is_not_Vacuous). It says: “¬((∀x: S(x) ⟹ P(x)) ⟺ (∃x: S(x) ∧ ¬P(x)))”
-
-**Sources:**
-
-- [ProofWiki, Universal Affirmative and Particular Negative are Contradictory](https://proofwiki.org/wiki/Universal_Affirmative_and_Particular_Negative_are_Contradictory)
-- [ProofWiki, Universal Affirmative implies Particular Affirmative iff First Predicate is not Vacuous](https://proofwiki.org/wiki/Universal_Affirmative_implies_Particular_Affirmative_iff_First_Predicate_is_not_Vacuous)
-- [ProofWiki, Universal Negative implies Particular Negative iff First Predicate is not Vacuous](https://proofwiki.org/wiki/Universal_Negative_implies_Particular_Negative_iff_First_Predicate_is_not_Vacuous)
-
-### Binary digits count finite subsets
-
-**Remember:** With distinct nonnegative integer labels on a countable set, a finite subset's binary code is the integer with 1-bits exactly at its members' labels.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A set is countable when its elements carry distinct nonnegative integer labels. The binary code of a finite subset is the integer whose binary digits are 1 exactly at the labels of its members.
-
-**Problem.** The finite subsets of a countable set form a countable set.
-
-**How the definition helps.** Binary expansions are unique, so the codes are distinct integer labels for the finite subsets. The empty subset gets 0, and one code replaces separate lists for each subset size (our own proof).
-
-**Paper or page:** [Set of Finite Subsets of Countable Set is Countable](https://proofwiki.org/wiki/Set_of_Finite_Subsets_of_Countable_Set_is_Countable). It says: “Then the set of finite subsets of A is countable.”
-
-**Sources:** none listed.
-
-### Binary indicators count every subset of a finite set
-
-**Remember:** The indicator of a subset of A is the function on A equal to 1 on the subset and 0 elsewhere.
-
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The indicator of a subset of A is the function on A that is 1 on the subset and 0 elsewhere.
-
-**Problem.** A set with n elements has exactly 2ⁿ subsets.
-
-**How the definition helps.** An indicator makes one of two independent choices at each of the n elements, so the product rule gives 2ⁿ indicators. The points where an indicator is 1 give back its subset, so subsets and indicators are in bijection (our own account).
-
-**Paper or page:** [Cardinality of Power Set of Finite Set](https://proofwiki.org/wiki/Cardinality_of_Power_Set_of_Finite_Set). It says: “\|𝒫(S)\| = 2ⁿ”
-
-**Sources:** none listed.
-
-### Counting by lists with repeats makes the rationals countable
-
-**Remember:** A set is countable if it is empty or the range of a natural-number-indexed list, with repeats allowed.
-
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A set is countable if it is empty or is the range of a list indexed by the natural numbers, with repeats allowed.
-
-**Problem.** The rational numbers form a countably infinite set.
-
-**How the definition helps.** Repeats do not matter, so it is enough to list every fraction (our own proof). List the integer pairs (p, q) with q &gt; 0 by increasing \|p\| + q; each group is finite, and p/q reaches every rational. Keeping only first appearances gives a list without repeats, which is infinite because it contains every integer.
-
-**Paper or page:** [Rational Numbers are Countably Infinite](https://proofwiki.org/wiki/Rational_Numbers_are_Countably_Infinite). It says: “The set ℚ of rational numbers is countably infinite.”
-
-**Sources:** none listed.
-
-### Measuring size by one-to-one correspondence settles Galileo's paradox
-
-**Remember:** Two sets have the same cardinality when a one-to-one correspondence pairs them off, regardless of subset containment.
-
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Two sets have the same cardinality when a one-to-one correspondence pairs them off. Size is measured only by pairing, not by whether one set contains the other.
-
-**Problem.** The positive perfect squares and the positive integers have the same cardinality, although the positive squares form a proper subset.
-
-**How the definition helps.** Sending n to n² pairs the positive integers with the positive squares, since each positive square has exactly one positive square root (our own argument). Being a proper subset does not prevent such a pairing.
-
-**Wikipedia:** [Galileo's paradox](https://en.wikipedia.org/wiki/Galileo%27s_paradox). It says: “it is possible to define comparisons amongst infinite sets in a meaningful way (by which definition the two sets, integers and squares, have "the same size"), and that by this definition some infinite sets are strictly larger than others.”
-
-**Sources:**
-
-- [Cantor, G. (1878). Ein Beitrag zur Mannigfaltigkeitslehre. Journal für die reine und angewandte Mathematik 84, 242–258.](https://doi.org/10.1515/crll.1878.84.242)
-
-### Subsets keep their countable labels
-
-**Remember:** A set is countable when some injection maps it into the natural numbers, giving every element its own label.
-
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A set is countable if some injection sends it into the natural numbers, so that each element gets its own label.
-
-**Problem.** Every subset of a countable set is countable, including the empty set.
-
-**How the definition helps.** An injection restricted to a subset is still an injection. With this definition the empty set is countable, while a list indexed by all natural numbers could not list it (our own comparison).
-
-**Wikipedia:** [Countable set](https://en.wikipedia.org/wiki/Countable_set). It says: “A subset of a countable set is countable.”
-
-**Sources:** none listed.
-
-### Two-valued functions turn Cantor’s diagonal into a bit flip
-
-**Remember:** Identifying subsets of A with 0–1 indicator functions turns any map from A to its power set into an A-indexed table of 0–1 rows.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#71. MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Treat the power set of A as the set of indicator functions on A, which are 1 at members and 0 elsewhere. A function from A to the power set is then a table whose row x is a 0–1 sequence indexed by A.
 
@@ -219,154 +120,11 @@
 
 **Sources:** none listed.
 
-### A product point supplies defaults for every coordinate projection
+### Kuratowski pairs reduce ordered pairs and relations to pure sets
 
-**Remember:** A right inverse of a product projection sends each factor value to a tuple whose coordinate at that factor equals that value.
+**Remember:** Defining (a, b) = {{a}, {a, b}} forces equal pairs to match coordinatewise using only set membership.
 
-*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A point of a Cartesian product chooses one value in each factor, and a projection reads one coordinate. A right inverse of a projection sends each value of that factor to a point whose coordinate there is that value.
-
-**Problem.** If a Cartesian product is nonempty, each coordinate projection has a right inverse. Thus each projection maps onto its factor.
-
-**How the definition helps.** A fixed product point supplies values for all the other coordinates, so replace the chosen coordinate by the desired value (our own construction). Without a product point the claim fails: the projection from {0} × ∅ to {0} misses 0.
-
-**Paper or page:** [Projection is Surjection/Family of Sets](https://proofwiki.org/wiki/Projection_is_Surjection/Family_of_Sets). It says: “is a surjection.”
-
-**Sources:** none listed.
-
-### Adding indicator functions modulo two makes symmetric difference associative
-
-**Remember:** The symmetric difference of two subsets of U is the subset whose 0–1 indicator function is the sum of their indicators modulo two.
-
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 06E20. arXiv math.LO, math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** Describe a subset of U by its indicator, which is 1 on the subset and 0 elsewhere in U. The symmetric difference of two subsets is the subset whose indicator is the sum of their indicators modulo two.
-
-**Problem.** For any three subsets A, B and C of a common set, A Δ (B Δ C) = (A Δ B) Δ C.
-
-**How the definition helps.** At each point, both sides have as indicator the sum of the three indicators modulo two, because that addition is associative (our own argument). Equal indicators give equal sets.
-
-**nLab:** [symmetric difference](https://ncatlab.org/nlab/show/symmetric+difference). It says: “The term symmetric difference, however, is usually used as the addition in a Boolean ring and so interpreted as an associative operation”
-
-**Wikipedia:** [Symmetric difference](https://en.wikipedia.org/wiki/Symmetric_difference). It says: “the indicator function (denoted here by χ) of the symmetric difference, being the XOR (or addition mod 2) of the indicator functions of its two arguments”
-
-**Paper or page:** [Symmetric Difference is Associative](https://proofwiki.org/wiki/Symmetric_Difference_is_Associative). It says: “Symmetric difference is associative”
-
-**Sources:** none listed.
-
-### Equivalence relations must state reflexivity, which symmetry and transitivity do not give
-
-**Remember:** An equivalence relation R on S is reflexive with x R x for all x, symmetric, and transitive; the class of x is all y with x R y.
-
-*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 08A02. arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An equivalence relation R on a set S is reflexive (x R x for every x in S), symmetric and transitive. The class of x is the set of all y with x R y.
-
-**Problem.** Each element lies in its own equivalence class. So no class is empty and the classes cover S.
-
-**How the definition helps.** Reflexivity gives x R x, so x lies in its own class. Hence the classes cover S and none is empty. Symmetry and transitivity alone do not give this. On {0, 1}, the relation with only the pair (1, 1) is symmetric and transitive, but the class of 0 is empty (our own check).
-
-**Paper or page:** [Symmetric and Transitive therefore Reflexive](https://proofwiki.org/wiki/Symmetric_and_Transitive_therefore_Reflexive), [Symmetric and Transitive Relation is not necessarily Reflexive](https://proofwiki.org/wiki/Symmetric_and_Transitive_Relation_is_not_necessarily_Reflexive), [Equivalence Class is not Empty](https://proofwiki.org/wiki/Equivalence_Class_is_not_Empty). It says: “Unless it is the case that ∀x ∈ S: ∃y ∈ S: x ℛ y, it is not necessarily the case that also y ℛ x, and so the reasoning does not follow.”
-
-**Sources:**
-
-- [ProofWiki, Symmetric and Transitive therefore Reflexive](https://proofwiki.org/wiki/Symmetric_and_Transitive_therefore_Reflexive)
-- [ProofWiki, Symmetric and Transitive Relation is not necessarily Reflexive](https://proofwiki.org/wiki/Symmetric_and_Transitive_Relation_is_not_necessarily_Reflexive)
-- [ProofWiki, Equivalence Class is not Empty](https://proofwiki.org/wiki/Equivalence_Class_is_not_Empty)
-
-### Fiber classes identify the quotient of a domain with its image
-
-**Remember:** The fiber of a value is the inputs mapping to it, and the domain's quotient has the nonempty fibers as its elements.
-
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** The fiber of a value is the set of inputs that give it. The quotient of the domain has the nonempty fibers as its elements, one for each value in the image.
-
-**Problem.** Sending each fiber to its output pairs every element of the quotient with exactly one element of the image, and vice versa.
-
-**How the definition helps.** Each value in the image has exactly one nonempty fiber, so sending a fiber to its value is a bijection. These fibers are the usual classes, since two inputs share a class exactly when they give the same output (our own account).
-
-**Paper or page:** [Constructive semigroups with apartness -- a state of the art](https://arxiv.org/abs/2304.07290). It says: “If f is surjective, then φ is a bijection, i.e. we have T ≅ S/ker f.”
-
-**Sources:** none listed.
-
-### Flat tuples let Cartesian products be regrouped without changing coordinates
-
-**Remember:** A tuple is a function from coordinate labels to values, and tuples on disjoint label sets combine by uniting those functions.
-
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A tuple is a function from coordinate labels to values. Tuples on disjoint label sets combine by joining these functions into one, not by nesting them as ordered pairs.
-
-**Problem.** Combining three blocks of labeled coordinates yields the same tuples in either grouping. Each of the usual nested Cartesian products is in bijection with this set of tuples.
-
-**How the definition helps.** Joining functions takes the union of their sets of labeled pairs, and union is associative, so both groupings give the same tuples (our own construction). Restricting to each block and pairing in order recovers either nested product.
-
-**Wikipedia:** [Cartesian product](https://en.wikipedia.org/wiki/Cartesian_product). It says: “If a tuple is defined as a function on {1, 2, ..., n}”
-
-**Paper or page:** [Cartesian Product is not Associative](https://proofwiki.org/wiki/Cartesian_Product_is_not_Associative). It says: “A × (B × C) ≠ (A × B) × C”
-
-**Sources:** none listed.
-
-### Indicators split across disjoint unions
-
-**Remember:** The indicator of a subset is the function equal to 1 on the subset and 0 outside it.
-
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The indicator of a subset is the function that is 1 on the subset and 0 off it.
-
-**Problem.** The subsets of a disjoint union correspond one-to-one to pairs of subsets of its two parts.
-
-**How the definition helps.** A function on a disjoint union is the same as one function on each part, and a subset is the same as its indicator. Restricting the indicator to the two parts gives the pair of subsets, and because the parts are disjoint any two indicators glue to one (our own proof). The points with value 1 recover the subset.
-
-**nLab:** [characteristic function](https://ncatlab.org/nlab/show/characteristic+function). It says: “that takes a in X to the truth value of the statement that a ∈ U.”
-
-**Paper or page:** [Bijection between Power Set of Disjoint Union and Cartesian Product of Power Sets](https://proofwiki.org/wiki/Bijection_between_Power_Set_of_Disjoint_Union_and_Cartesian_Product_of_Power_Sets). It says: “Then there exists a bijection between 𝒫(S ∪ T) and (𝒫S) × (𝒫T).”
-
-**Sources:** none listed.
-
-### Injections preserve image intersections
-
-**Remember:** A function is injective when each output has at most one input, and a set's image is all outputs reached from it.
-
-*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A function is injective when each output has at most one input. The image of a set is the set of outputs reached from it.
-
-**Problem.** A function f is injective exactly when f\[A ∩ B\] = f\[A\] ∩ f\[B\] for all subsets A and B of its domain. Here f\[A\] is the image of A.
-
-**How the definition helps.** If f is injective, an output reached from both A and B comes from a single input, which lies in A ∩ B. This gives f\[A\] ∩ f\[B\] ⊆ f\[A ∩ B\], and the other inclusion always holds. If two distinct inputs share an output, their singletons are disjoint but their images overlap, as squaring sends −1 and 1 to 1 (our own example).
-
-**Paper or page:** [Image of Intersection under Injection](https://proofwiki.org/wiki/Image_of_Intersection_under_Injection). It says: “∀ A, B ⊆ S: f\[A ∩ B\] = f\[A\] ∩ f\[B\]”
-
-**Sources:** none listed.
-
-### Integers as classes of pairs of naturals inherit their laws from ℕ
-
-**Remember:** An integer is a class of natural-number pairs (a, b), with 0 allowed, read as a − b, equated by a + d = c + b and added coordinatewise.
-
-*True by definition. Confidence: medium.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 20M14. arXiv math.LO, math.GR. Level 1: early undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** An integer is a class of pairs (a, b) of natural numbers, with 0 allowed, read as a − b. Two pairs (a, b) and (c, d) are in the same class exactly when a + d = c + b. Addition adds pairs coordinate by coordinate.
-
-**Problem.** Addition of pairs gives a well-defined operation on the classes, and the result is a group that contains the natural numbers.
-
-**How the definition helps.** Each law reduces to an equation between natural numbers, with no subtraction (our own check). Adding the equations for equivalent representatives shows that sums are equivalent, and associativity holds coordinate by coordinate (our own check). \[(0, 0)\] is the identity, \[(b, a)\] is the inverse of \[(a, b)\], and n ↦ \[(n, 0)\] is injective and preserves sums.
-
-**Paper or page:** [Integer Addition is Well-Defined](https://proofwiki.org/wiki/Integer_Addition_is_Well-Defined), [Inverse Completion of Natural Numbers](https://proofwiki.org/wiki/Inverse_Completion_of_Natural_Numbers). It says: “(x₁, y₁) ⊠ (x₂, y₂) ⟺ x₁ + y₂ = x₂ + y₁”
-
-**Sources:**
-
-- [ProofWiki, Integer Addition is Well-Defined](https://proofwiki.org/wiki/Integer_Addition_is_Well-Defined)
-- [ProofWiki, Inverse Completion of Natural Numbers](https://proofwiki.org/wiki/Inverse_Completion_of_Natural_Numbers)
-
-### Kuratowski's definition reduces ordered pairs, and so relations, to sets
-
-**Remember:** The Kuratowski ordered pair (a, b) is the set {{a}, {a, b}}.
-
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#193. MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Kuratowski ordered pair (a, b) is the set {{a}, {a, b}}.
 
@@ -380,27 +138,27 @@
 
 - [Kuratowski, C. (1921). Sur la notion de l'ordre dans la Théorie des Ensembles. Fundamenta Mathematicae 2, 161–171.](https://doi.org/10.4064/fm-2-1-161-171)
 
-### Mapping sets of possible outputs makes relation composition associative
+### Defining countability by injections lets subsets stay countable
 
-**Remember:** A relation's image map sends each input subset to its related outputs, and composing relations composes their image maps.
+**Remember:** A set is countable if some injection maps it into ℕ, so every subset—even ∅—keeps those labels.
 
-*True by definition. Confidence: medium.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9321. MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
 
-**Definition.** The image map of a relation from A to B sends each subset of A to the set of outputs related to its elements. The composite of two relations is the relation whose image map is the composite of their image maps.
+**Definition.** A set is countable if some injection sends it into the natural numbers, so that each element gets its own label.
 
-**Problem.** Composing three relations gives the same relation in either grouping.
+**Problem.** Every subset of a countable set is countable, including the empty set.
 
-**How the definition helps.** Composition of functions is associative, so regrouping changes nothing (our own proof). Applying two image maps in turn gives exactly the outputs reachable through some middle value, as the usual composite requires. Applying an image map to one-element sets recovers the relation.
+**How the definition helps.** An injection restricted to a subset is still an injection. With this definition the empty set is countable, while a list indexed by all natural numbers could not list it (our own comparison).
 
-**Paper or page:** [Composition of Relations is Associative](https://proofwiki.org/wiki/Composition_of_Relations_is_Associative). It says: “The composition of relations is an associative binary operation:”
+**Wikipedia:** [Countable set](https://en.wikipedia.org/wiki/Countable_set). It says: “A subset of a countable set is countable.”
 
 **Sources:** none listed.
 
-### Maps as relations make mⁿ count maps even between empty sets
+### Maps as relations make mⁿ count functions even on empty sets
 
-**Remember:** A mapping from X to Y is a relation R ⊆ X × Y pairing each x ∈ X with a unique y ∈ Y, satisfied vacuously by the empty relation when X is empty.
+**Remember:** A map X → Y is a relation pairing each x ∈ X to a unique y ∈ Y, so the empty relation makes 0⁰ = 1 hold.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 05A05. arXiv math.CO, math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#11678. MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 05A05. arXiv math.CO, math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A mapping from X to Y is a relation R ⊆ X × Y that relates each x in X to exactly one y in Y. When X is empty, the empty relation meets this condition vacuously.
 
@@ -417,110 +175,31 @@
 - [ProofWiki, Relation to Empty Set is Mapping iff Domain is Empty](https://proofwiki.org/wiki/Relation_to_Empty_Set_is_Mapping_iff_Domain_is_Empty)
 - [ProofWiki, Cardinality of Set of All Mappings from Empty Set](https://proofwiki.org/wiki/Cardinality_of_Set_of_All_Mappings_from_Empty_Set)
 
-### Quotient maps use any representative
+### Mod-2 indicators make symmetric difference associative at once
 
-**Remember:** A quotient map q from S onto Q collapses equivalent elements so every class-constant function f on S factors uniquely as g ∘ q.
+**Remember:** A subset's indicator takes values 0 or 1, turning symmetric difference into associative mod-2 addition.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12114. MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 06E20. arXiv math.LO, math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** Let S be a set with an equivalence relation. A quotient map is a map q from S onto a set Q that sends equivalent elements to the same image. Every function f on S that is constant on classes must equal g ∘ q for exactly one function g on Q.
+**Definition.** Describe a subset of U by its indicator, which is 1 on the subset and 0 elsewhere in U. The symmetric difference of two subsets is the subset whose indicator is the sum of their indicators modulo two.
 
-**Problem.** The map that sends each element of S to its equivalence class is a quotient map onto the set of classes.
+**Problem.** For any three subsets A, B and C of a common set, A Δ (B Δ C) = (A Δ B) Δ C.
 
-**How the definition helps.** Define g on a class as the value of f at any member (our own verification). The function f is constant on classes, so g does not depend on the member. Every class has a member, so f = g ∘ q fixes g on every class, and g is unique.
+**How the definition helps.** At each point, both sides have as indicator the sum of the three indicators modulo two, because that addition is associative (our own argument). Equal indicators give equal sets.
 
-**nLab:** [quotient set](https://ncatlab.org/nlab/show/quotient+set). It says: “two elements are now considered equal if in S they were merely equivalent.”
+**nLab:** [symmetric difference](https://ncatlab.org/nlab/show/symmetric+difference). It says: “The term symmetric difference, however, is usually used as the addition in a Boolean ring and so interpreted as an associative operation”
 
-**Sources:** none listed.
+**Wikipedia:** [Symmetric difference](https://en.wikipedia.org/wiki/Symmetric_difference). It says: “the indicator function (denoted here by χ) of the symmetric difference, being the XOR (or addition mod 2) of the indicator functions of its two arguments”
 
-### Reading sets as truth tests gives De Morgan’s laws
-
-**Remember:** Viewing subsets of U as yes–no membership tests makes union mean at least one yes, intersection mean all yes, and complement flip the answer.
-
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** Identify a subset of a fixed set U with its yes-or-no membership test. Union asks whether at least one test says yes, intersection asks whether every test says yes, and complement reverses the answer.
-
-**Problem.** For any family of subsets of U, the complement of its intersection is the union of the complements. The complement of its union is the intersection of the complements.
-
-**How the definition helps.** Negating “every test passes” gives “at least one fails”, and negating “at least one passes” gives “every test fails”. Equal membership tests describe equal sets, so the laws follow (our own proof).
-
-**Paper or page:** [De Morgan's Laws (Set Theory)/Set Complement/Family of Sets/Complement of Intersection](https://proofwiki.org/wiki/De_Morgan's_Laws_(Set_Theory)/Set_Complement/Family_of_Sets/Complement_of_Intersection), [De Morgan's Laws (Set Theory)/Set Complement/Family of Sets/Complement of Union](https://proofwiki.org/wiki/De_Morgan's_Laws_(Set_Theory)/Set_Complement/Family_of_Sets/Complement_of_Union). It says: “be a family of sets, all of which are subsets of a universal set 𝕌.”
+**Paper or page:** [Symmetric Difference is Associative](https://proofwiki.org/wiki/Symmetric_Difference_is_Associative). It says: “Symmetric difference is associative”
 
 **Sources:** none listed.
 
-### Reversing a function graph tests for a two-sided inverse
+### Defining ℕ as a closure makes induction true by definition
 
-**Remember:** The reversed relation of f: A → B is all pairs (f(a), a), and a two-sided inverse is a map B → A undoing f in both orders.
+**Remember:** A Dedekind algebra is the smallest set containing 0 closed under injective s avoiding 0, so induction is built in.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The reversed relation of a function f from A to B is the set of pairs (f(a), a) for a in A. A two-sided inverse of f is a function from B to A that undoes f in both orders.
-
-**Problem.** A function f has a two-sided inverse exactly when each element of B is the first entry of exactly one pair of its reversed relation.
-
-**How the definition helps.** The graph of a two-sided inverse can only be the reversed relation, because the inverse must send f(a) back to a. The reversed relation is a function on B exactly when each element of B is a first entry exactly once (our own test). Following a pair and then its reverse returns the starting value in either order.
-
-**Paper or page:** [Bijective Relation has Left and Right Inverse](https://proofwiki.org/wiki/Bijective_Relation_has_Left_and_Right_Inverse), [Bijection iff exists Mapping which is Left and Right Inverse](https://proofwiki.org/wiki/Bijection_iff_exists_Mapping_which_is_Left_and_Right_Inverse). It says: “Let ℛ⁻¹ be the inverse relation of ℛ.”
-
-**Sources:** none listed.
-
-### Tags let maps on overlapping sets combine without conflict
-
-**Remember:** The disjoint union of an indexed family is all tagged pairs (i, x) with x in the i-th set, keeping shared elements distinct.
-
-*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
-
-**Definition.** The disjoint union of an indexed family consists of the pairs (i, x) with x in the i-th set, so each element carries a label saying which set it came from. An element shared by two sets becomes two different pairs.
-
-**Problem.** Suppose each set in the family has a function to the same target. Exactly one function on the disjoint union agrees with each given function on its labeled copy.
-
-**How the definition helps.** Each pair names exactly one function, so apply that function to its second entry. On an ordinary union, two functions sending a shared element to 0 and 1 cannot be combined (our own example).
-
-**nLab:** [disjoint union](https://ncatlab.org/nlab/show/disjoint+union). It says: “the set of all (ordered) pairs (i,a) with i in the index set I and a in Aᵢ.”
-
-**Sources:** none listed.
-
-### Taking the empty intersection as the whole set keeps intersection order-reversing
-
-**Remember:** The intersection of a family of subsets of U is the points of U in every member, so the empty family imposes no condition and yields all of U.
-
-*Makes the theorem clean to state or prove.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 03B10. arXiv math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** The intersection of a family 𝓕 of subsets of U is the set of points of U that belong to every member of 𝓕. Each member is a requirement, so the empty family imposes none and its intersection is all of U.
-
-**Problem.** For all families 𝓕 ⊆ 𝓖 of subsets of U, the empty family included, ⋂𝓖 ⊆ ⋂𝓕.
-
-**How the definition helps.** A point meeting every requirement in 𝓖 meets every requirement in the smaller family 𝓕 (our own argument). This includes an empty 𝓕.
-
-**Paper or page:** [Intersection is Decreasing](https://proofwiki.org/wiki/Intersection_is_Decreasing), [Intersection of Empty Set](https://proofwiki.org/wiki/Intersection_of_Empty_Set). It says: “Then 𝓕 ⊆ 𝓖 ⟹ ⋂𝓖 ⊆ ⋂𝓕, where by convention ⋂∅ = U.”
-
-**Sources:**
-
-- [ProofWiki, Intersection is Decreasing](https://proofwiki.org/wiki/Intersection_is_Decreasing)
-- [ProofWiki, Intersection of Empty Set](https://proofwiki.org/wiki/Intersection_of_Empty_Set)
-
-### The cancellation tests make injections and surjections compose
-
-**Remember:** A function f is left cancellable when f ∘ u = f ∘ v forces u = v, and right cancellable when u ∘ f = v ∘ f forces u = v.
-
-*True by definition. Confidence: medium.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Test Against Probes.
-
-**Definition.** A function f is left cancellable when f ∘ u = f ∘ v always forces u = v. It is right cancellable when u ∘ f = v ∘ f always forces u = v. Here u and v are any two functions that can be composed with f.
-
-**Problem.** A composite of two injections is injective. A composite of two surjections is surjective.
-
-**How the definition helps.** A composite of two cancellable functions cancels in two steps, one function at a time (our own proof). Injections are exactly the left cancellable functions, and surjections are exactly the right cancellable ones. Indeed, equal outputs having equal inputs gives left cancellation, and reaching every target gives right cancellation. Conversely, maps from a one-element set expose two inputs with one output, and maps that differ only at a missed target expose it.
-
-**Paper or page:** [Surjection iff Right Cancellable/Sufficient Condition](https://proofwiki.org/wiki/Surjection_iff_Right_Cancellable/Sufficient_Condition), [Injection iff Left Cancellable/Sufficient Condition](https://proofwiki.org/wiki/Injection_iff_Left_Cancellable/Sufficient_Condition). It says: “Then f is a surjection.”
-
-**Sources:** none listed.
-
-### Defining the natural numbers as a closure makes induction true by definition
-
-**Remember:** A Dedekind algebra is a set N equal to its smallest subset containing o closed under an injective map s: N → N avoiding o.
-
-*True by definition.* MSC 03F30 (First-order arithmetic and fragments), 03E20. arXiv math.LO. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#139. MSC 03F30 (First-order arithmetic and fragments), 03E20. arXiv math.LO. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Dedekind algebra is a set N with an element o and an injective map s from N to N whose values never equal o. N must be the closure of o under s, the smallest set that contains o and is closed under s.
 
@@ -534,47 +213,156 @@
 
 - [The Open Logic Project, The Open Logic Text (complete build)](https://builds.openlogicproject.org/open-logic-complete.pdf)
 
-### Brackets in the definition of formula make every formula parse uniquely
+### The deduction theorem lets Hilbert systems discharge hypotheses without rules
 
-**Remember:** Formulas are strings built from propositional variables, ⊥, and ⊤ via ¬B and bracketed (B ◦ C) for ◦ in {∧, ∨, →, ↔︎}.
+**Remember:** Choosing the K and S implication axioms lets any proof from Δ ∪ {A} to B compile inductively into a proof of A → B from Δ.
 
-*Rules out counterexamples.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#1888. MSC 03F07 (Structure of proofs), 03B05. arXiv math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
-**Definition.** Formulas are the strings built from propositional variables, ⊥ and ⊤ by two rules. From B form ¬B, and from B and C form (B ◦ C), where ◦ is ∧, ∨, → or ↔︎. Each binary step adds its own pair of brackets.
+**Definition.** The deduction theorem for a proof system states that whenever Δ ∪ {A} ⊢ B (with no quantified free variables of A generalized), we also have Δ ⊢ A → B.
 
-**Problem.** Unique readability: every formula is built by these rules in exactly one way. So definitions by recursion on formulas, such as the truth value under a valuation, are well defined.
+**Problem.** In Hilbert-style axiomatic systems with modus ponens, the K and S axiom schemas make conditional reasoning valid as a metatheorem without needing natural-deduction discharge rules.
 
-**How the definition helps.** The brackets ensure that no formula is a proper prefix of another, so the first operand, then the connective and the second operand, are fixed (our own argument). Induction then fixes the whole parse. Without brackets, p ∧ q ∨ r has two parses (our own example).
+**How the definition helps.** Prefixing 'A →' to every line of a derivation from Δ ∪ {A} works line-by-line: K handles axioms and assumptions, while S distributes 'A →' across modus ponens. The hard work in predicate logic is tracking the side condition on universal generalization (our own).
 
-**Paper or page:** [Open Logic Project: Propositional Logic: Syntax And Semantics](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Propositional Logic: Syntax And Semantics](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Lambda Calculus: Syntax](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “No proper initial segment of a formula is a formula.”
+**Wikipedia:** [Deduction theorem](https://en.wikipedia.org/wiki/Deduction_theorem). It says: “In more detail, the propositional logic deduction theorem states that if a formula B is deducible from a set of assumptions Δ∪{A} then the implication A→B is deducible from Δ; in symbols, Δ∪{A}⊢B implies Δ⊢A→B.”
 
 **Sources:**
 
-- [The Open Logic Project, The Open Logic Text (complete build)](https://builds.openlogicproject.org/open-logic-complete.pdf)
+- Herbrand (1930); Tarski, Über einige fundamentalen Begriffe der Metamathematik (1930)
 
-### Discharging an assumption makes the deduction theorem one rule
+### Convention T makes Tarski's undefinability of truth two lines
 
-**Remember:** Implication introduction turns a proof of B from temporary assumption A, even if unused, into a proof of A → B with A discharged.
+**Remember:** Requiring T(⌜φ⌝) ↔︎ φ for every sentence turns the diagonal lemma into a two-line proof of Tarski's undefinability.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#238. MSC 03A05 (Philosophical and critical aspects of logic and foundations), 03F40. arXiv math.LO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
-**Definition.** In natural deduction, the implication introduction rule turns a proof of B from a temporary assumption A into a proof of A → B. The rule discharges A, so the new proof no longer depends on A. The proof of B may leave A unused.
+**Definition.** Tarski's Convention T states that a formula Tr(x) adequately defines truth for a formal language in a structure M if and only if M satisfies the T-biconditional Tr(⌜φ⌝) ↔︎ φ for every sentence φ of the language.
 
-**Problem.** In natural deduction, B is provable from given premises and A exactly when A → B is provable from the premises alone.
+**Problem.** Tarski's undefinability theorem: no formula in the language of arithmetic defines the set of Gödel numbers of true sentences of standard arithmetic ℕ.
 
-**How the definition helps.** The introduction rule gives the forward direction in one step, and for the reverse, A and A → B give B (our own step). In a Hilbert proof system the same theorem needs an induction on the proof of B.
+**How the definition helps.** If a formula Tr(x) satisfied Convention T in ℕ, applying the diagonal lemma to ¬Tr(x) would produce a liar sentence λ with ℕ ⊨ λ ↔︎ ¬Tr(⌜λ⌝) (our own). Combining this with the T-biconditional Tr(⌜λ⌝) ↔︎ λ yields an immediate contradiction (our own).
 
-**nLab:** [deduction theorem](https://ncatlab.org/nlab/show/deduction+theorem). It says: “it is the introduction rule for the implication/function type in natural deduction.”
+**Wikipedia:** [Semantic theory of truth](https://en.wikipedia.org/wiki/Semantic_theory_of_truth). It says: “Tarski's material adequacy condition, also known as Convention T, holds that an adequate definition of truth must entail, for every sentence "P" of the object language, a sentence of the following form (known as "form (T)")”
 
-**Paper or page:** [First Order Logic: Axiomatic Deduction](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “Γ ∪ {A} ⊢ B if and only if Γ ⊢ A → B.”
+**Sources:**
 
-**Sources:** none listed.
+- Tarski, A. (1933/1935). Der Wahrheitsbegriff in den formalisierten Sprachen. Studia Philosophica 1, 261–405.
+
+### The BHK interpretation defines intuitionistic truth as proof transformations
+
+**Remember:** Reading proofs of ∧ as pairs, ∨ as tagged witnesses, and → as functions makes constructive validity transparent.
+
+*True by definition.* Rank \#1490. MSC 03A05 (Philosophical and critical aspects of logic and foundations), 03F55. arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The Brouwer–Heyting–Kolmogorov (BHK) interpretation defines a proof of P ∧ Q as a pair of proofs, a proof of P ∨ Q as a tagged proof of P or of Q, a proof of P → Q as a method turning any proof of P into a proof of Q, and ⊥ as having no proof.
+
+**Problem.** Intuitionistic logic is sound for constructive proof transformations, and closed theorems satisfy the disjunction and existence properties while rejecting unrestricted excluded middle.
+
+**How the definition helps.** Because every connective directly encodes a witness or transformation, verifying the intuitionistic axioms becomes checking elementary constructions like projections and function composition, while P ∨ ¬P requires a universal decision method (our own). Formalizing these constructions yields Kleene realizability and the Curry–Howard correspondence.
+
+**Wikipedia:** [Brouwer–Heyting–Kolmogorov interpretation](https://en.wikipedia.org/wiki/Brouwer%E2%80%93Heyting%E2%80%93Kolmogorov_interpretation). It says: “This is specified by induction on the structure of that formula: A proof of P∧Q is a pair ⟨a,b⟩ where a is a proof of P and b is a proof of Q.”
+
+**Sources:**
+
+- Troelstra &amp; van Dalen, Constructivism in Mathematics (1988)
+
+### Ramsey sentences eliminate theoretical terms with identical observations
+
+**Remember:** Replacing theoretical predicates by existentially bound variables keeps the exact same observational consequences.
+
+*True by definition.* Rank \#6189. MSC 03A10 (Logic in the philosophy of science), 03C85. arXiv math.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** Given a scientific theory Θ(O₁,…,Oₘ, T₁,…,Tₙ) written with observational terms Oᵢ and theoretical terms Tⱼ, its Ramsey sentence is the second-order sentence ∃X₁…∃Xₙ Θ(O₁,…,Oₘ, X₁,…,Xₙ) quantifying out every theoretical predicate.
+
+**Problem.** A theory and its Ramsey sentence entail the exact same sentences in the purely observational language.
+
+**How the definition helps.** Any model of Θ automatically witnesses the existential quantifiers via its own interpretations of Tⱼ, while any observational sentence entailed by Θ follows from the Ramsey sentence by existential elimination since the observation sentence contains no Tⱼ (our own). The subtle Newman objection later asks how much nontrivial structural content remains.
+
+**Wikipedia:** [Ramsey sentence](https://en.wikipedia.org/wiki/Ramsey_sentence). It says: “A Ramsey sentence aims at rendering propositions containing non-observable theoretical terms (terms employed by a theoretical language) clear by substituting them with observational terms (terms employed by an observation language, also called empirical language).”
+
+**Sources:**
+
+- Ramsey, Theories (1929); Carnap, Philosophical Foundations of Physics (1966)
+
+### Rigid designators make Kripke's necessity of identity immediate
+
+**Remember:** A rigid designator picks the same object in every world, making a = b → □(a = b) follow from substitution.
+
+*True by definition.* Rank \#7061. MSC 03A05 (Philosophical and critical aspects of logic and foundations), 03B45. arXiv math.LO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** A term is a rigid designator if it designates the very same object in every possible world in which that object exists, unlike a non-rigid definite description whose referent varies across worlds.
+
+**Problem.** If a and b are rigid designators and a = b holds in the actual world, then □(a = b) holds: true identities between rigid names are necessary.
+
+**How the definition helps.** Because a and b denote the exact same object x in the actual world and retain x as their referent in every accessible world, x = x holds throughout all worlds (our own). Non-rigid descriptions like 'the morning star' fail because their referents can diverge in another world.
+
+**Wikipedia:** [Rigid designator](https://en.wikipedia.org/wiki/Rigid_designator). It says: “In modal logic and the philosophy of language, a term is a rigid designator or absolute substantial term when it designates (picks out, denotes, refers to) the same thing in all possible worlds in which that thing exists.”
+
+**Sources:**
+
+- Kripke, Naming and Necessity (1980)
+
+### Permutation invariance separates logical constants from empirical predicates
+
+**Remember:** Defining a logical constant as an operation fixed by all domain bijections isolates topic-neutral logic.
+
+*Makes the theorem clean to state or prove.* Rank \#8732. MSC 03A05 (Philosophical and critical aspects of logic and foundations), 03C95. arXiv math.LO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** A logical constant of a language is a symbol whose semantic value is fixed across all interpretations; under the Tarski–Sher criterion, an operation on a domain is logical when it is invariant under every permutation of the domain.
+
+**Problem.** Truth-functional connectives, equality, and cardinal quantifiers like ∀, ∃, and 'at least κ' are exactly the topic-neutral logical operations on sets.
+
+**How the definition helps.** Invariance under all bijections erases every property of individual elements except identity and cardinality, so only Boolean operations, equality, and cardinal quantifiers survive (our own). Checking whether an operation is logical reduces to testing bijection equivariance.
+
+**Wikipedia:** [Logical constant](https://en.wikipedia.org/wiki/Logical_constant). It says: “In logic, a logical constant or constant symbol of a language ℒ is a symbol that has the same semantic value under every interpretation of ℒ.”
+
+**Sources:**
+
+- Tarski, What are Logical Notions? (1986)
+
+### Supervaluationism preserves classical tautologies across truth-value gaps
+
+**Remember:** Calling a formula supertrue when it holds in every classical precisification keeps every tautology true despite gaps.
+
+*True by definition.* Rank \#10056. MSC 03A05 (Philosophical and critical aspects of logic and foundations), 03B52. arXiv math.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** In supervaluationism, a partial or vague valuation is extended to all its classical total completions (precisifications), and a sentence is supertrue if it is true in every precisification and superfalse if false in every one.
+
+**Problem.** Even when atomic sentences lack a truth value, every classical tautology such as p ∨ ¬p remains supertrue, and classical consequence is preserved.
+
+**How the definition helps.** Each precisification is an ordinary classical valuation, so every classical tautology evaluates to true in every precisification and is therefore supertrue by definition (our own). The tradeoff is that supertruth is not truth-functional: p ∨ ¬p is supertrue even when neither p nor ¬p is.
+
+**Wikipedia:** [Supervaluationism](https://en.wikipedia.org/wiki/Supervaluationism). It says: “If, in general, something is true in all precisifications, supervaluationism describes it as "supertrue", while something false in all precisifications is described as "superfalse".”
+
+**Sources:**
+
+- van Fraassen, Singular Terms, Truth-Value Gaps, and Free Logic (1966)
+
+### Hume's principle derives Peano arithmetic without Basic Law V
+
+**Remember:** Equating \#F = \#G iff F and G are in bijection yields all of Peano arithmetic in second-order logic consistently.
+
+*Rules out counterexamples.* Rank \#11475. MSC 03A05 (Philosophical and critical aspects of logic and foundations), 03F35. arXiv math.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** Hume's principle asserts in second-order logic that for any concepts F and G, the cardinal number \#F equals \#G if and only if there is a bijection between the objects falling under F and those falling under G.
+
+**Problem.** Frege's theorem: second-order logic augmented only by Hume's principle derives all the Dedekind–Peano axioms of arithmetic, and unlike Frege's Basic Law V, it is consistent (equiconsistent with second-order arithmetic).
+
+**How the definition helps.** Defining 0 as \#(x ≠ x) and defining n to precede m when a concept of size m loses one object to have size n builds the successor relation directly from bijections (our own). Avoiding unrestricted set extensions sidesteps Russell's paradox while preserving induction via Frege's ancestral (our own).
+
+**Wikipedia:** [Hume's principle](https://en.wikipedia.org/wiki/Hume%27s_principle). It says: “Frege shows that HP and suitable definitions of arithmetical notions entail all axioms of what we now call second-order arithmetic.”
+
+**Sources:**
+
+- Frege, G. (1884). Die Grundlagen der Arithmetik (The Foundations of Arithmetic).
+- Boolos, G. (1987). The consistency of Frege's Foundations of Arithmetic. In On Being and Saying, MIT Press.
 
 ### Maximal consistent sets supply satisfying truth assignments
 
-**Remember:** A maximal consistent set proves no contradiction, turns inconsistent on adding any missing formula, and makes a letter true iff in it.
+**Remember:** A maximal consistent set decides every formula without contradiction, so membership defines a truth assignment.
 
-*Rules out counterexamples.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#319. MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In classical propositional natural deduction, a set of formulas is consistent if no contradiction follows from it. It is maximal consistent if it is consistent and adding any missing formula makes it inconsistent. A maximal consistent set gives a truth assignment: a letter is true exactly when it belongs to the set.
 
@@ -586,45 +374,11 @@
 
 **Sources:** none listed.
 
-### Proof trees let one proof replace an assumption
+### Finite proofs make compactness follow directly from completeness
 
-**Remember:** A natural deduction proof is a finite tree of rule steps with closed assumptions marked by their closing rule and unmarked leaves open.
+**Remember:** Because every formal derivation uses only finitely many premises, completeness forces semantic compactness.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
-
-**Definition.** In propositional natural deduction, a proof is a finite tree of rule applications, with each closed assumption marked by the rule that closes it. The unmarked leaves are the open assumptions.
-
-**Problem.** In propositional natural deduction, suppose one set of premises proves A and another set together with A proves B. The union of the two sets proves B.
-
-**How the definition helps.** Replacing each open leaf A by a copy of a proof of A, with fresh discharge labels, keeps every rule valid (our own construction). The only open assumptions left come from the two original sets. In a numbered list of proof lines, the same step also needs the line references updated.
-
-**nLab:** [natural deduction](https://ncatlab.org/nlab/show/natural+deduction). It says: “we should annotate each bracket somehow to indicate which rule discharged that assumption.”
-
-**Paper or page:** [First Order Logic: Natural Deduction](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If Γ ⊢ A and {A} ∪ Δ ⊢ B, then Γ ∪ Δ ⊢ B.”
-
-**Sources:** none listed.
-
-### Valuations as points of a compact product space give propositional compactness
-
-**Remember:** The valuation space is a product of two-point discrete spaces, one per variable, with each point a valuation giving their truth values.
-
-*True by definition.* MSC 03B05 (Classical propositional logic), 54B10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** The valuation space is the product of two-point discrete spaces, one for each propositional variable. A valuation is a point of this space: its coordinates are the truth values of the variables.
-
-**Problem.** A set of propositional formulas has a satisfying valuation if every finite subset has one.
-
-**How the definition helps.** Tychonoff's theorem makes the valuation space compact. The valuations that satisfy one formula form a closed set, because the formula uses only finitely many variables (our own argument). Finite satisfiability says that every finite family of these closed sets meets, so by compactness they all share a point, which satisfies every formula.
-
-**Wikipedia:** [Compactness theorem](https://en.wikipedia.org/wiki/Compactness_theorem). It says: “The compactness theorem for the propositional calculus is a consequence of Tychonoff's theorem”
-
-**Sources:** none listed.
-
-### Defining consequence by finite proofs makes compactness follow from completeness
-
-**Remember:** Proof-theoretic consequence means a finite-step proof derives it from premises; semantic consequence holds in every model of them.
-
-*True by definition.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#797. MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A formal proof is a finite list of steps. A sentence is a proof-theoretic consequence of premises if some formal proof derives it from them. It is a semantic consequence if it is true in every model of the premises.
 
@@ -636,46 +390,11 @@
 
 **Sources:** none listed.
 
-### Fresh parameters make universal introduction sound
+### Skolem functions remove existentials without losing satisfiability
 
-**Remember:** Universal introduction infers ∀x P(x) from P(c) only when constant c is fresh, appearing in neither P(x) nor any open assumption.
+**Remember:** Replacing each existential witness by a fresh function of prior universals preserves satisfiability.
 
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic), 03C07. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A fresh name is a constant c that occurs neither in the open assumptions nor in P(x). In natural deduction, universal introduction infers ∀x P(x) from P(c) only when c is a fresh name. Such a name carries no information, so it can stand for any object.
-
-**Problem.** If the open assumptions entail P(c) for a fresh name c, they also entail ∀x P(x). Thus universal introduction preserves truth from the open assumptions.
-
-**How the definition helps.** Changing the object that c names leaves the open assumptions and P(x) unchanged, so by the substitution lemma P(x) holds at every object (our own argument). Without freshness, assume P(c) in a two-object structure where only c satisfies P: the assumption holds but ∀x P(x) fails.
-
-**Paper or page:** [First Order Logic: Natural Deduction](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If c is a constant not occurring in Γ or A(x) and Γ ⊢ A(c), then Γ ⊢ ∀x A(x).”
-
-**Sources:** none listed.
-
-### Nonempty domains keep the classical laws of logic valid
-
-**Remember:** In standard first-order semantics, every structure has a nonempty domain D over which all individual variables range.
-
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic), 03B60. arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** In standard first-order semantics, every structure has a domain D with at least one element, and individual variables range over D.
-
-**Problem.** With nonempty domains, ∀x φ → ∃x φ and ∃x (x = x) are valid. If x is not free in ψ, then (∀x φ) ∧ ψ is equivalent to ∀x (φ ∧ ψ).
-
-**How the definition helps.** Any element of D witnesses x = x and turns a universal truth into an existential witness (our own argument). A ψ without free x has one truth value at every choice of x, and some choice exists. In an empty domain the first two laws fail, and a false ψ breaks the third.
-
-**Wikipedia:** [Empty domain](https://en.wikipedia.org/wiki/Empty_domain), [Free logic](https://en.wikipedia.org/wiki/Free_logic), [Prenex normal form](https://en.wikipedia.org/wiki/Prenex_normal_form). It says: “In traditional and classical logic, domains are restrictedly non-empty in order that certain theorems be valid.”
-
-**Sources:**
-
-- [Quine, W. V. (1951). Mathematical Logic, revised edition. Harvard University Press.](https://doi.org/10.4159/9780674042469)
-- [Hailperin, T. (1957). A theory of restricted quantification I. Journal of Symbolic Logic 22, 19–35.](https://doi.org/10.2307/2964055)
-
-### Witness functions remove existential quantifiers without losing satisfiability
-
-**Remember:** In a sentence with quantifiers at the front, a Skolem function names an existential witness via a fresh function of prior universals, or a constant.
-
-*Makes the theorem clean to state or prove.* MSC 03B10 (Classical first-order logic), 03C07. arXiv math.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1067. MSC 03B10 (Classical first-order logic), 03C07, 68V15. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Skolem function belongs to a sentence with all its quantifiers at the front. It names the witness for an existential variable as a function of the earlier universal variables. Each witness gets a fresh function symbol, or a fresh constant when no universal variable comes before it.
 
@@ -687,131 +406,65 @@
 
 **Sources:** none listed.
 
-### Prime theories as worlds make the canonical intuitionistic model respect disjunction
+### Hoare triples turn loop verification into finding one loop invariant
 
-**Remember:** The canonical Kripke model orders prime theories by ⊆ with atoms true by membership, where prime means consistent, proof-closed, and splitting B ∨ C.
+**Remember:** Packaging precondition, code, and postcondition as {P} C {Q} reduces while-loop correctness to one invariant.
 
-*Rules out counterexamples.* MSC 03B20 (Subsystems of classical logic (including intuitionistic logic)), 03F55. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1080. MSC 03B70 (Logic in computer science), 68Q60. arXiv cs.LO, cs.PL. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** A prime theory is a consistent set of formulas that contains everything it proves, and contains B or C whenever it contains B ∨ C. The canonical Kripke model takes these theories as worlds, ordered by inclusion, with an atom true at a world exactly when the world contains it.
+**Definition.** A Hoare triple {P} C {Q} asserts partial correctness: if precondition P holds before executing program C and C terminates, then postcondition Q holds afterward.
 
-**Problem.** Truth lemma: in the canonical Kripke model, a formula is true at a world exactly when the world contains it. So intuitionistic logic is complete: if Γ does not prove A, some world makes Γ true and A false.
+**Problem.** Hoare logic is sound and relatively complete (Cook's theorem) for imperative programs, reducing verification of an arbitrary while-loop to proving one invariant I preserved by the loop body.
 
-**How the definition helps.** Primeness is exactly the disjunction step of the truth lemma, since a Kripke disjunction needs a true disjunct (our own argument). The prime extension lemma gives the implication step and extends Γ to a prime world that omits A. A closed theory generated by p ∨ q contains neither disjunct, so it could not serve as a world.
+**How the definition helps.** The while rule checks only a single iteration ({I ∧ B} C {I}) and deduces {I} while B do C {I ∧ ¬B} by mathematical induction on iteration count (our own). Relative completeness isolates program structure from the arithmetic oracle needed for implications between assertions.
 
-**Paper or page:** [Open Logic Project: Intuitionistic Logic: Soundness Completeness](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Intuitionistic Logic: Soundness Completeness](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If Γ ⊬ A, there is a Γ\* ⊇ Γ such that Γ\* is prime and Γ\* ⊬ A.”
-
-**Sources:**
-
-- [The Open Logic Project, The Open Logic Text (complete build)](https://builds.openlogicproject.org/open-logic-complete.pdf)
-
-### Church numerals express addition and multiplication by composing iterations
-
-**Remember:** The Church numeral for n is λf x. f(f(⋯(f x))), applying a given function f to x n times.
-
-*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The Church numeral for n is λf x. f(f(⋯(f x))), the function that applies f to x n times.
-
-**Problem.** For Church numerals m and n, the term λf x. m f (n f x) represents their sum. The term λf x. m (n f) x represents their product.
-
-**How the definition helps.** Church numerals already contain the iteration that arithmetic needs. The sum applies f n times and then m more times, and the product repeats the n-fold iterate m times (our own).
-
-**Wikipedia:** [Mogensen–Scott encoding](https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding), [Church encoding](https://en.wikipedia.org/wiki/Church_encoding). It says: “Church numerals, on the other hand, already embody the primitive recursion and perform the folding / looping on their own”
-
-**Paper or page:** [Open Logic Project: Lambda Calculus: Lambda Definability](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “Multiplication is lambda definable by the term Mult ≡ λab. λfx. a (b f) x”
-
-**Sources:** none listed.
-
-### Church numerals make a product m blocks of n applications
-
-**Remember:** With Church numeral n applying a function n times, the Church product of m and n is λf. m (n f), repeating the n-fold iterate m times.
-
-*True by definition. Confidence: medium.* MSC 03B40 (Combinatory logic and lambda calculus). arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The Church numeral for n is the operation that applies a function n times. The Church product of m and n is λf. m (n f), which repeats the n-fold iterate m times.
-
-**Problem.** The Church product of the numerals for m and n is the Church numeral for m × n.
-
-**How the definition helps.** By definition the product applies f in m blocks of n applications. Induction on m shows that m blocks of n applications equal m × n applications.
-
-**Wikipedia:** [Church encoding](https://en.wikipedia.org/wiki/Church_encoding). It says: “The higher-order function that represents natural number n is a function that maps any function f to its n-fold composition.”
-
-**Sources:** none listed.
-
-### Church-encoded lists make the fold of an append hold by definition
-
-**Remember:** A Church list is its right fold taking combiner c and seed n, returning n when empty or c on x and tail's fold, so append is λc n. l c (r c n).
-
-*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** A Church list is its own right fold: it takes a combining function c and a seed n. The empty list returns n, and x prepended to a tail returns c applied to x and the tail's fold. The append of lists l and r is λc n. l c (r c n).
-
-**Problem.** Folding an appended list equals folding the left list with the folded right list as its seed.
-
-**How the definition helps.** Folding a Church list is applying it to c and n, so the equation is the definition of append. For ordinary lists the same equation needs induction on the left list (our own comparison).
-
-**Wikipedia:** [Church encoding](https://en.wikipedia.org/wiki/Church_encoding). It says: “Since Church encoded list is its own folding function, folding it just means applying that function to the supplied arguments.”
-
-**Sources:** none listed.
-
-### Scott numerals give the predecessor in a fixed number of reductions
-
-**Remember:** A Scott numeral takes zero and successor handlers, with zero Z = λz s. z and the successor of n as λz s. s n handing n straight to s.
-
-*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** A Scott numeral takes a zero handler and a successor handler: zero is Z = λz s. z, and the successor of n is λz s. s n. So a successor hands its stored predecessor n straight to the successor handler.
-
-**Problem.** The term λn. n Z I, with I = λm. m, returns the predecessor of a Scott numeral in at most four reduction steps.
-
-**How the definition helps.** A successor hands its stored predecessor to the successor handler, so the handler I = λm. m returns the predecessor (our own calculation). On a successor, one reduction inserts the numeral, two select and apply the handler, and one removes I. On zero, three reductions return Z.
-
-**Wikipedia:** [Mogensen–Scott encoding](https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding). It says: “The key difference is that Scott's handler's argument is the number's own predecessor Scott numeral, unprocessed, whereas Church's folding / looping function's argument is the result of folding / looping over its predecessor.”
-
-**Sources:** none listed.
-
-### Working up to renaming of bound variables makes substitution always defined
-
-**Remember:** Substituting R for y in lambda term M is defined when no free variable of R falls under a λ in M binding it; α-equivalence renames bound variables.
-
-*Makes the theorem clean to state or prove.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** Substituting R for y in a lambda term M is defined only when no free variable of R falls under a λ in M that binds it. Two terms are α-equivalent when they differ only by renaming bound variables, as λx.x and λz.z do.
-
-**Problem.** For any M, R and y, some α-equivalent M′ and R′ make the substitution defined, and any two such results are α-equivalent. So substitution is a total operation on α-equivalence classes.
-
-**How the definition helps.** Renaming the bound variables of M away from the free variables of R removes every capture (our own). A lemma in the Open Logic text shows that α-equivalent inputs give α-equivalent results, so the choice of renaming does not matter. Without renaming, putting x for y in λx.y would give the identity λx.x and change the meaning (our own example).
-
-**Paper or page:** [Open Logic Project: Lambda Calculus: Syntax](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Lambda Calculus: Syntax](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “For any M, R, and y, there exists a pair of M′ and R′ such that M′ ≡α M, R ≡α R′ and M′\[R′/y\] is defined.”
+**Wikipedia:** [Hoare logic](https://en.wikipedia.org/wiki/Hoare_logic). It says: “The central feature of Hoare logic is the Hoare triple. A triple describes how the execution of a piece of code changes the state of the computation.”
 
 **Sources:**
 
-- [The Open Logic Project, The Open Logic Text (complete build)](https://builds.openlogicproject.org/open-logic-complete.pdf)
+- Hoare, An Axiomatic Basis for Computer Programming (1969)
 
-### Filtrations through subformulas give modal logic K the finite model property
+### Fixed-point combinators make general recursion definable from pure λ-terms
 
-**Remember:** A filtration through finite subformula-closed Γ merges Γ-agreeing worlds, keeps Γ-atoms, lets C see D if some member sees one, and requires □A ∈ Γ on C to give A on D.
+**Remember:** Defining Y = λf.(λx. f (x x))(λx. f (x x)) yields Y f = f (Y f) in two β-steps, giving recursion without primitives.
 
-*True by definition.* MSC 03B45 (Modal logic (including the logic of norms)). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1512. MSC 03B40 (Combinatory logic and lambda calculus), 03D20. arXiv math.LO, cs.PL. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
-**Definition.** A filtration of a Kripke model through a finite set Γ of formulas, closed under subformulas, merges worlds that agree on every formula in Γ. It keeps the truth values of atoms in Γ, and class C sees class D whenever a world in C sees a world in D. Class C may see class D only if A holds throughout D whenever □A in Γ holds throughout C.
+**Definition.** A fixed-point combinator in untyped λ-calculus is a closed term Y such that Y f β-converts to f (Y f) for every term f; Curry's canonical witness is Y = λf. (λx. f (x x)) (λx. f (x x)).
 
-**Problem.** The basic modal logic K has the finite model property: every satisfiable formula has a finite model. The same holds for S5, the logic of models whose accessibility relation is an equivalence relation.
+**Problem.** Every λ-term has a fixed point, so arbitrary recursive definitions and all partial computable functions are representable in the pure untyped λ-calculus.
 
-**How the definition helps.** The filtration lemma keeps the truth of every formula in Γ, and a formula with n subformulas gives at most 2ⁿ classes (our own count). For K the induced edges alone form a filtration. For S5 the equivalence closure of the induced edges is also a filtration (our own argument). Each □A in Γ keeps its truth value along every induced edge, and reflexivity then gives A.
+**How the definition helps.** Applying Y to f substitutes f into (λx. f (x x))(λx. f (x x)), whose self-application immediately reproduces f applied to the same self-application (our own). Any recursive equation g = F g is therefore solved explicitly by setting g = Y F.
 
-**Paper or page:** [Open Logic Project: Normal Modal Logic: Filtrations](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Normal Modal Logic: Filtrations](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Normal Modal Logic: Filtrations](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Normal Modal Logic: Filtrations](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If M\* is a filtration of M through Γ, then for every A ∈ Γ and w ∈ W, we have M, w ⊩ A if and only if M\*, \[w\] ⊩ A.”
+**Wikipedia:** [Fixed-point combinator](https://en.wikipedia.org/wiki/Fixed-point_combinator). It says: “Formally, if fix is a fixed-point combinator and the function f has one or more fixed points, then fix f is one of these fixed points, i.e., fix f =f (fix f).”
 
 **Sources:**
 
-- [The Open Logic Project, The Open Logic Text (complete build)](https://builds.openlogicproject.org/open-logic-complete.pdf)
+- Barendregt, The Lambda Calculus: Its Syntax and Semantics (1984)
 
-### The canonical model makes completeness of modal logic K immediate
+### Post's five maximal clones give a finite test for functional completeness
 
-**Remember:** The canonical model of K takes maximal K-consistent sets as worlds, with w seeing v when v holds every A with □A ∈ w and atoms true by membership.
+**Remember:** A Boolean connective set generates all truth tables iff it escapes all five closed clones: T₀, T₁, M, D, and L.
 
-*True by definition.* MSC 03B45 (Modal logic (including the logic of norms)). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2034. MSC 03B05 (Classical propositional logic), 06E30, 94C11. arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A clone on {0, 1} is a set of Boolean functions containing all projections and closed under composition; Post's five maximal proper clones are the 0-preserving, 1-preserving, monotone, self-dual, and affine (mod-2 linear) functions.
+
+**Problem.** Post's functional completeness theorem: a set of propositional connectives expresses every Boolean function if and only if it is not contained in any of those five clones.
+
+**How the definition helps.** Because the five maximal clones are closed under composition, a set inside one of them can never leave it; conversely, escaping all five provides explicit witnesses to build constants, negation, and conjunction (our own). Checking five simple algebraic invariants replaces searching infinitely many formulas.
+
+**Wikipedia:** [Post's lattice](https://en.wikipedia.org/wiki/Post%27s_lattice), [Functional completeness](https://en.wikipedia.org/wiki/Functional_completeness). It says: “As a special case, the lattice implies Post's functional completeness theorem: any set of Boolean operations is functionally complete if and only if it is not a subset of either the monotone, affine, self-dual, truth-preserving, or false-preserving functions.”
+
+**Sources:**
+
+- Post, The Two-Valued Iterative Systems of Mathematical Logic (1941)
+
+### The canonical Kripke model makes modal completeness immediate
+
+**Remember:** Taking maximal K-consistent sets as worlds with w R v when {A : □A ∈ w} ⊆ v proves K complete in one stroke.
+
+*True by definition.* Rank \#2717. MSC 03B45 (Modal logic (including the logic of norms)). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The canonical model of K has the maximal K-consistent sets of formulas as worlds. World w sees v when v contains every A with □A in w, and an atom holds at w when w contains it.
 
@@ -826,11 +479,368 @@
 - [D. Makinson, On some completeness theorems in modal logic, Zeitschrift für mathematische Logik und Grundlagen der Mathematik 12 (1966) 379–384](https://doi.org/10.1002/malq.19660120131)
 - [Kripke, S. A. (1963). Semantical analysis of modal logic I. Normal modal propositional calculi. Zeitschrift für mathematische Logik und Grundlagen der Mathematik 9, 67–96.](https://doi.org/10.1002/malq.19630090502)
 
-### Back-and-forth families turn two enumerations into an isomorphism
+### Monotonic Kripke frames make intuitionistic countermodels effortless
 
-**Remember:** A back-and-forth family is a nonempty set of finite-subset bijections preserving and reflecting basic formulas, each extendable in the family to any object on either side.
+**Remember:** Requiring atomic truth to persist upward along a preorder makes intuitionistic soundness and non-classical models easy.
 
-*True by definition.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2742. MSC 03B20 (Subsystems of classical logic (including intuitionistic logic)), 03B45. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** An intuitionistic Kripke model is a preordered set of worlds (W, ≤) where atomic truth is hereditary (if w ⊨ p and w ≤ v then v ⊨ p) and w ⊨ A → B means every v ≥ w with v ⊨ A satisfies v ⊨ B.
+
+**Problem.** Intuitionistic propositional logic is sound and complete for preordered Kripke frames, and a two-world chain immediately refutes p ∨ ¬p.
+
+**How the definition helps.** Persistence of atoms extends by structural induction to all formulas, directly validating intuitionistic axioms while letting a world where p fails today but holds tomorrow falsify both p and ¬p (our own). Completeness follows from taking prime theories as worlds.
+
+**Wikipedia:** [Kripke semantics](https://en.wikipedia.org/wiki/Kripke_semantics). It says: “Kripke semantics for intuitionistic logic follows the same principles as the semantics of modal logic, but it uses a different definition of satisfaction.”
+
+**Sources:**
+
+- Kripke, Semantical Analysis of Intuitionistic Logic I (1965)
+
+### Linear temporal logic with Until captures first-order order on (ℕ, &lt;)
+
+**Remember:** Adding Next and binary Until over linear timelines captures all first-order order properties and compiles to Büchi automata.
+
+*Makes the theorem clean to state or prove.* Rank \#2765. MSC 03B44 (Temporal logic), 68Q60. arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** Linear temporal logic (LTL) extends propositional logic over infinite state sequences with the unary Next operator Xφ and binary Until operator φ U ψ (meaning ψ holds at some future step and φ holds at every step until then).
+
+**Problem.** Kamp's theorem shows LTL has the exact expressive power of first-order logic over (ℕ, &lt;), and every LTL formula compiles to an equivalent Büchi automaton for PSPACE model checking.
+
+**How the definition helps.** The binary Until operator encodes both safety (always) and liveness (eventually) while keeping quantifier nesting flat; standard tableaux turn subformula obligations into Büchi automaton states (our own). Kamp's separation theorem supplies the hard converse.
+
+**Wikipedia:** [Linear temporal logic](https://en.wikipedia.org/wiki/Linear_temporal_logic). It says: “In LTL, one can encode formulae about the future of paths, e.g., a condition will eventually be true, a condition will be true until another fact becomes true, etc.”
+
+**Sources:**
+
+- Pnueli, The Temporal Logic of Programs (1977)
+
+### Dutch book coherence forces fair betting odds to obey probability axioms
+
+**Remember:** Defining coherent degrees of belief by immunity to sure-loss bet books forces them to be probability measures.
+
+*Rules out counterexamples.* Rank \#3513. MSC 03B48 (Probability and inductive logic), 60A05, 62A01. arXiv math.LO, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
+
+**Definition.** A set of betting quotients assigning price q(A) to a unit payoff on event A is coherent if no finite combination of fair bets (a Dutch book) guarantees a strict net loss in every possible outcome.
+
+**Problem.** Ramsey–de Finetti Dutch book theorem: a credence function on an algebra of events is coherent if and only if it satisfies the axioms of finite additive probability.
+
+**How the definition helps.** Any violation of non-negativity, normalization, or finite additivity explicitly writes down a finite linear combination of bets with strictly negative payoff in every state (our own). Conversely, linearity of expectation guarantees that a probability measure has zero expected net loss on every fair book, barring sure loss.
+
+**Wikipedia:** [Dutch book arguments](https://en.wikipedia.org/wiki/Dutch_book_arguments). It says: “A Dutch book, sometimes also called a money pump, is a set of bets that ensures a guaranteed loss, i.e., the gambler will lose money no matter what happens. A set of bets is called coherent if it cannot result in a Dutch book.”
+
+**Sources:**
+
+- de Finetti, Foresight: Its Logical Laws, Its Subjective Sources (1937)
+
+### Discharging an assumption makes the deduction theorem one rule
+
+**Remember:** Implication introduction discharges temporary assumption A from a proof of B, making the deduction theorem one rule.
+
+*True by definition.* Rank \#4267. MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** In natural deduction, the implication introduction rule turns a proof of B from a temporary assumption A into a proof of A → B. The rule discharges A, so the new proof no longer depends on A. The proof of B may leave A unused.
+
+**Problem.** In natural deduction, B is provable from given premises and A exactly when A → B is provable from the premises alone.
+
+**How the definition helps.** The introduction rule gives the forward direction in one step, and for the reverse, A and A → B give B (our own step). In a Hilbert proof system the same theorem needs an induction on the proof of B.
+
+**nLab:** [deduction theorem](https://ncatlab.org/nlab/show/deduction+theorem). It says: “it is the introduction rule for the implication/function type in natural deduction.”
+
+**Paper or page:** [First Order Logic: Axiomatic Deduction](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “Γ ∪ {A} ⊢ B if and only if Γ ⊢ A → B.”
+
+**Sources:** none listed.
+
+### Tarski's consequence operator makes compactness and Lindenbaum syntax-free
+
+**Remember:** Axiomatizing deduction as an extensive, monotone, idempotent closure operator makes abstract logic metatheorems uniform.
+
+*Makes the theorem clean to state or prove.* Rank \#4293. MSC 03B22 (Abstract deductive systems), 03G27. arXiv math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+
+**Definition.** An abstract deductive system is a set of formulas equipped with a Tarski consequence (closure) operator Cn satisfying X ⊆ Cn(X), X ⊆ Y ⇒ Cn(X) ⊆ Cn(Y), and Cn(Cn(X)) = Cn(X); it is finitary when Cn(X) is the union of Cn(F) over finite F ⊆ X.
+
+**Problem.** In any finitary Tarski deductive system, consistent theories extend to maximally consistent theories (abstract Lindenbaum lemma) and closed theories form an algebraic lattice.
+
+**How the definition helps.** Finitariness ensures a union of a chain of consistent sets stays consistent, so Zorn's lemma gives maximal consistent extensions without inspecting any connectives or rules (our own). Concrete proof calculi enter only to show their derivability operator satisfies the closure axioms.
+
+**Wikipedia:** [Closure operator](https://en.wikipedia.org/wiki/Closure_operator). It says: “Closure operators are determined by their closed sets, i.e., by the sets of the form cl(X), since the closure cl(X) of a set X is the smallest closed set containing X.”
+
+**Sources:**
+
+- Tarski, On Some Fundamental Concepts of Metamathematics (1930)
+
+### Simple types stratify higher-order logic to block Russell's paradox
+
+**Remember:** Assigning individuals and predicates finite types makes self-application ill-typed while keeping full induction.
+
+*Rules out counterexamples.* Rank \#4317. MSC 03B16 (Higher-order logic), 03B38. arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Simple higher-order logic stratifies variables and predicates into finite types built from base types of individuals and propositions, permitting a predicate of type (τ → o) to apply only to arguments of strictly matching type τ.
+
+**Problem.** Church's simple theory of types rules out Russell's self-membership paradox x ∈ x by syntax alone while cleanly formalizing higher-order mathematical induction and comprehension.
+
+**How the definition helps.** Self-application P(P) requires a type τ to equal τ → o, which has no finite solution, so the paradoxical formula cannot even be written (our own). Unlike untyped comprehension, standard models in set theory exist straightforwardly by iterating power sets.
+
+**Wikipedia:** [Higher-order logic](https://en.wikipedia.org/wiki/Higher-order_logic). It says: “The term "higher-order logic" is commonly used to mean higher-order simple predicate logic.”
+
+**Sources:**
+
+- Church, A Formulation of the Simple Theory of Types (1940)
+
+### Filtrations through subformulas give modal logic K finite models
+
+**Remember:** Merging worlds that agree on a formula's subformulas shrinks any Kripke model to ≤ 2ⁿ worlds, giving K the FMP.
+
+*True by definition.* Rank \#4342. MSC 03B45 (Modal logic (including the logic of norms)). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A filtration of a Kripke model through a finite set Γ of formulas, closed under subformulas, merges worlds that agree on every formula in Γ. It keeps the truth values of atoms in Γ, and class C sees class D whenever a world in C sees a world in D. Class C may see class D only if A holds throughout D whenever □A in Γ holds throughout C.
+
+**Problem.** The basic modal logic K has the finite model property: every satisfiable formula has a finite model. The same holds for S5, the logic of models whose accessibility relation is an equivalence relation.
+
+**How the definition helps.** The filtration lemma keeps the truth of every formula in Γ, and a formula with n subformulas gives at most 2ⁿ classes (our own count). For K the induced edges alone form a filtration. For S5 the equivalence closure of the induced edges is also a filtration (our own argument). Each □A in Γ keeps its truth value along every induced edge, and reflexivity then gives A.
+
+**Paper or page:** [Open Logic Project: Normal Modal Logic: Filtrations](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Normal Modal Logic: Filtrations](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Normal Modal Logic: Filtrations](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Normal Modal Logic: Filtrations](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If M\* is a filtration of M through Γ, then for every A ∈ Γ and w ∈ W, we have M, w ⊩ A if and only if M\*, \[w\] ⊩ A.”
+
+**Sources:**
+
+- [The Open Logic Project, The Open Logic Text (complete build)](https://builds.openlogicproject.org/open-logic-complete.pdf)
+
+### Łukasiewicz truncated implication equates many-valued logic to MV-algebras
+
+**Remember:** Defining x → y = min(1, 1 − x + y) on \[0, 1\] makes infinite-valued tautologies match Chang's MV-algebra identities.
+
+*True by definition.* Rank \#5295. MSC 03B50 (Many-valued logic), 06D35. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** Infinite-valued Łukasiewicz logic takes truth values in \[0, 1\] with negation ¬x = 1 − x and truncated linear implication x → y = min(1, 1 − x + y), with 1 as the designated truth value.
+
+**Problem.** Chang's completeness theorem: a formula is provable in infinite-valued Łukasiewicz logic if and only if it evaluates to 1 for all assignments in \[0, 1\], equivalently in every MV-algebra.
+
+**How the definition helps.** Because x → y is continuous and piecewise linear, logical consequence corresponds to identities in MV-algebras (unit intervals of lattice-ordered abelian groups), reducing completeness to linearly ordered MV-chains and the real unit interval (our own).
+
+**Wikipedia:** [Łukasiewicz logic](https://en.wikipedia.org/wiki/%C5%81ukasiewicz_logic). It says: “It was originally defined in the early 20th century by Jan Łukasiewicz as a three-valued modal logic; it was later generalized to n-valued (for all finite integers n) as well as infinitely-many-valued (ℵ0-valued) variants, both propositional and first order.”
+
+**Sources:**
+
+- Chang, Algebraic Analysis of Many-Valued Logics (1958)
+
+### Unit propagation turns CNF backtracking into a complete SAT solver
+
+**Remember:** Forcing single-literal clauses immediately inside CNF backtracking makes DPLL sound, complete, and polynomial-space.
+
+*True by definition.* Rank \#6215. MSC 03B35 (Mechanization of proofs and logical operations), 68T20. arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The DPLL algorithm decides CNF satisfiability by recursively branching on an unassigned variable while eagerly applying unit propagation (fixing any literal that stands alone in a clause) and pure-literal elimination.
+
+**Problem.** DPLL is a sound and complete decision procedure for propositional CNF-SAT running in polynomial space, forming the backbone of modern CDCL SAT solvers.
+
+**How the definition helps.** Because CNF is a conjunction of disjunctions, a singleton clause leaves only one possible truth value for its literal, pruning whole subtrees immediately without losing any satisfying assignment (our own). Backtracking reuses space linearly in the number of variables.
+
+**Wikipedia:** [DPLL algorithm](https://en.wikipedia.org/wiki/DPLL_algorithm). It says: “In logic and computer science, the Davis–Putnam–Logemann–Loveland (DPLL) algorithm is a complete, backtracking-based search algorithm for deciding the satisfiability of propositional logic formulae in conjunctive normal form, i.e. for solving the CNF-SAT problem.”
+
+**Sources:**
+
+- Davis, Logemann &amp; Loveland, A Machine Program for Theorem-Proving (1962)
+
+### Paired path-temporal operators give CTL linear-time model checking
+
+**Remember:** Forcing every path quantifier (A, E) to pair immediately with one temporal operator keeps CTL model checking linear.
+
+*Rules out counterexamples.* Rank \#6235. MSC 03B44 (Temporal logic), 68Q60. arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** Computation tree logic (CTL) is a branching-time temporal logic over Kripke state trees in which every temporal operator (X, F, G, U) must be immediately preceded by a path quantifier (A for all paths, E for some path).
+
+**Problem.** Checking whether a finite Kripke transition system satisfies a CTL formula runs in time linear in the product of the model size and formula length.
+
+**How the definition helps.** Because path quantifiers cannot nest arbitrarily around Boolean combinations of path formulas, each CTL connective reduces to a monotone fixed-point operator on state subsets evaluated bottom-up over subformulas (our own). Lifting this restriction to CTL\* jumps complexity to PSPACE-complete.
+
+**Wikipedia:** [Computation tree logic](https://en.wikipedia.org/wiki/Computation_tree_logic). It says: “Computation tree logic (CTL) is a branching-time logic, meaning that its model of time is a tree-like structure in which the future is not determined; there are different paths in the future, any one of which might be an actual path that is realized.”
+
+**Sources:**
+
+- Clarke &amp; Emerson, Design and Synthesis of Synchronization Skeletons (1981)
+
+### Valuations as points of a compact product give compactness
+
+**Remember:** Viewing valuations as points of {0, 1}<sup>V</sup> turns propositional compactness into Tychonoff's theorem.
+
+*True by definition.* Rank \#7087. MSC 03B05 (Classical propositional logic), 54B10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The valuation space is the product of two-point discrete spaces, one for each propositional variable. A valuation is a point of this space: its coordinates are the truth values of the variables.
+
+**Problem.** A set of propositional formulas has a satisfying valuation if every finite subset has one.
+
+**How the definition helps.** Tychonoff's theorem makes the valuation space compact. The valuations that satisfy one formula form a closed set, because the formula uses only finitely many variables (our own argument). Finite satisfiability says that every finite family of these closed sets meets, so by compactness they all share a point, which satisfies every formula.
+
+**Wikipedia:** [Compactness theorem](https://en.wikipedia.org/wiki/Compactness_theorem). It says: “The compactness theorem for the propositional calculus is a consequence of Tychonoff's theorem”
+
+**Sources:** none listed.
+
+### Equivalence partitions make epistemic S5 knowledge truthful and introspective
+
+**Remember:** Modeling an agent's uncertainty by an equivalence relation makes truth and positive/negative introspection automatic.
+
+*True by definition.* Rank \#7120. MSC 03B42 (Logics of knowledge and belief (including belief change)), 03B45. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** In epistemic modal logic, each agent i has an indistinguishability equivalence relation ∼ᵢ on possible worlds, and agent i knows φ at world w (w ⊨ Kᵢ φ) when φ holds at every world v with w ∼ᵢ v.
+
+**Problem.** Partition semantics is sound and complete for multi-agent epistemic logic S5, validating veracity (Kᵢ φ → φ), positive introspection (Kᵢ φ → Kᵢ Kᵢ φ), and negative introspection (¬Kᵢ φ → Kᵢ ¬Kᵢ φ).
+
+**How the definition helps.** Reflexivity of ∼ᵢ immediately gives veracity, transitivity gives positive introspection, and Euclidean symmetry gives negative introspection (our own). Common knowledge then arises cleanly as truth across the transitive union of all agents' partitions.
+
+**Wikipedia:** [Epistemic modal logic](https://en.wikipedia.org/wiki/Epistemic_modal_logic). It says: “Epistemic modal logic is a subfield of modal logic that is concerned with reasoning about knowledge.”
+
+**Sources:**
+
+- Fagin, Halpern, Moses &amp; Vardi, Reasoning About Knowledge (1995)
+
+### Belnap's four truth values isolate contradictions without explosion
+
+**Remember:** Using subsets of {T, F} as four truth values (True, False, Both, Neither) contains contradictions without explosion.
+
+*Rules out counterexamples.* Rank \#7972. MSC 03B53 (Paraconsistent logics), 03B50. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** Belnap's four-valued logic (FDE) assigns each proposition a subset of {True, False}—representing True, False, Both (overdetermined), or Neither (underdetermined)—with truth and both designated.
+
+**Problem.** Belnap's logic is paraconsistent: a local contradiction A ∧ ¬A (value Both) does not entail an unrelated false statement B, blocking the principle of explosion.
+
+**How the definition helps.** Setting A to Both makes both A and ¬A designated while B remains False, directly giving a finite countermodel to (A ∧ ¬A) ⊢ B (our own). Meanwhile, the four values form a bilattice ordering both truth and information cleanly.
+
+**Wikipedia:** [Four-valued logic](https://en.wikipedia.org/wiki/Four-valued_logic), [Paraconsistent logic](https://en.wikipedia.org/wiki/Paraconsistent_logic). It says: “Belnap proposed a four-valued logic as a means of containing contradiction.”
+
+**Sources:**
+
+- Belnap, A Useful Four-Valued Logic (1977)
+
+### Minimal logic drops explosion so negation is plain implication to ⊥
+
+**Remember:** Treating ⊥ as an ordinary proposition without ex falso makes replacing ⊥ by any A preserve every minimal proof.
+
+*True by definition.* Rank \#10610. MSC 03B20 (Subsystems of classical logic (including intuitionistic logic)), 03B53. arXiv math.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** Minimal logic is the subsystem of intuitionistic logic that keeps all positive rules and defines ¬φ as φ → ⊥, but omits the principle of explosion (⊥ → ψ).
+
+**Problem.** Every proof in minimal logic remains valid when ⊥ is uniformly substituted by any formula A, yielding Friedman's A-translation and direct embeddings of intuitionistic and classical logic.
+
+**How the definition helps.** Because no rule singles out ⊥, ⊥ behaves like an uninterpreted propositional variable, so substituting A for ⊥ turns any minimal proof into a valid minimal proof at once (our own). In particular, minimal logic is automatically paraconsistent.
+
+**Wikipedia:** [Minimal logic](https://en.wikipedia.org/wiki/Minimal_logic). It says: “It is a paraconsistent logic weaker than intuitionistic logic that rejects the principle of explosion (ex falso quodlibet), according to which any statement can be proven from a contradiction, as well as the law of the excluded middle.”
+
+**Sources:**
+
+- Johansson, Der Minimalkalkül (1937)
+
+### Prime theories as worlds make canonical intuitionistic models split ∨
+
+**Remember:** Ordering consistent, disjunction-splitting theories by ⊆ builds a Kripke model complete for intuitionistic logic.
+
+*Rules out counterexamples.* Rank \#11119. MSC 03B20 (Subsystems of classical logic (including intuitionistic logic)), 03F55. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A prime theory is a consistent set of formulas that contains everything it proves, and contains B or C whenever it contains B ∨ C. The canonical Kripke model takes these theories as worlds, ordered by inclusion, with an atom true at a world exactly when the world contains it.
+
+**Problem.** Truth lemma: in the canonical Kripke model, a formula is true at a world exactly when the world contains it. So intuitionistic logic is complete: if Γ does not prove A, some world makes Γ true and A false.
+
+**How the definition helps.** Primeness is exactly the disjunction step of the truth lemma, since a Kripke disjunction needs a true disjunct (our own argument). The prime extension lemma gives the implication step and extends Γ to a prime world that omits A. A closed theory generated by p ∨ q contains neither disjunct, so it could not serve as a world.
+
+**Paper or page:** [Open Logic Project: Intuitionistic Logic: Soundness Completeness](https://builds.openlogicproject.org/open-logic-complete.pdf), [Open Logic Project: Intuitionistic Logic: Soundness Completeness](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If Γ ⊬ A, there is a Γ\* ⊇ Γ such that Γ\* is prime and Γ\* ⊬ A.”
+
+**Sources:**
+
+- [The Open Logic Project, The Open Logic Text (complete build)](https://builds.openlogicproject.org/open-logic-complete.pdf)
+
+### Church numerals turn arithmetic into composing function iterations
+
+**Remember:** Representing n as λf x. fⁿ(x) makes addition and multiplication simple compositions of iterates.
+
+*True by definition.* Rank \#11146. MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** The Church numeral for n is λf x. f(f(⋯(f x))), the function that applies f to x n times.
+
+**Problem.** For Church numerals m and n, the term λf x. m f (n f x) represents their sum. The term λf x. m (n f) x represents their product.
+
+**How the definition helps.** Church numerals already contain the iteration that arithmetic needs. The sum applies f n times and then m more times, and the product repeats the n-fold iterate m times (our own).
+
+**Wikipedia:** [Mogensen–Scott encoding](https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding), [Church encoding](https://en.wikipedia.org/wiki/Church_encoding). It says: “Church numerals, on the other hand, already embody the primitive recursion and perform the folding / looping on their own”
+
+**Paper or page:** [Open Logic Project: Lambda Calculus: Lambda Definability](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “Multiplication is lambda definable by the term Mult ≡ λab. λfx. a (b f) x”
+
+**Sources:** none listed.
+
+### Free logic separates naming from existence to allow empty terms and domains
+
+**Remember:** Guarding quantifier instantiation with an existence predicate E!t keeps first-order rules sound with empty terms.
+
+*Rules out counterexamples.* Rank \#11171. MSC 03B60 (Other nonclassical logic), 03B10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** Free logic weakens classical first-order logic by allowing singular terms that denote no object (and in inclusive free logic, empty domains), replacing ∀x φ(x) → φ(t) with (∀x φ(x) ∧ E!t) → φ(t).
+
+**Problem.** Free logic eliminates existential import from singular terms so that ∀x (x = x) no longer entails ∃x (x = x) or ∃x (x = t) for non-denoting names like 'Pegasus' or undefined partial functions 1/0.
+
+**How the definition helps.** Making existence explicit via E!t stops universal instantiation from smuggling nonexistent referents into the quantifier domain (our own). This directly accommodates partial functions in mathematics and computer science.
+
+**Wikipedia:** [Free logic](https://en.wikipedia.org/wiki/Free_logic). It says: “A free logic is a logic with fewer existential presuppositions than classical logic. Free logics may allow for terms that do not denote any object. Free logics may also allow models that have an empty domain.”
+
+**Sources:**
+
+- Lambert, Free Logic: Selected Essays (2003)
+
+### Nonempty domains keep the classical quantifier laws valid
+
+**Remember:** Requiring every first-order structure to have a nonempty domain keeps ∀x φ(x) → ∃x φ(x) universally valid.
+
+*Rules out counterexamples.* Rank \#11489. MSC 03B10 (Classical first-order logic), 03B60. arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** In standard first-order semantics, every structure has a domain D with at least one element, and individual variables range over D.
+
+**Problem.** With nonempty domains, ∀x φ → ∃x φ and ∃x (x = x) are valid. If x is not free in ψ, then (∀x φ) ∧ ψ is equivalent to ∀x (φ ∧ ψ).
+
+**How the definition helps.** Any element of D witnesses x = x and turns a universal truth into an existential witness (our own argument). A ψ without free x has one truth value at every choice of x, and some choice exists. In an empty domain the first two laws fail, and a false ψ breaks the third.
+
+**Wikipedia:** [Empty domain](https://en.wikipedia.org/wiki/Empty_domain), [Free logic](https://en.wikipedia.org/wiki/Free_logic), [Prenex normal form](https://en.wikipedia.org/wiki/Prenex_normal_form). It says: “In traditional and classical logic, domains are restrictedly non-empty in order that certain theorems be valid.”
+
+**Sources:**
+
+- [Quine, W. V. (1951). Mathematical Logic, revised edition. Harvard University Press.](https://doi.org/10.4159/9780674042469)
+- [Hailperin, T. (1957). A theory of restricted quantification I. Journal of Symbolic Logic 22, 19–35.](https://doi.org/10.2307/2964055)
+
+### Tarski defines satisfaction for all formulas to handle free variables
+
+**Remember:** Defining satisfaction recursively on variable assignments handles quantifiers and yields sentence truth.
+
+*Makes the theorem clean to state or prove.* Rank \#115. MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** Satisfaction is a relation between formulas and assignments, which give an object to each variable. It is defined by recursion on the formula: for example, an assignment satisfies ∀x φ when every reassignment of x satisfies φ. A sentence is true when every assignment satisfies it.
+
+**Problem.** Truth for a first-order language with quantifiers has a recursive definition that satisfies Convention T. That is, each sentence is true exactly when what it asserts holds under the interpretation.
+
+**How the definition helps.** Removing a quantifier leaves a formula with a free variable, and assignments give that formula a value, so the recursion goes through. Induction on sentences then matches each sentence’s truth condition with what it asserts (our own argument).
+
+**Wikipedia:** [Semantic theory of truth](https://en.wikipedia.org/wiki/Semantic_theory_of_truth). It says: “Removing a quantifier from a sentence can produce a free variable, which is not a sentence and thus cannot have a truth value.”
+
+**Sources:** none listed.
+
+### Henkin witness constants turn any consistent theory into a term model
+
+**Remember:** Adding a constant c\_φ with axiom ∃x φ(x) → φ(c\_φ) makes a maximal consistent theory directly its own model.
+
+*True by definition.* Rank \#443. MSC 03C30 (Other model constructions), 03B10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A Henkin theory in an expanded language contains, for every formula φ(x) with one free variable, a witness constant c\_φ together with the Henkin axiom ∃x φ(x) → φ(c\_φ).
+
+**Problem.** Gödel's completeness theorem (Henkin's proof): every consistent first-order theory has a model of cardinality at most the size of the language.
+
+**How the definition helps.** Adjoining witness constants preserves consistency and extends to a maximally consistent Henkin theory T\*, on whose quotient set of closed terms truth of every formula matches membership in T\* by structural induction (our own). Existentials hold on the nose because c\_φ sits right in the term domain.
+
+**Wikipedia:** [Gödel's completeness theorem](https://en.wikipedia.org/wiki/G%C3%B6del%27s_completeness_theorem). It says: “The completeness theorem applies to any first-order theory: If T is such a theory, and φ is a sentence (in the same language) and every model of T is a model of φ, then there is a (first-order) proof of φ using the statements of T as axioms.”
+
+**Sources:**
+
+- Henkin, The Completeness of the First-Order Functional Calculus (1949)
+
+### Back-and-forth families turn countable enumerations into isomorphisms
+
+**Remember:** Finite partial isomorphisms extendable to any element on either side stitch countable models together.
+
+*True by definition.* Rank \#1091. MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A back-and-forth family is a nonempty set of bijections between finite subsets of two structures, each preserving and reflecting all basic formulas. Every map in the family extends, inside the family, to include any chosen object on either side.
 
@@ -842,27 +852,11 @@
 
 **Sources:** none listed.
 
-### Capture-free substitution preserves the meaning of term replacement
+### Elementary chains preserve first-order truth at their union
 
-**Remember:** Capture-free substitution replaces free occurrences of x by t after renaming any capturing bound variable to a name absent from both formula and t.
+**Remember:** When each stage is elementary in every later one, witnesses in the union pull back, keeping every stage elementary.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Capture-free substitution replaces the free occurrences of x by a term t, after renaming any bound variable that would bind a variable of t. The new name must be absent from both the formula and t.
-
-**Problem.** Evaluating a formula after capture-free substitution of t for x gives the same truth value as evaluating the original with x assigned the value of t.
-
-**How the definition helps.** Renaming keeps every variable of t tied to its original value, so an induction on formulas goes through (our own proof). Our own counterexample replaces x by y in ∀y (x = y) without renaming. The result ∀y (y = y) is true, but the original is false on any two-element set.
-
-**Paper or page:** [First Order Logic: Syntax And Semantics](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “Let M be a structure, A a formula, t′ a term, and s a variable assignment.”
-
-**Sources:** none listed.
-
-### Elementary chains preserve truth at their union
-
-**Remember:** An elementary substructure matches the larger structure on first-order formulas with its parameters; an elementary chain has each stage elementary in every later one.
-
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#1531. MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A substructure is elementary if it agrees with the larger structure on all first-order formulas with parameters from the substructure. A chain of structures is elementary when each stage is an elementary substructure of every later stage.
 
@@ -876,95 +870,11 @@
 
 - [Alfred Tarski and Robert L. Vaught, Arithmetical extensions of relational systems (1957), Theorem 1.9](https://www.numdam.org/item/CM_1956-1958__13__81_0/)
 
-### Existential quantifiers keep projections of definable sets definable
+### The Tarski–Vaught test checks elementarity using only witnesses
 
-**Remember:** A definable set of a structure is the set of tuples satisfying some first-order formula, which may use quantifiers beyond basic facts with AND, OR, and NOT.
+**Remember:** A substructure N ⊆ M is elementary once every M-satisfiable formula over N already has a witness in N.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A definable set of a fixed structure is the set of tuples that satisfy some first-order formula. The formula may use quantifiers, and not only basic facts joined by AND, OR and NOT.
-
-**Problem.** Dropping one coordinate from all tuples in a definable set gives another definable set.
-
-**How the definition helps.** If φ(x, y) defines a set, then ∃y φ(x, y) defines its projection. The existential quantifier asks whether some value of the dropped coordinate completes the tuple. Our own counterexample is a graph with one edge and one isolated vertex, in the language of equality and adjacency. Projecting the edge relation gives the vertices with a neighbor, but every quantifier-free test on x alone gives the same answer at every vertex.
-
-**nLab:** [definable set](https://ncatlab.org/nlab/show/definable+set). It says: “evaluates to a truth value on each a = (a₁, …, aₙ) ∈ Mⁿ”
-
-**Paper or page:** [First Order Logic: Syntax And Semantics](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “M ⊨ ∃x B(x)\[s\] iff there is an x-variant s′ of s so that M ⊨ B(x)\[s′\].”
-
-**Sources:** none listed.
-
-### Finite size bounds let compactness produce an infinite model
-
-**Remember:** For each positive integer n, the size sentence says at least n pairwise distinct objects exist; a structure is infinite exactly when all hold.
-
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** For each positive integer n, the size sentence for n says that there are at least n pairwise distinct objects. A structure is infinite exactly when it satisfies every size sentence.
-
-**Problem.** A first-order theory with equality and arbitrarily large finite models has an infinite model.
-
-**How the definition helps.** Any finite set of size sentences holds in a large enough finite model of the theory (our own argument). Compactness then gives one model of the theory that satisfies every size sentence, and that model is infinite.
-
-**Paper or page:** [Model Theory: Basics](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If a set Γ of sentences has arbitrarily large finite models, then it has an infinite model.”
-
-**Sources:** none listed.
-
-### Finite size bounds show why infinitude needs infinitely many axioms
-
-**Remember:** In a language with equality, the size sentence for positive integer n asserts at least n pairwise distinct objects; all hold iff the structure is infinite.
-
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** In a language with equality, the size sentence for a positive integer n says that there are at least n pairwise distinct objects. A structure is infinite exactly when it satisfies every size sentence.
-
-**Problem.** No single first-order sentence, or finite list of sentences, characterizes infinite structures in a language with equality.
-
-**How the definition helps.** Suppose a sentence A holds exactly in the infinite structures (our own argument). Then ¬A and any finite set of size sentences hold in a large finite structure, so compactness gives an infinite model of ¬A. This contradicts the choice of A. A finite list of axioms reduces to one sentence by joining them with AND.
-
-**Paper or page:** [Model Theory: Basics](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “There is no sentence A of any first-order language that is true in structure M if and only if the domain M of the structure is infinite.”
-
-**Sources:** none listed.
-
-### Forgetting unused symbols preserves truth in the smaller language
-
-**Remember:** A reduct keeps the same set of objects and the same meanings for symbols of a smaller language, forgetting the rest.
-
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A reduct keeps the same set of objects and the same meanings for the symbols of a smaller language. It forgets the other symbols rather than removing objects.
-
-**Problem.** An expanded structure and its reduct agree on every sentence in the smaller language.
-
-**How the definition helps.** Keeping the domain gives every quantifier the same choices, and keeping the old symbols gives every old term and relation the same meaning. Our own proof follows the construction of the sentence. Shrinking a two-object domain to one object would change the truth of “there exist two distinct objects.”
-
-**Paper or page:** [Model Theory: Basics](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If an L-structure M is a reduct of an L′-structure M′, then for all L-sentences A, M ⊨ A iff M′ ⊨ A.”
-
-**Sources:** none listed.
-
-### Isomorphisms preserve first-order truth by matching every choice
-
-**Remember:** An isomorphism is a bijection respecting named constants and functions that both preserves and reflects every relation; a bijective homomorphism only preserves them.
-
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An isomorphism is a bijection that respects the named constants and functions and both preserves and reflects every relation. A bijective homomorphism only preserves relations.
-
-**Problem.** Isomorphic structures satisfy the same first-order sentences.
-
-**How the definition helps.** Matching each object and each quantifier choice through the bijection shows, by induction on formulas, that every formula keeps its truth value (our own argument). Our own counterexample is the identity map from an edgeless two-vertex graph to one with an edge. It is a bijective homomorphism, but the sentence saying an edge exists separates the two graphs.
-
-**Paper or page:** [Model Theory: Basics](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If M ≅ M′ then M ≡ M′.”
-
-**Sources:**
-
-- [Alfred Tarski and Robert L. Vaught, Arithmetical extensions of relational systems (1957), Corollary 1.5](https://www.numdam.org/item/CM_1956-1958__13__81_0/)
-
-### Keeping witnesses is enough to test elementary substructures
-
-**Remember:** A substructure N of M passes the Tarski–Vaught test if every formula with parameters from N having a solution in M has one in N, with truth checked in M.
-
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#2052. MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A substructure N of M passes the Tarski–Vaught test if, whenever a formula with parameters from N has a solution in M, some solution lies in N. Truth is always checked in M.
 
@@ -978,31 +888,11 @@
 
 - [Alfred Tarski and Robert L. Vaught, Arithmetical extensions of relational systems (1957), Theorem 1.10](https://www.numdam.org/item/CM_1956-1958__13__81_0/)
 
-### Naming every object pins down a finite structure
+### Negative facts make atomic diagrams characterize embeddings
 
-**Remember:** The characteristic sentence of an n-object structure asserts distinct x₁, …, xₙ form the domain and satisfy all constant, function, and true-or-false relation facts.
+**Remember:** Naming every element and listing true and negated false atoms forces any diagram model to embed the structure.
 
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The characteristic sentence of an n-object structure says that distinct x₁, …, xₙ exist and make up the whole domain (our own construction). It also says that they satisfy every recorded fact. The facts are all values of constants and functions and, for each relation and tuple, whether it holds or fails.
-
-**Problem.** In a finite first-order language with equality, each finite structure is characterized up to isomorphism by a single sentence.
-
-**How the definition helps.** In any model of the sentence the witnesses give a bijection with the structure, and the recorded facts make it an isomorphism (our own construction). The finite language keeps the list of facts finite, so their conjunction is one sentence.
-
-**nLab:** [diagram of a first-order structure](https://ncatlab.org/nlab/show/diagram+of+a+first-order+structure). It says: “adding to L new constant symbols cₘ for each m ∈ M”
-
-**Paper or page:** [First Order Logic: Models Theories](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “is true in structure M iff the domain M contains exactly n elements.”
-
-**Sources:**
-
-- [Herbert B. Enderton, A Mathematical Introduction to Logic, 2nd ed. (2001), Section 2.2, Exercise 17](https://www.cs.mcgill.ca/~akroit/math/logic/Enderton%20A%20Mathematical%20Introduction%20to%20Logic.pdf)
-
-### Negative facts make atomic diagrams describe embeddings
-
-**Remember:** In a language with equality, a structure's atomic diagram names every object and lists every true atomic statement and the negation of every false one.
-
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#5323. MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a language with equality, the atomic diagram of a structure gives each object its own name. It lists every true atomic statement about the named terms and the negation of every false one.
 
@@ -1014,61 +904,11 @@
 
 **Sources:** none listed.
 
-### Restricting relations makes universal sentences pass to substructures
+### Model-relative countability dissolves Skolem's paradox
 
-**Remember:** A substructure is a subset containing all named constants and closed under all functions, with functions and relations restricted from the larger structure.
+**Remember:** A set is countable in a model M only when M itself contains an injection from it into M's natural numbers.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A substructure is a subset that contains the named constants and is closed under the functions. Its functions and relations are exactly those of the larger structure, restricted to the subset.
-
-**Problem.** If a universal sentence, one with only universal quantifiers in front of a quantifier-free formula, holds in a structure, then it holds in every substructure.
-
-**How the definition helps.** Exact restriction keeps every quantifier-free formula true or false on each remaining tuple, so a universal sentence only checks fewer tuples and stays true. Our own counterexample deletes the edge from two adjacent vertices, and then “every two distinct vertices are adjacent” fails.
-
-**Wikipedia:** [Model theory](https://en.wikipedia.org/wiki/Model_theory). It says: “by restricting all functions and relations in σ to the subset.”
-
-**Sources:** none listed.
-
-### Tarski defines satisfaction for all formulas to handle free variables
-
-**Remember:** Satisfaction recursively relates formulas to variable assignments, with ∀x φ holding when all x-reassignments satisfy φ and sentences true under every assignment.
-
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
-
-**Definition.** Satisfaction is a relation between formulas and assignments, which give an object to each variable. It is defined by recursion on the formula: for example, an assignment satisfies ∀x φ when every reassignment of x satisfies φ. A sentence is true when every assignment satisfies it.
-
-**Problem.** Truth for a first-order language with quantifiers has a recursive definition that satisfies Convention T. That is, each sentence is true exactly when what it asserts holds under the interpretation.
-
-**How the definition helps.** Removing a quantifier leaves a formula with a free variable, and assignments give that formula a value, so the recursion goes through. Induction on sentences then matches each sentence’s truth condition with what it asserts (our own argument).
-
-**Wikipedia:** [Semantic theory of truth](https://en.wikipedia.org/wiki/Semantic_theory_of_truth). It says: “Removing a quantifier from a sentence can produce a free variable, which is not a sentence and thus cannot have a truth value.”
-
-**Sources:** none listed.
-
-### A new name above every numeral gives nonstandard arithmetic
-
-**Remember:** True arithmetic is all first-order sentences true in ℕ; the extended theory adds a fresh constant c satisfying c &gt; 0, c &gt; 1, c &gt; 2, and so on.
-
-*Makes the theorem clean to state or prove.* MSC 03C62 (Models of arithmetic and set theory), 03C07. arXiv math.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
-
-**Definition.** True arithmetic is the set of all first-order sentences true in ℕ. The extended theory adds a fresh constant c and the sentences c &gt; 0, c &gt; 1, c &gt; 2, and so on.
-
-**Problem.** Some countable model satisfies all of true arithmetic but is not isomorphic to the natural numbers.
-
-**How the definition helps.** Every finite part of the extended theory holds in ℕ with c a large number, so compactness gives a model (our own argument). The downward Löwenheim–Skolem theorem makes the model countable. In that model c lies above every numeral, so no isomorphism with ℕ exists.
-
-**Paper or page:** [Model Theory: Basics](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “There are non-standard enumerable models of true arithmetic.”
-
-**Sources:**
-
-- [Herbert B. Enderton, A Mathematical Introduction to Logic, 2nd ed. (2001), Section 2.6](https://www.cs.mcgill.ca/~akroit/math/logic/Enderton%20A%20Mathematical%20Introduction%20to%20Logic.pdf)
-
-### Countability relative to a model removes Skolem's paradox
-
-**Remember:** To a model M, a set a is countable when M contains an injection from a into M's own natural numbers.
-
-*True by definition.* MSC 03C62 (Models of arithmetic and set theory), 03C15. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#10634. MSC 03C62 (Models of arithmetic and set theory), 03C15. arXiv math.LO. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A model M regards a set a as countable if M contains an injection from a into M’s own natural numbers.
 
@@ -1080,30 +920,11 @@
 
 **Sources:** none listed.
 
-### A formal definition of algorithm answers the Entscheidungsproblem
+### Defining computability via Turing machines makes unsolvability provable
 
-**Remember:** A decision algorithm for a property of encoded sentences is a Turing machine halting on every code and accepting exactly those with the property.
+**Remember:** Fixing a computable function as one computed by a Turing machine turns unsolvability into a provable theorem.
 
-*Makes the theorem clean to state or prove.* MSC 03D10 (Turing machines and related notions), 03D35, 03B10. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A decision algorithm for a property of encoded sentences is a Turing machine that halts on every sentence code. It accepts exactly the codes of sentences with that property.
-
-**Problem.** The Entscheidungsproblem of Hilbert and Ackermann has a negative answer: no algorithm decides whether a first-order statement is universally valid, that is, true in every interpretation.
-
-**How the definition helps.** The definition turns the decision problem into an existence claim about machines. The Church–Turing undecidability theorem for first-order validity rules out such a machine. Identifying this formal meaning of algorithm with effective calculation uses the Church–Turing thesis (our own distinction).
-
-**Wikipedia:** [Entscheidungsproblem](https://en.wikipedia.org/wiki/Entscheidungsproblem). It says: “Before the question could be answered, the notion of "algorithm" had to be formally defined.”
-
-**Sources:**
-
-- [Turing, A. M. (1936/1937). On computable numbers, with an application to the Entscheidungsproblem. Proc. London Math. Soc. (2) 42, 230–265.](https://doi.org/10.1112/plms/s2-42.1.230)
-- [Church, A. (1936). An unsolvable problem of elementary number theory. American Journal of Mathematics 58(2), 345–363.](https://doi.org/10.2307/2371045)
-
-### A precise definition of computability lets you state unsolvability
-
-**Remember:** A numerical function is computable when a Turing machine halts with its value on the domain and diverges elsewhere, returning 1 for yes and 0 for no on decision problems.
-
-*Makes the theorem clean to state or prove.* MSC 03D10 (Turing machines and related notions), 03D35, 03B10. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#17. MSC 03D10 (Turing machines and related notions), 03D35, 03B10. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A numerical function is computable if some Turing machine halts with its value on every input in its domain and diverges elsewhere. For a decision problem, the function returns 1 for yes and 0 for no on every input.
 
@@ -1118,59 +939,11 @@
 - [Church, A. (1936). An unsolvable problem of elementary number theory. American Journal of Mathematics 58, 345–363.](https://doi.org/10.2307/2371045)
 - [Turing, A. M. (1937). On computable numbers, with an application to the Entscheidungsproblem. Proceedings of the London Mathematical Society (2) 42, 230–265.](https://doi.org/10.1112/plms/s2-42.1.230)
 
-### Finite accepting branches make nondeterministic computation simulable
+### Partial functions escape diagonalization so one machine lists all
 
-**Remember:** A nondeterministic Turing machine has finitely many move choices per step and accepts a word if some finite sequence of moves accepts.
+**Remember:** Allowing programs to diverge breaks the diagonal paradox, so one universal machine enumerates all partial computable maps.
 
-*True by definition.* MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A nondeterministic Turing machine can have several possible next moves, with finitely many choices at each step. It recognizes a word if some finite sequence of moves reaches acceptance, regardless of what other sequences do.
-
-**Problem.** Every language recognized by a nondeterministic Turing machine is recognized by a deterministic Turing machine.
-
-**How the definition helps.** Acceptance has a finite witness even when other branches run forever (our own). A deterministic machine tests all possible runs in order of length and accepts when one reaches acceptance (our own). Each length has only finitely many runs, so the search eventually reaches every witness (our own).
-
-**Wikipedia:** [Nondeterministic Turing machine](https://en.wikipedia.org/wiki/Nondeterministic_Turing_machine). It says: “we can stop the entire simulation as soon as any branch reaches an accepting state.”
-
-**Sources:** none listed.
-
-### Self-input exposes the contradiction in a halting decider
-
-**Remember:** The self-halting set consists of the program codes e whose program e halts when run on input e.
-
-*True by definition.* MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The self-halting set consists of the program codes e for which program e halts when run on its own code e.
-
-**Problem.** The self-halting set is undecidable, so the ordinary halting problem is undecidable too.
-
-**How the definition helps.** Self-input makes a supposed decider answer about the very program that uses its answer (our own). Build a program that halts exactly when the decider says that its input runs forever on itself (our own). On its own code, this program halts exactly when it runs forever (our own). A decider for ordinary halting would decide self-halting by using the same code as program and input (our own).
-
-**Paper or page:** [Turing Machines: Undecidability, Theorem 1.5. (Unsolvability of the Halting Problem)](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “The halting problem is unsolvable, i.e., the function h is not Turing computable.”
-
-**Sources:** none listed.
-
-### Standard tape layouts let Turing machines compose
-
-**Remember:** A disciplined Turing machine keeps its left end marker, halts in one state on the first input cell, and formats outputs like inputs.
-
-*True by definition.* MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A disciplined Turing machine keeps its left end marker and never moves past it. It halts in one designated halt state with its head on the first input cell. Its numerical output uses the same tape format as a numerical input.
-
-**Problem.** Joining disciplined machines for f and g computes g(f(x)) when g takes one numerical input.
-
-**How the definition helps.** The first machine leaves its answer in the starting layout for the second (our own). Start the second machine when the first halts, using separate state names (our own). An unrestricted machine may stop elsewhere, but every machine has a disciplined equivalent (our own).
-
-**Paper or page:** [Turing Machines: Machines Computations, Proposition 1.2.](https://builds.openlogicproject.org/open-logic-complete.pdf), [Turing Machines: Machines Computations, Proposition 1.3.](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If M and M′ are disciplined and compute the functions f: ℕᵏ → ℕ and f′: ℕ → ℕ, respectively, then M ⌢ M′ is disciplined”
-
-**Sources:** none listed.
-
-### Partial functions escape the diagonal argument, so all programs can be listed
-
-**Remember:** A unary partial computable function halts on its domain and diverges outside it, and one program computes an effective list fₙ(x) from n and x.
-
-*Makes the theorem clean to state or prove.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D45. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#333. MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D45. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A unary partial computable function is one computed by a program that halts with its value on every input in its domain and diverges elsewhere. An effective list of such functions is a list f₀, f₁, … where one program computes fₙ(x) from n and x.
 
@@ -1184,27 +957,11 @@
 
 - [Ackermann, W. (1928). Zum Hilbertschen Aufbau der reellen Zahlen. Mathematische Annalen. (The counterexample: a total computable function that is not primitive recursive.)](https://doi.org/10.1007/BF01459088)
 
-### Program prefixes make fixed parameters computable from code
+### Kleene's recursion theorem fixes the function, not the code
 
-**Remember:** A specialization of a register-machine program fixes its first inputs by loading them before running the instructions on the rest.
+**Remember:** Fixing an index e with φ<sub>e</sub> = φ<sub>F(e)</sub> instead of e = F(e) gives every computable code transform a fixed point.
 
-*Makes the theorem clean to state or prove.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A specialization of a register-machine program fixes its first few inputs to given values. The specialized program loads those values, then runs the original instructions on the remaining inputs.
-
-**Problem.** For fixed input counts, an algorithm takes a program code and fixed values and returns a specialized program code. The new program behaves on the remaining inputs as the original does with the fixed values supplied first.
-
-**How the definition helps.** A program code encodes the instruction list, so building the specialized code is a computation on codes, not a run of the program (our own). A prefix moves the remaining inputs to their expected cells and loads the fixed values (our own). The original instructions follow, with jump addresses shifted by the length of the prefix (our own). The coding must make these list and address operations computable (our own).
-
-**Paper or page:** [Computability: Computability Theory, Theorem 1.1.](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “For each pair of natural numbers n and m, there is a primitive recursive function sᵐₙ”
-
-**Sources:** none listed.
-
-### The recursion theorem fixes the computed function, not the program number
-
-**Remember:** In an acceptable numbering with universal simulation and specialization, a fixed point of F is an index e where programs e and F(e) compute the same partial function.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D45. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#580. MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D45. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A fixed point of a program transformation F is an index e such that programs e and F(e) compute the same partial function. Indices come from an acceptable numbering, one with universal simulation and effective specialization of parameters.
 
@@ -1218,125 +975,65 @@
 
 - [Kleene, S. C. (1938). On notation for ordinal numbers. Journal of Symbolic Logic 3, 150–155.](https://doi.org/10.2307/2267778)
 
-### A known member makes enumeration total without adding new values
+### Oracle machines relativize computability and complexity uniformly
 
-**Remember:** A computably enumerable set has a program accepting just its members, and a primitive recursive enumeration is a primitive recursive function with that range.
+**Remember:** Granting single-step black-box queries to a set R defines Turing reducibility and relativizes every theorem uniformly.
 
-*Rules out counterexamples.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#590. MSC 03D10 (Turing machines and related notions), 03D28, 03D15. arXiv math.LO, cs.CC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** A set is computably enumerable if some program accepts exactly its members. A primitive recursive enumeration of the set is a primitive recursive function whose range is exactly the set. Such a function is defined on every input, so every output must be a member.
+**Definition.** An oracle Turing machine is a Turing machine equipped with a black-box query tape that decides membership in a fixed oracle set R in a single step.
 
-**Problem.** A nonempty set of natural numbers is computably enumerable exactly when it is the range of a primitive recursive function.
+**Problem.** Oracle machines define Turing reducibility, the Turing jump hierarchy, and relativized complexity classes such as P<sup>R</sup> and NP<sup>R</sup> (Baker–Gill–Solovay).
 
-**How the definition helps.** Decode the input as a pair (x, t), and return x if the program accepts x within t steps, and a fixed known member otherwise (our own). Pair decoding and bounded simulation are primitive recursive, and searching an enumeration recognizes its range (our own). The empty set has no fallback, since every total function has some output.
+**How the definition helps.** Abstracting an arbitrary set as an atomic transition keeps all finite-step simulation arguments unchanged relative to R, so diagonalization and normal forms lift automatically. The hard work in complexity is finding separating oracles (Baker–Gill–Solovay) to diagnose proof barriers (our own).
 
-**Paper or page:** [Recursively Enumerable Set is Image of Primitive Recursive Function/Corollary](https://proofwiki.org/wiki/Recursively_Enumerable_Set_is_Image_of_Primitive_Recursive_Function/Corollary). It says: “Suppose S is non-empty. Then there exists a primitive recursive function f: ℕ → ℕ such that:”
-
-**Sources:** none listed.
-
-### A uniform list keeps countable unions computably enumerable
-
-**Remember:** A sequence of sets is uniformly computably enumerable when one recognizer accepts a pair (n, x) precisely when x lies in the nth set.
-
-*Rules out counterexamples. Confidence: medium.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A sequence of sets is uniformly computably enumerable when one recognizer takes both the set number and the candidate member as input. It accepts exactly when that member is in the numbered set.
-
-**Problem.** The union of a uniformly computably enumerable sequence of sets is computably enumerable.
-
-**How the definition helps.** One recognizer lets a single search run over all set numbers at once (our own). At stage t, run it for t steps on each set number up to t, and accept if any run accepts (our own). Without uniformity, take a set B that no program recognizes. Put {e} at index e if e is in B, and ∅ otherwise: each set is decidable, but the union is B (our own).
-
-**Paper or page:** [Computability: Computability Theory, Theorem 1.2.](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “A set S is computably enumerable if and only if there is a computable relation R(x,y) such that S = {x ∣ ∃y R(x,y)}.”
-
-**Sources:** none listed.
-
-### Defining enumerable sets as domains removes the empty-set exception
-
-**Remember:** A set of natural numbers is computably enumerable if it is the domain of a partial computable function, rather than a total computable range or empty.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** A set S of natural numbers is computably enumerable if some partial computable function is defined exactly on S. An older definition says S is the range of a total computable function, or S is empty.
-
-**Problem.** The intersection of two computably enumerable sets is computably enumerable. A set is computable if and only if it and its complement are computably enumerable.
-
-**How the definition helps.** Programs recognize sets by halting, and the empty set is the domain of a program that never halts, so no exception is needed. For an intersection, run both programs and halt once both halt (our own). For a set and its complement, alternate steps of the two programs until one halts; conversely, a decider can halt on exactly one side (our own).
-
-**Wikipedia:** [Computably enumerable set](https://en.wikipedia.org/wiki/Computably_enumerable_set). It says: “The definition of a computably enumerable set as the domain of a partial function, rather than the range of a total computable function, is common in contemporary texts.”
+**Wikipedia:** [Oracle machine](https://en.wikipedia.org/wiki/Oracle_machine). It says: “In complexity theory and computability theory, an oracle machine is an abstract machine that can query a black box called an oracle, which is able to give an answer to any instance of a certain problem R in a single operation.”
 
 **Sources:**
 
-- [Post, E. L. (1944). Recursively enumerable sets of positive integers and their decision problems. Bulletin of the American Mathematical Society 50, 284–316.](https://doi.org/10.1090/S0002-9904-1944-08111-1)
+- Turing, Systems of logic based on ordinals (1939)
 
-### Halting domains preserve computable enumerability under intersections and computable preimages
+### Polynomial-time reductions make NP-completeness transitive
 
-**Remember:** A set of natural numbers is computably enumerable if it is the halting domain of some program, rather than a listing of outputs.
+**Remember:** Bounding reduction time by a polynomial ensures reductions compose, propagating Cook–Levin NP-completeness across problems.
 
-*True by definition. Confidence: medium.* MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#604. MSC 03D15 (Complexity of computation (including implicit computational complexity)), 68Q17, 97P20. arXiv cs.CC, math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
-**Definition.** A set of natural numbers is computably enumerable if it is the domain of a partial computable function, that is, the set of inputs on which some program halts. The listing definition uses the set of outputs instead.
+**Definition.** A problem A is polynomial-time reducible to B if an algorithm transforms instances of A into instances of B (or calls B as a subroutine) in time polynomial in input length.
 
-**Problem.** The intersection of two computably enumerable sets is computably enumerable. The preimage of a computably enumerable set under any total computable function is also computably enumerable.
+**Problem.** Polynomial-time reducibility is reflexive and transitive, so once SAT is NP-complete, reducing SAT to any NP problem proves it NP-complete as well.
 
-**How the definition helps.** Both claims follow by running programs in sequence (our own argument). For an intersection, run both programs on the input and halt after both finish. For a preimage, compute the function value and run the membership program on that value.
+**How the definition helps.** Because polynomials are closed under composition, chaining polynomial-time transformations preserves polynomial tractability and lets one base theorem (Cook–Levin) propagate to thousands of problems. The hard work is designing faithful local combinatorial gadgets for each target problem (our own).
 
-**Paper or page:** [Computability: Computability Theory, Theorem 1.1](https://builds.openlogicproject.org/open-logic-complete.pdf), [Computability: Computability Theory, Theorem 1.1](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “Suppose A and B are computably enumerable. Then so are A ∩ B and A ∪ B.”
+**Wikipedia:** [Polynomial-time reduction](https://en.wikipedia.org/wiki/Polynomial-time_reduction). It says: “A polynomial-time reduction proves that the first problem is no more difficult than the second one, because whenever an efficient algorithm exists for the second problem, one exists for the first problem as well. ... Polynomial-time reductions are frequently used in complexity theory for defining both complexity classes and complete problems for those classes.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Increasing enumerations turn an infinite search into a decision
+- Karp, Reducibility among combinatorial problems (1972)
 
-**Remember:** An increasing computable enumeration of a set is a total computable function with strictly increasing outputs whose range is that set.
+### Adding unbounded minimization μ captures all Turing-computable functions
 
-*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+**Remember:** Closing primitive recursion under unbounded least-root search μ yields precisely the partial Turing-computable functions.
 
-**Definition.** An increasing computable enumeration of a set is a total computable function whose outputs strictly increase and whose range is the set.
+*True by definition.* Rank \#803. MSC 03D20 (Recursive functions and relations, subrecursive hierarchies). arXiv math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
-**Problem.** An infinite set of natural numbers is decidable exactly when it has an increasing computable enumeration.
+**Definition.** The μ-recursive (general recursive) partial functions are the smallest class containing zero, successor, and projections closed under composition, primitive recursion, and minimization μy\[g(x, y) = 0\].
 
-**How the definition helps.** An increasing list decides whether n is a member: compute outputs until one reaches or passes n (our own). For the converse, use the decision procedure to find the first member, then each next larger member, and infinitude makes every search end (our own). An unordered list never signals that a missing number will not appear (our own).
+**Problem.** Kleene's equivalence theorem proves that the μ-recursive functions are exactly the partial functions computable by Turing machines.
 
-**Wikipedia:** [Computable set](https://en.wikipedia.org/wiki/Computable_set). It says: “A is computable if and only if it is either the image (or range) of a nondecreasing total computable function, or the empty set.”
+**How the definition helps.** Once computation histories are primitive recursively checkable via Kleene's T-predicate, a single application of μ searches for the least halting transcript, collapsing arbitrary loops into one algebraic operator. The hard work is coding machine configurations as primitive recursive integers (our own).
 
-**Sources:** none listed.
+**Wikipedia:** [General recursive function](https://en.wikipedia.org/wiki/General_recursive_function). It says: “In computability theory, it is shown that the μ-recursive functions are precisely the functions that can be computed by Turing machines (this is one of the theorems that supports the Church–Turing thesis). The μ-recursive functions are closely related to primitive recursive functions, and their inductive definition (below) builds upon that of the primitive recursive functions.”
 
-### The universal list exposes a language no machine recognizes
+**Sources:**
 
-**Remember:** A set is computably enumerable if a program halts exactly on its members, and the self-halting set consists of codes halting on their own code.
-
-*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A set is computably enumerable if some program halts exactly on its members. The self-halting set contains the codes of all programs that halt when given their own code.
-
-**Problem.** The self-halting set is computably enumerable, but its complement is not.
-
-**How the definition helps.** Describing membership by halting makes a recognizer for the complement contradict its own behavior (our own). On its own code, it would halt exactly when it does not halt (our own). A simulator recognizes the self-halting set itself by running the input program on its own code (our own).
-
-**Paper or page:** [Computability: Computability Theory, Theorem 1.2.](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “The self-halting set K = {e ∣ φₑ(e)↓} is c.e. but not decidable.”
-
-**Sources:** none listed.
-
-### Total computable reductions cannot hide nontermination
-
-**Remember:** A many-one reduction from A to B is a total computable function f satisfying x ∈ A if and only if f(x) ∈ B.
-
-*Rules out counterexamples.* MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A many-one reduction from A to B is a computable function f defined on every input. It must satisfy x ∈ A exactly when f(x) ∈ B.
-
-**Problem.** Many-one reductions compose, and any set that reduces to a decidable set is itself decidable.
-
-**How the definition helps.** A total translation always reaches the decider for B, so the decider for A halts too (our own). A partial translation could simulate the input and return 0 only on halting (our own). Counting divergence as a no would then reduce the undecidable halting set to the decidable set {0} (our own).
-
-**Paper or page:** [Computability: Computability Theory, Proposition 1.1.](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If A ≤ₘ B and B ≤ₘ C, then A ≤ₘ C.”
-
-**Sources:** none listed.
+- Kleene, General recursive functions of natural numbers (1936)
 
 ### Rice's theorem needs properties that are semantic and nontrivial
 
-**Remember:** A program property is semantic when it depends only on the computed partial function, and nontrivial when some programs have it and some do not.
+**Remember:** A semantic property depends only on the computed function; if nontrivial, reducing halting makes it undecidable.
 
-*Rules out counterexamples.* MSC 03D35 (Undecidability and degrees of sets of sentences), 03D20. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#812. MSC 03D35 (Undecidability and degrees of sets of sentences), 03D20, 68Q04. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A property of programs is semantic if it depends only on the partial function that a program computes. It is nontrivial if some programs have it and some do not.
 
@@ -1350,319 +1047,220 @@
 
 - [Rice, H. G. (1953). Classes of recursively enumerable sets and their decision problems. Transactions of the American Mathematical Society 74, 358–366.](https://doi.org/10.1090/s0002-9947-1953-0053041-6)
 
-### Adding an ordinal to itself as a member gives its successor
+### Kolmogorov complexity turns counting short programs into incompleteness
 
-**Remember:** A von Neumann ordinal contains every member of its elements and is well-ordered by ∈, with α &lt; β meaning α ∈ β and successor α ∪ {α}.
+**Remember:** Measuring strings by shortest program length makes incompressibility automatic and yields Chaitin's bound.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#1107. MSC 03D32 (Algorithmic randomness and dimension), 68Q30. arXiv cs.IT, math.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
-**Definition.** A von Neumann ordinal is a set that contains every member of its elements and is well-ordered by membership. One ordinal is smaller than another when it is a member of it. The successor of α is α ∪ {α}.
+**Definition.** The Kolmogorov complexity K(x) of a finite string x is the length of a shortest program on a fixed universal Turing machine that outputs x and halts.
 
-**Problem.** The successor of an ordinal α is the least ordinal strictly greater than α.
+**Problem.** Kolmogorov complexity is uncomputable, and Chaitin's incompleteness theorem shows no sound formal system can prove K(x) &gt; L for any string beyond a constant L depending on the system.
 
-**How the definition helps.** An ordinal greater than α has α as a member, and so has every member of α as a member. So it includes α ∪ {α}, and hence it is at least the successor. The set α ∪ {α} is again an ordinal, with α as its last element (our own check).
+**How the definition helps.** A program that finds the first string provably having complexity above L would itself be shorter than L, giving an immediate Berry-paradox contradiction. The hard work is proving invariance up to an additive constant via a universal machine (our own).
 
-**Paper or page:** [Successor of Element of Ordinal is Subset](https://proofwiki.org/wiki/Successor_of_Element_of_Ordinal_is_Subset). It says: “x ∈ y ⇔ x⁺ ⊆ y”
-
-**Sources:** none listed.
-
-### Cardinal powers as function sets make iterated powers multiply exponents
-
-**Remember:** The cardinal power μ<sup>κ</sup> is the size of the set of all functions from a set of size κ to a set of size μ.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
-
-**Definition.** μ to the power κ is the size of the set of all functions from a set of size κ to a set of size μ. Defining powers by recursion, as repeated multiplication, works only for natural numbers.
-
-**Problem.** For all cardinals μ, κ and λ, μ to the power κ, raised to the power λ, equals μ to the power κ · λ.
-
-**How the definition helps.** With function sets, the law is the currying bijection, so no induction is needed (our own). A function on K × L is the same as a function on L whose values are functions on K (our own). Recursion instead proves the law for natural numbers by induction, after the law for sums of exponents (our own).
-
-**nLab:** [cardinal arithmetic](https://ncatlab.org/nlab/show/cardinal+arithmetic). It says: “the exponential of one cardinality raised to the power of the other is the cardinality of their function set”
+**Wikipedia:** [Kolmogorov complexity](https://en.wikipedia.org/wiki/Kolmogorov_complexity). It says: “the Kolmogorov complexity of an object, such as a piece of text, is the length of a shortest computer program (in a predetermined programming language) that produces the object as output. ... no program P computing a lower bound for each text's Kolmogorov complexity can return a value essentially larger than P's own length”
 
 **Sources:**
 
-- [Georg Cantor, Beiträge zur Begründung der transfiniten Mengenlehre (1895)](https://doi.org/10.1007/bf02124929)
+- Kolmogorov, Three approaches to the quantitative definition of information (1965)
 
-### Cardinal powers as function sets turn exponent sums into products
+### Program prefixes make fixed parameters computable from code
 
-**Remember:** For cardinals μ and κ, μ<sup>κ</sup> is the size of the set of all functions from a set of size κ to a set of size μ.
+**Remember:** Prepending fixed inputs to a program's code yields the s-m-n theorem for computable specialization.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3542. MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
-**Definition.** μ to the power κ is the size of the set of all functions from a set of size κ to a set of size μ. Defining powers by recursion, as repeated multiplication, works only for natural numbers.
+**Definition.** A specialization of a register-machine program fixes its first few inputs to given values. The specialized program loads those values, then runs the original instructions on the remaining inputs.
 
-**Problem.** For cardinals μ, κ and λ, μ to the power κ + λ is the product of μ to the powers κ and λ.
+**Problem.** For fixed input counts, an algorithm takes a program code and fixed values and returns a specialized program code. The new program behaves on the remaining inputs as the original does with the fixed values supplied first.
 
-**How the definition helps.** With function sets, the law is one bijection, so no induction is needed (our own). A function on a disjoint union K ⊔ L is a pair of functions, one on K and one on L (our own). Recursion instead proves the law for natural numbers by induction on λ (our own).
+**How the definition helps.** A program code encodes the instruction list, so building the specialized code is a computation on codes, not a run of the program (our own). A prefix moves the remaining inputs to their expected cells and loads the fixed values (our own). The original instructions follow, with jump addresses shifted by the length of the prefix (our own). The coding must make these list and address operations computable (our own).
 
-**nLab:** [cardinal arithmetic](https://ncatlab.org/nlab/show/cardinal+arithmetic). It says: “the exponential of one cardinality raised to the power of the other is the cardinality of their function set”
+**Paper or page:** [Computability: Computability Theory, Theorem 1.1.](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “For each pair of natural numbers n and m, there is a primitive recursive function sᵐₙ”
+
+**Sources:** none listed.
+
+### Post correspondence strips undecidability down to matching string tiles
+
+**Remember:** Matching top and bottom concatenations of string tiles strips undecidability down to a clean reduction hub.
+
+*Makes the theorem clean to state or prove.* Rank \#4370. MSC 03D03 (Thue and Post systems, etc.), 03D35. arXiv math.LO, cs.FL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** Given finitely many pairs of strings (α<sub>1</sub>, β<sub>1</sub>), …, (α<sub>k</sub>, β<sub>k</sub>), the Post correspondence problem asks for a nonempty index sequence i<sub>1</sub>, …, i<sub>m</sub> with α<sub>i<sub>1</sub></sub>⋯α<sub>i<sub>m</sub></sub> = β<sub>i<sub>1</sub></sub>⋯β<sub>i<sub>m</sub></sub>.
+
+**Problem.** The Post correspondence problem is undecidable, and immediately yields undecidability of context-free grammar ambiguity and matrix mortality.
+
+**How the definition helps.** Eliminating states, tapes, and logical connectives in favor of bare string concatenation lets undecidability travel into formal grammars, matrices, and tilings via short gadget encodings. The hard work is the one-time simulation of Turing machine computation histories by domino pairs (our own).
+
+**Wikipedia:** [Post correspondence problem](https://en.wikipedia.org/wiki/Post_correspondence_problem). It says: “The Post correspondence problem is an undecidable decision problem that was introduced by Emil Post in 1946. Because it is simpler than the halting problem and the Entscheidungsproblem it is often used in proofs of undecidability.”
 
 **Sources:**
 
-- [Georg Cantor, Beiträge zur Begründung der transfiniten Mengenlehre (1895)](https://doi.org/10.1007/bf02124929)
+- Post, A variant of a recursively unsolvable problem (1946)
 
-### Cardinal sums and products as sets make distributivity one bijection
+### Total computable reductions cannot hide nontermination
 
-**Remember:** For sets A and B of sizes a and b, the cardinal sum a + b is the size of their 0/1-tagged disjoint union, and ab is the size of A × B.
+**Remember:** Many-one reductions are total computable maps preserving membership, so they compose and pull back decidability.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#4397. MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
-**Definition.** For sets A and B of sizes a and b, the cardinal sum a + b is the size of their disjoint union. Each element of the disjoint union carries a tag 0 or 1 for its summand, even when A = B. The cardinal product ab is the size of A × B.
+**Definition.** A many-one reduction from A to B is a computable function f defined on every input. It must satisfy x ∈ A exactly when f(x) ∈ B.
 
-**Problem.** For all cardinals a, b and c, a(b + c) = ab + ac.
+**Problem.** Many-one reductions compose, and any set that reduces to a decidable set is itself decidable.
 
-**How the definition helps.** A pair with a tagged second entry can move its tag outside the pair (our own bijection). Send (x, (i, y)) to (i, (x, y)). Moving the tag back gives the inverse, so the two sets have the same cardinality.
+**How the definition helps.** A total translation always reaches the decider for B, so the decider for A halts too (our own). A partial translation could simulate the input and return 0 only on halting (our own). Counting divergence as a no would then reduce the undecidable halting set to the decidable set {0} (our own).
 
-**Paper or page:** [Cardinal Product Distributes over Cardinal Sum](https://proofwiki.org/wiki/Cardinal_Product_Distributes_over_Cardinal_Sum). It says: “Let a, b and c be cardinals. Then: a(b + c) = ab + ac”
+**Paper or page:** [Computability: Computability Theory, Proposition 1.1.](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If A ≤ₘ B and B ≤ₘ C, then A ≤ₘ C.”
+
+**Sources:** none listed.
+
+### Ackermann's diagonal recurrence outgrows every primitive recursive function
+
+**Remember:** Iterating A(m+1, n+1) = A(m, A(m+1, n)) outgrows every primitive recursive function while staying total computable.
+
+*True by definition.* Rank \#5349. MSC 03D20 (Recursive functions and relations, subrecursive hierarchies). arXiv math.LO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+
+**Definition.** The Ackermann–Péter function is defined by double recursion A(0, n) = n + 1, A(m + 1, 0) = A(m, 1), and A(m + 1, n + 1) = A(m, A(m + 1, n)).
+
+**Problem.** The Ackermann function is total and computable yet grows faster than every primitive recursive function, proving primitive recursion is strictly weaker than general recursion.
+
+**How the definition helps.** Each row m bounds all level-m Grzegorczyk functions, so taking the diagonal n ↦ A(n, n) eventually dominates every fixed level by construction. The hard work is verifying by structural induction that every primitive recursive function sits below some fixed row A(m, ·) (our own).
+
+**Wikipedia:** [Ackermann function](https://en.wikipedia.org/wiki/Ackermann_function). It says: “All primitive recursive functions are total and computable, but the Ackermann function illustrates that not all total computable functions are primitive recursive. It is essentially constructed by diagonalizing a sequence of primitive recursive functions f1,f2,… selected from the Grzegorczyk hierarchy.”
 
 **Sources:**
 
-- [Georg Cantor, Beiträge zur Begründung der transfiniten Mengenlehre (1895)](https://doi.org/10.1007/bf02124929)
+- Ackermann, Zum Hilbertschen Aufbau der reellen Zahlen (1928)
 
-### Dedekind's definition of infinite needs no natural numbers
+### The busy beaver function maximizes finite runs to outgrow all computable bounds
 
-**Remember:** A set is Dedekind-infinite when it is in one-to-one correspondence with a proper subset of itself, and Dedekind-finite otherwise.
+**Remember:** Taking the maximum output over the finitely many halting n-state Turing machines builds an explicit noncomputable function.
 
-*Makes the theorem clean to state or prove.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#5376. MSC 03D80 (Applications of computability and recursion theory), 03D10. arXiv math.LO, cs.CC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
-**Definition.** A set is Dedekind-infinite if it is in one-to-one correspondence with a proper subset of itself. For example, the natural numbers correspond to the even numbers. A set is Dedekind-finite if this is not possible.
+**Definition.** The n-state busy beaver score Σ(n) is the maximum number of non-blank symbols written on a blank tape by any n-state Turing machine that eventually halts.
 
-**Problem.** Every Dedekind-infinite set contains a copy of the natural numbers, an infinite sequence without repeats. So the natural numbers can be built from such a set, without a circular definition of infinite.
+**Problem.** Radó proved that Σ(n) eventually exceeds every computable function and is therefore uncomputable; moreover, exact values of Σ(n) become independent of ZFC for sufficiently large n.
 
-**How the definition helps.** Choose an injection f of the set into itself that misses an element a (our own construction). The least subset containing a and closed under f forms a successor system. Its successor is injective, misses a, and satisfies induction by minimality, so Dedekind’s characterization identifies it with the natural numbers.
+**How the definition helps.** Restricting to halting machines keeps the supremum finite for each n while guaranteeing that any computable function f(n) is outpaced once a machine computes f(n) + 1 in fewer than n states. The hard work for small n is proving non-halting for every stubborn holdout machine (our own).
 
-**Wikipedia:** [Dedekind-infinite set](https://en.wikipedia.org/wiki/Dedekind-infinite_set). It says: “It is notable that this definition was the first definition of "infinite" that did not rely on the definition of the natural numbers”
-
-**Sources:**
-
-- [Dedekind, R. (1888). Was sind und was sollen die Zahlen? Vieweg, Braunschweig. Reprint, 1961.](https://doi.org/10.1007/978-3-663-02788-1)
-
-### Defining cardinals as initial ordinals makes them comparable sets
-
-**Remember:** With the axiom of choice, the cardinal of a set X is the least ordinal in bijection with X.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** Assuming choice, the cardinal of a set X is the least ordinal in bijection with X.
-
-**Problem.** With the axiom of choice, every set has a cardinal that is itself a set, and any two cardinals are comparable.
-
-**How the definition helps.** The well-ordering theorem gives X a well-order and hence an ordinal of the same size (our own argument). Among that ordinal and its predecessors of the same size there is a least one. Ordinals are sets, and their usual order compares every pair.
-
-**Wikipedia:** [Cardinal number](https://en.wikipedia.org/wiki/Cardinal_number), [Ordinal number](https://en.wikipedia.org/wiki/Ordinal_number). It says: “The most commonly used (strong) cardinal assignment, which relies on the axiom of choice, is the von Neumann cardinal assignment”
-
-**Sources:** none listed.
-
-### Finite-support functions make an ordinal power of a sum a product
-
-**Remember:** For ordinals α &gt; 0 and β, α<sup>β</sup> is the order type of functions from β to α with finitely many nonzero values, compared at the greatest differing index.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
-
-**Definition.** The ordinal power α to the power β, for ordinals α &gt; 0 and β, is the order type of the following ordered set. Its elements are the functions from β to α with finitely many nonzero values. Two distinct functions are compared by their values at the greatest index where they differ.
-
-**Problem.** If α &gt; 0, then α to the power β + γ equals α to the power β times α to the power γ.
-
-**How the definition helps.** Restriction to the two blocks splits each function into a pair, and concatenation recovers it (our own argument). Any difference in the γ block takes priority because that block comes last. This is exactly the ordinal product order, which compares second coordinates first.
-
-**Wikipedia:** [Ordinal arithmetic](https://en.wikipedia.org/wiki/Ordinal_arithmetic). It says: “This set is ordered lexicographically with the least significant position first”
-
-**Sources:** none listed.
-
-### Lists with repeats turn countable unions into countable grids
-
-**Remember:** A set is countable when it is empty or covered by a sequence indexed by the natural numbers, with repeats allowed.
-
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A set is countable if it is empty or some list indexed by the natural numbers covers it, with repeats allowed.
-
-**Problem.** Assuming countable choice, the union of a sequence of countable sets is countable.
-
-**How the definition helps.** Repeats let every nonempty set have a full list, so the lists fill the rows of a grid without any check for overlaps. Countable choice picks all these lists at once. Reading the grid by increasing row plus column, skipping empty rows, lists the union (our own).
-
-**nLab:** [countable unions of countable sets are countable](https://ncatlab.org/nlab/show/countable+unions+of+countable+sets+are+countable). It says: “this requires the axiom of countable choice”
-
-**Paper or page:** [Countable Union of Countable Sets is Countable](https://proofwiki.org/wiki/Countable_Union_of_Countable_Sets_is_Countable). It says: “Then it can be proved that a countable union of countable sets is countable.”
-
-**Sources:** none listed.
-
-### Nonzero coefficients and decreasing exponents make Cantor normal form unique
-
-**Remember:** A Cantor normal form of α is a finite sum of terms ω<sup>β</sup> · c equal to α, with strictly decreasing ordinals β, positive integers c, and empty sum 0.
-
-*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A Cantor normal form for α is a finite ordinal sum equal to α. Its terms have the form ωᵝ · c with strictly decreasing ordinal exponents β and positive integer coefficients c. The empty sum represents zero.
-
-**Problem.** Every ordinal has exactly one Cantor normal form. Two ordinals in normal form can be compared term by term, like numbers written in a base.
-
-**How the definition helps.** Each nonzero remainder determines its largest power ωᵝ and then its largest finite coefficient, so the two conditions leave no choice (our own outline). The remainder after that block is below ωᵝ, so exponents decrease, the process stops, and the first differing term decides comparison. Repeated exponents would also allow ω + ω for ω · 2, and zero coefficients would add unused terms.
-
-**Wikipedia:** [Ordinal arithmetic](https://en.wikipedia.org/wiki/Ordinal_arithmetic). It says: “This decomposition of α is called the Cantor normal form of α, and can be considered the base-ω positional numeral system.”
+**Wikipedia:** [Busy beaver](https://en.wikipedia.org/wiki/Busy_beaver). It says: “Consider all Turing machines that have n states and, when run on a blank tape, will halt eventually. Only finitely many such machines exist. Such a machine B is called an n-state busy beaver if no other such machine writes more non-blank symbols on the tape than B. The number of non-blank symbols written by B is called its score, and symbolized as Σ(n).”
 
 **Sources:**
 
-- [Cantor, G. (1897). Beiträge zur Begründung der transfiniten Mengenlehre (Zweiter Artikel). Mathematische Annalen 49, 207–246.](https://doi.org/10.1007/BF01444205)
+- Radó, On non-computable functions (1962)
 
-### Ordinal powers need finite support, since infinite lexicographic products fail
+### Finite accepting branches make nondeterministic computation simulable
 
-**Remember:** Lexicographic order compares at the least differing index, whereas ordinal power α<sup>β</sup> orders functions β → α with finitely many nonzero values at the greatest.
+**Remember:** Finitely branching nondeterminism accepts via some finite path, so deterministic breadth-first search simulates it.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 06A05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7145. MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** The lexicographic order compares two families at the least index where they differ, using the order of that factor. Cantor's ordinal power αᵝ uses only the functions from β to α with finitely many nonzero values. It compares two such functions at the greatest index where they differ.
+**Definition.** A nondeterministic Turing machine can have several possible next moves, with finitely many choices at each step. It recognizes a word if some finite sequence of moves reaches acceptance, regardless of what other sequences do.
 
-**Problem.** The finite-support functions from β to α, compared at the greatest differing place, form a well-order, so αᵝ is an ordinal. The full lexicographic product of infinitely many well-orders need not be well-ordered.
+**Problem.** Every language recognized by a nondeterministic Turing machine is recognized by a deterministic Turing machine.
 
-**How the definition helps.** Finite support blocks the descending chains that infinitely many nonzero places allow (our own). Induction on β does the rest: successor steps give well-ordered sums of earlier powers, and limit steps give nested unions of well-ordered initial segments. In the full binary product on ℕ, compared at the least index, the single 1s at places 0, 1, 2, … descend forever (our own example).
+**How the definition helps.** Acceptance has a finite witness even when other branches run forever (our own). A deterministic machine tests all possible runs in order of length and accepts when one reaches acceptance (our own). Each length has only finitely many runs, so the search eventually reaches every witness (our own).
 
-**Paper or page:** [Lexicographic Order of Family of Well-Ordered Sets is not necessarily Well-Ordered](https://proofwiki.org/wiki/Lexicographic_Order_of_Family_of_Well-Ordered_Sets_is_not_necessarily_Well-Ordered), [Lexicographic Order on Pair of Well-Ordered Sets is Well-Ordering](https://proofwiki.org/wiki/Lexicographic_Order_on_Pair_of_Well-Ordered_Sets_is_Well-Ordering). It says: “Then it is not necessarily the case that (D, ≼D) is also a well-ordered set.”
+**Wikipedia:** [Nondeterministic Turing machine](https://en.wikipedia.org/wiki/Nondeterministic_Turing_machine). It says: “we can stop the entire simulation as soon as any branch reaches an accepting state.”
+
+**Sources:** none listed.
+
+### Semi-Thue string rewriting matches monoid presentations and Turing machines
+
+**Remember:** Substring rules s → t model monoid presentations and Turing steps, proving the semigroup word problem unsolvable.
+
+*Makes the theorem clean to state or prove.* Rank \#7175. MSC 03D03 (Thue and Post systems, etc.), 20M05, 08A50. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A semi-Thue system (string rewriting system) over an alphabet consists of rewrite rules s → t applied to any substring, turning usv into utv.
+
+**Problem.** Post and Markov proved in 1947 that the word problem for finitely presented semigroups and monoids is undecidable.
+
+**How the definition helps.** Because local substring replacements coincide with monoid defining relations and directly simulate local tape-head transitions of a Turing machine, halting reduces straight to word reachability. The hard work is making the simulation reversible enough to bridge directed rewriting to symmetric semigroup equality (our own).
+
+**Wikipedia:** [Semi-Thue system](https://en.wikipedia.org/wiki/Semi-Thue_system). It says: “Given a binary relation R between fixed strings over the alphabet, called rewrite rules, denoted by s→t, an SRS extends the rewriting relation to all strings in which the left- and right-hand side of the rules appear as substrings, that is usv→utv, where s, t, u, and v are strings. The notion of a semi-Thue system essentially coincides with the presentation of a monoid.”
 
 **Sources:**
 
-- [ProofWiki, Lexicographic Order of Family of Well-Ordered Sets is not necessarily Well-Ordered](https://proofwiki.org/wiki/Lexicographic_Order_of_Family_of_Well-Ordered_Sets_is_not_necessarily_Well-Ordered)
-- [ProofWiki, Lexicographic Order on Pair of Well-Ordered Sets is Well-Ordering](https://proofwiki.org/wiki/Lexicographic_Order_on_Pair_of_Well-Ordered_Sets_is_Well-Ordering)
+- Post, Recursive unsolvability of a problem of Thue (1947)
 
-### Ordinal products as reverse lexicographic orders make multiplication associative
+### Defining c.e. sets as halting domains removes the empty-set exception
 
-**Remember:** The ordinal product α · β is the order type of pairs (a, b) ∈ α × β ordered by second coordinate first, breaking ties by the first.
+**Remember:** Taking c.e. sets as domains of partial computable functions includes ∅ cleanly and makes intersections trivial.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9510. MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
-**Definition.** Define α · β as the order type of the set of pairs (a, b) with a in α and b in β. Compare two pairs by their second coordinates first, and use the first coordinates only to break ties. The usual alternative defines α · β by recursion on β, adding a copy of α at each successor step.
+**Definition.** A set S of natural numbers is computably enumerable if some partial computable function is defined exactly on S. An older definition says S is the range of a total computable function, or S is empty.
 
-**Problem.** For all ordinals α, β and γ, (α · β) · γ = α · (β · γ).
+**Problem.** The intersection of two computably enumerable sets is computably enumerable. A set is computable if and only if it and its complement are computably enumerable.
 
-**How the definition helps.** Both groupings order triples (a, b, c) by c first, then b, then a, so regrouping is an order-preserving bijection (our own). The recursive definition needs transfinite induction on γ and the left distributive law first (our own).
+**How the definition helps.** Programs recognize sets by halting, and the empty set is the domain of a program that never halts, so no exception is needed. For an intersection, run both programs and halt once both halt (our own). For a set and its complement, alternate steps of the two programs until one halts; conversely, a decider can halt on exactly one side (our own).
 
-**Wikipedia:** [Ordinal arithmetic](https://en.wikipedia.org/wiki/Ordinal_arithmetic). It says: “Effectively, each element of T is replaced by a disjoint copy of S.”
-
-**Sources:** none listed.
-
-### Ordinal sums and products as block orders give left distributivity
-
-**Remember:** The ordinal sum α + β places a copy of β after a copy of α, while the product α · β replaces each point of β with an ordered copy of α.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
-
-**Definition.** Define α · β by replacing each point of β with an ordered copy of α. Define α + β by placing a copy of β after a copy of α. The usual alternative defines both operations by transfinite recursion.
-
-**Problem.** For all ordinals α, β and γ, α · (β + γ) = α · β + α · γ. The right distributive law fails, since (1 + 1) · ω = ω but 1 · ω + 1 · ω = ω · 2.
-
-**How the definition helps.** In α · (β + γ), every copy of α indexed by β comes before every copy indexed by γ (our own). So the same pairs in the same order form α · β followed by α · γ (our own). The recursive definitions need transfinite induction on γ instead (our own).
-
-**Wikipedia:** [Ordinal arithmetic](https://en.wikipedia.org/wiki/Ordinal_arithmetic). It says: “The order-type of the Cartesian product is the ordinal that results from multiplying the order-types of S and T.”
-
-**Sources:** none listed.
-
-### Ordinal sums as appended well orders make addition associative
-
-**Remember:** The ordinal sum α + β is the order type of disjoint ordered copies of α and β with every element of α preceding every element of β.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
-
-**Definition.** The ordinal sum α + β is the order type of disjoint copies of α and β with their original orders. Every point of the α copy precedes every point of the β copy.
-
-**Problem.** For all ordinals α, β and γ, (α + β) + γ = α + (β + γ).
-
-**How the definition helps.** Both groupings put the same three copies in order from α through β to γ (our own argument). Matching corresponding points of each copy gives an order-preserving bijection, so the order types agree.
-
-**Wikipedia:** [Ordinal arithmetic](https://en.wikipedia.org/wiki/Ordinal_arithmetic). It says: “every element of S is smaller than every element of T”
-
-**Sources:** none listed.
-
-### Ordinal sums as appended well orders make left subtraction read the tail
-
-**Remember:** For ordinals α and β, the ordinal sum α + β is the order type of a copy of α followed by a copy of β.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
-
-**Definition.** For ordinals α and β, α + β is the order type of a copy of α followed by a copy of β (our own).
-
-**Problem.** For any ordinals β ≤ α, there is exactly one ordinal γ with β + γ = α.
-
-**How the definition helps.** The tail α ∖ β has the required order type γ (our own). Any isomorphism from β + γ′ onto α sends its first block onto β, so γ′ has that same tail type (our own).
-
-**Wikipedia:** [Ordinal arithmetic](https://en.wikipedia.org/wiki/Ordinal_arithmetic). It says: “Furthermore, one can define left subtraction for ordinals β ≤ α: there is a unique γ such that α = β + γ.”
-
-**Sources:** none listed.
-
-### Successor sets make the natural numbers the first infinite ordinal
-
-**Remember:** A von Neumann ordinal contains every member of its elements and is well-ordered by ∈, and the natural numbers start at ∅ with successor n ∪ {n}.
-
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** A von Neumann ordinal is a set that contains every member of its elements and is well-ordered by membership. The von Neumann natural numbers start at the empty set, and the successor of n is n ∪ {n}.
-
-**Problem.** The set of all von Neumann natural numbers is the least infinite ordinal.
-
-**How the definition helps.** Each successor contains exactly the earlier numbers, by induction (our own). Their set is therefore transitive, and membership gives its usual well-order (our own). It is infinite, and every smaller ordinal is one of its finite members (our own).
-
-**Paper or page:** [Set of Natural Numbers is Ordinal](https://proofwiki.org/wiki/Set_of_Natural_Numbers_is_Ordinal). It says: “The set of natural numbers ℕ is an ordinal.”
-
-**Sources:** none listed.
-
-### Ternary digits zero and two avoid collisions when coding subsets
-
-**Remember:** The ternary code of a subset of the positive integers is a base-three fraction with nth digit 2 if n belongs to it and 0 otherwise.
-
-*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The ternary code of a subset of the positive integers is a real number written as a base-three fraction. Its digit in position n is 2 if n belongs to the subset, and 0 otherwise.
-
-**Problem.** The real numbers and the power set of the natural numbers have the same cardinality.
-
-**How the definition helps.** Two different subsets first differ at some place, where their codes differ by 2 units of that place (our own). All later places together change a code by at most 1 unit, so the two codes differ. Binary would collide, since 0.0111… = 0.1000… (our own). In reverse, send each real to the indices of the rationals below it, which is injective, and the Schröder–Bernstein theorem gives a bijection.
-
-**Wikipedia:** [Cantor set](https://en.wikipedia.org/wiki/Cantor_set). It says: “it must admit a numeral representation consisting entirely of 0s and 2s.”
-
-**Paper or page:** [Cardinality of Power Set of Natural Numbers Equals Cardinality of Real Numbers](https://proofwiki.org/wiki/Cardinality_of_Power_Set_of_Natural_Numbers_Equals_Cardinality_of_Real_Numbers). It says: “The cardinality of the power set of the natural numbers is equal to the cardinality of the real numbers.”
-
-**Sources:** none listed.
-
-### The union of any set of ordinals is its supremum
-
-**Remember:** A von Neumann ordinal is a transitive set well-ordered by ∈, and ordinals are ordered by inclusion so α ≤ β means α ⊆ β.
-
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** A von Neumann ordinal is a transitive set, one containing every member of each of its elements, that membership well-orders. Ordinals are compared by inclusion, so α ≤ β means α ⊆ β.
-
-**Problem.** Every set of ordinals has a supremum, or least upper bound, given by its union. The empty set has supremum zero.
-
-**How the definition helps.** Because the order is inclusion, the least upper bound is the smallest set containing all the ordinals, which is their union. The ordinal union theorem makes the union an ordinal (our own). The empty union is ∅, the ordinal zero (our own).
-
-**Paper or page:** [Union of Set of Ordinals is Ordinal](https://proofwiki.org/wiki/Union_of_Set_of_Ordinals_is_Ordinal). It says: “Then ⋃ A is an ordinal.”
-
-**Sources:** none listed.
-
-### Von Neumann ordinals make each limit ordinal the union of smaller ones
-
-**Remember:** A von Neumann ordinal is a transitive set well-ordered by ∈, and a limit ordinal is a nonzero ordinal not of the form β ∪ {β}.
-
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** A von Neumann ordinal is a transitive set that membership well-orders, where transitive means that every member of a member is a member. So each ordinal is the set of all smaller ordinals. A limit ordinal is a nonzero ordinal that is not a successor β ∪ {β} (our own).
-
-**Problem.** Every limit ordinal λ is the union of the ordinals below it: λ = ⋃λ.
-
-**How the definition helps.** For β in a limit ordinal λ, the successor β ∪ {β} is at most λ and is not λ, so it lies in λ (our own). So β lies in a member of λ, which gives λ ⊆ ⋃λ (our own). Transitivity gives ⋃λ ⊆ λ (our own).
-
-**Paper or page:** [Limit Ordinal Equals its Union](https://proofwiki.org/wiki/Limit_Ordinal_Equals_its_Union), [Alternative Definition of Ordinal](https://proofwiki.org/wiki/Alternative_Definition_of_Ordinal). It says: “Let λ be a limit ordinal. Then: λ = ⋃λ where ⋃λ denotes the union of λ.”
+**Wikipedia:** [Computably enumerable set](https://en.wikipedia.org/wiki/Computably_enumerable_set). It says: “The definition of a computably enumerable set as the domain of a partial function, rather than the range of a total computable function, is common in contemporary texts.”
 
 **Sources:**
 
-- [ProofWiki, Limit Ordinal Equals its Union](https://proofwiki.org/wiki/Limit_Ordinal_Equals_its_Union)
-- [ProofWiki, Alternative Definition of Ordinal](https://proofwiki.org/wiki/Alternative_Definition_of_Ordinal)
+- [Post, E. L. (1944). Recursively enumerable sets of positive integers and their decision problems. Bulletin of the American Mathematical Society 50, 284–316.](https://doi.org/10.1090/S0002-9904-1944-08111-1)
 
-### Von Neumann ordinals make each order type a single set
+### Increasing enumerations turn an infinite search into a decision
 
-**Remember:** A von Neumann ordinal is a transitive set strictly well-ordered by ∈, so it equals the set of all ordinals below it.
+**Remember:** A strictly increasing computable list passes every target quickly, making infinite decidable sets easy to spot.
 
-*Makes the theorem clean to state or prove.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10084. MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** An increasing computable enumeration of a set is a total computable function whose outputs strictly increase and whose range is the set.
+
+**Problem.** An infinite set of natural numbers is decidable exactly when it has an increasing computable enumeration.
+
+**How the definition helps.** An increasing list decides whether n is a member: compute outputs until one reaches or passes n (our own). For the converse, use the decision procedure to find the first member, then each next larger member, and infinitude makes every search end (our own). An unordered list never signals that a missing number will not appear (our own).
+
+**Wikipedia:** [Computable set](https://en.wikipedia.org/wiki/Computable_set). It says: “A is computable if and only if it is either the image (or range) of a nondecreasing total computable function, or the empty set.”
+
+**Sources:** none listed.
+
+### Separation instead of comprehension blocks Russell's paradox
+
+**Remember:** Restricting {x ∈ A : φ(x)} to an existing set A turns Russell's paradox into a proof that no universal set exists.
+
+*Rules out counterexamples.* Rank \#19. MSC 03E30 (Axiomatics of classical set theory and its fragments), 97E20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** For each set A and each set-theoretic formula φ(x) with fixed parameters, separation gives the set of exactly those x ∈ A satisfying φ(x).
+
+**Problem.** With separation, no set contains all sets. For every set A, the subset {x ∈ A : x ∉ x} lies outside A.
+
+**How the definition helps.** Separation only cuts subsets out of a given set A, so R = {x ∈ A : x ∉ x} exists (our own). If R were in A, then R ∈ R exactly when R ∉ R, so R lies outside A (our own). Unrestricted comprehension would give the set {x : x ∉ x}, which belongs to itself exactly when it does not (our own).
+
+**Wikipedia:** [Axiom schema of specification](https://en.wikipedia.org/wiki/Axiom_schema_of_specification), [Axiom of regularity](https://en.wikipedia.org/wiki/Axiom_of_regularity). It says: “Because restricting comprehension avoids Russell's paradox, several mathematicians including Zermelo, Fraenkel, and Gödel considered it the most important axiom of set theory.”
+
+**Sources:**
+
+- [Zermelo, E. (1908). Untersuchungen über die Grundlagen der Mengenlehre. I. Mathematische Annalen, 261–281.](https://doi.org/10.1007/BF01449999)
+
+### Zorn's lemma packages transfinite induction into one chain check
+
+**Remember:** Calling a poset inductive when every chain (including ∅) has an upper bound makes maximal objects one-line proofs.
+
+*True by definition.* Rank \#81. MSC 03E25 (Axiom of choice and related propositions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A partially ordered set is inductive if every chain, meaning every subset of pairwise comparable elements, has an upper bound in it, the empty chain included.
+
+**Problem.** Every vector space has a basis, and every nontrivial ring with 1 has a maximal ideal.
+
+**How the definition helps.** Zorn's lemma gives every inductive set a maximal element, so only chains need checking. Under inclusion, independent sets and proper ideals are inductive: chain unions stay independent or omit 1, and ∅ or the zero ideal bounds the empty chain (our own). A maximal independent set spans, since any vector outside its span could be added (our own).
+
+**Wikipedia:** [Zorn's lemma](https://en.wikipedia.org/wiki/Zorn%27s_lemma). It says: “Zorn's lemma tidies up the conditions a situation needs to satisfy in order for such an argument to work and enables mathematicians to not have to repeat the transfinite induction argument by hand each time”
+
+**Sources:**
+
+- [Kuratowski, C. (1922). Une méthode d'élimination des nombres transfinis des raisonnements mathématiques. Fundamenta Mathematicae 3, 76–108.](https://doi.org/10.4064/fm-3-1-76-108)
+- [Zorn, M. (1935). A remark on method in transfinite algebra. Bulletin of the American Mathematical Society.](https://doi.org/10.1090/S0002-9904-1935-06166-X)
+
+### Von Neumann ordinals represent every well-order as one set
+
+**Remember:** A von Neumann ordinal is a transitive set well-ordered by ∈, so each ordinal is the set of all smaller ordinals.
+
+*Makes the theorem clean to state or prove.* Rank \#247. MSC 03E10 (Ordinal and cardinal numbers), 97F20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A von Neumann ordinal is a transitive set that membership strictly well-orders. A set is transitive if it contains every element of each member (our own). So each ordinal is the set of the ordinals below it (our own).
 
@@ -1674,27 +1272,45 @@
 
 **Sources:** none listed.
 
-### Von Neumann ordinals show directly that no set contains every ordinal
+### The axiom of regularity gives every set a well-founded rank
 
-**Remember:** A von Neumann ordinal is a transitive set strictly well-ordered by ∈, where strictness forbids any ordinal from belonging to itself.
+**Remember:** Requiring every nonempty set to contain a disjoint member makes ∈ well-founded and stratifies sets into V\_α.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#1545. MSC 03E30 (Axiomatics of classical set theory and its fragments), 03E10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A von Neumann ordinal is a transitive set that membership strictly well-orders. A set is transitive if it contains every element of each member (our own). Strictness means no member is a member of itself, so no ordinal belongs to itself (our own).
+**Definition.** The axiom of regularity says that every nonempty set A has a member sharing no element with A, so membership ∈ is well-founded.
 
-**Problem.** There is no set of all ordinals.
+**Problem.** Over the other ZF axioms, regularity places every set in some stage V(α) of the cumulative hierarchy. Every set has an ordinal rank, and induction on membership reaches every set.
 
-**How the definition helps.** A set Ω of all ordinals would be transitive because every member of an ordinal is an ordinal (our own). The ordinal comparison theorem makes membership a well-order on any set of ordinals (our own). Thus Ω would itself be an ordinal and satisfy Ω ∈ Ω, contradicting strictness (our own).
+**How the definition helps.** Well-founded recursion assigns each set the supremum of its members' successor ranks, and a set of rank α lies in V(α + 1) (our own). Induction on rank then gives induction on membership (our own). Regularity excludes a Quine atom x = {x}, which could have no rank (our own).
 
-**Paper or page:** [Burali-Forti Paradox](https://proofwiki.org/wiki/Burali-Forti_Paradox). It says: “Hence the set of all ordinals is not an allowable set.”
+**Wikipedia:** [Axiom of regularity](https://en.wikipedia.org/wiki/Axiom_of_regularity), [Well-founded relation](https://en.wikipedia.org/wiki/Well-founded_relation). It says: “However, regularity makes some properties of ordinals easier to prove; and it not only allows induction to be done on well-ordered sets but also on proper classes that are well-founded relational structures”
+
+**Sources:**
+
+- [Zermelo, E. (1930). Über Grenzzahlen und Mengenbereiche. Fundamenta Mathematicae 16, 29–47.](https://doi.org/10.4064/fm-16-1-29-47)
+
+### Cardinals as initial ordinals make infinite sizes comparable sets
+
+**Remember:** With choice, defining \|X\| as the least ordinal bijective with X makes cardinals sets linearly ordered by ∈.
+
+*True by definition. Confidence: medium.* Rank \#1562. MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** Assuming choice, the cardinal of a set X is the least ordinal in bijection with X.
+
+**Problem.** With the axiom of choice, every set has a cardinal that is itself a set, and any two cardinals are comparable.
+
+**How the definition helps.** The well-ordering theorem gives X a well-order and hence an ordinal of the same size (our own argument). Among that ordinal and its predecessors of the same size there is a least one. Ordinals are sets, and their usual order compares every pair.
+
+**Wikipedia:** [Cardinal number](https://en.wikipedia.org/wiki/Cardinal_number), [Ordinal number](https://en.wikipedia.org/wiki/Ordinal_number). It says: “The most commonly used (strong) cardinal assignment, which relies on the axiom of choice, is the von Neumann cardinal assignment”
 
 **Sources:** none listed.
 
-### Well-orders have no nontrivial automorphisms, so comparisons between them are unique
+### Well-orders have no nontrivial automorphisms, making comparisons unique
 
-**Remember:** A well-order is a total order in which every nonempty subset, or nonempty subclass for a class, has a least element.
+**Remember:** Every nonempty subset having a least element forces any order-embedding to be nondecreasing, yielding rigidity.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers), 06A05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#3569. MSC 03E10 (Ordinal and cardinal numbers), 06A05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A well-order is a total order in which every nonempty subset, or every nonempty subclass for a class (our own), has a least element.
 
@@ -1711,75 +1327,11 @@
 - [ProofWiki, Order Automorphism on Well-Ordered Class is Identity Mapping](https://proofwiki.org/wiki/Order_Automorphism_on_Well-Ordered_Class_is_Identity_Mapping)
 - [ProofWiki, Well-Ordered Classes are Isomorphic at Most Uniquely](https://proofwiki.org/wiki/Well-Ordered_Classes_are_Isomorphic_at_Most_Uniquely)
 
-### Intersecting equivalence relations gives the greatest common refinement
-
-**Remember:** A partition groups a set into nonempty blocks, and one refines another when its same-block relation lies inside the other's.
-
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** A partition splits a set into nonempty blocks and is recorded as the relation of pairs lying in the same block. One partition refines another exactly when its relation is contained in the other's.
-
-**Problem.** The nonempty intersections of blocks from two partitions form a partition that refines both. Every partition refining both also refines this one.
-
-**How the definition helps.** Since refinement is inclusion of relations, the intersection of the two relations is the largest relation inside both. Its blocks are the nonempty intersections of blocks (our own).
-
-**nLab:** [partition](https://ncatlab.org/nlab/show/partition). It says: “Refinement corresponds to implication between relations.”
-
-**Sources:** none listed.
-
-### Appending at the end lets Zorn’s lemma give well-orders
-
-**Remember:** A well-order gives every nonempty subset a least element, and an end extension keeps the old order while placing every new point after all old ones.
-
-*Rules out counterexamples.* MSC 03E25 (Axiom of choice and related propositions), 03E10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A well-order is a total order in which every nonempty subset has a least element. An end extension of a well-ordered subset keeps the old order and places every new point after all old points.
-
-**Problem.** Assuming Zorn’s lemma, every set admits a well-order.
-
-**How the definition helps.** Order the well-ordered subsets by end extension. In the union of a chain, a subset's least point in one stage stays least, because later points come after it. So chains have upper bounds, and Zorn's lemma gives a maximal well-ordered subset, which is everything because a missing point could be appended. In our own counterexample without the end condition, each new natural number goes before all earlier ones, and the union has no least element.
-
-**nLab:** [Zorn's lemma](https://ncatlab.org/nlab/show/Zorn%27s+lemma). It says: “If C is a chain in the poset consisting of subsets Xα, then their union X is a well-order”
-
-**Sources:** none listed.
-
-### Choice on fibers gives right inverses to surjections
-
-**Remember:** A right inverse of a surjection f picks one input from each fiber, the nonempty set of inputs mapped to a target value.
-
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 03E20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
-
-**Definition.** The fiber of a surjection f over a target value y is the nonempty set of inputs that f sends to y. A right inverse of f picks one input from each fiber.
-
-**Problem.** The axiom of choice holds exactly when every surjection between sets has a right inverse.
-
-**How the definition helps.** A right inverse is exactly a choice of one point from each fiber, so the axiom of choice gives one. Conversely (our own), send each pair (i, x), with x in the set labelled i, to i. A right inverse of this surjection picks an element from every set (our own).
-
-**nLab:** [axiom of choice](https://ncatlab.org/nlab/show/axiom+of+choice). It says: “The axiom of choice is then also the statement that all epimorphisms are split epimorphisms in the category Set of sets.”
-
-**Sources:** none listed.
-
-### Defining products as choice functions exposes the axiom of choice
-
-**Remember:** The Cartesian product of an indexed family of sets is the set of functions choosing one element from each index's set.
-
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 03E20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
-
-**Definition.** The Cartesian product of an indexed family of sets is the set of functions that pick, for each index, an element of that index's set.
-
-**Problem.** The axiom of choice is equivalent to saying that every Cartesian product of nonempty sets is nonempty.
-
-**How the definition helps.** An element of the product is by definition a choice function, so the two statements say the same thing (our own). For the empty family, the empty function lies in the product.
-
-**Wikipedia:** [Axiom of choice](https://en.wikipedia.org/wiki/Axiom_of_choice). It says: “The Cartesian product of any collection of nonempty sets is nonempty.”
-
-**Sources:** none listed.
-
 ### Finite character makes the existence of a basis one line
 
-**Remember:** A family of subsets has finite character when a set lies in it exactly when all its finite subsets do.
+**Remember:** A property of finite character holds iff all finite subsets have it, giving Zorn's lemma chain unions at once.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 15A03. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4425. MSC 03E25 (Axiom of choice and related propositions), 15A03. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family of subsets of a set has finite character if a set belongs to it exactly when all its finite subsets belong.
 
@@ -1793,170 +1345,65 @@
 
 - [Tukey, J. W. (1940). Convergence and Uniformity in Topology. Annals of Mathematics Studies 2, Princeton University Press.](https://doi.org/10.1515/9781400882199)
 
-### Ordering chains by inclusion gives a maximal chain
+### Dedekind's definition of infinite needs no natural numbers
 
-**Remember:** A chain in a partially ordered set is a subset of pairwise comparable elements, and those containing a given chain are ordered by inclusion.
+**Remember:** A set bijective with a proper subset is Dedekind-infinite, letting you construct ℕ without circularity.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 06A06. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#5404. MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
-**Definition.** A chain in a partially ordered set is a subset in which every two elements are comparable. Order the chains that contain a given chain by inclusion.
+**Definition.** A set is Dedekind-infinite if it is in one-to-one correspondence with a proper subset of itself. For example, the natural numbers correspond to the even numbers. A set is Dedekind-finite if this is not possible.
 
-**Problem.** Assuming Zorn’s lemma, every chain in a partially ordered set lies in a maximal chain.
+**Problem.** Every Dedekind-infinite set contains a copy of the natural numbers, an infinite sequence without repeats. So the natural numbers can be built from such a set, without a circular definition of infinite.
 
-**How the definition helps.** The union of a nested family of chains is a chain, because any two of its points lie together in one member. So the union is an upper bound of the family, and the given chain bounds the empty family. Zorn's lemma then gives a maximal chain containing the given chain. That chain is maximal among all chains, since any larger chain also contains the given one (our own).
+**How the definition helps.** Choose an injection f of the set into itself that misses an element a (our own construction). The least subset containing a and closed under f forms a successor system. Its successor is injective, misses a, and satisfies induction by minimality, so Dedekind’s characterization identifies it with the natural numbers.
 
-**Wikipedia:** [Hausdorff maximal principle](https://en.wikipedia.org/wiki/Hausdorff_maximal_principle). It says: “a union of a totally ordered set of chains is a chain”
-
-**Paper or page:** [Zorn's Lemma implies Hausdorff's Maximal Principle](https://proofwiki.org/wiki/Zorn's_Lemma_implies_Hausdorff's_Maximal_Principle). It says: “Then Hausdorff's Maximal Principle holds.”
-
-**Sources:** none listed.
-
-### The empty chain makes the set in Zorn's lemma non-empty
-
-**Remember:** Zorn's lemma requires every chain of pairwise comparable elements in P to have an upper bound in P, including the empty chain that every element bounds.
-
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** Zorn's lemma requires every chain of P, a subset of pairwise comparable elements, to have an upper bound in P. This includes the empty chain, which every element of P bounds.
-
-**Problem.** Zorn's lemma needs no separate hypothesis that P is non-empty. Without the empty chain, the lemma would be false for the empty partially ordered set, which has no maximal element.
-
-**How the definition helps.** Any element of P bounds the empty chain, so the hypothesis already says that P is nonempty. If only nonempty chains needed bounds, the empty order would satisfy it vacuously yet have no maximal element (our own).
-
-**Wikipedia:** [Zorn's lemma](https://en.wikipedia.org/wiki/Zorn%27s_lemma). It says: “property (1) is redundant, since property (2) says, in particular, that the empty chain has an upper bound in P, implying P is nonempty.”
+**Wikipedia:** [Dedekind-infinite set](https://en.wikipedia.org/wiki/Dedekind-infinite_set). It says: “It is notable that this definition was the first definition of "infinite" that did not rely on the definition of the natural numbers”
 
 **Sources:**
 
-- [Max Zorn, A remark on method in transfinite algebra, Bulletin of the American Mathematical Society 41 (1935) 667–670](https://doi.org/10.1090/S0002-9904-1935-06166-X)
+- [Dedekind, R. (1888). Was sind und was sollen die Zahlen? Vieweg, Braunschweig. Reprint, 1961.](https://doi.org/10.1007/978-3-663-02788-1)
 
-### The least element rule turns a well-order into choices
+### Nonzero coefficients and decreasing exponents make Cantor normal form unique
 
-**Remember:** A well-order is a total order where every nonempty subset has a least element, giving a canonical choice from each nonempty subset.
+**Remember:** Writing ordinals as finite sums of ω<sup>β·c</sup> with strictly decreasing β and c &gt; 0 makes normal forms unique.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 03E10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#6260. MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
-**Definition.** A well-order is a total order in which each nonempty subset has a least element. So it chooses one element from every nonempty subset, its least one.
+**Definition.** A Cantor normal form for α is a finite ordinal sum equal to α. Its terms have the form ωᵝ · c with strictly decreasing ordinal exponents β and positive integer coefficients c. The empty sum represents zero.
 
-**Problem.** Every family of nonempty subsets of a well-ordered set has a choice function. If every set can be well-ordered, then every family of nonempty sets has a choice function.
+**Problem.** Every ordinal has exactly one Cantor normal form. Two ordinals in normal form can be compared term by term, like numbers written in a base.
 
-**How the definition helps.** Sending each subset to its least element is a choice function. For any family of nonempty sets, apply this to a well-order of their union. In our own example, the usual order on the integers fails, because the whole set has no least element.
+**How the definition helps.** Each nonzero remainder determines its largest power ωᵝ and then its largest finite coefficient, so the two conditions leave no choice (our own outline). The remainder after that block is below ωᵝ, so exponents decrease, the process stops, and the first differing term decides comparison. Repeated exponents would also allow ω + ω for ω · 2, and zero coefficients would add unused terms.
 
-**Paper or page:** [Choice Function Exists for Well-Orderable Union of Sets](https://proofwiki.org/wiki/Choice_Function_Exists_for_Well-Orderable_Union_of_Sets). It says: “Let the union ⋃𝕊 be well-orderable.”
-
-**Sources:** none listed.
-
-### Zorn's lemma packages transfinite induction into one condition to check
-
-**Remember:** A partially ordered set is inductive when every chain of pairwise comparable elements, including the empty chain, has an upper bound in it.
-
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A partially ordered set is inductive if every chain, meaning every subset of pairwise comparable elements, has an upper bound in it, the empty chain included.
-
-**Problem.** Every vector space has a basis, and every nontrivial ring with 1 has a maximal ideal.
-
-**How the definition helps.** Zorn's lemma gives every inductive set a maximal element, so only chains need checking. Under inclusion, independent sets and proper ideals are inductive: chain unions stay independent or omit 1, and ∅ or the zero ideal bounds the empty chain (our own). A maximal independent set spans, since any vector outside its span could be added (our own).
-
-**Wikipedia:** [Zorn's lemma](https://en.wikipedia.org/wiki/Zorn%27s_lemma). It says: “Zorn's lemma tidies up the conditions a situation needs to satisfy in order for such an argument to work and enables mathematicians to not have to repeat the transfinite induction argument by hand each time”
+**Wikipedia:** [Ordinal arithmetic](https://en.wikipedia.org/wiki/Ordinal_arithmetic). It says: “This decomposition of α is called the Cantor normal form of α, and can be considered the base-ω positional numeral system.”
 
 **Sources:**
 
-- [Kuratowski, C. (1922). Une méthode d'élimination des nombres transfinis des raisonnements mathématiques. Fundamenta Mathematicae 3, 76–108.](https://doi.org/10.4064/fm-3-1-76-108)
-- [Zorn, M. (1935). A remark on method in transfinite algebra. Bulletin of the American Mathematical Society.](https://doi.org/10.1090/S0002-9904-1935-06166-X)
+- [Cantor, G. (1897). Beiträge zur Begründung der transfiniten Mengenlehre (Zweiter Artikel). Mathematische Annalen 49, 207–246.](https://doi.org/10.1007/BF01444205)
 
-### Separation instead of comprehension blocks Russell's paradox
+### Unit-interval membership functions generalize indicator sets to fuzzy sets
 
-**Remember:** Separation carves from any given set A the subset of elements x ∈ A satisfying a set-theoretic formula φ(x) with fixed parameters.
+**Remember:** Replacing {0, 1}-indicators with \[0, 1\]-valued membership functions extends set algebra smoothly to graded sets.
 
-*Rules out counterexamples.* MSC 03E30 (Axiomatics of classical set theory and its fragments). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#10658. MSC 03E72 (Theory of fuzzy sets, etc.), 91B86, 54A40. arXiv math.LO, econ.TH. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
-**Definition.** For each set A and each set-theoretic formula φ(x) with fixed parameters, separation gives the set of exactly those x ∈ A satisfying φ(x).
+**Definition.** A fuzzy set on a universe X is a membership function μ: X → \[0, 1\], reducing to a classical subset via its indicator function when values lie in {0, 1}.
 
-**Problem.** With separation, no set contains all sets. For every set A, the subset {x ∈ A : x ∉ x} lies outside A.
+**Problem.** Fuzzy sets support lattice operations, α-cut decompositions into nested crisp sets, and Zadeh's extension principle for graded reasoning and approximate control.
 
-**How the definition helps.** Separation only cuts subsets out of a given set A, so R = {x ∈ A : x ∉ x} exists (our own). If R were in A, then R ∈ R exactly when R ∉ R, so R lies outside A (our own). Unrestricted comprehension would give the set {x : x ∉ x}, which belongs to itself exactly when it does not (our own).
+**How the definition helps.** Identifying crisp sets with {0, 1}-indicators lets pointwise min, max, and 1 − μ (or general t-norms) lift Boolean algebra directly to \[0, 1\] without losing the classical case. The hard work is choosing t-norm/residuum pairs that preserve desired algebraic or logical laws (our own).
 
-**Wikipedia:** [Axiom schema of specification](https://en.wikipedia.org/wiki/Axiom_schema_of_specification), [Axiom of regularity](https://en.wikipedia.org/wiki/Axiom_of_regularity). It says: “Because restricting comprehension avoids Russell's paradox, several mathematicians including Zermelo, Fraenkel, and Gödel considered it the most important axiom of set theory.”
-
-**Sources:**
-
-- [Zermelo, E. (1908). Untersuchungen über die Grundlagen der Mengenlehre. I. Mathematische Annalen, 261–281.](https://doi.org/10.1007/BF01449999)
-
-### The axiom of regularity gives every set a rank
-
-**Remember:** The axiom of regularity says every nonempty set A contains a member sharing no element with A, making membership ∈ well-founded.
-
-*Rules out counterexamples.* MSC 03E30 (Axiomatics of classical set theory and its fragments), 03E10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
-
-**Definition.** The axiom of regularity says that every nonempty set A has a member sharing no element with A, so membership ∈ is well-founded.
-
-**Problem.** Over the other ZF axioms, regularity places every set in some stage V(α) of the cumulative hierarchy. Every set has an ordinal rank, and induction on membership reaches every set.
-
-**How the definition helps.** Well-founded recursion assigns each set the supremum of its members' successor ranks, and a set of rank α lies in V(α + 1) (our own). Induction on rank then gives induction on membership (our own). Regularity excludes a Quine atom x = {x}, which could have no rank (our own).
-
-**Wikipedia:** [Axiom of regularity](https://en.wikipedia.org/wiki/Axiom_of_regularity), [Well-founded relation](https://en.wikipedia.org/wiki/Well-founded_relation). It says: “However, regularity makes some properties of ordinals easier to prove; and it not only allows induction to be done on well-ordered sets but also on proper classes that are well-founded relational structures”
+**Wikipedia:** [Fuzzy set](https://en.wikipedia.org/wiki/Fuzzy_set). It says: “By contrast, fuzzy set theory permits the gradual assessment of the membership of elements in a set; this is described with the aid of a membership function valued in the real unit interval \[0,1\]. Fuzzy sets generalize classical sets, since the indicator functions (aka characteristic functions) of classical sets are special cases of the membership functions of fuzzy sets”
 
 **Sources:**
 
-- [Zermelo, E. (1930). Über Grenzzahlen und Mengenbereiche. Fundamenta Mathematicae 16, 29–47.](https://doi.org/10.4064/fm-16-1-29-47)
+- Zadeh, Fuzzy sets (1965)
 
-### One formula on the right turns Gentzen's LK into intuitionistic logic
+### Gödel numbering turns statements about proofs into arithmetic
 
-**Remember:** Gentzen's LJ restricts the sequent calculus LK so that every sequent Γ ⊢ Δ has at most one formula in Δ.
+**Remember:** Effectively coding formulas and proofs as natural numbers lets arithmetic formalize its own provability.
 
-*Makes the theorem clean to state or prove.* MSC 03F05 (Cut-elimination and normal-form theorems), 03B20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Gentzen's LJ is the sequent calculus LK restricted so that each sequent Γ ⊢ Δ has at most one formula in Δ.
-
-**Problem.** Intuitionistic logic has the disjunction property. If A ∨ B is provable with no assumptions, then A is provable or B is provable.
-
-**How the definition helps.** In a cut-free proof of ⊢ A ∨ B, with no assumptions and one conclusion, the last rule must introduce the disjunction and so picks one disjunct (our own). Its premise proves that disjunct with no assumptions (our own). Gentzen's cut-elimination theorem supplies the cut-free proof.
-
-**Wikipedia:** [Sequent calculus](https://en.wikipedia.org/wiki/Sequent_calculus), [Disjunction and existence properties](https://en.wikipedia.org/wiki/Disjunction_and_existence_properties). It says: “The resulting system is called LJ. It is sound and complete with respect to intuitionistic logic and admits a similar cut-elimination proof. This can be used in proving disjunction and existence properties.”
-
-**Sources:**
-
-- [Gentzen, G. (1935). Untersuchungen über das logische Schließen. I. Mathematische Zeitschrift 39, 176–210.](https://doi.org/10.1007/BF01201353)
-
-### Multiset sequents make reordering formulas need no exchange rule
-
-**Remember:** A multiset sequent treats each side of a sequent as a multiset, keeping repetitions while ignoring order.
-
-*True by definition.* MSC 03F07 (Structure of proofs). arXiv math.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** Treat each side of a sequent as a multiset, a collection that keeps repetitions but ignores order.
-
-**Problem.** In the classical sequent calculus with multiset contexts, permuting either side does not change a sequent or its derivability.
-
-**How the definition helps.** A reordered sequent is then the very same sequent, so no exchange rule is needed. Our own comparison turns each multiset proof into a proof with ordered sequences by inserting swaps of adjacent formulas where a rule needs them.
-
-**Wikipedia:** [Sequent calculus](https://en.wikipedia.org/wiki/Sequent_calculus). It says: “A common simplification involves the use of multisets of formulas in the interpretation of the sequent, rather than sequences, eliminating the need for an explicit permutation rule.”
-
-**Sources:**
-
-- [Negri and von Plato (2001), Structural Proof Theory, Cambridge University Press](https://doi.org/10.1017/CBO9780511527340)
-
-### Second-order induction makes the natural numbers unique up to isomorphism
-
-**Remember:** Peano's second-order induction axiom says every set of numbers containing 0 and closed under successor contains all numbers.
-
-*Rules out counterexamples.* MSC 03F35 (Second- and higher-order arithmetic and fragments), 03C85, 03C35. arXiv math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** Peano's induction axiom is second-order: every set of numbers that contains 0 and is closed under successor contains all numbers.
-
-**Problem.** Under full second-order semantics, any two Peano models admit exactly one isomorphism preserving zero and successor.
-
-**How the definition helps.** The iterates of successor from zero form such a set, so in every model they are all the numbers, leaving no nonstandard extras (our own). Successor is injective and zero has no predecessor, so these iterates are distinct (our own). An isomorphism must match corresponding iterates, and this matching works (our own).
-
-**Wikipedia:** [Peano axioms](https://en.wikipedia.org/wiki/Peano_axioms). It says: “any two models of the Peano axioms (including the second-order induction axiom) are isomorphic.”
-
-**Sources:** none listed.
-
-### Gödel numbering turns statements about proofs into statements about numbers
-
-**Remember:** A Gödel numbering effectively assigns distinct natural numbers to syntactic objects, such as multiplying successive primes raised to symbol codes.
-
-*Makes the theorem clean to state or prove.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03F30. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#32. MSC 03F40 (Gödel numberings and issues of incompleteness), 03F30. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Gödel numbering effectively assigns distinct natural numbers to formulas, proofs and other syntactic objects. In prime-power coding, a sequence of positive symbol codes becomes the product of the successive primes raised to those codes (our own).
 
@@ -1970,11 +1417,30 @@
 
 - [Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I. Monatshefte für Mathematik und Physik 38, 173–198.](https://doi.org/10.1007/BF01700692)
 
+### The diagonal lemma gives self-reference to every arithmetic predicate
+
+**Remember:** Representing diagonal substitution inside arithmetic gives any predicate ψ a sentence φ with T ⊢ φ ↔︎ ψ(⌜φ⌝).
+
+*Makes the theorem clean to state or prove.* Rank \#119. MSC 03F40 (Gödel numberings and issues of incompleteness), 03F30. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** In a theory T interpreting Robinson arithmetic Q, the diagonal function sends the Gödel number ⌜α(x)⌝ of a formula to the Gödel number ⌜α(⌜α⌝)⌝ of its self-substitution. Representing this computable function in T produces, for every formula ψ(x), a fixed-point sentence φ.
+
+**Problem.** Diagonal lemma (Gödel–Carnap): for every formula ψ(x) in the language of T, there exists a sentence φ such that T proves φ ↔︎ ψ(⌜φ⌝). This yields Gödel's incompleteness theorem, Tarski's undefinability theorem, and Löb's theorem as immediate corollaries.
+
+**How the definition helps.** Let δ(x) say 'the diagonalization of x satisfies ψ', and let φ be δ(⌜δ⌝) (our own). Because T represents the diagonal function, T proves that ⌜φ⌝ equals the diagonalization of ⌜δ⌝, so φ ↔︎ ψ(⌜φ⌝) drops out in two lines (our own).
+
+**Wikipedia:** [Diagonal lemma](https://en.wikipedia.org/wiki/Diagonal_lemma). It says: “A particular instance of the diagonal lemma was used by Kurt Gödel in 1931 to construct his proof of the incompleteness theorems as well as in 1933 by Tarski to prove his undefinability theorem.”
+
+**Sources:**
+
+- Carnap, R. (1934). Logische Syntax der Sprache. Springer.
+- Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I. Monatsh. Math. Phys. 38, 173–198.
+
 ### Rosser's provability predicate removes the need for ω-consistency
 
-**Remember:** A sentence φ is Rosser provable when some code p proves φ and no smaller code proves ¬φ, and the Rosser sentence ρ asserts its own Rosser unprovability.
+**Remember:** Requiring no smaller code proves ¬φ turns Gödel's first incompleteness proof into one using plain consistency.
 
-*Makes the theorem clean to state or prove.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03F30. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#1122. MSC 03F40 (Gödel numberings and issues of incompleteness), 03F30. arXiv math.LO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A sentence φ is Rosser provable if some proof of φ has a code p and no code smaller than p proves ¬φ. The Rosser sentence ρ is a diagonal fixed point asserting that ρ is not Rosser provable (our own).
 
@@ -1989,11 +1455,99 @@
 - [Rosser, J. B. (1936). Extensions of some theorems of Gödel and Church. Journal of Symbolic Logic 1, 87–91.](https://doi.org/10.2307/2269028)
 - [Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I. Monatshefte für Mathematik und Physik 38, 173–198.](https://doi.org/10.1007/BF01700692)
 
+### Second-order induction makes ℕ unique up to isomorphism
+
+**Remember:** Quantifying induction over every subset of the domain rules out nonstandard models, making Peano arithmetic categorical.
+
+*Rules out counterexamples.* Rank \#1584. MSC 03F35 (Second- and higher-order arithmetic and fragments), 03C85, 03C35. arXiv math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+
+**Definition.** Peano's induction axiom is second-order: every set of numbers that contains 0 and is closed under successor contains all numbers.
+
+**Problem.** Under full second-order semantics, any two Peano models admit exactly one isomorphism preserving zero and successor.
+
+**How the definition helps.** The iterates of successor from zero form such a set, so in every model they are all the numbers, leaving no nonstandard extras (our own). Successor is injective and zero has no predecessor, so these iterates are distinct (our own). An isomorphism must match corresponding iterates, and this matching works (our own).
+
+**Wikipedia:** [Peano axioms](https://en.wikipedia.org/wiki/Peano_axioms). It says: “any two models of the Peano axioms (including the second-order induction axiom) are isomorphic.”
+
+**Sources:** none listed.
+
+### Natural deduction matches introduction and elimination rules to normalize proofs
+
+**Remember:** Pairing an introduction rule with a matching elimination rule for each connective makes proof detours locally reducible.
+
+*True by definition.* Rank \#1613. MSC 03F03 (Proof theory in general (including proof-theoretic semantics)), 03F05. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** Natural deduction defines each logical connective by introduction rules (how to derive it, possibly discharging temporary assumptions) and matching elimination rules (how to use it).
+
+**Problem.** Prawitz's normalization theorem removes every introduction-followed-by-elimination detour in intuitionistic natural deduction, yielding the subformula property and disjunction/existence properties.
+
+**How the definition helps.** Symmetry between introduction and elimination ensures any maximum formula immediately cancels via a local reduction step, directly mirroring β-reduction. The hard work is proving termination of reduction sequences (normalization) via degree induction or reducibility candidates (our own).
+
+**Wikipedia:** [Natural deduction](https://en.wikipedia.org/wiki/Natural_deduction). It says: “In logic and proof theory, natural deduction is a kind of proof calculus in which logical reasoning is expressed by inference rules closely related to the "natural" way of reasoning, such as introducing temporary assumptions (to introduce an "if") or reasoning by cases (to eliminate an "or").”
+
+**Sources:**
+
+- Gentzen, Untersuchungen über das logische Schließen (1935)
+
+### The BHK interpretation defines intuitionistic connectives by proof constructions
+
+**Remember:** Reading A → B as a proof-transformer explains intuitionism and spawns realizability and type theory.
+
+*True by definition.* Rank \#1630. MSC 03F50 (Metamathematics of constructive systems), 03B20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The Brouwer–Heyting–Kolmogorov (BHK) interpretation defines a proof of A ∧ B as a pair of proofs, A ∨ B as a tagged proof of one disjunct, A → B as a construction mapping proofs of A to proofs of B, and ∃x A(x) as a witness paired with a proof.
+
+**Problem.** The BHK clauses explain why excluded middle fails constructively and directly inspire Kleene realizability, Martin-Löf type theory, and Curry–Howard.
+
+**How the definition helps.** Replacing abstract truth values with concrete proof-transforming procedures immediately forces constructive disjunction and existence witnesses while rejecting unproven case splits. The hard work is formalizing the informal notion of 'construction' via realizability or dependent types (our own).
+
+**Wikipedia:** [Brouwer–Heyting–Kolmogorov interpretation](https://en.wikipedia.org/wiki/Brouwer%E2%80%93Heyting%E2%80%93Kolmogorov_interpretation). It says: “In mathematical logic, the Brouwer–Heyting–Kolmogorov interpretation, or BHK interpretation, is an explanation of the meaning of proof in intuitionistic logic, proposed by L. E. J. Brouwer and Arend Heyting, and independently by Andrey Kolmogorov.”
+
+**Sources:**
+
+- Heyting, Die formalen Regeln der intuitionistischen Logik (1930)
+
+### One formula on the right turns Gentzen's LK into intuitionistic LJ
+
+**Remember:** Restricting sequents Γ ⊢ Δ to at most one formula in Δ blocks excluded middle and yields intuitionistic logic.
+
+*Makes the theorem clean to state or prove.* Rank \#2067. MSC 03F05 (Cut-elimination and normal-form theorems), 03B20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** Gentzen's LJ is the sequent calculus LK restricted so that each sequent Γ ⊢ Δ has at most one formula in Δ.
+
+**Problem.** Intuitionistic logic has the disjunction property. If A ∨ B is provable with no assumptions, then A is provable or B is provable.
+
+**How the definition helps.** In a cut-free proof of ⊢ A ∨ B, with no assumptions and one conclusion, the last rule must introduce the disjunction and so picks one disjunct (our own). Its premise proves that disjunct with no assumptions (our own). Gentzen's cut-elimination theorem supplies the cut-free proof.
+
+**Wikipedia:** [Sequent calculus](https://en.wikipedia.org/wiki/Sequent_calculus), [Disjunction and existence properties](https://en.wikipedia.org/wiki/Disjunction_and_existence_properties). It says: “The resulting system is called LJ. It is sound and complete with respect to intuitionistic logic and admits a similar cut-elimination proof. This can be used in proving disjunction and existence properties.”
+
+**Sources:**
+
+- [Gentzen, G. (1935). Untersuchungen über das logische Schließen. I. Mathematische Zeitschrift 39, 176–210.](https://doi.org/10.1007/BF01201353)
+
+### Craig's trick pads axiom copies to make any c.e. theory decidably axiomatized
+
+**Remember:** Padding the nth axiom φ to φ ∧ ⋯ ∧ φ (n copies) turns any c.e. axiom list into a decidable axiom set.
+
+*True by definition.* Rank \#7998. MSC 03F40 (Gödel numberings and issues of incompleteness), 03D25. arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** Given a computable enumeration φ<sub>0</sub>, φ<sub>1</sub>, … of a theory's axioms, Craig's axiomatization replaces each φ<sub>n</sub> by its (n + 1)-fold conjunction φ<sub>n</sub> ∧ ⋯ ∧ φ<sub>n</sub>.
+
+**Problem.** Craig's theorem proves that every computably enumerable first-order theory has a logically equivalent primitive-recursive (even polynomial-time decidable) set of axioms.
+
+**How the definition helps.** Reading off the number of repeated conjuncts tells a verifier the exact stage n to run the enumerator, turning an unbounded search into a bounded check without changing logical consequences. The hard work is nothing beyond checking the tautological equivalence of φ<sub>n</sub> with its n-fold self-conjunction (our own).
+
+**Wikipedia:** [Craig's theorem](https://en.wikipedia.org/wiki/Craig%27s_theorem). It says: “In mathematical logic, Craig's theorem (also known as Craig's trick) states that any recursively enumerable set of well-formed formulas of a first-order language is recursively axiomatizable, and even primitively recursively axiomatizable, and even decidable in polynomial time.”
+
+**Sources:**
+
+- Craig, On axiomatizability within a system (1953)
+
 ### Defining well-foundedness by induction makes induction valid constructively
 
-**Remember:** A relation ≺ on S is well-founded when the only subset A of S containing x whenever all t ≺ x lie in A is S itself.
+**Remember:** Defining well-foundedness as having no proper inductive subset makes transfinite induction valid without LEM.
 
-*True by definition.* MSC 03F65 (Other constructive mathematics), 06A06. arXiv math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8761. MSC 03F65 (Other constructive mathematics), 06A06. arXiv math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A subset A of a set S is ≺-inductive if x is in A whenever every t ≺ x is in A. A relation ≺ on S is well-founded if the only ≺-inductive subset of S is S itself.
 
@@ -2007,11 +1561,47 @@
 
 - [Paul Taylor, Intuitionistic sets and ordinals, Journal of Symbolic Logic 61 (1996) 705–744](https://doi.org/10.2307/2275781)
 
-### The Lindenbaum–Tarski algebra turns complete theories into ultrafilters
+### Positive apartness replaces negated equality in constructive algebra and analysis
 
-**Remember:** The Lindenbaum–Tarski algebra of a theory T takes sentences up to T-provable equivalence with connectives as operations, forming a Boolean algebra classically.
+**Remember:** Axiomatizing positive apartness x \# y with cotransitivity lets constructive fields invert nonzero elements without LEM.
 
-*Makes the theorem clean to state or prove.* MSC 03G05 (Logical aspects of Boolean algebras), 06E05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8793. MSC 03F65 (Other constructive mathematics), 03F60. arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** An apartness relation \# on a set is irreflexive, symmetric, and cotransitive (if x \# y, then for every z either x \# z or y \# z), and tight if ¬(x \# y) implies x = y.
+
+**Problem.** Positive apartness makes multiplicative inverses, Dedekind real order, and Heyting fields work cleanly in constructive mathematics where negated equality ¬(x = y) is too weak.
+
+**How the definition helps.** Because x \# y carries positive witness data (such as a rational gap \|x − y\| &gt; 1/n), cotransitivity provides constructive case splits that classical ¬(x = y) cannot supply without excluded middle. The hard work is verifying that metric and algebraic constructions stay strongly extensional with respect to \# (our own).
+
+**Wikipedia:** [Apartness relation](https://en.wikipedia.org/wiki/Apartness_relation). It says: “In constructive mathematics, an apartness relation is a constructive form of inequality, and is often taken to be more basic than equality. An apartness relation is often written as \# to distinguish from the negation of equality (the denial inequality), which is weaker.”
+
+**Sources:**
+
+- Heyting, Intuitionism: An Introduction (1956)
+
+### Multiset sequents make reordering formulas need no exchange rule
+
+**Remember:** Treating sequent sides as multisets ignores order while keeping multiplicity, absorbing exchange automatically.
+
+*True by definition.* Rank \#10111. MSC 03F07 (Structure of proofs). arXiv math.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** Treat each side of a sequent as a multiset, a collection that keeps repetitions but ignores order.
+
+**Problem.** In the classical sequent calculus with multiset contexts, permuting either side does not change a sequent or its derivability.
+
+**How the definition helps.** A reordered sequent is then the very same sequent, so no exchange rule is needed. Our own comparison turns each multiset proof into a proof with ordered sequences by inserting swaps of adjacent formulas where a rule needs them.
+
+**Wikipedia:** [Sequent calculus](https://en.wikipedia.org/wiki/Sequent_calculus). It says: “A common simplification involves the use of multisets of formulas in the interpretation of the sequent, rather than sequences, eliminating the need for an explicit permutation rule.”
+
+**Sources:**
+
+- [Negri and von Plato (2001), Structural Proof Theory, Cambridge University Press](https://doi.org/10.1017/CBO9780511527340)
+
+### Lindenbaum–Tarski algebras turn complete theories into ultrafilters
+
+**Remember:** Quotienting sentences by provable equivalence yields a Boolean algebra whose ultrafilters are complete theories.
+
+*Makes the theorem clean to state or prove.* Rank \#609. MSC 03G05 (Logical aspects of Boolean algebras), 06E05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Lindenbaum–Tarski algebra of a theory T consists of the sentences up to provable equivalence in T, with the connectives as operations. For classical logic it is a Boolean algebra.
 
@@ -2023,647 +1613,120 @@
 
 **Sources:** none listed.
 
-### Hilbert's ε-operator gives quantifiers and choice from one axiom
+### Heyting implication by residuation forces distributivity automatically
 
-**Remember:** Hilbert's ε-operator assigns a term εx.P(x) to each property P(x) obeying P(a) → P(εx.P(x)): if anything satisfies P, then εx.P(x) does.
+**Remember:** Defining a → b as the greatest x with x ∧ a ≤ b makes a ∧ − a left adjoint, forcing distributivity for free.
 
-*True by definition.* MSC 03B10 (Classical first-order logic), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#618. MSC 03G10 (Logical aspects of lattices and related structures), 03G25, 18B35. arXiv math.LO, math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
-**Definition.** Hilbert's ε-operator gives a term εx.P(x) for each property P(x), with the ε-axiom P(a) → P(εx.P(x)). In words: if anything has the property, then the chosen term εx.P(x) has it.
+**Definition.** A Heyting algebra is a bounded lattice equipped with a binary operation a → b such that c ∧ a ≤ b if and only if c ≤ (a → b) for all elements a, b, c. Negation is defined by ¬a = (a → 0).
 
-**Problem.** With the ε-axiom, ∃x P(x) is equivalent to P(εx.P(x)). For any family (Aᵤ) of inhabited sets, u ↦ εx.(x ∈ Aᵤ) is a choice function.
+**Problem.** Every Heyting algebra is automatically a distributive lattice, and a propositional formula is intuitionistically provable if and only if it evaluates to 1 in every Heyting algebra.
 
-**How the definition helps.** If P has a witness, the ε-axiom gives P(εx.P(x)). Conversely, that term itself witnesses the existential statement (our own). Applying the same rule to membership in each inhabited Aᵤ gives the required choice function (our own).
+**How the definition helps.** The equivalence c ∧ a ≤ b ⇔ c ≤ (a → b) makes meeting with a a lower adjoint of a Galois connection, so it preserves all existing joins—giving distributivity immediately. The Lindenbaum algebra of intuitionistic logic is a Heyting algebra, making algebraic completeness direct (our own).
 
-**nLab:** [choice operator](https://ncatlab.org/nlab/show/choice+operator). It says: “This has the advantage of also allowing the existential and universal quantifiers to be constructed explicitly, since ∃x translates to P(ε<sub>x</sub>(P(x))).”
-
-**Sources:**
-
-- [David Hilbert, Über das Unendliche, Mathematische Annalen 95 (1926)](https://doi.org/10.1007/BF01206605)
-
-### Requiring unique existence makes extensions by definitions conservative
-
-**Remember:** An extension by definitions adds a symbol defined by an old-language formula, requiring the old theory to prove unique output for a function symbol.
-
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An extension by definitions adds a new symbol to a theory, with an axiom that defines it by a formula of the old language. For a function symbol, the old theory must prove that each input tuple has exactly one output satisfying the formula (our own).
-
-**Problem.** An extension by definitions proves no new sentences in the old language. In other words, it is a conservative extension.
-
-**How the definition helps.** Unique existence gives the new symbol exactly one interpretation in every model of the old theory (our own). So every old model expands to a model of the new theory, and by the completeness theorem no new old-language sentence becomes provable (our own). Without unique existence, adjoining a square root of 2 to field theory proves a new old-language sentence, that such a root exists (our own).
-
-**Wikipedia:** [Extension by definition](https://en.wikipedia.org/wiki/Extension_by_definition). It says: “The fact that T' is a conservative extension of T shows that the defining axiom of R cannot be used to prove new theorems.”
-
-**Sources:** none listed.
-
-### A higher inductive free group has its universal property by definition
-
-**Remember:** The higher inductive free group F(A) on a set A is freely generated by η : A → F(A), group operations, equality constructors for the group laws, and set truncation.
-
-*True by definition.* MSC 03B38 (Type theory), 20E05. arXiv math.LO, math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A higher inductive type is generated freely by constructors for its points and for equalities between its points (our own). For a set A, the type F(A) has point constructors η : A → F(A), multiplication, unit and inverse. It also has one equality constructor for each group law, and one that makes F(A) a set.
-
-**Problem.** F(A) is the free group on A. For each set-level group G, restriction to generators identifies homomorphisms F(A) → G with functions A → G.
-
-**How the definition helps.** A map out of F(A) needs only an image for each constructor, and a set-level group G supplies all of them: its operations, its laws and its being a set (our own). So every function A → G extends to a homomorphism, and induction makes the extension unique (our own).
-
-**Paper or page:** [HoTT Book: Hits](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Hits](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “F(A) is the free group on A. In other words, for any (set) group G, composition with η : A → F(A) determines an equivalence”
+**Wikipedia:** [Heyting algebra](https://en.wikipedia.org/wiki/Heyting_algebra). It says: “The distributive law is sometimes stated as an axiom, but in fact it follows from the existence of relative pseudo-complements. The reason is that, being the lower adjoint of a Galois connection, ∧ preserves all existing suprema.”
 
 **Sources:**
 
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
+- Heyting, A. (1930). Die formalen Regeln der intuitionistischen Logik. Sitzungsber. Preuss. Akad. Wiss.
+- Rasiowa, H. &amp; Sikorski, R. (1963). The Mathematics of Metamathematics. PWN.
 
-### A type is n-connected exactly when its maps into n-types are constant
+### Microcontinuity turns ε-δ continuity and uniform continuity into halo preservation
 
-**Remember:** A type is n-connected when its n-truncation is contractible, where the n-truncation is the universal n-type receiving maps from it.
+**Remember:** Requiring x ≈ a ⇒ f(x) ≈ f(a) characterizes continuity at standard points and uniform continuity across all hyperreals.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55P60. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4450. MSC 03H05 (Nonstandard models in mathematics), 26E35, 54J05. arXiv math.LO, math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A type A is n-connected if its n-truncation is contractible, that is, equivalent to a one-point type. The n-truncation of A is the n-type through which every map from A to an n-type factors uniquely. An n-type is a type with no nontrivial paths above dimension n (our own).
+**Definition.** An internal function f is microcontinuous (S-continuous) at a if x ≈ a implies f(x) ≈ f(a), i.e. f maps the halo of a into the halo of f(a).
 
-**Problem.** A type A is n-connected exactly when, for every n-type B, the constant-function map B → (A → B) is an equivalence.
+**Problem.** Robinson's theorem shows a standard real function is continuous at c iff \*f is microcontinuous at c, and uniformly continuous on A iff \*f is microcontinuous at every point of \*A, making Heine–Cantor one line.
 
-**How the definition helps.** Maps from A to an n-type B are maps from the truncation, and a contractible truncation is a point, so these maps are constant (our own). Conversely, take B to be the truncation: its identity map is then constant, which gives a contraction (our own).
+**How the definition helps.** Quantifier alternation (∀ε ∃δ) collapses into a single implication on infinitesimals, so compactness (every hyperreal in \*\[a, b\] lies in a standard halo) makes pointwise and uniform continuity identical on \[a, b\]. The hard work is proving the transfer equivalence between microcontinuity and ε-δ continuity (our own).
 
-**Paper or page:** [HoTT Book: Hlevels](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Hlevels](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “A type A is n-connected if and only if the map λb.λa.b : B → (A → B) is an equivalence for every n-type B. In other words, “every map from A to an n-type is constant”.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
-
-### An interval type with definitional computation rules proves function extensionality
-
-**Remember:** The interval type is generated by endpoints 0, 1 and a path s between them, whose recursion rule sends s to any path p and maps 0 and 1 to p's endpoints judgmentally.
-
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The interval type is generated by two points 0 and 1 and a path s between them. Its recursion rule gives, for each path p from b to c in a type, a function from the interval that sends s to p. This function sends 0 to b and 1 to c judgmentally, that is, by computation and not only up to a path.
-
-**Problem.** In type theory with this interval and the η-rule for functions, pointwise equal functions are equal. The η-rule says that f and x ↦ f(x) are the same by computation.
-
-**How the definition helps.** A pointwise equality gives, for each x, a path from f(x) to g(x), and so a function hₓ from the interval (our own). By computation, hₓ(0) is f(x) and hₓ(1) is g(x) (our own). Applying i ↦ (x ↦ hₓ(i)) to s gives a path from x ↦ f(x) to x ↦ g(x) (our own). The η-rule identifies these endpoints with f and g (our own).
-
-**nLab:** [function extensionality](https://ncatlab.org/nlab/show/function+extensionality), [cubical type theory](https://ncatlab.org/nlab/show/cubical+type+theory). It says: “Postulating an interval type with judgmental computation rules for the point constructors of the interval type implies function extensionality.”
+**Wikipedia:** [Microcontinuity](https://en.wikipedia.org/wiki/Microcontinuity). It says: “In nonstandard analysis, a discipline within classical mathematics, microcontinuity (or S-continuity) of an internal function f at a point a is defined as follows: for all x infinitely close to a, the value f(x) is infinitely close to f(a). ... f is microcontinuous at c∈ℝ if and only if f(hal(c))⊆hal(f(c))”
 
 **Sources:**
 
-- [Mike Shulman, An interval type implies function extensionality, Homotopy Type Theory blog (4 April 2011)](https://homotopytypetheory.org/2011/04/04/an-interval-type-implies-function-extensionality/)
-- [Cyril Cohen, Thierry Coquand, Simon Huber, Anders Mörtberg, Cubical Type Theory: a constructive interpretation of the univalence axiom, TYPES 2015, LIPIcs 69 (2018); arXiv:1611.02108](https://arxiv.org/abs/1611.02108)
+- Robinson, Non-standard Analysis (1966)
 
-### Contractible fibres make equivalence in type theory a mere proposition
+### Nonstandard models of arithmetic split into ℕ plus densely ordered ℤ-blocks
 
-**Remember:** A function f is an equivalence when every fiber of pairs (x, p) with p from f(x) to y is contractible, having a center with a path to every point.
+**Remember:** Any model of first-order PA starts with an initial copy of ℕ; nonstandard elements partition into ℤ-chains ordered like ℚ.
 
-*True by definition.* MSC 03B38 (Type theory), 55U35. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#5429. MSC 03H15 (Nonstandard models of arithmetic), 03C62. arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** The fiber of a function f over y is the type of pairs (x, p) with p a path from f(x) to y. A type is contractible if it has a center with a path to every point. A function is an equivalence if all its fibers are contractible.
+**Definition.** A nonstandard model of first-order Peano arithmetic is a model of PA containing elements strictly above the standard initial segment 0, 1, 2, … .
 
-**Problem.** With function extensionality, the type asserting that a function is an equivalence is a mere proposition. Any two witnesses are equal.
+**Problem.** Every countable nonstandard model of PA has exact order type ℕ + ℤ × ℚ, revealing why first-order Peano arithmetic is non-categorical and anchoring independence proofs via cuts.
 
-**How the definition helps.** Being an equivalence is a product, over all y, of contractibility of a fiber (our own). Contractibility of one type is a mere proposition, and function extensionality makes a product of mere propositions a mere proposition (our own).
+**How the definition helps.** Equivalence under finite difference groups nonstandard elements into copies of ℤ, while divisibility by 2 and arithmetic averages force those blocks to have no endpoints and be dense between any two. The hard work is using Cantor's back-and-forth theorem to identify the block order with ℚ (our own).
 
-**Paper or page:** [Equivalences, Lemma 5.3](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [Logic, Lemma 12.3](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [Equivalences, Theorem 2.3](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “For any f, the type isContr(f) is a mere proposition.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Chapter 4](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
-
-### Contractible-fiber equivalences make pullbacks of equivalences into equivalences
-
-**Remember:** A map f is an equivalence when every fiber at y, the type of pairs (x, p) with p a path from f(x) to y, has a center with a path to every point.
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** The fiber of f at y consists of pairs (x, p) with p a path from f(x) to y. A map is an equivalence if each fiber has a center with a path to every point.
-
-**Problem.** Pulling back an equivalence along any function gives an equivalence. Here a pullback keeps the path that witnesses agreement, as a homotopy pullback does.
-
-**How the definition helps.** The fiber of the pullback along g at z is equivalent to the original fiber at g(z) (our own). Transport its center and contraction across this equivalence to contract the new fiber (our own).
-
-**nLab:** [equivalence of types](https://ncatlab.org/nlab/show/equivalence+of+types). It says: “if all its pre-images are essentially unique, namely if all its fiber types are contractible types.”
+**Wikipedia:** [Non-standard model of arithmetic](https://en.wikipedia.org/wiki/Non-standard_model_of_arithmetic). It says: “The elements of any model of Peano arithmetic are linearly ordered and possess an initial segment isomorphic to the standard natural numbers. A non-standard model is one that has additional elements outside this initial segment.”
 
 **Sources:**
 
-- [Univalent Foundations Program (2013), Homotopy Type Theory — Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/)
+- Kaye, Models of Peano Arithmetic (1991)
 
-### Cubical paths make the action of a composite function compute strictly
+### A constant above every numeral yields nonstandard arithmetic
 
-**Remember:** A cubical path from x to y is an interval function with endpoints x and y, and a function f acts on a path p by sending it to i ↦ f(p(i)).
+**Remember:** Adding c &gt; 0, c &gt; 1, c &gt; 2, … to true arithmetic is finitely satisfiable, so compactness yields a nonstandard model.
 
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8028. MSC 03H15 (Nonstandard models of arithmetic), 03C62. arXiv math.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** A cubical path from x to y is an interval function with endpoints x and y. A function f sends a path p to the path i ↦ f(p(i)) (our own).
+**Definition.** True arithmetic is the set of all first-order sentences true in ℕ. The extended theory adds a fresh constant c and the sentences c &gt; 0, c &gt; 1, c &gt; 2, and so on.
 
-**Problem.** Applying g ∘ f to a cubical path gives, by computation alone, the same path as applying f and then g.
+**Problem.** Some countable model satisfies all of true arithmetic but is not isomorphic to the natural numbers.
 
-**How the definition helps.** Both actions compute to i ↦ g(f(p(i))), so their paths agree by computation (our own).
+**How the definition helps.** Every finite part of the extended theory holds in ℕ with c a large number, so compactness gives a model (our own argument). The downward Löwenheim–Skolem theorem makes the model countable. In that model c lies above every numeral, so no isomorphism with ℕ exists.
 
-**nLab:** [cubical type theory](https://ncatlab.org/nlab/show/cubical+type+theory), [cubical path type](https://ncatlab.org/nlab/show/cubical+path+type). It says: “maps out of an interval primitive is used to define cubical path types, rather than the inductive family of Martin-Löf identity types”
-
-**Sources:**
-
-- [Cohen, Coquand, Huber and Mörtberg (2018), Cubical Type Theory — a constructive interpretation of the univalence axiom, TYPES 2015, LIPIcs 69](https://doi.org/10.4230/LIPIcs.TYPES.2015.5)
-
-### Define equivalences so that being an equivalence is a property
-
-**Remember:** A function f is an equivalence when every fiber (x, p) with p from f(x) to y is contractible, or equivalently when f has separate left and right homotopy inverses.
-
-*Rules out counterexamples.* MSC 03B38 (Type theory). arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** A function f is an equivalence if every fiber of f is contractible, that is, has a center with a path to every point. The fiber over y is the type of pairs (x, p) with p a path from f(x) to y. Equivalently, f is bi-invertible: it has a left inverse and a separate right inverse, each up to homotopy.
-
-**Problem.** With either definition and function extensionality, the type of proofs that f is an equivalence is a mere proposition. That is, any two such proofs are equal, so two equivalences with equal underlying functions are equal.
-
-**How the definition helps.** Contractibility of each fiber is a mere proposition, and function extensionality keeps this for the whole family of fibers (our own). The type of bi-invertibility data is equivalent to it (our own). The naive definition, one inverse with two homotopies, fails: it can carry extra loop data, as for the identity on the circle (our own).
-
-**nLab:** [equivalence of types](https://ncatlab.org/nlab/show/equivalence+of+types). It says: “Moreover, at least if we assume function extensionality, the evident types of "homotopy isomorphisms" and of functions with contractible fibers are equivalent and are h-propositions.”
+**Paper or page:** [Model Theory: Basics](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “There are non-standard enumerable models of true arithmetic.”
 
 **Sources:**
 
-- [Vladimir Voevodsky, Univalent Foundations Project (2010), a modified version of an NSF grant application, p. 8 and p. 10](http://www.math.ias.edu/~vladimir/Site3/Univalent_Foundations_files/univalent_foundations_project.pdf)
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study (2013)](https://homotopytypetheory.org/book/)
+- [Herbert B. Enderton, A Mathematical Introduction to Logic, 2nd ed. (2001), Section 2.6](https://www.cs.mcgill.ca/~akroit/math/logic/Enderton%20A%20Mathematical%20Introduction%20to%20Logic.pdf)
 
-### Defining syntax as trees gives structural induction for free
+### Craig's trick turns any c.e. observational theory into a computable axiom set
 
-**Remember:** Raw terms over a signature form the inductive family generated by variables and operator constructors that take subterms and bind the specified variables.
+**Remember:** Replacing the n-th enumerated theorem φₙ by an n-fold conjunction makes membership in the axiom set decidable.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03B40. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4651. MSC 03A10 (Logic in the philosophy of science), 03B30. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
-**Definition.** For a fixed signature, raw terms form the inductive family generated by variables and one constructor per operator. Each constructor takes the subterms and binds the variables specified by its operator (our own).
+**Definition.** Given a computable enumeration φ₁, φ₂, … of a recursively enumerable set of first-order sentences (such as the observational consequences of a theory), Craig's axiom set replaces each φₙ by the n-fold conjunction φₙ ∧ φₙ ∧ ⋯ ∧ φₙ.
 
-**Problem.** Raw terms satisfy an induction and a recursion principle over their constructors, and each term can be read in only one way.
+**Problem.** Craig's theorem: every recursively enumerable first-order theory has a primitive-recursive (and even polynomial-time decidable) set of axioms with the exact same deductive closure.
 
-**How the definition helps.** The inductive family supplies structural induction and recursion. Distinct constructors have disjoint images, and each constructor determines its arguments, giving unique readability of the tree (our own).
+**How the definition helps.** To test whether a formula ψ is in Craig's axiom set, count how many identical conjuncts k it has and run the enumerator for k steps to check if φₖ matches the conjunct (our own). Since a k-fold conjunction is logically equivalent to φₖ, the deductive consequences are unchanged while the theoretical vocabulary disappears.
 
-**nLab:** [Initiality Project - Raw Syntax](https://ncatlab.org/nlab/show/Initiality+Project+-+Raw+Syntax). It says: “This way we obtain automatically an induction principle for defining functions by recursion and proving theorems by induction over the set of terms, which in the strings-of-symbols approach one has to prove by hand.”
-
-**Sources:**
-
-- [Robert Harper, Practical Foundations for Programming Languages, 2nd ed., Cambridge University Press, 2016](https://doi.org/10.1017/CBO9781316576892)
-
-### Defining the cofiber by constructors makes its maps out classify nullhomotopies
-
-**Remember:** The cofiber of f : A → B is freely generated by a point for every b ∈ B, one new basepoint, and a path from f(a) to the basepoint for each a ∈ A.
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55U35. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** The cofiber of f : A → B is the type freely generated by a point for each b ∈ B and one new basepoint (our own). It also has a path from f(a) to the basepoint for each a ∈ A (our own).
-
-**Problem.** Pointed maps from the cofiber into a pointed type Y correspond to maps g from B to Y with a specified homotopy. That homotopy takes g ∘ f to the constant map at the basepoint of Y.
-
-**How the definition helps.** A map out of the cofiber is fixed by where each constructor goes (our own). For a pointed map, the points of B give g, the new basepoint goes to the basepoint of Y, and the paths give the homotopy (our own).
-
-**nLab:** [cofiber type](https://ncatlab.org/nlab/show/cofiber+type). It says: “the cofiber type takes the image of the function f:A → B and makes it contractible”
+**Wikipedia:** [Craig's theorem](https://en.wikipedia.org/wiki/Craig%27s_theorem). It says: “In mathematical logic, Craig's theorem (also known as Craig's trick) states that any recursively enumerable set of well-formed formulas of a first-order language is recursively axiomatizable, and even primitively recursively axiomatizable, and even decidable in polynomial time.”
 
 **Sources:**
 
-- [Univalent Foundations Program (2013), Homotopy Type Theory — Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/)
+- Craig, On Axiomatizability Within a System (1953)
 
-### Defining the smash product as a pushout gives its maps out directly
+### Predicative stratification avoids circular definitions up to ordinal Γ₀
 
-**Remember:** The smash product of pointed types A and B is the pushout gluing A × B to a point along the wedge A ∨ B, the two axes through the basepoints.
+**Remember:** Forbidding a definition to quantify over sets containing itself builds a ramified hierarchy capped at Γ₀.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55U35. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#8199. MSC 03A05 (Philosophical and critical aspects of logic and foundations), 03F15. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** The wedge A ∨ B of pointed types A and B is the two axes through the basepoints inside A × B (our own). The smash product is the pushout that glues A × B to a single point along the wedge (our own).
+**Definition.** A definition is impredicative if it quantifies over a totality containing the object being defined; predicative mathematics stratifies sets into levels indexed by ordinals so each level only quantifies over strictly earlier levels.
 
-**Problem.** Pointed maps from the smash product into a pointed type correspond to maps from A × B with a specified homotopy. That homotopy runs, on the wedge, from the map to the constant map at the basepoint.
+**Problem.** Predicative analysis avoids Russell-type circularity and admits a sharp proof-theoretic boundary: the Feferman–Schütte ordinal Γ₀ is the least ordinal not autonomously reachable by predicative iteration.
 
-**How the definition helps.** A map out of a pushout is a map on each piece with a homotopy on the shared part (our own). Pointedness sends the collapsed point to the target basepoint, leaving a map on A × B and a homotopy on the wedge to the constant map (our own).
+**How the definition helps.** Stratification makes membership well-founded along previously built layers, blocking self-referential paradoxes directly (our own). The hard proof-theoretic work of Feferman and Schütte determines Γ₀ as the exact autonomous closure limit of ramified analysis (our own).
 
-**nLab:** [smash product type](https://ncatlab.org/nlab/show/smash+product+type). It says: “The smash product type of two pointed types A,B can be defined as the pushout type of the span”
-
-**Sources:**
-
-- [Univalent Foundations Program (2013), Homotopy Type Theory — Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/)
-
-### Defining unique existence as contractibility makes unique choice provable
-
-**Remember:** Unique existence of x with P(x) means the type of witness pairs (x, p) is contractible, having a center with a path to every point.
-
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** Unique existence of x with P(x) means that the type of pairs (x, p), with p a witness of P(x), is contractible (our own). A type is contractible if it has a center with a path to each point (our own).
-
-**Problem.** Assume function extensionality in Martin-Löf type theory. If for each a there is unique existence of y ∈ B(a) with R(a, y), then some function f satisfies R(a, f(a)) for every a.
-
-**How the definition helps.** Contractibility hands over its center, so at each a set f(a) to the first component of the center (our own). The second component witnesses R(a, f(a)) (our own).
-
-**nLab:** [principle of unique choice](https://ncatlab.org/nlab/show/principle+of+unique+choice). It says: “Whether unique choice is provable or not depends mostly on what notion of proposition is used. It is not provable using the primitive notion of proposition in OTT or Rocq.”
+**Wikipedia:** [Impredicativity](https://en.wikipedia.org/wiki/Impredicativity), [Feferman–Schütte ordinal](https://en.wikipedia.org/wiki/Feferman%E2%80%93Sch%C3%BCtte_ordinal). It says: “Roughly speaking, a definition is impredicative if it invokes (mentions or quantifies over) the set being defined, or (more commonly) another set that contains the thing being defined.”
 
 **Sources:**
 
-- [Martín Hötzel Escardó, Introduction to Univalent Foundations of Mathematics with Agda (2019), arXiv:1911.00580](https://arxiv.org/abs/1911.00580)
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study (2013)](https://homotopytypetheory.org/book/)
-
-### Embeddings, not injections, make surjective maps of types into equivalences
-
-**Remember:** A map f is an embedding when it sends paths x = y to paths f(x) = f(y) by an equivalence, and surjective when every fiber is merely inhabited.
-
-*Rules out counterexamples.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** A map f is an embedding if, for all x and y, it induces an equivalence from paths x = y to paths f(x) = f(y) (our own). It is surjective if every fiber is merely inhabited, meaning nonempty with no chosen element (our own). It is injective if f(x) = f(y) implies x = y (our own).
-
-**Problem.** In homotopy type theory, a function between types is an equivalence exactly when it is surjective and an embedding. For sets this is the classical rule that a bijection is an injective surjection.
-
-**How the definition helps.** The fibers of an embedding are mere propositions, types in which any two elements are equal (our own). A merely inhabited mere proposition is contractible, so a surjective embedding has contractible fibers and is an equivalence, and conversely (our own). Injective is too weak: under univalence, the map from one point into the type of two-element sets, picking the booleans, is injective and surjective (our own). It is no embedding, because the swap of the booleans is a nontrivial loop at the image (our own).
-
-**nLab:** [embedding of types](https://ncatlab.org/nlab/show/embedding+of+types). It says: “The analogue in dependent type theory of the concept of injection in set theory, embedding of topological spaces in topology, and embedding in category theory.”
-
-**Paper or page:** [HoTT Book: Equivalences](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “A function f : A → B is an equivalence if and only if it is both surjective and an embedding.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
-
-### Excluded middle for mere propositions is consistent with univalence
-
-**Remember:** A type P is a mere proposition when every pair of elements of P has a path between them.
-
-*Rules out counterexamples.* MSC 03B38 (Type theory), 03F25. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A type P is a mere proposition if every pair of elements of P admits a path between them.
-
-**Problem.** Excluded middle restricted to mere propositions is consistent with univalent type theory relative to the classical assumptions of its simplicial set model.
-
-**How the definition helps.** Any two elements of a mere proposition are equal, so deciding it chooses nothing that a symmetry could move (our own). Excluded middle for all types would choose an element of every nonempty type, and univalence forces the choice to respect equivalences (our own). For the booleans, the chosen element would be fixed by the swap, which is impossible (our own). The simplicial set model, built in classical set theory, satisfies univalence and the restricted principle (our own).
-
-**nLab:** [mere proposition](https://ncatlab.org/nlab/show/mere+proposition). It says: “the PAT version of excluded middle contradicts the univalence axiom, whereas the mere-propositional version does not”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study, 2013](https://homotopytypetheory.org/book/)
-
-### Higher inductive quotients map out by definition, and effectiveness becomes the theorem
-
-**Remember:** For a proposition-valued relation R on A, the set-quotient A/R is freely generated as a set by points q(a) for a ∈ A and paths from q(a) to q(b) per witness of R(a, b).
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 18A32. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** For a proposition-valued relation R on A, the set-quotient A/R is freely generated as a set by points q(a) for all a ∈ A. For each witness of R(a, b), it has a path from q(a) to q(b) (our own).
-
-**Problem.** Maps from A/R to a set correspond to maps from A that respect R. For an equivalence relation R, the quotient is effective: q(a) = q(b) holds exactly when R(a, b).
-
-**How the definition helps.** Recursion out of the quotient asks for an image of each point and of each path, which is exactly a map into a set that respects R (our own). For effectiveness, quotient induction and propositional univalence extend R(a, –) to a proposition on classes, and transporting reflexivity along q(a) = q(b) gives R(a, b) (our own). The path constructor gives the converse (our own).
-
-**Paper or page:** [HoTT Book: Set Math](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Hits](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “Equivalence relations are effective and there is an equivalence A/R ≃ A⫽R.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
-
-### Homotopy-initial algebras make inductive types unique as elements, not just isomorphic
-
-**Remember:** An ℕ-algebra is a type with a point and a self-map, and is homotopy-initial when the type of structure-preserving maps to any ℕ-algebra is contractible.
-
-*Makes the theorem clean to state or prove.* MSC 03B38 (Type theory), 18C15. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** An ℕ-algebra is a type with a point and a map to itself. It is homotopy-initial if, for every ℕ-algebra, the type of structure-preserving maps to that algebra is contractible. So there is one such map, unique up to a path (our own).
-
-**Problem.** In univalent type theory, any two homotopy-initial ℕ-algebras are equal. So the type of homotopy-initial ℕ-algebras is a mere proposition, a type whose elements are all equal.
-
-**How the definition helps.** Contractibility gives maps both ways between two homotopy-initial ℕ-algebras, and it identifies their composites with the identity maps (our own). So the two algebras are equivalent, and univalence makes equivalent algebras equal (our own).
-
-**Paper or page:** [HoTT Book: Induction](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Induction](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “Any two h-initial ℕ-algebras are equal. Thus, the type of h-initial ℕ-algebras is a mere proposition.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
-- [Steve Awodey, Nicola Gambino, Kristina Sojakova, Inductive Types in Homotopy Type Theory, 27th Annual IEEE Symposium on Logic in Computer Science (2012)](https://doi.org/10.1109/lics.2012.21)
-- [Steve Awodey, Nicola Gambino, Kristina Sojakova, Homotopy-Initial Algebras in Type Theory, Journal of the ACM (2017)](https://doi.org/10.1145/3006383)
-
-### Identity systems reduce describing equality in a type to one contractibility check
-
-**Remember:** An identity system (R, r₀) extends values at (a₀, r₀) of families over (b, r) to sections up to a path; contractible means a center with a path to every point.
-
-*Makes the theorem clean to state or prove.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** Let r₀ be an element of R(a₀), for a family R of types over A. Call (R, r₀) an identity system if each value at (a₀, r₀) of a family over the pairs (b, r) extends to a section, up to a path (our own). A type is contractible if it has a center with a path to every point (our own).
-
-**Problem.** A pair (R, r₀) is an identity system exactly when the type of pairs (b, r), with r in R(b), is contractible. Equivalently, for every b, the map from a₀ = b to R(b) that sends reflexivity to r₀ is an equivalence.
-
-**How the definition helps.** A type with a chosen point is contractible exactly when values at that point extend to sections (our own). So the definition says that the pairs (b, r) form a contractible type. The pairs (b, p), with p a path from a₀ to b, also form a contractible type, with center (a₀, reflexivity) (our own). So the maps from a₀ = b to R(b) are all equivalences exactly when the type of pairs (b, r) is contractible (our own).
-
-**nLab:** [identity system](https://ncatlab.org/nlab/show/identity+system). It says: “Identity systems are very useful in characterizing the extensionality principle of types such as function types, dependent function types, and Tarski universes.”
-
-**Paper or page:** [HoTT Book: Induction](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Homotopy](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “For a pointed predicate (R, r₀) over (A, a₀), the following are logically equivalent. (R, r₀) is an identity system at a₀. … The type ∑ b:A R(b) is contractible.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
-
-### In type theory, the axiom of choice is a theorem
-
-**Remember:** An untruncated existential witness for R(x, y) pairs y with a proof of R(x, y), and a dependent function witnessing it assigns such a pair to each x.
-
-*True by definition.* MSC 03B38 (Type theory), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** An untruncated existential witness for R(x, y) is a pair consisting of y and a proof of R(x, y). A dependent function witnessing this existence for every x assigns such a pair to each x (our own).
-
-**Problem.** Given g assigning each x ∈ A a pair (y, r) with y ∈ B and r witnessing R(x, y), a choice function exists. It assigns f(x) ∈ B with a witness of R(x, f(x)) for every x.
-
-**How the definition helps.** Set f(x) to the first component of g(x) (our own). Its second component then has exactly the required type R(x, f(x)) (our own).
-
-**nLab:** [type theoretic axiom of choice](https://ncatlab.org/nlab/show/type+theoretic+axiom+of+choice), [axiom of choice](https://ncatlab.org/nlab/show/axiom+of+choice). It says: “Despite its name, the type theoretic axiom of choice is provable in dependent type theory from the inference rules of dependent product types, dependent sum types, and identity types”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study (2013)](https://homotopytypetheory.org/book/)
-
-### Integers generated by zero and an equivalence give recursion directly
-
-**Remember:** The integers ℤ are inductively generated by 0 and an equivalence s : ℤ → ℤ, and maps out of ℤ specify an image of 0 and a target equivalence.
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** Present ℤ as the inductive type generated by 0 and an equivalence s : ℤ → ℤ, an invertible successor. To map out of it, one gives an image of 0 and an equivalence of the target.
-
-**Problem.** For any set with a bijection and a chosen point, exactly one map from ℤ sends 0 to the point and commutes with the successor.
-
-**How the definition helps.** Existence is the defining rule, and uniqueness follows by one induction, so no case analysis is needed. In our own comparison, the usual integers need the bijection on positive numbers, its inverse on negative ones, and a separate check at 0.
-
-**nLab:** [integers type](https://ncatlab.org/nlab/show/integers+type). It says: “the integers type is the inductive type generated by an element and an equivalence of types”
-
-**Sources:** none listed.
-
-### Leaving inductive types out of LF makes binder encodings adequate
-
-**Remember:** LF has function types without inductive types or case analysis, and encodes untyped lambda terms by a type tm with constants for application and abstraction over tm → tm.
-
-*Rules out counterexamples.* MSC 03B38 (Type theory), 03B40, 18C50. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** LF is a typed lambda calculus with function types but no inductive types and no case analysis (our own). The LF encoding of untyped lambda terms has a base type tm and two constants (our own). Application takes two terms, and abstraction takes a function tm → tm (our own).
-
-**Problem.** In contexts of term variables, untyped lambda terms up to renaming bound variables correspond bijectively to canonical LF terms of type tm. Canonical means in normal form, and the correspondence respects substitution.
-
-**How the definition helps.** Without case analysis, an LF function tm → tm cannot inspect its argument, so it can only substitute the argument into a fixed term (our own). So a canonical LF term of type tm is a variable, an application, or an abstraction of a canonical body with one more variable (our own). Induction on canonical forms recovers each lambda term, and LF substitution implements its substitution (our own). With inductive types, a function could branch on the form of its argument and so encode no lambda term (our own).
-
-**nLab:** [logical framework](https://ncatlab.org/nlab/show/logical+framework). It says: “In fact, this weakness is essential in order to guarantee "adequacy" of the HOAS encoding.”
-
-**Sources:**
-
-- [Robert Harper, Furio Honsell, Gordon Plotkin, A framework for defining logics, Journal of the ACM 40(1) (1993) 143–184](https://doi.org/10.1145/138027.138060)
-
-### Numbers as sizes of finite types make disjoint sums add sizes
-
-**Remember:** A finite type is equivalent to {1, …, n} with no chosen equivalence, its cardinality \[A\] is its class in the set truncation, and \[A\] + \[B\] = \[A + B\].
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** A finite type is a type equivalent to {1, …, n} for some natural number n, with no equivalence chosen. The cardinality \[A\] of a finite type A is its class in the set truncation of the type of finite types, which identifies equivalent types (our own). The sum of two classes is defined as the class of the disjoint sum: \[A\] + \[B\] = \[A + B\] (our own).
-
-**Problem.** The cardinality of a disjoint sum of finite types is the sum of their cardinalities.
-
-**How the definition helps.** The sum of cardinalities is defined on classes by the disjoint sum, so \[A\] + \[B\] = \[A + B\] holds by definition (our own). The right side is the cardinality of the disjoint sum A + B (our own).
-
-**nLab:** [type of finite types](https://ncatlab.org/nlab/show/type+of+finite+types). It says: “The arithmetic operations and order relations on the natural numbers type can be defined by induction on set truncation”
-
-**Sources:** none listed.
-
-### Parametric polymorphism gives theorems for free
-
-**Remember:** A family f₍A,B₎ : A × B → A is parametric if, for any relations R between A, C and S between B, D, a R c and b S d make f₍A,B₎(a, b) and f₍C,D₎(c, d) R-related.
-
-*True by definition.* MSC 03B38 (Type theory), 03B40, 68N18. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** Let f be a family of maps f₍A,B₎ : A × B → A, one for each pair of sets A and B. Take any relation R between sets A and C and any relation S between sets B and D. The family is parametric if, whenever a R c and b S d, the outputs f₍A,B₎(a, b) and f₍C,D₎(c, d) are R-related (our own).
-
-**Problem.** Every parametric family f satisfies α ∘ f₍A,B₎ = f₍C,D₎ ∘ (α × β) for all functions α : A → C and β : B → D. Every closed term of type ∀A B. A × B → A in System F, the polymorphic lambda calculus, gives a parametric family.
-
-**How the definition helps.** Take the graphs of α and β as the relations R and S: then the outputs lie in the graph of α, which is the stated equation (our own). Reynolds' abstraction theorem makes every closed System F term parametric.
-
-**nLab:** [polymorphism](https://ncatlab.org/nlab/show/polymorphism). It says: “In type systems with parametric polymorphism, such as System F, there is a family of proofs for every polymorphic type signature which each give an algebraic law for any function with that signature.”
-
-**Sources:**
-
-- [P. Wadler, Theorems for free!, Proceedings of FPCA 1989, ACM](https://doi.org/10.1145/99370.99404)
-
-### Propositional truncation is localization at the map from booleans to unit
-
-**Remember:** T is local for 𝟚 → 𝟙 when T → T × T is an equivalence, and the localization \[A\] is a local type with a map from A through which maps to local types factor uniquely.
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 18N55. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A type T is local for 𝟚 → 𝟙, the map from the booleans to a point, if its diagonal T → T × T is an equivalence (our own). The localization \[A\] of a type A is a local type with a map from A (our own). Every map from A to a local type factors uniquely through this map (our own).
-
-**Problem.** \[A\] is a proposition, and maps \[A\] → P to any proposition P correspond to maps A → P. Here a proposition is a type in which any two points are equal.
-
-**How the definition helps.** A diagonal map T → T × T is an equivalence exactly when any two points of T are equal, so the local types are exactly the propositions (our own). So \[A\] is a proposition, and its factoring rule is the stated correspondence for every proposition P (our own).
-
-**nLab:** [bracket type](https://ncatlab.org/nlab/show/bracket+type), [n-truncation modality](https://ncatlab.org/nlab/show/n-truncation+modality). It says: “By definition, the type of functions (𝟙 → \[A\]) → (𝟚 → \[A\]) is an equivalence of types.”
-
-**Sources:**
-
-- [E. Rijke, M. Shulman, B. Spitters, Modalities in homotopy type theory, Logical Methods in Computer Science 16 (2020), arXiv:1706.07526](https://arxiv.org/abs/1706.07526)
-
-### Relational parametricity makes Church-encoded pairs correspond exactly to ordinary pairs
-
-**Remember:** A Church pair P for sets A, B gives P(h) ∈ R for every h : A × B → R, and is parametric if pointwise related maps give related outputs for any relation between targets.
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A Church pair P for sets A and B gives an element P(h) of R for every set R and every map h : A × B → R. It is parametric if, for every relation between target sets, pointwise related maps give related outputs (our own).
-
-**Problem.** Every parametric Church pair is evaluation at one unique pair in A × B.
-
-**How the definition helps.** Let p be P applied to the identity map of A × B (our own). For each h, the identity and h are pointwise related by the graph of h, so parametricity gives P(h) = h(p) (our own). Evaluating at the identity forces p to be unique (our own).
-
-**Wikipedia:** [Parametricity](https://en.wikipedia.org/wiki/Parametricity). It says: “Parametricity is the abstract property enjoyed by the uniformly acting families”
-
-**Sources:**
-
-- [John C. Reynolds, Types, abstraction, and parametric polymorphism](https://people.mpi-sws.org/~dreyer/tor/papers/reynolds.pdf)
-
-### Relational parametricity makes every polymorphic function from X to X the identity
-
-**Remember:** A family of maps Fₓ : X → X is parametric if, for every relation R between sets X and Y, R-related inputs x and y give R-related outputs Fₓ(x) and Fᵧ(y).
-
-*True by definition.* MSC 03B38 (Type theory), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A family F of maps Fₓ : X → X, one for every set X, is parametric if, for every relation R between sets X and Y, R-related inputs x and y give R-related outputs Fₓ(x) and Fᵧ(y) (our own).
-
-**Problem.** Every parametric family F is the identity on each set.
-
-**How the definition helps.** For each x ∈ X, use the relation {(x, x)} on X (our own). Preservation forces (Fₓ(x), Fₓ(x)) into that singleton, hence Fₓ(x) = x (our own).
-
-**Wikipedia:** [Parametricity](https://en.wikipedia.org/wiki/Parametricity). It says: “parametricity is an abstract uniformity property enjoyed by parametrically polymorphic functions, which captures the intuition that all instances of a polymorphic function act the same way.”
-
-**Sources:**
-
-- [John C. Reynolds, Types, abstraction, and parametric polymorphism](https://people.mpi-sws.org/~dreyer/tor/papers/reynolds.pdf)
-
-### Relational parametricity makes uniform iterators exactly the Church numerals
-
-**Remember:** A family F taking each endomorphism f of X to Fₓ(f) on X is parametric if Fₓ(f) and Fᵧ(g) preserve every relation R between their sets that f and g preserve.
-
-*True by definition.* MSC 03B38 (Type theory), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A family F sends each endomorphism f of a set X to an endomorphism Fₓ(f) of X. It is parametric if, whenever f and g preserve a relation R between their sets, Fₓ(f) and Fᵧ(g) also preserve R (our own).
-
-**Problem.** Every parametric family F acts as f ↦ fⁿ for one fixed natural number n.
-
-**How the definition helps.** Let n = Fℕ(successor)(0), and for f : X → X and x ∈ X relate each natural number k to fᵏ(x) (our own). Successor and f preserve this relation, so Fℕ(successor) and Fₓ(f) send the related pair (0, x) to a related pair (n, Fₓ(f)(x)) (our own). Hence Fₓ(f)(x) = fⁿ(x) (our own).
-
-**Wikipedia:** [Parametricity](https://en.wikipedia.org/wiki/Parametricity). It says: “the parametrically polymorphic functions of type ∀X. T(X) → T(X) are one-to-one with natural numbers.”
-
-**Sources:**
-
-- [John C. Reynolds, Types, abstraction, and parametric polymorphism](https://people.mpi-sws.org/~dreyer/tor/papers/reynolds.pdf)
-
-### Singleton induction makes extending a value from the center hold by definition
-
-**Remember:** A contractible type has a chosen center and satisfies singleton induction: in every type family over it, any value at the center extends to a section matching it there.
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A contractible type can be defined as a pointed type, one with a chosen center, that satisfies singleton induction. That is, for every type family over it, each value at the center extends to a section taking that value there.
-
-**Problem.** Every type family over a contractible type has a section that takes a given value at the center.
-
-**How the definition helps.** The theorem is singleton induction itself, applied to the given family and value. The computation rule gives the equality at the center (our own).
-
-**nLab:** [contractible type](https://ncatlab.org/nlab/show/contractible+type). It says: “A contractible type is a pointed type which satisfies singleton induction.”
-
-**Sources:** none listed.
-
-### Streams as a terminal coalgebra make unique stream generation true by definition
-
-**Remember:** A stream coalgebra has a state set S with output S → A and next-state S → S, and streams form the terminal one with a unique map from each preserving both.
-
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A stream coalgebra is a set of states S with an output map S → A and a next-state map S → S. Streams form the terminal one: every stream coalgebra has exactly one map into streams that preserves output and next state (our own).
-
-**Problem.** Given an output and a next state for every state, exactly one map from states to streams respects both operations.
-
-**How the definition helps.** The theorem is terminality read in words (our own). A map preserves the two operations exactly when each state's stream has the current output as head and the next state's stream as tail (our own).
-
-**nLab:** [coinductive type](https://ncatlab.org/nlab/show/coinductive+type). It says: “it is possible instead to dualize the alternative characterization of inductive types as initial algebras for a notion of coinductive types as terminal coalgebras”
-
-**Sources:**
-
-- [Ahrens, Capriotti and Spadotti (2015), Non-wellfounded Trees in Homotopy Type Theory, TLCA 2015, LIPIcs 38](https://doi.org/10.4230/LIPIcs.TLCA.2015.17)
-
-### Subtypes defined by mere propositions get their equality from the underlying type
-
-**Remember:** A mere proposition has a path between any two elements, and the subtype of A cut out by a family P of mere propositions consists of pairs (x, p) with p in P(x).
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let P assign to each x in A a mere proposition, a type with a path between any two elements. The subtype of A cut out by P consists of pairs (x, p) with p a proof of P(x).
-
-**Problem.** Two elements of a subtype are equal when their underlying elements of A are equal. So the subtype sits inside A like a subset.
-
-**How the definition helps.** Proofs of P(x) carry no data, so a pair is fixed by its first component (our own). A path between first components transports the first proof to a proof that equals the second, because that fiber is a mere proposition (our own). The equality rule for dependent pairs then gives the path (our own).
-
-**nLab:** [embedding of types](https://ncatlab.org/nlab/show/embedding+of+types). It says: “with the witness that π₁ is an embedding given by the fact that the membership relation x ∈ P is a proposition for all elements x:A and material subtypes P:A → Prop.”
-
-**Paper or page:** [HoTT Book: Logic](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “Suppose P : A → 𝒰 is a type family such that P(x) is a mere proposition for all x : A. If u, v : ∑ x:A P(x) are such that pr₁(u) = pr₁(v), then u = v.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
-
-### Suspension as a higher inductive type gives the loop space adjunction
-
-**Remember:** The suspension of X is freely generated by two points, north and south, with a meridian path from north to south for each x in X, and basepoint north.
-
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55P40, 55P35. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** The suspension of a type X has two points, north and south, and one path from north to south, called a meridian, for each point of X (our own). It is freely generated by these, and its chosen point is north (our own).
-
-**Problem.** Pointed maps out of the suspension of a pointed type X correspond naturally to pointed maps from X into the loop space of the target. A pointed map is one that preserves the chosen point.
-
-**How the definition helps.** By suspension recursion, a map out of the suspension is just an image for each pole and a path for each meridian (our own). Pointedness fixes the image of north, and the image of the basepoint meridian ties the image of south to it (our own). The image of each meridian, followed by the reversed image of the basepoint meridian, is then a loop at the target basepoint (our own). Conversely, a loop for each point of X gives meridian images with the target basepoint at both poles (our own).
-
-**nLab:** [suspension type](https://ncatlab.org/nlab/show/suspension+type). It says: “representing the meridians from the north to the south pole”
-
-**Sources:**
-
-- [Univalent Foundations Program (2013), Homotopy Type Theory — Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/)
-
-### The circle as a higher inductive type has fundamental group ℤ
-
-**Remember:** The circle is freely made from one point and one loop, and nothing else.
-
-*Makes the theorem clean to state or prove. Confidence: low.* MSC 03B38 (Type theory), 55Q05. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** The circle type is freely generated by a point base and a path loop from base to itself.
-
-**Problem.** The loop space of the circle at base is equivalent to ℤ. Consequently its fundamental group is isomorphic to the additive group of integers.
-
-**How the definition helps.** A family of types over the freely generated circle needs only a type over base and an equality of that type with itself (our own). Univalence turns the successor equivalence of ℤ into such an equality, which gives a family that acts as the universal cover (our own). Transporting 0 along a loop gives its winding number, and the encode–decode proof of Licata and Shulman shows that this map is an equivalence (our own).
-
-**nLab:** [circle type](https://ncatlab.org/nlab/show/circle+type), [higher inductive type](https://ncatlab.org/nlab/show/higher+inductive+type), [fundamental group of the circle is the integers](https://ncatlab.org/nlab/show/fundamental+group+of+the+circle+is+the+integers). It says: “Using the univalence axiom, one can prove that the loop space \`base == base\` of the circle type is equivalent to the integers.”
-
-**Sources:**
-
-- [Daniel R. Licata, Michael Shulman, Calculating the Fundamental Group of the Circle in Homotopy Type Theory, LICS 2013, arXiv:1301.3443](https://arxiv.org/abs/1301.3443)
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study (2013)](https://homotopytypetheory.org/book/)
-
-### The cumulative hierarchy as a higher inductive type has extensionality built in
-
-**Remember:** The cumulative hierarchy V is the set freely generated by sup(f) for maps f from small types into V, equating sup(f) and sup(g) when f and g take the same values.
-
-*True by definition.* MSC 03B38 (Type theory), 03E30, 03E70. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** The cumulative hierarchy V is the set freely generated by elements sup(f), one for each map f from a small type into V. The values of f are the elements of the set sup(f) (our own). A path constructor makes sup(f) = sup(g) whenever every value of f is a value of g and conversely (our own).
-
-**Problem.** V satisfies extensionality: two sets with the same elements are equal. More precisely, equality in V is bisimulation, where two sets are bisimilar if each element of one is bisimilar to an element of the other.
-
-**How the definition helps.** The path constructor is extensionality: having the same elements is exactly its hypothesis (our own). For bisimulation, induction on V turns matching bisimilar elements into matching equal elements, so bisimilar sets are equal (our own). The converse holds because every set is bisimilar to itself (our own).
-
-**Paper or page:** [HoTT Book: Set Math](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Set Math](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Set Math](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “In type theory with AC and a universe 𝒰, the cumulative hierarchy V is a model of Zermelo–Fraenkel set theory with choice, ZFC.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
-
-### The HoTT axiom of choice asks for a set as index type
-
-**Remember:** Set-indexed choice says that for a set X, where parallel paths are equal, if every set Y(x) is merely inhabited then a section of Y merely exists.
-
-*Rules out counterexamples.* MSC 03B38 (Type theory), 03E25. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** Set-indexed choice says the following for a set X, a type where any two paths with the same endpoints are equal. If each set Y(x) is merely inhabited, known to be nonempty with no witness chosen, then a section of Y merely exists.
-
-**Problem.** Set-indexed choice is consistent with univalence. If the index X may be any type, the statement contradicts univalence.
-
-**How the definition helps.** Requiring a set as index rules out types with nontrivial loops, such as the type of two-element sets, whose swap is a nonidentity loop (our own). Over that type, paths from a fixed point to each index form merely inhabited sets, and a section would contract the type and kill the swap (our own). For set indices, the simplicial set model gives relative consistency (our own).
-
-**Paper or page:** [HoTT Book: Logic](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Logic](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “The axiom of choice is equivalent to the statement that for any set X and any Y : X → 𝒰 such that each Y(x) is a set, we have (∏ x:X ‖Y(x)‖) → ‖∏ x:X Y(x)‖.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
-
-### Univalence lets you prove facts about equivalences by checking identities
-
-**Remember:** Univalence is the axiom that the canonical map from equalities A = B in a universe to equivalences A ≃ B is itself an equivalence.
-
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** Univalence is the axiom that the canonical map from equalities A = B in a universe to equivalences A ≃ B is itself an equivalence. So equivalences between types are the same as equalities between them.
-
-**Problem.** Equivalence induction reduces any family D(A, B, e), indexed by types and equivalences between them, to the identity cases. A witness of D(A, A, id) for each A gives a witness in every case.
-
-**How the definition helps.** Under univalence, a family over equivalences is a family over equalities, and path induction reduces a statement about all equalities to reflexivity. Reflexivity corresponds to the identity equivalence, so the identity case suffices.
-
-**nLab:** [equivalence induction](https://ncatlab.org/nlab/show/equivalence+induction). It says: “Conversely, corollary 5.8.5 of the HoTT Book derives equivalence induction from the univalence axiom.”
-
-**Paper or page:** [HoTT Book: Induction](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “Given any type family D … and function d : ∏ A:𝒰 D(A, A, id A), there exists f : ∏ A,B:𝒰 ∏ e:A≃B D(A, B, e) such that f(A, A, id A) = d(A) for all A : 𝒰.”
-
-**Sources:**
-
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
+- Feferman, Systems of Predicative Analysis (1964)
 
 ### Univalence makes isomorphic structures equal
 
-**Remember:** The univalence axiom states that for types A and B in a universe, the canonical map from identifications A = B to equivalences A ≃ B is an equivalence.
+**Remember:** Equating paths A = B with equivalences A ≃ B transports every structure and proof automatically across isomorphisms.
 
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#505. MSC 03B38 (Type theory). arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The univalence axiom concerns the canonical map from identifications A = B to equivalences A ≃ B, for types A and B in a universe. It says that this map is itself an equivalence.
 
@@ -2679,11 +1742,264 @@
 - [Benedikt Ahrens, Paige Randall North, Michael Shulman, Dimitris Tsementzis, A higher structure identity principle, LICS 2020, arXiv:2004.06572](https://arxiv.org/abs/2004.06572)
 - [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study (2013)](https://homotopytypetheory.org/book/)
 
-### Univalent categories make fully faithful, essentially surjective functors equivalences without choice
+### Real closed fields make real algebra complete and decidable
 
-**Remember:** A univalent category is a precategory in which, for any two objects, the canonical map from their equality type to their isomorphism type is an equivalence.
+**Remember:** Axiomatizing ordered fields with positive square roots and odd-degree roots gives quantifier elimination for ℝ.
 
-*True by definition.* MSC 03B38 (Type theory), 18A05. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#699. MSC 03B25 (Decidability of theories and sets of sentences), 03C10, 12J15. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A real closed field is an ordered field in which every positive element has a square root and every polynomial of odd degree has a root (equivalently, a field with the same first-order theory as ℝ).
+
+**Problem.** Tarski–Seidenberg theorem: the first-order theory of real closed fields has quantifier elimination, is complete and decidable, and projections of semialgebraic sets stay semialgebraic.
+
+**How the definition helps.** Replacing second-order Dedekind completeness with the first-order intermediate value property for polynomials captures every elementary fact about ℝ while remaining first-order axiomatizable (our own). Sturm's theorem then eliminates quantifiers constructively over any real closed field.
+
+**Wikipedia:** [Real closed field](https://en.wikipedia.org/wiki/Real_closed_field), [Tarski–Seidenberg theorem](https://en.wikipedia.org/wiki/Tarski%E2%80%93Seidenberg_theorem). It says: “This theorem was proved by Alfred Tarski in 1930 in view of his proof that the theory of real closed fields is complete (every formula can be proved either as true or as false) and admits quantifier elimination.”
+
+**Sources:**
+
+- Tarski, A Decision Method for Elementary Algebra and Geometry (1951)
+
+### Linear logic isolates weakening and contraction in exponentials to track resources
+
+**Remember:** Removing unrestricted weakening and contraction and gating them with ! turns proofs into resource-sensitive maps.
+
+*True by definition.* Rank \#1250. MSC 03B47 (Substructural logics (including relevance, entailment, linear logic, Lambek calculus, BCK and BCI logics)), 03F52. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Linear logic drops the structural rules of weakening and contraction for ordinary formulas—splitting conjunction into multiplicative ⊗ and additive &amp;—and restores controlled copying and discarding exclusively via the exponential modalities ! and ?.
+
+**Problem.** Linear logic retains involutive classical duality (A⊥⊥ = A) and cut-elimination while embedding intuitionistic logic cleanly via Girard's translation (A → B) ↦ (!A ⊸ B).
+
+**How the definition helps.** Because every linear hypothesis must be used exactly once unless marked with !, proofs compose like linear maps in a \*-autonomous category and preserve constructive symmetry without collapsing classical negation (our own).
+
+**Wikipedia:** [Linear logic](https://en.wikipedia.org/wiki/Linear_logic). It says: “Proof-theoretically, it derives from an analysis of classical sequent calculus in which uses of (the structural rules) contraction and weakening are carefully controlled.”
+
+**Sources:**
+
+- Girard, Linear Logic (1987)
+
+### Typed reducibility predicates prove strong normalization by induction
+
+**Remember:** Calling a function term reducible when it maps reducible inputs to reducible outputs makes strong normalization inductive.
+
+*Makes the theorem clean to state or prove.* Rank \#1786. MSC 03B40 (Combinatory logic and lambda calculus), 03B38. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** Tait defines the reducible terms of the simply typed λ-calculus by induction on type. At a base type they are the strongly normalizing terms, those with no infinite reduction sequence. At U → V, a term t is reducible when t u is reducible for every reducible u of type U.
+
+**Problem.** Strong normalization: in the simply typed λ-calculus, every reduction sequence of a well-typed term ends.
+
+**How the definition helps.** The arrow clause makes reducibility pass through application, so an induction on typings goes through where strong normalization alone fails (our own). Type induction shows that reducible terms are strongly normalizing, and typing induction shows that substituting reducible terms for variables gives a reducible term (our own). Variables are reducible, so every well-typed term is reducible and hence strongly normalizing (our own).
+
+**nLab:** [logical relation](https://ncatlab.org/nlab/show/logical+relation). It says: “Although there is no precise definition, typically a logical relation (or logical predicate) corresponds to a family of (sometimes unary) relations defined by induction on types”
+
+**Sources:**
+
+- [W. W. Tait, Intensional interpretations of functionals of finite type I, Journal of Symbolic Logic 32 (1967) 198–212](https://doi.org/10.2307/2271658)
+
+### Monadic second-order logic restricts to unary sets to keep decidability
+
+**Remember:** Quantifying only over unary sets (not binary relations) equates MSO on strings to finite automata and keeps it decidable.
+
+*Rules out counterexamples.* Rank \#2237. MSC 03B16 (Higher-order logic), 03B25. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** Monadic second-order logic (MSO) is the fragment of second-order logic in which second-order quantifiers range only over unary predicates (subsets of the domain), never over binary or higher-arity relations.
+
+**Problem.** By the Büchi–Elgot–Trakhtenbrot theorem, MSO sentences on finite strings define exactly the regular languages, and MSO on (ℕ, &lt;) and the infinite binary tree is decidable.
+
+**How the definition helps.** Unary sets encode bitstreams over a finite alphabet, so existential set quantification translates directly to nondeterministic projection of finite or Büchi automata (our own). Binary relations would encode arbitrary Turing computations and immediately trigger undecidability.
+
+**Wikipedia:** [Monadic second-order logic](https://en.wikipedia.org/wiki/Monadic_second-order_logic). It says: “It is also of fundamental importance in automata theory, where the Büchi–Elgot–Trakhtenbrot theorem gives a logical characterization of the regular languages.”
+
+**Sources:**
+
+- Büchi, Weak Second-Order Arithmetic and Finite Automata (1960)
+
+### Separation logic's \* conjunction makes local heap reasoning sound
+
+**Remember:** Requiring P \* Q to hold on disjoint heap pieces makes the frame rule preserve untouched memory automatically.
+
+*True by definition.* Rank \#2267. MSC 03B70 (Logic in computer science), 03B47. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Separation logic extends Hoare logic over stores and partial-function heaps with the separating conjunction P \* Q, meaning the heap splits into two disjoint subheaps satisfying P and Q separately.
+
+**Problem.** The frame rule is sound: from a local specification {P} C {Q} touching only variables in P, one infers {P \* R} C {Q \* R} for any disjoint invariant R without checking global aliasing.
+
+**How the definition helps.** Disjointness built into \* guarantees that pointers allocated in P cannot alias addresses described by R, so code running safely inside P's footprint leaves R's subheap completely untouched (our own). This scales pointer verification modularly.
+
+**Wikipedia:** [Separation logic](https://en.wikipedia.org/wiki/Separation_logic). It says: “The assertion language of separation logic is a special case of the logic of bunched implications (BI).”
+
+**Sources:**
+
+- Reynolds, Separation Logic: A Logic for Shared Mutable Data Structures (2002)
+
+### Büchi's infinitely-often acceptance decides monadic logic of (ℕ, &lt;)
+
+**Remember:** Accepting an ω-word when a run visits accepting states infinitely often closes automata under complementation, deciding S1S.
+
+*True by definition.* Rank \#2944. MSC 03B25 (Decidability of theories and sets of sentences), 68Q45. arXiv math.LO, cs.FL. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A nondeterministic Büchi automaton is a finite-state machine reading infinite ω-words that accepts an input if some run passes through an accepting state infinitely many times.
+
+**Problem.** Büchi's theorem: ω-regular languages are closed under Boolean operations and projection, so monadic second-order logic on (ℕ, &lt;) (S1S) is decidable.
+
+**How the definition helps.** Because accepting states must recur infinitely often, emptiness reduces to finding a reachable cycle containing an accepting state (our own). The deep work is Büchi's Ramsey-theoretic complementation theorem, which compiles negation of MSO formulas into Büchi automata (our own).
+
+**Wikipedia:** [Büchi automaton](https://en.wikipedia.org/wiki/B%C3%BCchi_automaton). It says: “The machine accepts an input if and only if it will pass through an accepting state infinitely many times as it reads the input.”
+
+**Sources:**
+
+- Büchi, On a Decision Method in Restricted Second Order Arithmetic (1962)
+
+### Sahlqvist formulas guarantee first-order frame conditions and completeness
+
+**Remember:** Restricting negative boxed variables syntactically ensures every Sahlqvist modal axiom is canonical and first-order.
+
+*Makes the theorem clean to state or prove.* Rank \#3752. MSC 03B45 (Modal logic (including the logic of norms)). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A Sahlqvist formula is a modal implication φ → ψ whose consequent ψ is positive and whose antecedent φ avoids positive occurrences of boxes over disjunctions or diamonds (built from boxed atoms, negative formulas, ∧, ∨, and ◇).
+
+**Problem.** Sahlqvist's theorem: every Sahlqvist formula defines a computable first-order condition on Kripke frames and is canonical, yielding automatic completeness for its modal logic.
+
+**How the definition helps.** The syntactic restriction forces a minimal substitution for propositional variables in the antecedent, eliminating the second-order quantification over valuations into a first-order frame formula (our own). The same minimal-valuation witness transfers validity directly to the canonical frame.
+
+**Wikipedia:** [Sahlqvist formula](https://en.wikipedia.org/wiki/Sahlqvist_formula). It says: “The Sahlqvist correspondence theorem states that every Sahlqvist formula is canonical, and corresponds to a class of Kripke frames definable by a first-order formula.”
+
+**Sources:**
+
+- Sahlqvist, Completeness and Correspondence in the First and Second Order Semantics for Modal Logic (1975)
+
+### Parallel reduction gives a short proof of Church–Rosser
+
+**Remember:** Contracting any subset of redexes simultaneously obeys the diamond property, making λ-calculus confluence short.
+
+*Makes the theorem clean to state or prove.* Rank \#4683. MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** Parallel β-reduction M ⇒ M′ contracts any chosen set of redexes in M at once, possibly none. Formally, it is the least relation that fixes variables and acts on all immediate subterms at once. It also sends (λx.M)N to M′\[x := N′\] whenever M ⇒ M′ and N ⇒ N′ (our own).
+
+**Problem.** If a λ-term reduces to N₁ and to N₂, then N₁ and N₂ reduce to a common term (the Church–Rosser theorem).
+
+**How the definition helps.** Parallel reduction has the diamond property: two parallel reducts of one term have a common parallel reduct. Its reflexive transitive closure is ordinary many-step β-reduction, so the diamond extends to many steps. The diamond holds because every parallel reduct of M reduces in one parallel step to the term that contracts all redexes of M (our own).
+
+**Wikipedia:** [Church–Rosser theorem](https://en.wikipedia.org/wiki/Church%E2%80%93Rosser_theorem). It says: “We introduce a new reduction →∥ whose reflexive transitive closure is ↠β and which satisfies the diamond property.”
+
+**Sources:**
+
+- [Church, A. and Rosser, J. B. (1936). Some properties of conversion. Transactions of the American Mathematical Society 39, 472–482.](https://doi.org/10.1090/S0002-9947-1936-1501858-0)
+
+### Relational parametricity gives polymorphic types free theorems
+
+**Remember:** Requiring polymorphic functions to preserve every binary relation derives algebraic laws from their type alone.
+
+*True by definition.* Rank \#4710. MSC 03B38 (Type theory), 03B40, 68N18. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** Let f be a family of maps f₍A,B₎ : A × B → A, one for each pair of sets A and B. Take any relation R between sets A and C and any relation S between sets B and D. The family is parametric if, whenever a R c and b S d, the outputs f₍A,B₎(a, b) and f₍C,D₎(c, d) are R-related (our own).
+
+**Problem.** Every parametric family f satisfies α ∘ f₍A,B₎ = f₍C,D₎ ∘ (α × β) for all functions α : A → C and β : B → D. Every closed term of type ∀A B. A × B → A in System F, the polymorphic lambda calculus, gives a parametric family.
+
+**How the definition helps.** Take the graphs of α and β as the relations R and S: then the outputs lie in the graph of α, which is the stated equation (our own). Reynolds' abstraction theorem makes every closed System F term parametric.
+
+**nLab:** [polymorphism](https://ncatlab.org/nlab/show/polymorphism). It says: “In type systems with parametric polymorphism, such as System F, there is a family of proofs for every polymorphic type signature which each give an algebraic law for any function with that signature.”
+
+**Sources:**
+
+- [P. Wadler, Theorems for free!, Proceedings of FPCA 1989, ACM](https://doi.org/10.1145/99370.99404)
+
+### Binder-free S and K combinators get confluence from orthogonality
+
+**Remember:** Building terms from S and K with nonoverlapping linear rules makes combinatory logic confluent by orthogonality.
+
+*True by definition. Confidence: medium.* Rank \#4736. MSC 03B40 (Combinatory logic and lambda calculus), 68Q42. arXiv cs.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** Combinatory logic builds terms by application alone from the constants S and K, with no variable binding. It rewrites by K x y → x and S x y z → x z (y z).
+
+**Problem.** The S and K rules are confluent. Any two terms obtained from one term by rewriting can be rewritten further to a common term.
+
+**How the definition helps.** In the two left sides K x y and S x y z, each variable occurs once, and the left sides do not overlap (our own). A rewriting system with these two properties is called orthogonal (our own). The confluence theorem for orthogonal term rewriting then gives a common reduct (our own).
+
+**nLab:** [combinatory logic](https://ncatlab.org/nlab/show/combinatory+logic). It says: “Since this move circumvents the necessity of variable management, combinatory logic is important for applications in computer science and linguistics.”
+
+**Wikipedia:** [Combinatory logic](https://en.wikipedia.org/wiki/Combinatory_logic). It says: “In contrast, evaluating expressions in combinatory logic is much simpler, because there is no notion of substitution.”
+
+**Sources:** none listed.
+
+### Modal μ-calculus fixed points unify temporal logics under bisimulation
+
+**Remember:** Adding least (μ) and greatest (ν) monotone fixed points to modal logic captures all bisimulation-invariant MSO.
+
+*Makes the theorem clean to state or prove.* Rank \#4761. MSC 03B70 (Logic in computer science), 03B44. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The modal μ-calculus extends multimodal logic with least (μX.φ) and greatest (νX.φ) fixed-point binders over monotone formulas (where X occurs only positively).
+
+**Problem.** By the Knaster–Tarski theorem every fixed point exists uniquely on the power-set lattice, and the Janin–Walukiewicz theorem shows μ-calculus is the exact bisimulation-invariant fragment of MSO.
+
+**How the definition helps.** Positivity guarantees monotonicity on the complete lattice of state sets so μ and ν are well-defined by Knaster–Tarski (our own). Expressing reachability as μ and invariance as ν subsumes LTL, CTL, and PDL in one parity-game framework.
+
+**Wikipedia:** [Modal μ-calculus](https://en.wikipedia.org/wiki/Modal_%CE%BC-calculus). It says: “An algebraic view is to see it as an algebra of monotonic functions over a complete lattice, with operators consisting of functional composition plus the least and greatest fixed point operators”
+
+**Sources:**
+
+- Kozen, Results on the Propositional μ-Calculus (1983)
+
+### Base theory RCA₀ equates compactness theorems to Weak König's Lemma
+
+**Remember:** Computable comprehension RCA₀ as base theory equates Heine–Borel, completeness, and binary-tree paths (WKL₀).
+
+*Makes the theorem clean to state or prove.* Rank \#5631. MSC 03B30 (Foundations of classical theories (including reverse mathematics)), 03F35. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** In second-order arithmetic, RCA₀ has Robinson arithmetic, Σ⁰₁ induction, and Δ⁰₁ (computable) comprehension. WKL₀ adds Weak König's Lemma: every infinite subtree of the binary tree {0, 1}<sup>&lt;ω</sup> has an infinite path.
+
+**Problem.** Over RCA₀, Weak König's Lemma is equivalent to Heine–Borel compactness of \[0, 1\], Gödel's completeness theorem for countable languages, and the existence of prime ideals in countable commutative rings.
+
+**How the definition helps.** Because RCA₀ only proves the existence of computable sets, it is strong enough to code ordinary mathematics yet too weak to prove non-computable compactness theorems, allowing exact reversals from theorems back to axioms (our own).
+
+**Wikipedia:** [Reverse mathematics](https://en.wikipedia.org/wiki/Reverse_mathematics). It says: “The subsystem WKL0 consists of RCA0 plus a weak form of Kőnig's lemma, namely the statement that every infinite subtree of the full binary tree (the tree of all finite sequences of 0s and 1s) has an infinite path.”
+
+**Sources:**
+
+- Simpson, S. G. (2009). Subsystems of Second Order Arithmetic (2nd ed.). Cambridge University Press.
+
+### An interval type with computation rules proves function extensionality
+
+**Remember:** An interval type with judgmental endpoints turns pointwise paths into a path of functions in one step.
+
+*True by definition.* Rank \#5659. MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** The interval type is generated by two points 0 and 1 and a path s between them. Its recursion rule gives, for each path p from b to c in a type, a function from the interval that sends s to p. This function sends 0 to b and 1 to c judgmentally, that is, by computation and not only up to a path.
+
+**Problem.** In type theory with this interval and the η-rule for functions, pointwise equal functions are equal. The η-rule says that f and x ↦ f(x) are the same by computation.
+
+**How the definition helps.** A pointwise equality gives, for each x, a path from f(x) to g(x), and so a function hₓ from the interval (our own). By computation, hₓ(0) is f(x) and hₓ(1) is g(x) (our own). Applying i ↦ (x ↦ hₓ(i)) to s gives a path from x ↦ f(x) to x ↦ g(x) (our own). The η-rule identifies these endpoints with f and g (our own).
+
+**nLab:** [function extensionality](https://ncatlab.org/nlab/show/function+extensionality), [cubical type theory](https://ncatlab.org/nlab/show/cubical+type+theory). It says: “Postulating an interval type with judgmental computation rules for the point constructors of the interval type implies function extensionality.”
+
+**Sources:**
+
+- [Mike Shulman, An interval type implies function extensionality, Homotopy Type Theory blog (4 April 2011)](https://homotopytypetheory.org/2011/04/04/an-interval-type-implies-function-extensionality/)
+- [Cyril Cohen, Thierry Coquand, Simon Huber, Anders Mörtberg, Cubical Type Theory: a constructive interpretation of the univalence axiom, TYPES 2015, LIPIcs 69 (2018); arXiv:1611.02108](https://arxiv.org/abs/1611.02108)
+
+### Generalized quantifiers give natural-language noun phrases uniform semantics
+
+**Remember:** Interpreting every noun phrase as a set of sets makes Montague semantics compositional for all quantifiers.
+
+*True by definition.* Rank \#5693. MSC 03B65 (Logic of natural languages), 03C80. arXiv cs.CL, math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** In Montague grammar and formal semantics, a generalized quantifier interprets a quantified noun phrase as a second-order property—a set of subsets of the domain, such as 'every boy' denoting {X : boys ⊆ X}.
+
+**Problem.** All noun phrases—proper names, 'every boy', 'most dogs', 'at least three cats'—share the same semantic type ((e → t) → t), allowing uniform compositional interpretation by function application.
+
+**How the definition helps.** Lifting even a proper name a to its principal ultrafilter {X : a ∈ X} lets every subject combine with every verb phrase by one rule (our own). Quantifiers like 'most' that cannot be written in first-order logic fit seamlessly alongside 'every' and 'some'.
+
+**Wikipedia:** [Generalized quantifier](https://en.wikipedia.org/wiki/Generalized_quantifier), [Montague grammar](https://en.wikipedia.org/wiki/Montague_grammar). It says: “In formal semantics, a generalized quantifier (GQ) is an expression that denotes a set of sets. This is the standard semantics assigned to quantified noun phrases.”
+
+**Sources:**
+
+- Barwise &amp; Cooper, Generalized Quantifiers and Natural Language (1981)
+
+### Univalent categories make ff-eso functors equivalences without AC
+
+**Remember:** Identifying object equality with isomorphism gives each target object a unique preimage, avoiding choice.
+
+*True by definition.* Rank \#5722. MSC 03B38 (Type theory), 18A05. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A precategory is a category in type theory with no condition on when two objects are equal (our own). It is a univalent category if equalities of objects are the same as isomorphisms between them. Precisely, for every two objects, the canonical function from their equality type to their isomorphism type is an equivalence.
 
@@ -2698,29 +2014,27 @@
 - [Benedikt Ahrens, Chris Kapulkin, Michael Shulman, Univalent categories and the Rezk completion, Mathematical Structures in Computer Science 25 (2015) 1010–1039, arXiv:1303.0584](https://arxiv.org/abs/1303.0584)
 - [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study (2013)](https://homotopytypetheory.org/book/)
 
-### Binder-free combinators make confluence follow from nonoverlapping rewrite rules
+### Unique existence makes extensions by definitions conservative
 
-**Remember:** Combinatory logic builds terms from constants S and K by application alone without binders, rewriting via K x y → x and S x y z → x z (y z).
+**Remember:** Requiring the old theory to prove unique outputs expands every model uniquely, so new definitions add no theorems.
 
-*True by definition. Confidence: medium.* MSC 03B40 (Combinatory logic and lambda calculus), 68Q42. arXiv cs.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#6463. MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
-**Definition.** Combinatory logic builds terms by application alone from the constants S and K, with no variable binding. It rewrites by K x y → x and S x y z → x z (y z).
+**Definition.** An extension by definitions adds a new symbol to a theory, with an axiom that defines it by a formula of the old language. For a function symbol, the old theory must prove that each input tuple has exactly one output satisfying the formula (our own).
 
-**Problem.** The S and K rules are confluent. Any two terms obtained from one term by rewriting can be rewritten further to a common term.
+**Problem.** An extension by definitions proves no new sentences in the old language. In other words, it is a conservative extension.
 
-**How the definition helps.** In the two left sides K x y and S x y z, each variable occurs once, and the left sides do not overlap (our own). A rewriting system with these two properties is called orthogonal (our own). The confluence theorem for orthogonal term rewriting then gives a common reduct (our own).
+**How the definition helps.** Unique existence gives the new symbol exactly one interpretation in every model of the old theory (our own). So every old model expands to a model of the new theory, and by the completeness theorem no new old-language sentence becomes provable (our own). Without unique existence, adjoining a square root of 2 to field theory proves a new old-language sentence, that such a root exists (our own).
 
-**nLab:** [combinatory logic](https://ncatlab.org/nlab/show/combinatory+logic). It says: “Since this move circumvents the necessity of variable management, combinatory logic is important for applications in computer science and linguistics.”
-
-**Wikipedia:** [Combinatory logic](https://en.wikipedia.org/wiki/Combinatory_logic). It says: “In contrast, evaluating expressions in combinatory logic is much simpler, because there is no notion of substitution.”
+**Wikipedia:** [Extension by definition](https://en.wikipedia.org/wiki/Extension_by_definition). It says: “The fact that T' is a conservative extension of T shows that the defining axiom of R cannot be used to prove new theorems.”
 
 **Sources:** none listed.
 
-### De Bruijn indices make α-equivalence the same as equality
+### De Bruijn indices make α-equivalence syntactic equality
 
-**Remember:** A de Bruijn index replaces each bound variable with the number of λs back to its binder, counting the binder.
+**Remember:** Replacing bound names by binder distances erases renaming, turning α-equivalence into literal tree equality.
 
-*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6498. MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A de Bruijn index replaces each bound variable by the number of λs between it and its binder, counting the binder, so λx. λy. x becomes λ λ 2.
 
@@ -2734,47 +2048,137 @@
 
 - [de Bruijn, N. G. (1972). Lambda calculus notation with nameless dummies, a tool for automatic formula manipulation, with application to the Church–Rosser theorem. Indagationes Mathematicae 34, 381–392.](https://doi.org/10.1016/1385-7258(72)90034-0)
 
-### Parallel reduction gives a short proof of the Church–Rosser theorem
+### Arithmetical comprehension ACA₀ calibrates Bolzano–Weierstrass and König
 
-**Remember:** Parallel β-reduction M ⇒ M′ is the least relation fixing variables, acting on all immediate subterms at once, and taking (λx.M)N to M′\[x := N′\] for M ⇒ M′, N ⇒ N′.
+**Remember:** Adding set comprehension for arithmetical formulas makes ACA₀ exact for Bolzano–Weierstrass and König's lemma.
 
-*Makes the theorem clean to state or prove.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#6521. MSC 03B30 (Foundations of classical theories (including reverse mathematics)), 03F35. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** Parallel β-reduction M ⇒ M′ contracts any chosen set of redexes in M at once, possibly none. Formally, it is the least relation that fixes variables and acts on all immediate subterms at once. It also sends (λx.M)N to M′\[x := N′\] whenever M ⇒ M′ and N ⇒ N′ (our own).
+**Definition.** In reverse mathematics over second-order arithmetic, ACA₀ extends the base theory RCA₀ by the arithmetical comprehension axiom: every formula without set quantifiers defines a subset of ℕ.
 
-**Problem.** If a λ-term reduces to N₁ and to N₂, then N₁ and N₂ reduce to a common term (the Church–Rosser theorem).
+**Problem.** Over RCA₀, ACA₀ is equivalent to the Bolzano–Weierstrass theorem, the monotone convergence theorem, König's lemma for finitely branching trees, and the existence of maximal ideals in countable commutative rings.
 
-**How the definition helps.** Parallel reduction has the diamond property: two parallel reducts of one term have a common parallel reduct. Its reflexive transitive closure is ordinary many-step β-reduction, so the diamond extends to many steps. The diamond holds because every parallel reduct of M reduces in one parallel step to the term that contracts all redexes of M (our own).
+**How the definition helps.** Arithmetical comprehension supplies the Turing jump of any set, which directly builds limits of bounded monotone sequences and infinite paths through trees (our own). Conversely, encoding the range of any injection into a monotone sequence recovers arithmetical comprehension.
 
-**Wikipedia:** [Church–Rosser theorem](https://en.wikipedia.org/wiki/Church%E2%80%93Rosser_theorem). It says: “We introduce a new reduction →∥ whose reflexive transitive closure is ↠β and which satisfies the diamond property.”
-
-**Sources:**
-
-- [Church, A. and Rosser, J. B. (1936). Some properties of conversion. Transactions of the American Mathematical Society 39, 472–482.](https://doi.org/10.1090/S0002-9947-1936-1501858-0)
-
-### Reducibility defined by type makes strong normalization provable by induction
-
-**Remember:** Reducible λ-terms are strongly normalizing, having no infinite reduction, at base types, and at U → V are terms t with t u reducible for every reducible u of type U.
-
-*Makes the theorem clean to state or prove.* MSC 03B40 (Combinatory logic and lambda calculus), 03B38. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Test Against Probes.
-
-**Definition.** Tait defines the reducible terms of the simply typed λ-calculus by induction on type. At a base type they are the strongly normalizing terms, those with no infinite reduction sequence. At U → V, a term t is reducible when t u is reducible for every reducible u of type U.
-
-**Problem.** Strong normalization: in the simply typed λ-calculus, every reduction sequence of a well-typed term ends.
-
-**How the definition helps.** The arrow clause makes reducibility pass through application, so an induction on typings goes through where strong normalization alone fails (our own). Type induction shows that reducible terms are strongly normalizing, and typing induction shows that substituting reducible terms for variables gives a reducible term (our own). Variables are reducible, so every well-typed term is reducible and hence strongly normalizing (our own).
-
-**nLab:** [logical relation](https://ncatlab.org/nlab/show/logical+relation). It says: “Although there is no precise definition, typically a logical relation (or logical predicate) corresponds to a family of (sometimes unary) relations defined by induction on types”
+**Wikipedia:** [Reverse mathematics](https://en.wikipedia.org/wiki/Reverse_mathematics). It says: “Reverse mathematics is usually carried out using subsystems of second-order arithmetic, where many of its definitions and methods are inspired by previous work in constructive analysis and proof theory.”
 
 **Sources:**
 
-- [W. W. Tait, Intensional interpretations of functionals of finite type I, Journal of Symbolic Logic 32 (1967) 198–212](https://doi.org/10.2307/2271658)
+- Simpson, Subsystems of Second Order Arithmetic (2009)
 
-### Terms without head normal form, not without normal form, are meaningless
+### Gödel–Dummett linearity characterizes linear Kripke frames among intermediate logics
 
-**Remember:** A head normal form is a λ-term λx₁…xₙ. y M₁ … Mₖ with head variable y and n, k ≥ 0, and a λ-term is unsolvable if no β-reduction sequence reaches one.
+**Remember:** Adding prelinearity (A → B) ∨ (B → A) to intuitionistic logic pins down linearly ordered Kripke frames and \[0, 1\].
 
-*Rules out counterexamples.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#6553. MSC 03B55 (Intermediate logics), 03B52. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Gödel–Dummett logic (LC) is the intermediate logic obtained by adding the linearity axiom (A → B) ∨ (B → A) to intuitionistic propositional logic.
+
+**Problem.** Dummett's completeness theorem: a formula is a theorem of LC if and only if it is valid on all finite linearly ordered Kripke frames, equivalently on the standard Gödel algebra \[0, 1\].
+
+**How the definition helps.** In a Kripke frame, (A → B) ∨ (B → A) holds exactly when any two successors of a world are comparable, forcing connected components to be linear chains (our own). Because every finite chain embeds into \[0, 1\], Gödel–Dummett logic also coincides with infinite-valued Gödel fuzzy logic.
+
+**Wikipedia:** [Gödel logic](https://en.wikipedia.org/wiki/G%C3%B6del_logic), [Intermediate logic](https://en.wikipedia.org/wiki/Intermediate_logic). It says: “Specifically, Gödel logics are: logics of linearly-ordered Heyting algebras logics of (classes of) linearly ordered and countable intuitionistic Kripke structures with constant domains”
+
+**Sources:**
+
+- Dummett, A Propositional Calculus with Denumerable Matrix (1959)
+
+### Hilbert's ε-operator gives quantifiers and choice from one axiom
+
+**Remember:** The ε-axiom P(a) → P(εx.P(x)) picks a witness whenever one exists, unifying ∃ and the axiom of choice.
+
+*True by definition.* Rank \#7373. MSC 03B10 (Classical first-order logic), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** Hilbert's ε-operator gives a term εx.P(x) for each property P(x), with the ε-axiom P(a) → P(εx.P(x)). In words: if anything has the property, then the chosen term εx.P(x) has it.
+
+**Problem.** With the ε-axiom, ∃x P(x) is equivalent to P(εx.P(x)). For any family (Aᵤ) of inhabited sets, u ↦ εx.(x ∈ Aᵤ) is a choice function.
+
+**How the definition helps.** If P has a witness, the ε-axiom gives P(εx.P(x)). Conversely, that term itself witnesses the existential statement (our own). Applying the same rule to membership in each inhabited Aᵤ gives the required choice function (our own).
+
+**nLab:** [choice operator](https://ncatlab.org/nlab/show/choice+operator). It says: “This has the advantage of also allowing the existential and universal quantifiers to be constructed explicitly, since ∃x translates to P(ε<sub>x</sub>(P(x))).”
+
+**Sources:**
+
+- [David Hilbert, Über das Unendliche, Mathematische Annalen 95 (1926)](https://doi.org/10.1007/BF01206605)
+
+### Restricting to two variables makes relational first-order logic decidable
+
+**Remember:** Limiting function-free first-order formulas to two reusable variables forces finite models and decidability.
+
+*Rules out counterexamples.* Rank \#7399. MSC 03B25 (Decidability of theories and sets of sentences), 03B70. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** Two-variable logic (FO²) is the fragment of relational first-order logic (without function symbols) in which every formula uses at most two distinct variable symbols, though they may be re-quantified.
+
+**Problem.** Mortimer's theorem: FO² has the finite model property and its satisfiability problem is decidable (NEXPTIME-complete), whereas three-variable logic is undecidable.
+
+**How the definition helps.** With only two variables, formulas cannot assert transitivity of a binary relation, so every satisfiable formula can be collapsed to a bounded finite model over atomic 1-types (our own). Allowing a third variable restores transitivity and lets formulas encode Turing machine grids.
+
+**Wikipedia:** [Two-variable logic](https://en.wikipedia.org/wiki/Two-variable_logic). It says: “Some important problems about two-variable logic, such as satisfiability and finite satisfiability, are decidable.”
+
+**Sources:**
+
+- Mortimer, On Languages with Two Variables (1975)
+
+### Cox's plausibility postulates force logical degrees of belief to be probabilities
+
+**Remember:** Requiring real-valued plausibilities to combine consistently with logic forces them to be isomorphic to probability.
+
+*Makes the theorem clean to state or prove.* Rank \#7432. MSC 03B48 (Probability and inductive logic), 60A05, 62A01. arXiv math.LO, math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** Cox's postulates represent the plausibility of proposition A given B as a real number that obeys monotone functional rules for negation and conjunction consistent with classical Boolean equivalence.
+
+**Problem.** Cox's theorem: under regularity assumptions, any plausibility scale satisfying these logical consistency postulates is strictly increasing-reparametrizable to a conditional probability function obeying the sum and product rules.
+
+**How the definition helps.** Associativity of conjunction (A ∧ B) ∧ C = A ∧ (B ∧ C) translates directly into the associativity functional equation F(F(x, y), z) = F(x, F(y, z)), whose continuous monotone solutions rescale to multiplication (our own). Negation consistency then yields the sum rule.
+
+**Wikipedia:** [Cox's theorem](https://en.wikipedia.org/wiki/Cox%27s_theorem). It says: “Cox's theorem, named after the physicist Richard Threlkeld Cox, is a derivation of the laws of probability theory from a certain set of postulates.”
+
+**Sources:**
+
+- Cox, Probability, Frequency and Reasonable Expectation (1946)
+
+### Left-continuous t-norms with residua unify standard-complete fuzzy logics
+
+**Remember:** Defining conjunction by a left-continuous t-norm and implication as its residuum gives \[0, 1\] completeness cleanly.
+
+*True by definition.* Rank \#7463. MSC 03B52 (Fuzzy logic; logic of vagueness), 03B50, 06D72. arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** A t-norm fuzzy logic evaluates conjunction by a commutative, associative, monotone binary operation \* on \[0, 1\] with identity 1; requiring \* to be left-continuous guarantees a unique residuated implication x → y = sup{z : z \* x ≤ y}.
+
+**Problem.** Left-continuity is the exact condition making the residuation law (z \* x ≤ y iff z ≤ x → y) hold on \[0, 1\], yielding standard completeness for Hájek's BL and Esteva–Godo's MTL.
+
+**How the definition helps.** Left-continuity means \* preserves arbitrary suprema, so the adjoint residuum exists automatically by lattice adjunction and makes modus ponens sound (our own). Choosing minimum, Łukasiewicz, or product t-norm recovers Gödel, Łukasiewicz, and Product fuzzy logics as special cases.
+
+**Wikipedia:** [T-norm fuzzy logics](https://en.wikipedia.org/wiki/T-norm_fuzzy_logics). It says: “In order to generate a well-behaved implication, the t-norms are usually required to be left-continuous; logics of left-continuous t-norms further belong in the class of substructural logics, among which they are marked with the validity of the law of prelinearity, (A → B) ∨ (B → A).”
+
+**Sources:**
+
+- Hájek, Metamathematics of Fuzzy Logic (1998)
+
+### Streams as a terminal coalgebra make unique corecursion definitional
+
+**Remember:** Defining streams as the terminal coalgebra of head-and-tail makes unique stream generation hold by definition.
+
+*True by definition.* Rank \#7498. MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** A stream coalgebra is a set of states S with an output map S → A and a next-state map S → S. Streams form the terminal one: every stream coalgebra has exactly one map into streams that preserves output and next state (our own).
+
+**Problem.** Given an output and a next state for every state, exactly one map from states to streams respects both operations.
+
+**How the definition helps.** The theorem is terminality read in words (our own). A map preserves the two operations exactly when each state's stream has the current output as head and the next state's stream as tail (our own).
+
+**nLab:** [coinductive type](https://ncatlab.org/nlab/show/coinductive+type). It says: “it is possible instead to dualize the alternative characterization of inductive types as initial algebras for a notion of coinductive types as terminal coalgebras”
+
+**Sources:**
+
+- [Ahrens, Capriotti and Spadotti (2015), Non-wellfounded Trees in Homotopy Type Theory, TLCA 2015, LIPIcs 38](https://doi.org/10.4230/LIPIcs.TLCA.2015.17)
+
+### Terms without head normal form, not normal form, are meaningless
+
+**Remember:** Equating unsolvable terms (no head normal form) stays consistent via Böhm trees, while equating non-normal terms collapses.
+
+*Rules out counterexamples.* Rank \#8225. MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A head normal form is a λ-term λx₁…xₙ. y M₁ … Mₖ with a variable y at its head, where n, k ≥ 0 (our own). A λ-term is unsolvable if no sequence of β-reductions takes it to a head normal form (our own).
 
@@ -2788,11 +2192,84 @@
 
 - [H. P. Barendregt, The type free lambda calculus, in Handbook of Mathematical Logic, North-Holland 1977, 1091–1132](https://doi.org/10.1016/S0049-237X(08)71129-7)
 
-### Bisimulations copy the diamond clause, so bisimilar worlds satisfy the same formulas
+### AGM postulates characterize rational belief revision by plausibility spheres
 
-**Remember:** A bisimulation relates worlds of two Kripke models agreeing on every propositional variable so each accessible successor of either has a related successor of the other.
+**Remember:** Axiomatizing minimal-change revision and contraction via AGM postulates matches choosing closest worlds in a sphere system.
 
-*True by definition. Confidence: medium.* MSC 03B45 (Modal logic (including the logic of norms)), 03B42, 68Q85. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8252. MSC 03B42 (Logics of knowledge and belief (including belief change)), 68T27. arXiv cs.LO, cs.AI. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** The AGM framework models a belief state as a deductively closed set K and axiomatizes rational expansion, contraction (K ÷ φ), and revision (K \* φ) by minimal-change postulates linked by the Levi identity K \* φ = (K ÷ ¬φ) + φ.
+
+**Problem.** Grove's representation theorem: an operator satisfies the AGM revision postulates if and only if it selects the models of φ in the innermost sphere of a nested plausibility ordering around K.
+
+**How the definition helps.** The AGM postulates capture inclusion, consistency, extensionality, and minimal loss of prior beliefs without prescribing a mechanism; Grove's theorem shows they are equivalent to minimizing distance to K in a total preorder of worlds (our own).
+
+**Wikipedia:** [Belief revision](https://en.wikipedia.org/wiki/Belief_revision). It says: “Three operations are considered: expansion (addition of a belief without a consistency check), revision (addition of a belief while maintaining consistency), and contraction (removal of a belief).”
+
+**Sources:**
+
+- Alchourrón, Gärdenfors &amp; Makinson, On the Logic of Theory Change (1985)
+
+### Reiter extensions formalize non-monotonic default reasoning as fixed points
+
+**Remember:** Defining extensions as fixed points of consistent default rules makes defeasible conclusions withdrawable on new facts.
+
+*Makes the theorem clean to state or prove.* Rank \#8282. MSC 03B60 (Other nonclassical logic), 68T27. arXiv cs.LO, cs.AI. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A default rule α : β₁,…,βₙ / γ says that if prerequisite α is proved and each justification βᵢ is consistent with the final belief set E, then conclude γ; a Reiter extension is a fixed point E of closing the facts under applicable defaults.
+
+**Problem.** Default logic supports non-monotonic reasoning: adding a new exception can invalidate a justification and retract prior default conclusions, while normal defaults (α : γ / γ) always guarantee at least one extension.
+
+**How the definition helps.** Checking consistency against the target fixed point E instead of the current stage keeps mutually conflicting defaults from firing together, splitting incompatible defaults into separate extensions (our own).
+
+**Wikipedia:** [Default logic](https://en.wikipedia.org/wiki/Default_logic). It says: “Default logic is a non-monotonic logic proposed by Raymond Reiter to formalize reasoning with default assumptions.”
+
+**Sources:**
+
+- Reiter, A Logic for Default Reasoning (1980)
+
+### Description logics restrict to concepts and roles to keep ontologies decidable
+
+**Remember:** Restricting ontology axioms to unary concepts and binary roles (guarded modal syntax) keeps subsumption decidable.
+
+*Rules out counterexamples.* Rank \#8311. MSC 03B80 (Other applications of logic), 68T30. arXiv cs.LO, cs.AI. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** Description logics are fragments of first-order logic built from unary predicates (concepts) and binary predicates (roles) via restricted quantifiers ∀R.C and ∃R.C, forming a notational variant of multimodal logic.
+
+**Problem.** Core reasoning tasks—concept satisfiability, subsumption, and ontology consistency—are decidable via tableau algorithms, powering semantic-web standards like OWL.
+
+**How the definition helps.** Guarding every quantifier by a binary role edge forces the tree-model property, so tableau expansion terminates on finite tree-like countermodels instead of encoding undecidable grids (our own).
+
+**Wikipedia:** [Description logic](https://en.wikipedia.org/wiki/Description_logic). It says: “Many DLs are more expressive than propositional logic but less expressive than first-order logic. In contrast to the latter, the core reasoning problems for DLs are (usually) decidable, and efficient decision procedures have been designed and implemented for these problems.”
+
+**Sources:**
+
+- Baader, Calvanese, McGuinness, Nardi &amp; Patel-Schneider, The Description Logic Handbook (2003)
+
+### Contractible fibers make being an equivalence a mere proposition
+
+**Remember:** Defining f to be an equivalence via contractible fibers ensures the proof of equivalence is unique up to homotopy.
+
+*Rules out counterexamples.* Rank \#8957. MSC 03B38 (Type theory). arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+
+**Definition.** A function f is an equivalence if every fiber of f is contractible, that is, has a center with a path to every point. The fiber over y is the type of pairs (x, p) with p a path from f(x) to y. Equivalently, f is bi-invertible: it has a left inverse and a separate right inverse, each up to homotopy.
+
+**Problem.** With either definition and function extensionality, the type of proofs that f is an equivalence is a mere proposition. That is, any two such proofs are equal, so two equivalences with equal underlying functions are equal.
+
+**How the definition helps.** Contractibility of each fiber is a mere proposition, and function extensionality keeps this for the whole family of fibers (our own). The type of bi-invertibility data is equivalent to it (our own). The naive definition, one inverse with two homotopies, fails: it can carry extra loop data, as for the identity on the circle (our own).
+
+**nLab:** [equivalence of types](https://ncatlab.org/nlab/show/equivalence+of+types). It says: “Moreover, at least if we assume function extensionality, the evident types of "homotopy isomorphisms" and of functions with contractible fibers are equivalent and are h-propositions.”
+
+**Sources:**
+
+- [Vladimir Voevodsky, Univalent Foundations Project (2010), a modified version of an NSF grant application, p. 8 and p. 10](http://www.math.ias.edu/~vladimir/Site3/Univalent_Foundations_files/univalent_foundations_project.pdf)
+- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study (2013)](https://homotopytypetheory.org/book/)
+
+### Bisimulations mirror the diamond clause to preserve modal truth
+
+**Remember:** Relating worlds with matching atoms and matched successors makes modal invariance hold by formula induction.
+
+*True by definition. Confidence: medium.* Rank \#8988. MSC 03B45 (Modal logic (including the logic of norms)), 03B42, 68Q85. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A bisimulation is a relation between worlds of two Kripke models such that related worlds agree on every propositional variable. For each accessibility relation, every successor of either related world must have a related successor of the other.
 
@@ -2806,148 +2283,101 @@
 
 - [The Open Logic Project, The Open Logic Text (complete build)](https://builds.openlogicproject.org/open-logic-complete.pdf)
 
-### Necessity and possibility as base change give the S5 modal laws
+### Abstract algebraic logic transfers deduction theorems to algebra
 
-**Remember:** Necessary means true in every world, possible means true in some world.
+**Remember:** Mutually inverse translations between formulas and equations equate a logic's metalogical rules to algebraic laws.
 
-*True by definition. Confidence: medium.* MSC 03B45 (Modal logic (including the logic of norms)), 03G30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9017. MSC 03B22 (Abstract deductive systems), 03G27. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** For propositions P indexed by worlds W, □P holds at a world when P(w) holds for all w ∈ W. ◇P holds at a world when P(w) holds for some w ∈ W, so neither depends on the current world (our own).
+**Definition.** In abstract algebraic logic, a deductive system is algebraizable (Blok–Pigozzi) when structural translations map formulas to sets of equations and equations back to formulas so that derivability matches equational consequence in a quasivariety.
 
-**Problem.** These operators satisfy □(P → Q) → (□P → □Q), □P → P, □P → □□P, P → ◇P, and ◇P → □◇P.
+**Problem.** For an algebraizable logic, metalogical properties such as the deduction theorem and Craig interpolation correspond directly to algebraic properties like definable principal congruences and amalgamation.
 
-**How the definition helps.** Since □P and ◇P do not depend on the current world, once true they hold everywhere, which gives □P → □□P and ◇P → □◇P (our own). The current world is one of all worlds, which gives □P → P and P → ◇P, and applying implication world by world gives distribution (our own).
+**How the definition helps.** The mutually inverse translations induce an isomorphism between the lattice of theories of the logic and the congruence lattice of its Lindenbaum–Tarski algebra (our own). Hard syntactic metatheorems can thus be proved or refuted purely algebraically.
 
-**nLab:** [necessity and possibility](https://ncatlab.org/nlab/show/necessity+and+possibility), [S5 modal logic](https://ncatlab.org/nlab/show/S5+modal+logic). It says: “it is just the interpretation of the universal quantifier "for all" ∀ and of the existential quantifier "there exists" ∃.”
-
-**Sources:**
-
-- [Steve Awodey, Category Theory, Oxford University Press (2006), p. 279](https://doi.org/10.1093/acprof:oso/9780198568612.001.0001)
-- [Gavin M. Bierman, Valeria de Paiva, On an intuitionistic modal logic, Studia Logica 65 (2000) 383–416](https://doi.org/10.1023/A:1005291931660)
-
-### Defining types as ultrafilters of formulas makes the type space compact
-
-**Remember:** A complete x-type of a classical theory T is an ultrafilter on x-formulas modulo T-provable equivalence, and each formula defines a basic open set of types containing it.
-
-*True by definition.* MSC 03C07 (Basic properties of first-order languages and structures), 06E15. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A complete type in variables x of a classical first-order theory T is an ultrafilter on the Boolean algebra of x-formulas modulo provable equivalence in T. Each formula gives a basic open set: the types that contain it.
-
-**Problem.** The space of complete types of a first-order theory is compact.
-
-**How the definition helps.** This makes the type space exactly the Stone space of the formula algebra. Stone spaces are compact, by the ultrafilter lemma (our own).
-
-**nLab:** [type (in model theory)](https://ncatlab.org/nlab/show/type+%28in+model+theory%29). It says: “By Stone duality, the set of all complete x-types of a theory T inherits a Stone topology”
-
-**Sources:** none listed.
-
-### The elementary diagram turns elementary embeddings into models of one theory
-
-**Remember:** The elementary diagram of a structure M is the set of all sentences true in M in the language expanded with a new constant naming each element of M.
-
-*True by definition.* MSC 03C07 (Basic properties of first-order languages and structures), 03C30. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
-
-**Definition.** The elementary diagram of a structure M is the set of all sentences true in M, in the language with a new constant naming each element of M.
-
-**Problem.** A structure N in the expanded language models the elementary diagram of M exactly when the named values define an elementary embedding M → N. This embedding preserves and reflects every first-order formula in the original language.
-
-**How the definition helps.** N satisfies the diagram exactly when every true statement about named elements of M stays true of their values in N, which is what an elementary embedding requires (our own). The diagram holds each such sentence or its negation, so truth is reflected too, and the sentences a ≠ b give injectivity (our own).
-
-**nLab:** [diagram of a first-order structure](https://ncatlab.org/nlab/show/diagram+of+a+first-order+structure). It says: “The elementary diagram of M, written EDiag(M), is the set of all ℒ-sentences possibly using constants cₘ which are true in M”
-
-**Sources:** none listed.
-
-### Existentially closed fields make the weak Nullstellensatz almost a definition
-
-**Remember:** A model M of a theory T is existentially closed if every existential statement with parameters in M true in some T-model extension of M already holds in M.
-
-*True by definition. Confidence: medium.* MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C60, 14A10. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A model M of a theory T is existentially closed if every existential statement with parameters in M that holds in some extension of M modelling T also holds in M.
-
-**Problem.** If polynomials generate a proper ideal in K\[x₁, …, xₙ\], with K algebraically closed, then they have a common zero in Kⁿ (the weak Nullstellensatz).
-
-**How the definition helps.** A proper ideal has a common zero in some extension field of K, namely the quotient by a maximal ideal containing it (our own). By Hilbert's basis theorem finitely many generators suffice, so this zero is an existential statement, and algebraically closed fields are existentially closed among fields (our own). That last fact follows from quantifier elimination for algebraically closed fields and the existence of algebraic closures (our own).
-
-**Wikipedia:** [Existentially closed model](https://en.wikipedia.org/wiki/Existentially_closed_model), [Model complete theory](https://en.wikipedia.org/wiki/Model_complete_theory). It says: “If A is a subfield of B, then A is existentially closed in B if and only if every system of polynomials over A that has a solution in B also has a solution in A.”
+**Wikipedia:** [Abstract algebraic logic](https://en.wikipedia.org/wiki/Abstract_algebraic_logic). It says: “In mathematical logic, abstract algebraic logic is the study of the algebraization of deductive systems arising as an abstraction of the well-known Lindenbaum–Tarski algebra, and how the resulting algebras are related to logical systems.”
 
 **Sources:**
 
-- [Robinson, A. (1956). Complete Theories. Studies in Logic and the Foundations of Mathematics, North-Holland, Amsterdam.](https://doi.org/10.1016/S0049-237X(08)X7071-5)
+- Blok &amp; Pigozzi, Algebraizable Logics (1989)
 
-### Naming every orbit of an oligomorphic group gives quantifier elimination
+### Relevance logic drops weakening to enforce variable sharing in implications
 
-**Remember:** An oligomorphic group on a countable set has finitely many orbits on n-tuples for every n, and its canonical structure adds one relation for each orbit.
+**Remember:** Omitting weakening forces every derivable implication A → B to share a propositional variable, blocking explosion.
 
-*True by definition. Confidence: medium.* MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C35, 20B07. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#9043. MSC 03B47 (Substructural logics (including relevance, entailment, linear logic, Lambek calculus, BCK and BCI logics)). arXiv math.LO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
-**Definition.** A permutation group on a countable set is oligomorphic if it has finitely many orbits on n-tuples for every n. Its canonical structure has one relation for each orbit, interpreted as exactly that orbit (our own).
+**Definition.** Relevance logic is a substructural logic that rejects the structural rule of weakening so that every premise of an implication must actually be used in deriving its consequent.
 
-**Problem.** The theory of the canonical structure of an oligomorphic permutation group eliminates quantifiers. That is, every formula is equivalent to a formula without quantifiers.
+**Problem.** Belnap's variable-sharing property holds: if A → B is a theorem of relevance logic R or E, then A and B share at least one propositional variable, ruling out both A → (B → A) and (A ∧ ¬A) → B.
 
-**How the definition helps.** Every group element preserves the named orbits, so each parameter-free formula defines a union of orbits (our own). There are finitely many orbits, so that union is a finite disjunction of orbit relations, or false if it is empty (our own).
+**How the definition helps.** Without weakening, irrelevant hypotheses cannot be smuggled into a derivation, and a small four-valued or Routley–Meyer ternary-frame model separates disjoint variable sets directly (our own).
 
-**nLab:** [omega-categorical structure](https://ncatlab.org/nlab/show/omega-categorical+structure). It says: “The canonical (orbit) structure induced by an oligomorphic (finitely many orbits in each power) permutation group on a countable set is ω-categorical.”
-
-**Sources:** none listed.
-
-### Substructure completeness is a semantic test for quantifier elimination
-
-**Remember:** A theory T is substructure complete if, for every substructure A of a T-model, T plus all quantifier-free facts about A is complete.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03C10 (Quantifier elimination, model completeness, and related topics). arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** A theory T is substructure complete if, for every substructure A of a model of T, T plus all quantifier-free facts about A is complete. In words, all models of T that contain A agree on every statement about A.
-
-**Problem.** Allow empty substructures and the quantifier-free sentences true and false. Then a first-order theory eliminates quantifiers exactly when it is substructure complete.
-
-**How the definition helps.** Quantifier elimination reduces each statement about A to a quantifier-free fact, which the facts about A decide (our own). Conversely, tuples with the same quantifier-free type generate isomorphic substructures, so they get the same full type (our own). Compactness turns this into a quantifier-free equivalent for each formula (our own).
-
-**nLab:** [substructure complete theory](https://ncatlab.org/nlab/show/substructure+complete+theory). It says: “One wants an equivalent and purely semantic characterization of quantifier elimination.”
+**Wikipedia:** [Relevance logic](https://en.wikipedia.org/wiki/Relevance_logic). It says: “Relevance logic, also called relevant logic, is a kind of non-classical logic requiring the antecedent and consequent of implications to be relevantly related.”
 
 **Sources:**
 
-- [David Marker, Model Theory: An Introduction, Graduate Texts in Mathematics 217, Springer, 2002 (theorem 3.14 as cited by the nLab)](https://doi.org/10.1007/b98860)
+- Anderson &amp; Belnap, Entailment: The Logic of Relevance and Necessity (1975)
 
-### Defining an ultraproduct as a colimit gives it first-order structure for free
+### Categorial grammar turns grammatical parsing into directional type cancellation
 
-**Remember:** For an ultrafilter U on I, the ultraproduct of structures Mᵢ is the filtered colimit of products over sets in U, identifying families that agree on a set in U.
+**Remember:** Assigning words directional slash types A\\B and B/A makes sentence parsing coincide with non-commutative deduction.
 
-*True by definition.* MSC 03C20 (Ultraproducts and related constructions), 18A30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9076. MSC 03B65 (Logic of natural languages), 03B47, 91F20. arXiv cs.CL, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** Let U be an ultrafilter on an index set I. The ultraproduct of structures Mᵢ is the filtered colimit of the products of the Mᵢ over the sets in U, along restriction to smaller sets. Concretely, two families of elements are identified when they agree on a set in U (our own).
+**Definition.** Categorial grammar (and the Lambek calculus) assigns words directional functional types—A/B seeking a B on the right and B\\A seeking a B on the left—so adjacent constituents combine like function and argument.
 
-**Problem.** An ultraproduct of structures for one first-order language carries a canonical structure for that language.
+**Problem.** Syntax and semantic composition align in one derivation, and the associative Lambek calculus recognizes exactly the context-free languages (Pentus's theorem).
 
-**How the definition helps.** Filtered colimits of sets commute with finite products, so every finite-arity operation of the products passes to the colimit. Each product carries the language coordinatewise, and restrictions preserve it (our own). A relation holds on a tuple when its representatives satisfy it on some set in U (our own).
+**How the definition helps.** Dropping the exchange rule splits implication into left and right residuals that track word order automatically, while Curry–Howard reads off the sentence's λ-calculus meaning straight from the parse tree (our own).
 
-**nLab:** [ultraproduct](https://ncatlab.org/nlab/show/ultraproduct). It says: “since the taking of filtered colimits commutes with finite limits in Set, we get a canonically induced structure on the ultraproduct”
-
-**Sources:** none listed.
-
-### One conclusion per Horn clause lets reduced products preserve it
-
-**Remember:** A universal Horn sentence states ∀x finitely many atoms imply one atom or falsity; in a reduced product modulo a proper filter, an atom holds when its factor set lies in the filter.
-
-*Rules out counterexamples.* MSC 03C20 (Ultraproducts and related constructions), 08C15. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A universal Horn sentence says: for all x, if finitely many atomic formulas hold, then one atomic formula holds, or falsity. In a reduced product modulo a proper filter, an atomic formula holds when the set of factors where it holds lies in the filter (our own).
-
-**Problem.** A universal Horn sentence that is true in every factor is true in their reduced product.
-
-**How the definition helps.** A filter is closed under finite intersections, so the premises hold together on one filter set, and the single conclusion holds there too (our own). Falsity as conclusion would make that set empty, against properness (our own). Two conclusions fail: singleton factors satisfying only P and only Q both satisfy ∀x (P(x) ∨ Q(x)), but their direct product satisfies neither at its one point (our own).
-
-**Wikipedia:** [Horn clause](https://en.wikipedia.org/wiki/Horn_clause). It says: “From the model-theoretical point of view, Horn sentences are important since they are exactly (up to logical equivalence) those sentences preserved under reduced products”
+**Wikipedia:** [Categorial grammar](https://en.wikipedia.org/wiki/Categorial_grammar). It says: “Categorial grammar is a family of formalisms in natural language syntax that share the central assumption that syntactic constituents combine as functions and arguments.”
 
 **Sources:**
 
-- [Alfred Horn, On sentences which are true of direct unions of algebras (1951)](https://doi.org/10.2307/2268661)
+- Lambek, The Mathematics of Sentence Structure (1958)
+
+### Multimodal logic combines modalities over shared worlds via independent relations
+
+**Remember:** Giving each modality its own relation on one Kripke frame lets fused logics keep completeness and decidability.
+
+*Makes the theorem clean to state or prove.* Rank \#9676. MSC 03B62 (Combined logics), 03B45. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A multimodal logic combines multiple primitive modal operators □₁,…,□ₙ interpreted over a single Kripke frame equipped with separate accessibility relations R₁,…,Rₙ; the fusion L₁ ⊗ L₂ takes their union with no interaction axioms.
+
+**Problem.** Kracht–Wolter transfer theorem: the fusion of consistent Kripke-complete (or decidable, or FMP) modal logics automatically preserves Kripke completeness, decidability, and the finite model property.
+
+**How the definition helps.** Without cross-modality axioms, countermodels for each component logic can be grafted onto one another at shared worlds like a tree without interfering with the other relations (our own). Adding interaction axioms such as commutativity (products) breaks transfer and can cause undecidability.
+
+**Wikipedia:** [Multimodal logic](https://en.wikipedia.org/wiki/Multimodal_logic). It says: “A multimodal logic is a modal logic that has more than one primitive modal operator. They find substantial applications in theoretical computer science.”
+
+**Sources:**
+
+- Kracht &amp; Wolter, Properties of Independently Axiomatizable Bimodal Logics (1991)
+
+### Untruncated Σ-types make type-theoretic choice a theorem
+
+**Remember:** When an existential witness is a dependent pair (y, p), projections extract a choice function directly.
+
+*True by definition.* Rank \#10311. MSC 03B38 (Type theory), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+
+**Definition.** An untruncated existential witness for R(x, y) is a pair consisting of y and a proof of R(x, y). A dependent function witnessing this existence for every x assigns such a pair to each x (our own).
+
+**Problem.** Given g assigning each x ∈ A a pair (y, r) with y ∈ B and r witnessing R(x, y), a choice function exists. It assigns f(x) ∈ B with a witness of R(x, f(x)) for every x.
+
+**How the definition helps.** Set f(x) to the first component of g(x) (our own). Its second component then has exactly the required type R(x, f(x)) (our own).
+
+**nLab:** [type theoretic axiom of choice](https://ncatlab.org/nlab/show/type+theoretic+axiom+of+choice), [axiom of choice](https://ncatlab.org/nlab/show/axiom+of+choice). It says: “Despite its name, the type theoretic axiom of choice is provable in dependent type theory from the inference rules of dependent product types, dependent sum types, and identity types”
+
+**Sources:**
+
+- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study (2013)](https://homotopytypetheory.org/book/)
 
 ### Ultrafilters make Łoś's theorem hold for every first-order formula
 
-**Remember:** An ultrafilter on X omits ∅, is closed under finite intersections and supersets, and contains A or its complement for A ⊆ X; the ultraproduct identifies families agreeing on a member.
+**Remember:** Requiring an ultrafilter to contain A or its complement handles negation, giving Łoś's theorem for all formulas.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03C20 (Ultraproducts and related constructions). arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples. Confidence: medium.* Rank \#144. MSC 03C20 (Ultraproducts and related constructions). arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An ultrafilter on a set X is a family of subsets that is closed under finite intersections and supersets and does not contain ∅. It also contains A or its complement for every A ⊆ X. The ultraproduct of structures indexed by X identifies families of elements that agree on a set in the ultrafilter.
 
@@ -2961,11 +2391,29 @@
 
 - [Hisashi Aratake, Sheaves of Structures, Heyting-Valued Structures, and a Generalization of Łoś's Theorem, 2020, arXiv:2012.04317](https://arxiv.org/abs/2012.04317)
 
-### Skolem functions turn the downward Löwenheim–Skolem theorem into a closure argument
+### Stable theories forbid infinite definable orders to bound types
 
-**Remember:** A Skolem function picks a witness for φ(y, x) when one exists, and the Skolem hull of A is the smallest superset in M closed under all of them.
+**Remember:** Forbidding any formula from defining an infinite half-graph bounds types and unlocks Shelah's non-forking.
 
-*True by definition.* MSC 03C30 (Other model constructions), 03C07. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#385. MSC 03C45 (Classification theory, stability, and related concepts in model theory). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A complete first-order theory T is stable if no formula φ(x, y) has the order property—meaning there are no infinite sequences (a<sub>i</sub>), (b<sub>j</sub>) in a model of T with φ(a<sub>i</sub>, b<sub>j</sub>) holding iff i ≤ j. Equivalently, \|S(A)\| ≤ \|A\| for infinitely many cardinals \|A\|.
+
+**Problem.** Shelah's stability dichotomy: unstable theories have the maximal number 2<sup>κ</sup> of non-isomorphic models of size κ, whereas stable theories admit a canonical symmetric independence relation (non-forking) enabling classification.
+
+**How the definition helps.** An infinite definable order lets cuts proliferate into 2<sup>κ</sup> distinct types and models, while excluding the order property collapses Boolean combinations of definable sets into definable types with well-behaved rank and independence (our own).
+
+**Wikipedia:** [Stable theory](https://en.wikipedia.org/wiki/Stable_theory). It says: “A common alternate definition of stable theories is that they do not have the order property.”
+
+**Sources:**
+
+- Shelah, S. (1978/1990). Classification Theory and the Number of Non-Isomorphic Models. North-Holland.
+
+### Skolem hulls turn downward Löwenheim–Skolem into a closure
+
+**Remember:** Closing A under witness-picking Skolem functions automatically passes Tarski–Vaught to give an elementary submodel.
+
+*True by definition.* Rank \#513. MSC 03C30 (Other model constructions), 03C07. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Skolem function for a formula φ(y, x) returns a witness y for parameters x whenever one exists in M, and any element otherwise. Choose one for each formula. The Skolem hull of A is the least subset of M that contains A and is closed under all these functions, nullary ones included (our own).
 
@@ -2979,49 +2427,101 @@
 
 - [Löwenheim, L. (1915). Über Möglichkeiten im Relativkalkül. Mathematische Annalen 76, 447–470.](https://doi.org/10.1007/BF01458217)
 
-### Counting models of one cardinality makes Morley's theorem statable
+### Ehrenfeucht–Fraïssé games turn inexpressibility into a strategy
 
-**Remember:** A theory is κ-categorical when it has exactly one model of cardinality κ up to isomorphism.
+**Remember:** Duplicator winning every n-round matching game proves two structures agree on all quantifier-rank-n sentences.
 
-*Makes the theorem clean to state or prove.* MSC 03C35 (Categoricity and completeness of theories), 03C45. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#918. MSC 03C40 (Interpolation, preservation, definability), 03C13. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A theory is κ-categorical if it has exactly one model of cardinality κ, up to isomorphism.
+**Definition.** In the n-round Ehrenfeucht–Fraïssé game on structures A and B, each round Spoiler picks an element in either structure and Duplicator answers in the other. Duplicator wins if the chosen elements satisfy the same atomic formulas in both, so each round mirrors one quantifier (our own).
 
-**Problem.** Morley's theorem says: a countable first-order theory that is categorical in one uncountable cardinal is categorical in every uncountable cardinal.
+**Problem.** If Duplicator has a winning strategy for n rounds, the structures agree on every sentence of quantifier depth at most n. Consequently, no first-order sentence defines even length among finite linear orders.
 
-**How the definition helps.** Fixing one cardinality makes the statement nontrivial (our own), since by upward Löwenheim–Skolem a theory with an infinite model has models of every larger size. Morley's categoricity theorem, a long proof, then transfers uniqueness from one uncountable size to all of them (our own).
+**How the definition helps.** Each quantifier is one move, so a winning strategy for n rounds keeps agreement through quantifier depth n, by the Ehrenfeucht–Fraïssé theorem (our own). On linear orders, Duplicator keeps corresponding gaps equal or both at least 2ʳ − 1 with r rounds left, matching short distances to the nearest end (our own). So orders of even and odd length at least 2ⁿ agree up to depth n (our own).
 
-**Wikipedia:** [Categorical theory](https://en.wikipedia.org/wiki/Categorical_theory). It says: “By the upward Löwenheim–Skolem theorem, if a first-order theory has a model of infinite cardinality κ, then it has a model of any cardinality κ' &gt; κ. So it cannot be categorical.”
-
-**Sources:**
-
-- [Morley, M. (1965). Categoricity in power. Transactions of the American Mathematical Society 114, 514–538.](https://doi.org/10.1090/S0002-9947-1965-0175782-0)
-- [Łoś, J. (1954). On the categoricity in power of elementary deductive systems and some related problems. Colloquium Mathematicum 3, 58–62.](https://doi.org/10.4064/cm-3-1-58-62)
-
-### With no finite models, categoricity in one size gives completeness
-
-**Remember:** A theory is complete if it proves each sentence or its negation, and κ-categorical if it has exactly one model of cardinality κ up to isomorphism.
-
-*Rules out counterexamples.* MSC 03C35 (Categoricity and completeness of theories). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A theory is complete if it proves each sentence or its negation. It is κ-categorical if it has exactly one model of cardinality κ, up to isomorphism.
-
-**Problem.** Łoś–Vaught test: a satisfiable theory with no finite models that is κ-categorical for some infinite κ at least the size of its language is complete. So the theories of dense linear orders without endpoints and of algebraically closed fields of a fixed characteristic are complete.
-
-**How the definition helps.** Every model is infinite, so Löwenheim–Skolem gives it an elementarily equivalent model of size κ, and categoricity makes all these the same model (our own). So all models agree on every sentence, and the completeness theorem turns this into proofs (our own). Without the hypothesis, pure equality is categorical in every infinite size but does not decide whether exactly two elements exist (our own).
-
-**Wikipedia:** [Łoś–Vaught test](https://en.wikipedia.org/wiki/%C5%81o%C5%9B%E2%80%93Vaught_test), [Categorical theory](https://en.wikipedia.org/wiki/Categorical_theory). It says: “Therefore, the theory is complete as all models are equivalent. The assumption that the theory have no finite models is necessary.”
+**Wikipedia:** [Ehrenfeucht–Fraïssé game](https://en.wikipedia.org/wiki/Ehrenfeucht%E2%80%93Fra%C3%AFss%C3%A9_game). It says: “It is easy to prove that if Duplicator wins this game for all finite n, that is, 𝔄 ∼ 𝔅, then 𝔄 and 𝔅 are elementarily equivalent.”
 
 **Sources:**
 
-- [Łoś, J. (1954). On the categoricity in power of elementary deductive systems and some related problems. Colloquium Mathematicum 3, 58–62.](https://doi.org/10.4064/cm-3-1-58-62)
-- [Vaught, R. L. (1954). Applications of the Löwenheim–Skolem–Tarski theorem to problems of completeness and decidability. Indagationes Mathematicae 16, 467–472.](https://doi.org/10.1016/S1385-7258(54)50058-2)
+- [Ehrenfeucht, A. (1961). An application of games to the completeness problem for formalized theories. Fundamenta Mathematicae 49, 129–141.](https://doi.org/10.4064/fm-49-2-129-141)
 
-### Craig interpolation gives Beth definability as a corollary
+### Morley rank generalizes algebraic dimension to prove uncountable categoricity
 
-**Remember:** Craig interpolation says any φ ⊨ ψ has φ ⊨ θ and θ ⊨ ψ in shared nonlogical symbols, and φ implicitly fixes p when models agreeing elsewhere agree on p.
+**Remember:** Assigning Cantor–Bendixson rank to definable sets turns ω-stability into dimension theory for Morley's theorem.
 
-*True by definition. Confidence: medium.* MSC 03C40 (Interpolation, preservation, definability), 03B45. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#931. MSC 03C35 (Categoricity and completeness of theories), 03C45. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Morley rank assigns an ordinal to each nonempty definable set X inductively: RM(X) ≥ α + 1 if X contains infinitely many pairwise disjoint definable subsets of Morley rank ≥ α (with RM(X) = 0 for finite nonempty sets).
+
+**Problem.** Morley's categoricity theorem: a countable theory categorical in one uncountable cardinal is totally transcendental (every formula has ordinal Morley rank) and hence categorical in every uncountable cardinal.
+
+**How the definition helps.** Finite-rank minimal sets behave like irreducible algebraic curves (strongly minimal sets), letting every uncountable model be prime and atomic over a basis of fixed cardinality (our own). Uniqueness of the basis dimension then forces uniqueness of the model at every uncountable size.
+
+**Wikipedia:** [Morley rank](https://en.wikipedia.org/wiki/Morley_rank). It says: “In mathematical logic, Morley rank, introduced by Michael D. Morley (1965), is a means of measuring the size of a subset of a model of a theory, generalizing the notion of dimension in algebraic geometry.”
+
+**Sources:**
+
+- Morley, Categoricity in Power (1965)
+
+### Existential second-order logic characterizes NP without Turing machines
+
+**Remember:** Quantifying existentially over finite relations captures polynomial-time certificates, making ESO = NP.
+
+*Makes the theorem clean to state or prove.* Rank \#1266. MSC 03C13 (Model theory of finite structures), 68Q19, 03D15. arXiv cs.LO, cs.CC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** Existential second-order logic (∃SO) consists of formulas ∃R₁…∃Rₖ φ where Rᵢ range over relations on a finite structure and φ is first-order.
+
+**Problem.** Fagin's theorem: a class of finite structures is decidable in nondeterministic polynomial time (NP) if and only if it is definable by a sentence of existential second-order logic.
+
+**How the definition helps.** A finite relation Rᵢ of fixed arity has size polynomial in the domain, so guessing Rᵢ matches guessing a polynomial certificate (or an entire accepting Turing tableau) while the first-order φ verifies local consistency in polynomial time (our own).
+
+**Wikipedia:** [Fagin's theorem](https://en.wikipedia.org/wiki/Fagin%27s_theorem). It says: “The theorem states that the set of all properties expressible in existential second-order logic is precisely the complexity class NP.”
+
+**Sources:**
+
+- Fagin, Generalized First-Order Spectra and Polynomial-Time Recognizable Sets (1974)
+
+### Finite type spaces characterize ℵ₀-categoricity (Ryll-Nardzewski)
+
+**Remember:** Having finitely many n-types isolates every type by a single formula, letting back-and-forth make countable models unique.
+
+*Makes the theorem clean to state or prove.* Rank \#1292. MSC 03C15 (Model theory of denumerable and separable structures), 03C35. arXiv math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A complete countable theory T is ℵ₀-categorical (ω-categorical) when all its countably infinite models are isomorphic; its n-type space Sₙ(T) consists of all complete consistent n-variable formula sets.
+
+**Problem.** Engeler–Ryll-Nardzewski–Svenonius theorem: a complete countable theory with infinite models is ℵ₀-categorical iff Sₙ(T) is finite for every n iff every countable model's automorphism group is oligomorphic.
+
+**How the definition helps.** When Sₙ(T) is finite, every type is isolated by one formula separating it from the finitely many others, so every countable model is atomic and any two are isomorphic by back-and-forth (our own). Conversely, an infinite Sₙ(T) yields a non-isolated type that one countable model realizes and another omits.
+
+**Wikipedia:** [Omega-categorical theory](https://en.wikipedia.org/wiki/Omega-categorical_theory). It says: “In 1959 Erwin Engeler, Czesław Ryll-Nardzewski and Lars Svenonius, proved several independently. Despite this, the literature still widely refers to the Ryll-Nardzewski theorem as a name for these conditions.”
+
+**Sources:**
+
+- Ryll-Nardzewski, On the Categoricity in Power ≤ ℵ₀ (1959)
+
+### Henselian valued fields transfer completeness to ℚ<sub>p</sub> (Ax–Kochen–Ershov)
+
+**Remember:** Lifting simple residue roots lets Ax–Kochen transfer elementary truth between ℚ<sub>p</sub> and 𝔽<sub>p</sub>((t)) for large p.
+
+*Makes the theorem clean to state or prove.* Rank \#1315. MSC 03C60 (Model-theoretic algebra), 11S05. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** A valued field is Henselian if its valuation ring satisfies Hensel's lemma: every simple root of a polynomial over the residue field lifts uniquely to a root in the valuation ring.
+
+**Problem.** Ax–Kochen–Ershov theorem: the first-order theory of an unramified characteristic-0 Henselian valued field is determined by its residue field and value group, proving Artin's conjecture on ℚ<sub>p</sub> for all but finitely many primes p.
+
+**How the definition helps.** Any non-principal ultraproduct of ℚ<sub>p</sub> and the corresponding ultraproduct of 𝔽<sub>p</sub>((t)) are both characteristic-0 Henselian fields with the same residue field and value group, hence elementarily equivalent by AKE (our own). Transferring Chevalley–Warning on 𝔽<sub>p</sub>((t)) via Łoś's theorem yields nontrivial zeros in ℚ<sub>p</sub> for all sufficiently large primes.
+
+**Wikipedia:** [Henselian ring](https://en.wikipedia.org/wiki/Henselian_ring), [Ax–Kochen theorem](https://en.wikipedia.org/wiki/Ax%E2%80%93Kochen_theorem). It says: “The Ax–Kochen theorem, named for James Ax and Simon B. Kochen, states that for each positive integer d there is a finite set Yd of prime numbers, such that if p is any prime not in Yd then every homogeneous polynomial of degree d over the p-adic numbers in at least d2 + 1 variables has a nontrivial zero.”
+
+**Sources:**
+
+- Ax &amp; Kochen, Diophantine Problems over Local Fields I (1965)
+
+### Craig interpolation gives Beth explicit definability as a corollary
+
+**Remember:** An interpolant between two copies of an implicit definition mentions neither copy, yielding an explicit definition.
+
+*True by definition. Confidence: medium.* Rank \#1804. MSC 03C40 (Interpolation, preservation, definability), 03B45. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Craig interpolation says that whenever φ ⊨ ψ, some formula θ in only their shared nonlogical symbols has φ ⊨ θ and θ ⊨ ψ. A formula φ implicitly fixes p if any two models of φ that agree on the other symbols agree on p (our own).
 
@@ -3036,151 +2536,64 @@
 - [Interpolation for the two-way modal mu-calculus, arXiv:2505.12899 (2025)](https://arxiv.org/abs/2505.12899v3)
 - [William Craig, Three uses of the Herbrand-Gentzen theorem in relating model theory and proof theory, Journal of Symbolic Logic 22 (1957)](https://doi.org/10.2307/2963594)
 
-### Defining definable closure as the smallest closed set makes it idempotent
+### Order indiscernibles build models of every size with prescribed symmetries
 
-**Remember:** A set is definably closed if it contains every unique solution of formulas with parameters in it, and the definable closure of A is the least such superset.
+**Remember:** Generating Skolem hulls from order-indiscernibles turns every order automorphism of the spine into a model automorphism.
 
-*True by definition.* MSC 03C40 (Interpolation, preservation, definability), 03C07. arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1825. MSC 03C30 (Other model constructions), 03C50. arXiv math.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** A subset of a model is definably closed if it contains every unique solution of a formula with parameters from that subset. The definable closure of A is the smallest such set containing A, the intersection of all of them (our own).
+**Definition.** A linearly ordered subset I of a structure M is a set of order indiscernibles if any two strictly increasing n-tuples from I satisfy the exact same first-order formulas in M.
 
-**Problem.** The definable closure of the definable closure of A equals the definable closure of A.
+**Problem.** Ehrenfeucht–Mostowski theorem: every theory with an infinite model has models of every infinite size containing any linear order I as indiscernibles, so every automorphism of I extends to an automorphism of the model.
 
-**How the definition helps.** Intersections preserve this closure condition because all the defining parameters belong to every set in the intersection (our own). Thus the definable closure is already closed, and taking its closure again returns the same set (our own).
+**How the definition helps.** Compactness plus Ramsey's theorem produces indiscernible skeletons for every finite set of formulas, and taking the Skolem hull over I fixes the full elementary diagram from I's order alone (our own). Any order-preserving bijection of I then lifts canonically to the hull.
 
-**nLab:** [definable set](https://ncatlab.org/nlab/show/definable+set). It says: “there is the minimal definably closed subset B such that A ⊂ B ⊂ M, the definable closure B = dcl(A) of A”
+**Wikipedia:** [Ehrenfeucht–Mostowski theorem](https://en.wikipedia.org/wiki/Ehrenfeucht%E2%80%93Mostowski_theorem), [Indiscernibles](https://en.wikipedia.org/wiki/Indiscernibles). It says: “A linearly ordered set X is called a set of indiscernibles of a model if the truth of a statement about elements of X depends only on their order.”
+
+**Sources:**
+
+- Ehrenfeucht &amp; Mostowski, Models of Axiomatic Theories Admitting Automorphisms (1956)
+
+### Types as ultrafilters of formulas make the Stone type space compact
+
+**Remember:** Viewing complete types as ultrafilters of formulas modulo T makes type spaces compact Stone spaces.
+
+*True by definition.* Rank \#2292. MSC 03C07 (Basic properties of first-order languages and structures), 06E15. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A complete type in variables x of a classical first-order theory T is an ultrafilter on the Boolean algebra of x-formulas modulo provable equivalence in T. Each formula gives a basic open set: the types that contain it.
+
+**Problem.** The space of complete types of a first-order theory is compact.
+
+**How the definition helps.** This makes the type space exactly the Stone space of the formula algebra. Stone spaces are compact, by the ultrafilter lemma (our own).
+
+**nLab:** [type (in model theory)](https://ncatlab.org/nlab/show/type+%28in+model+theory%29). It says: “By Stone duality, the set of all complete x-types of a theory T inherits a Stone topology”
 
 **Sources:** none listed.
 
-### Ehrenfeucht–Fraïssé games turn inexpressibility into a winning strategy
+### Finite amalgamation builds a unique ultrahomogeneous Fraïssé limit
 
-**Remember:** In the n-round Ehrenfeucht–Fraïssé game on A and B, Spoiler picks an element in either and Duplicator answers in the other, winning if atomic formulas match.
+**Remember:** A countable class of finite structures with HP, JEP, and amalgamation yields a unique countable homogeneous limit.
 
-*Makes the theorem clean to state or prove.* MSC 03C40 (Interpolation, preservation, definability), 03C13. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2320. MSC 03C15 (Model theory of denumerable and separable structures), 03C50, 20B27. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** In the n-round Ehrenfeucht–Fraïssé game on structures A and B, each round Spoiler picks an element in either structure and Duplicator answers in the other. Duplicator wins if the chosen elements satisfy the same atomic formulas in both, so each round mirrors one quantifier (our own).
+**Definition.** A Fraïssé class is a nonempty, essentially countable class K of finitely generated structures closed under substructures (HP), joint embedding (JEP), and amalgamation (AP: any two extensions of A ∈ K glue inside some D ∈ K).
 
-**Problem.** If Duplicator has a winning strategy for n rounds, the structures agree on every sentence of quantifier depth at most n. Consequently, no first-order sentence defines even length among finite linear orders.
+**Problem.** Fraïssé's theorem: every Fraïssé class K is the age of a unique countable ultrahomogeneous structure Flim(K)—recovering (ℚ, &lt;), the Rado random graph, and the countable atomless Boolean algebra in one theorem.
 
-**How the definition helps.** Each quantifier is one move, so a winning strategy for n rounds keeps agreement through quantifier depth n, by the Ehrenfeucht–Fraïssé theorem (our own). On linear orders, Duplicator keeps corresponding gaps equal or both at least 2ʳ − 1 with r rounds left, matching short distances to the nearest end (our own). So orders of even and odd length at least 2ⁿ agree up to depth n (our own).
+**How the definition helps.** Amalgamation supplies the exact extension step needed to build a countable union witnessing every finite extension, and back-and-forth turns that one-point extension property into uniqueness and ultrahomogeneity (our own).
 
-**Wikipedia:** [Ehrenfeucht–Fraïssé game](https://en.wikipedia.org/wiki/Ehrenfeucht%E2%80%93Fra%C3%AFss%C3%A9_game). It says: “It is easy to prove that if Duplicator wins this game for all finite n, that is, 𝔄 ∼ 𝔅, then 𝔄 and 𝔅 are elementarily equivalent.”
-
-**Sources:**
-
-- [Ehrenfeucht, A. (1961). An application of games to the completeness problem for formalized theories. Fundamenta Mathematicae 49, 129–141.](https://doi.org/10.4064/fm-49-2-129-141)
-
-### Shelah's construction adds every definable quotient, so imaginaries are eliminated
-
-**Remember:** An imaginary is a definable equivalence class on tuples, Tᵉᵠ adds sorts for parameter-free ones, and eliminating imaginaries codes each by a tuple.
-
-*True by definition. Confidence: medium.* MSC 03C45 (Classification theory, stability, and related concepts in model theory), 03C40. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
-
-**Definition.** An imaginary of a theory T is an equivalence class of a definable equivalence relation E on tuples (our own). Tᵉᵠ adds to T a sort of E-classes for every such E without parameters, with a map sending each tuple to its class (our own). A theory eliminates imaginaries if a tuple of its own elements codes each imaginary (our own).
-
-**Problem.** Tᵉᵠ eliminates imaginaries. It is a conservative extension of T and is universal among the theories that interpret T and eliminate imaginaries.
-
-**How the definition helps.** A quotient of imaginary tuples pulls back along the class maps to a quotient of real tuples, which already has a sort (our own). Every model of T expands uniquely by its actual quotients, which gives conservativity (our own). An interpretation in a theory that eliminates imaginaries extends along the quotient codes, uniquely up to definable isomorphism (our own).
-
-**nLab:** [elimination of imaginaries](https://ncatlab.org/nlab/show/elimination+of+imaginaries). It says: “Shelah found he needed to eliminate imaginaries in a universal way, so he found a way to conservatively interpret each theory T in a theory Tᵉᵠ which eliminated all the imaginaries of T.”
+**Wikipedia:** [Fraïssé limit](https://en.wikipedia.org/wiki/Fra%C3%AFss%C3%A9_limit). It says: “In that case, we say that K is a Fraïssé class, and there is a unique (up to isomorphism), countable, homogeneous structure Flim(K) whose age is exactly K.”
 
 **Sources:**
 
-- [Bruno Poizat, Une théorie de Galois imaginaire, Journal of Symbolic Logic 48 no. 4 (1983) 1151–1170](https://doi.org/10.2307/2273680)
-
-### Strong minimality holds in every extension, so models are classified by dimension
-
-**Remember:** A complete theory with infinite models is strongly minimal if in every model every parameter-definable subset is finite or cofinite.
-
-*Rules out counterexamples. Confidence: medium.* MSC 03C45 (Classification theory, stability, and related concepts in model theory), 03C35. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A complete theory with infinite models is strongly minimal if, in every model, every subset of the model definable with parameters is finite or cofinite (our own).
-
-**Problem.** A model of a strongly minimal theory is determined up to isomorphism by one cardinal, its dimension. So such a theory in a countable language has exactly one model of each uncountable size, up to isomorphism.
-
-**How the definition helps.** Strong minimality makes algebraic closure behave like linear span, with exchange, and gives a unique non-algebraic type over each set (our own). So each model is fixed by its dimension, the size of a basis for algebraic closure (our own). In a countable language, an uncountable model has dimension equal to its size (our own). The order (ℕ, &lt;) is minimal but not strongly minimal: a nonstandard element splits an extension into two infinite definable parts (our own).
-
-**Wikipedia:** [Strongly minimal theory](https://en.wikipedia.org/wiki/Strongly_minimal_theory), [O-minimal theory](https://en.wikipedia.org/wiki/O-minimal_theory). It says: “It is called a strongly minimal set if this is true even in all elementary extensions.”
-
-**Sources:**
-
-- [Baldwin, J. T.; Lachlan, A. H. (1971). On strongly minimal sets. Journal of Symbolic Logic 36, 79–96.](https://doi.org/10.2307/2271517)
-
-### In a monster model, types become orbits of automorphisms
-
-**Remember:** A monster model of size κ realizes every complete 1-type over sets of size &lt; κ and extends every elementary map between such sets to an automorphism.
-
-*True by definition. Confidence: medium.* MSC 03C50 (Models with special properties (saturated, rigid, etc.)). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A monster model of a complete theory is a model of large size κ, in which small means of size below κ. It realizes every complete one-variable type over every small set, and it extends every elementary map between small sets to an automorphism.
-
-**Problem.** Two small tuples in a monster model have the same type over a small set A exactly when an automorphism fixing A pointwise matches them. Every small model of T embeds elementarily into the monster.
-
-**How the definition helps.** Equal types over A give an elementary map fixing A, which homogeneity extends to an automorphism, and conversely such an automorphism preserves all formulas over A (our own). A small model embeds by realizing, one element at a time, the type of the next element over the image so far (our own).
-
-**nLab:** [monster model](https://ncatlab.org/nlab/show/monster+model), [type (in model theory)](https://ncatlab.org/nlab/show/type+%28in+model+theory%29). It says: “The most important aspects of monster models are saturation and homogeneity: all types over parameter sets of a certain size are realized, and all elementary embeddings of subsets can be extended to automorphisms.”
-
-**Sources:**
-
-- [John Baldwin, The Monster Model (notes)](http://homepages.math.uic.edu/~jbaldwin/pub/monster.pdf)
-
-### Saturation uses parameter sets smaller than the model, or nothing is saturated
-
-**Remember:** A model M is κ-saturated if it realizes every complete type over every parameter set of size &lt; κ, and saturated if it is \|M\|-saturated.
-
-*Rules out counterexamples.* MSC 03C50 (Models with special properties (saturated, rigid, etc.)). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A model M is κ-saturated if it realizes every complete type, a consistent description of a possible element, over every parameter set of size less than κ. M is saturated if it is \|M\|-saturated.
-
-**Problem.** Any two saturated models of a complete theory with the same cardinality are isomorphic. Without the limit on the size of parameter sets, no infinite model would be saturated.
-
-**How the definition helps.** Small parameter sets let saturation extend a partial elementary bijection by one element on either side, so a back-and-forth construction gives the isomorphism (our own). Over all of an infinite M, the formulas x ≠ m for m ∈ M are finitely satisfiable (our own). By compactness they extend to a complete type that M does not realize (our own).
-
-**Wikipedia:** [Saturated model](https://en.wikipedia.org/wiki/Saturated_model). It says: “The reason we only require parameter sets that are strictly smaller than the model is trivial: without this restriction, no infinite model is saturated.”
-
-**Sources:**
-
-- [Morley, M.; Vaught, R. (1962). Homogeneous universal models. Mathematica Scandinavica 11, 37–57.](https://doi.org/10.7146/math.scand.a-10648)
-
-### The omitting types theorem needs a countable language and a non-isolated type
-
-**Remember:** A type p is isolated if one formula consistent with the theory implies all of p, and a model omits p if no tuple satisfies all formulas of p.
-
-*Rules out counterexamples. Confidence: medium.* MSC 03C50 (Models with special properties (saturated, rigid, etc.)), 03C07. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A type p is isolated if one formula consistent with the theory implies every formula in p. A model omits p if no tuple in it satisfies all formulas of p.
-
-**Problem.** For a consistent theory in a countable language, any non-isolated type in finitely many variables is omitted by some at most countable model.
-
-**How the definition helps.** A non-isolated type has no single formula forcing it, so a Henkin construction can make each named tuple miss some formula of the type at a finite stage (our own). A countable language gives countably many such tasks, so all of them can be met (our own). An isolated type cannot be omitted in a complete theory, since its isolating formula is realized in every model (our own).
-
-**Wikipedia:** [Type (model theory)](https://en.wikipedia.org/wiki/Type_%28model_theory%29). It says: “The omitting types theorem says that conversely if p is not isolated then there is a countable model omitting p (provided that the language is countable).”
-
-**Sources:** none listed.
-
-### Requiring interval endpoints in the structure gives o-minimal sets their suprema
-
-**Remember:** An expansion of a dense linear order without endpoints is o-minimal if every parameter-definable set is finitely many points and open intervals with endpoints in the order or ±∞.
-
-*Rules out counterexamples.* MSC 03C64 (Model theory of ordered structures; o-minimality). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An expansion of a dense linear order without endpoints is o-minimal if every definable subset of the line, with parameters, is a finite union of points and open intervals. The endpoints of these intervals must lie in the order or be ±∞.
-
-**Problem.** In an o-minimal structure, every nonempty definable subset of the underlying line that is bounded above has a least upper bound.
-
-**How the definition helps.** The endpoints lie in the structure, so the supremum of a nonempty bounded definable set is its largest right endpoint or largest isolated point (our own argument). Weak o-minimality allows convex pieces whose endpoints need not lie in the structure. For example, add to the real algebraic numbers a predicate for those between 0 and π; that bounded set has no supremum, because π is not algebraic (our own remark).
-
-**Wikipedia:** [O-minimal theory](https://en.wikipedia.org/wiki/O-minimal_theory), [Weakly o-minimal structure](https://en.wikipedia.org/wiki/Weakly_o-minimal_structure). It says: “there are finitely many open intervals I₁,…,Iᵣ in M ∪ {±∞} and a finite set X₀ such that”
-
-**Sources:**
-
-- [Anand Pillay and Charles Steinhorn, Definable sets in ordered structures. I (1986)](https://doi.org/10.1090/S0002-9947-1986-0833697-X)
+- Fraïssé, R. (1954). Sur l'extension aux relations de quelques propriétés des ordres. Ann. Sci. ÉNS 71, 363–388.
+- Hodges, W. (1993). Model Theory. Cambridge University Press.
 
 ### Henkin semantics gives second-order logic a complete proof system
 
-**Remember:** A Henkin model of second-order logic equips a domain with chosen relation collections per arity satisfying comprehension, over which relation quantifiers range.
+**Remember:** Letting second-order quantifiers range over chosen relation collections reduces second-order logic to first-order.
 
-*Makes the theorem clean to state or prove.* MSC 03C85 (Second- and higher-order model theory), 03B16. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2343. MSC 03C85 (Second- and higher-order model theory), 03B16. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Henkin model of second-order logic gives a domain and, for each arity, a chosen collection of relations satisfying the comprehension axioms. Relation quantifiers range only over the chosen collections (our own).
 
@@ -3194,11 +2607,134 @@
 
 - [Henkin, L. (1950). Completeness in the theory of types. Journal of Symbolic Logic 15, 81–91.](https://doi.org/10.2307/2266967)
 
-### Abstract logics make Lindström's theorem possible to state
+### Elementary diagrams turn elementary embeddings into models of one theory
 
-**Remember:** Abstract logics give vocabularies finite-symbol sentences with isomorphism-, renaming-, and expansion-respecting truth; regular ones close FOL under Booleans, ∃, and relativization.
+**Remember:** Listing every true sentence with constants for M makes models of ElDiag(M) coincide with elementary extensions.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03C95 (Abstract model theory). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#2363. MSC 03C07 (Basic properties of first-order languages and structures), 03C30. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** The elementary diagram of a structure M is the set of all sentences true in M, in the language with a new constant naming each element of M.
+
+**Problem.** A structure N in the expanded language models the elementary diagram of M exactly when the named values define an elementary embedding M → N. This embedding preserves and reflects every first-order formula in the original language.
+
+**How the definition helps.** N satisfies the diagram exactly when every true statement about named elements of M stays true of their values in N, which is what an elementary embedding requires (our own). The diagram holds each such sentence or its negation, so truth is reflected too, and the sentences a ≠ b give injectivity (our own).
+
+**nLab:** [diagram of a first-order structure](https://ncatlab.org/nlab/show/diagram+of+a+first-order+structure). It says: “The elementary diagram of M, written EDiag(M), is the set of all ℒ-sentences possibly using constants cₘ which are true in M”
+
+**Sources:** none listed.
+
+### Small parameter sets make κ-saturated models exist and unique by size
+
+**Remember:** Realizing types over sets of size &lt; κ avoids the diagonal type x ≠ m and lets back-and-forth build isomorphisms.
+
+*Rules out counterexamples.* Rank \#2389. MSC 03C50 (Models with special properties (saturated, rigid, etc.)). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A model M is κ-saturated if it realizes every complete type, a consistent description of a possible element, over every parameter set of size less than κ. M is saturated if it is \|M\|-saturated.
+
+**Problem.** Any two saturated models of a complete theory with the same cardinality are isomorphic. Without the limit on the size of parameter sets, no infinite model would be saturated.
+
+**How the definition helps.** Small parameter sets let saturation extend a partial elementary bijection by one element on either side, so a back-and-forth construction gives the isomorphism (our own). Over all of an infinite M, the formulas x ≠ m for m ∈ M are finitely satisfiable (our own). By compactness they extend to a complete type that M does not realize (our own).
+
+**Wikipedia:** [Saturated model](https://en.wikipedia.org/wiki/Saturated_model). It says: “The reason we only require parameter sets that are strictly smaller than the model is trivial: without this restriction, no infinite model is saturated.”
+
+**Sources:**
+
+- [Morley, M.; Vaught, R. (1962). Homogeneous universal models. Mathematica Scandinavica 11, 37–57.](https://doi.org/10.7146/math.scand.a-10648)
+
+### Non-isolated types power the omitting types theorem in countable languages
+
+**Remember:** No single formula forces a non-isolated type, so a countable Henkin construction lets every tuple miss it.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#2411. MSC 03C50 (Models with special properties (saturated, rigid, etc.)), 03C07. arXiv math.LO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A type p is isolated if one formula consistent with the theory implies every formula in p. A model omits p if no tuple in it satisfies all formulas of p.
+
+**Problem.** For a consistent theory in a countable language, any non-isolated type in finitely many variables is omitted by some at most countable model.
+
+**How the definition helps.** A non-isolated type has no single formula forcing it, so a Henkin construction can make each named tuple miss some formula of the type at a finite stage (our own). A countable language gives countably many such tasks, so all of them can be met (our own). An isolated type cannot be omitted in a complete theory, since its isolating formula is realized in every model (our own).
+
+**Wikipedia:** [Type (model theory)](https://en.wikipedia.org/wiki/Type_%28model_theory%29). It says: “The omitting types theorem says that conversely if p is not isolated then there is a countable model omitting p (provided that the language is countable).”
+
+**Sources:** none listed.
+
+### Coded initial segments prove no nonstandard PA model is computable
+
+**Remember:** Overspill codes a computably inseparable pair by prime divisibility inside any nonstandard PA model, refuting computability.
+
+*Rules out counterexamples.* Rank \#2437. MSC 03C62 (Models of arithmetic and set theory), 03C57, 03F30. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A nonstandard model M of Peano arithmetic is a model containing infinite elements beyond the standard initial segment ℕ; it is recursive (computable) if its domain can be identified with ℕ so that +<sup>M</sup> and ·<sup>M</sup> are computable functions.
+
+**Problem.** Tennenbaum's theorem: no countable nonstandard model of first-order Peano arithmetic has computable addition or computable multiplication.
+
+**How the definition helps.** Take two computably inseparable c.e. sets A and B; PA proves every finite prefix is coded by prime divisibility, so overspill yields a nonstandard element c whose standard prime divisors separate A from B (our own). If +<sup>M</sup> or ·<sup>M</sup> were computable, testing p \| c would compute a separating set, contradiction.
+
+**Wikipedia:** [Tennenbaum's theorem](https://en.wikipedia.org/wiki/Tennenbaum%27s_theorem), [Non-standard model of arithmetic](https://en.wikipedia.org/wiki/Non-standard_model_of_arithmetic). It says: “Tennenbaum's theorem, named for Stanley Tennenbaum who presented the theorem in 1959, is a result in mathematical logic that states that no countable nonstandard model of first-order Peano arithmetic (PA) can be recursive.”
+
+**Sources:**
+
+- Kaye, Models of Peano Arithmetic (1991)
+
+### With no finite models, κ-categoricity gives completeness
+
+**Remember:** A theory with only infinite models that is unique in one size κ ≥ \|L\| must be complete by Löwenheim–Skolem.
+
+*Rules out counterexamples.* Rank \#2974. MSC 03C35 (Categoricity and completeness of theories). arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** A theory is complete if it proves each sentence or its negation. It is κ-categorical if it has exactly one model of cardinality κ, up to isomorphism.
+
+**Problem.** Łoś–Vaught test: a satisfiable theory with no finite models that is κ-categorical for some infinite κ at least the size of its language is complete. So the theories of dense linear orders without endpoints and of algebraically closed fields of a fixed characteristic are complete.
+
+**How the definition helps.** Every model is infinite, so Löwenheim–Skolem gives it an elementarily equivalent model of size κ, and categoricity makes all these the same model (our own). So all models agree on every sentence, and the completeness theorem turns this into proofs (our own). Without the hypothesis, pure equality is categorical in every infinite size but does not decide whether exactly two elements exist (our own).
+
+**Wikipedia:** [Łoś–Vaught test](https://en.wikipedia.org/wiki/%C5%81o%C5%9B%E2%80%93Vaught_test), [Categorical theory](https://en.wikipedia.org/wiki/Categorical_theory). It says: “Therefore, the theory is complete as all models are equivalent. The assumption that the theory have no finite models is necessary.”
+
+**Sources:**
+
+- [Łoś, J. (1954). On the categoricity in power of elementary deductive systems and some related problems. Colloquium Mathematicum 3, 58–62.](https://doi.org/10.4064/cm-3-1-58-62)
+- [Vaught, R. L. (1954). Applications of the Löwenheim–Skolem–Tarski theorem to problems of completeness and decidability. Indagationes Mathematicae 16, 467–472.](https://doi.org/10.1016/S1385-7258(54)50058-2)
+
+### Strong minimality classifies models by algebraic dimension
+
+**Remember:** Definable sets being finite or cofinite in every model makes algebraic closure a matroid with a well-defined dimension.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#3003. MSC 03C45 (Classification theory, stability, and related concepts in model theory), 03C35. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A complete theory with infinite models is strongly minimal if, in every model, every subset of the model definable with parameters is finite or cofinite (our own).
+
+**Problem.** A model of a strongly minimal theory is determined up to isomorphism by one cardinal, its dimension. So such a theory in a countable language has exactly one model of each uncountable size, up to isomorphism.
+
+**How the definition helps.** Strong minimality makes algebraic closure behave like linear span, with exchange, and gives a unique non-algebraic type over each set (our own). So each model is fixed by its dimension, the size of a basis for algebraic closure (our own). In a countable language, an uncountable model has dimension equal to its size (our own). The order (ℕ, &lt;) is minimal but not strongly minimal: a nonstandard element splits an extension into two infinite definable parts (our own).
+
+**Wikipedia:** [Strongly minimal theory](https://en.wikipedia.org/wiki/Strongly_minimal_theory), [O-minimal theory](https://en.wikipedia.org/wiki/O-minimal_theory). It says: “It is called a strongly minimal set if this is true even in all elementary extensions.”
+
+**Sources:**
+
+- [Baldwin, J. T.; Lachlan, A. H. (1971). On strongly minimal sets. Journal of Symbolic Logic 36, 79–96.](https://doi.org/10.2307/2271517)
+
+### In a monster model, complete types become automorphism orbits
+
+**Remember:** Inside one huge saturated homogeneous model, elementary maps extend to automorphisms and types become orbits.
+
+*True by definition. Confidence: medium.* Rank \#3031. MSC 03C50 (Models with special properties (saturated, rigid, etc.)). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A monster model of a complete theory is a model of large size κ, in which small means of size below κ. It realizes every complete one-variable type over every small set, and it extends every elementary map between small sets to an automorphism.
+
+**Problem.** Two small tuples in a monster model have the same type over a small set A exactly when an automorphism fixing A pointwise matches them. Every small model of T embeds elementarily into the monster.
+
+**How the definition helps.** Equal types over A give an elementary map fixing A, which homogeneity extends to an automorphism, and conversely such an automorphism preserves all formulas over A (our own). A small model embeds by realizing, one element at a time, the type of the next element over the image so far (our own).
+
+**nLab:** [monster model](https://ncatlab.org/nlab/show/monster+model), [type (in model theory)](https://ncatlab.org/nlab/show/type+%28in+model+theory%29). It says: “The most important aspects of monster models are saturation and homogeneity: all types over parameter sets of a certain size are realized, and all elementary embeddings of subsets can be extended to automorphisms.”
+
+**Sources:**
+
+- [John Baldwin, The Monster Model (notes)](http://homepages.math.uic.edu/~jbaldwin/pub/monster.pdf)
+
+### Abstract regular logics make Lindström's theorem statable
+
+**Remember:** Axiomatizing regular isomorphism-invariant logics lets Lindström characterize FOL by compactness and Löwenheim–Skolem.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3060. MSC 03C95 (Abstract model theory). arXiv math.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An abstract logic assigns to each relational vocabulary a set of sentences and a satisfaction relation between structures and sentences (our own). Satisfaction must be invariant under isomorphism and must respect renaming and expansion of the vocabulary, and each sentence uses finitely many symbols (our own). An abstract logic is regular if it contains first-order logic and is closed under Boolean operations, existential quantification and relativization to unary predicates (our own).
 
@@ -3212,11 +2748,532 @@
 
 - [Lindström, P. (1969). On extensions of elementary logic. Theoria 35, 1–11.](https://doi.org/10.1111/j.1755-2567.1969.tb00356.x)
 
-### Coding whole computation histories makes the halting check primitive recursive
+### Model completeness forces every embedding to be elementary
 
-**Remember:** Kleene's predicate T(e, i, x) holds when x codes a halting run of program e on input i, and U extracts the output from x.
+**Remember:** Requiring every embedding between models to be elementary equates every formula to an existential (and universal) one.
 
-*True by definition.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D10. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3082. MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C60. arXiv math.LO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A first-order theory T is model complete if whenever M and N are models of T with M ⊆ N, M is an elementary substructure of N.
+
+**Problem.** Robinson's model-completeness test: T is model complete iff every formula is equivalent modulo T to a universal (and to an existential) formula; if T also has a prime model, then T is complete.
+
+**How the definition helps.** Because any two models extending M agree on existential sentences over M, model completeness turns T plus the atomic diagram of M into a complete theory, and compactness yields an existential equivalent for every formula (our own). A prime model embeds into every model elementarily, giving completeness at once.
+
+**Wikipedia:** [Model complete theory](https://en.wikipedia.org/wiki/Model_complete_theory). It says: “In model theory, a first-order theory is called model complete if every embedding of its models is an elementary embedding. Equivalently, every first-order formula is equivalent to a universal formula.”
+
+**Sources:**
+
+- Robinson, Complete Theories (1956)
+
+### Least fixed-point logic captures polynomial time on ordered finite structures
+
+**Remember:** Adding monotone least fixed points to first-order logic over ordered finite structures characterizes P exactly.
+
+*Makes the theorem clean to state or prove.* Rank \#3117. MSC 03C13 (Model theory of finite structures), 68Q19, 03D70. arXiv cs.LO, cs.CC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** Least fixed-point logic (FO(LFP)) extends first-order logic with an operator closing any positive formula φ(R, x̄) to its least fixed-point relation R = φ(R).
+
+**Problem.** Immerman–Vardi theorem: on finite structures equipped with a linear order, the properties expressible in FO(LFP) are precisely those decidable in deterministic polynomial time (P).
+
+**How the definition helps.** On an n-element structure, a k-ary monotone operator stabilizes in at most nᵏ iterations, putting every FO(LFP) query in P (our own). Conversely, the linear order lets LFP index Turing machine time and tape cells up to nᵏ to simulate any polynomial-time machine (our own).
+
+**Wikipedia:** [Descriptive complexity theory](https://en.wikipedia.org/wiki/Descriptive_complexity_theory), [Fixed-point logic](https://en.wikipedia.org/wiki/Fixed-point_logic). It says: “First-order logic with a least fixed point operator gives P, the problems solvable in deterministic polynomial time, but uniquely on ordered structures.”
+
+**Sources:**
+
+- Immerman, Relational Queries Computable in Polynomial Time (1986); Vardi (1982)
+
+### Robinson's joint consistency turns complete intersections into consistent unions
+
+**Remember:** Requiring two consistent theories to agree completely on their shared language makes their union consistent.
+
+*Makes the theorem clean to state or prove.* Rank \#3146. MSC 03C40 (Interpolation, preservation, definability), 03C07. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** Two first-order theories T₁ in L₁ and T₂ in L₂ have a complete common restriction when T₁ ∩ T₂ decides every sentence in the shared language L₁ ∩ L₂.
+
+**Problem.** Robinson's joint consistency theorem: if T₁ and T₂ are consistent and T₁ ∩ T₂ is complete in L₁ ∩ L₂, then T₁ ∪ T₂ is consistent; Craig interpolation follows immediately.
+
+**How the definition helps.** Because T₁ ∩ T₂ is complete, models of T₁ and T₂ are elementarily equivalent on L₁ ∩ L₂ and can be amalgamated into one model via elementary chains (our own). If φ ⊨ ψ had no shared-language interpolant, compactness would yield a complete shared theory contradicting Robinson's theorem.
+
+**Wikipedia:** [Robinson's joint consistency theorem](https://en.wikipedia.org/wiki/Robinson%27s_joint_consistency_theorem). It says: “Let T1 and T2 be first-order theories. If T1 and T2 are consistent and the intersection T1∩T2 is complete (in the common language of T1 and T2), then the union T1∪T2 is consistent.”
+
+**Sources:**
+
+- Robinson, A Result on Consistency and its Application to the Theory of Definition (1956)
+
+### Bounded treewidth lets Courcelle's theorem decide MSO graph properties in linear time
+
+**Remember:** Bounding a graph's treewidth turns its structure into a labeled tree so any MSO formula compiles to a linear-time automaton.
+
+*Makes the theorem clean to state or prove.* Rank \#3775. MSC 03C13 (Model theory of finite structures), 68Q19. arXiv cs.LO, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A graph has treewidth at most k if it admits a tree decomposition into bags of size ≤ k + 1 covering every edge with connected occurrences of each vertex.
+
+**Problem.** Courcelle's theorem: every graph property definable in monadic second-order logic (such as 3-colorability or Hamiltonicity) is decidable in linear time on graphs of bounded treewidth.
+
+**How the definition helps.** A width-k tree decomposition encodes the graph as a finite-alphabet labeled tree, and any MSO formula on graphs translates to an MSO formula on that tree (our own). By Thatcher–Wright, tree MSO compiles to a bottom-up finite tree automaton that runs in one linear pass.
+
+**Wikipedia:** [Courcelle's theorem](https://en.wikipedia.org/wiki/Courcelle%27s_theorem). It says: “In the study of graph algorithms, Courcelle's theorem is the statement that every graph property definable in the monadic second-order logic of graphs can be decided in linear time on graphs of bounded treewidth.”
+
+**Sources:**
+
+- Courcelle, The Monadic Second-Order Logic of Graphs I (1990)
+
+### Combinatorial pregeometries give strongly minimal sets a basis and dimension
+
+**Remember:** Axiomatizing finite-character closure with the Steinitz exchange law makes every basis have the same dimension.
+
+*True by definition.* Rank \#3800. MSC 03C45 (Classification theory, stability, and related concepts in model theory), 05B35, 51D05. arXiv math.LO, math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A pregeometry (matroid closure) on a set X is an operator cl : 𝒫(X) → 𝒫(X) that is extensive, monotone, idempotent, has finite character, and satisfies the Steinitz exchange property: if a ∈ cl(A ∪ {b}) \\ cl(A), then b ∈ cl(A ∪ {a}).
+
+**Problem.** In any pregeometry, all independent generating sets (bases) have the same cardinality, so algebraic closure on any strongly minimal set yields a well-defined dimension classifying its models.
+
+**How the definition helps.** The exchange axiom is the exact property needed to swap basis elements one by one as in linear algebra, proving dimension invariance in a few lines (our own). In a strongly minimal set, algebraic closure automatically obeys exchange because non-algebraic points realize a unique generic type.
+
+**Wikipedia:** [Pregeometry (model theory)](https://en.wikipedia.org/wiki/Pregeometry_%28model_theory%29). It says: “It turns out that many fundamental concepts of linear algebra – closure, independence, subspace, basis, dimension – are available in the general framework of pregeometries.”
+
+**Sources:**
+
+- Marker, Model Theory: An Introduction (2002)
+
+### Countable conjunctions in L<sub>ω₁,ω</sub> pin down every countable structure by one sentence
+
+**Remember:** Allowing countable conjunctions lets Scott's sentence characterize any countable structure up to isomorphism.
+
+*Makes the theorem clean to state or prove.* Rank \#3825. MSC 03C75 (Other infinitary logic), 03C15. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The infinitary logic L<sub>ω₁,ω</sub> extends first-order logic by allowing conjunctions and disjunctions of countably many formulas (while keeping finite quantifier blocks).
+
+**Problem.** Scott's isomorphism theorem: every countable structure M in a countable language has a single L<sub>ω₁,ω</sub> sentence σ<sub>M</sub> whose countable models are precisely the structures isomorphic to M.
+
+**How the definition helps.** By transfinite recursion over countable ordinals, countable conjunctions record the exact back-and-forth type of every finite tuple in M until the partition stabilizes at some countable Scott rank α (our own). Any countable model of σ<sub>M</sub> then shares M's back-and-forth family and is isomorphic to M.
+
+**Wikipedia:** [Infinitary logic](https://en.wikipedia.org/wiki/Infinitary_logic). It says: “An infinitary logic is a logic that allows infinitely long statements and/or infinitely long proofs.”
+
+**Sources:**
+
+- Scott, Logic with Denumerably Long Formulas and Finite Strings of Quantifiers (1965)
+
+### Sheaf semantics interprets logic locally over open covers in any topos
+
+**Remember:** Evaluating disjunctions and existentials locally on open covers makes sheaf topoi constructive models of mathematics.
+
+*True by definition.* Rank \#3853. MSC 03C90 (Nonclassical models (Boolean-valued, sheaf, etc.)), 03G30, 18F20. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** In Kripke–Joyal sheaf semantics over a topological space (or Grothendieck topos), a formula holds at an open set U if it holds on every smaller open set, with U ⊩ φ ∨ ψ or U ⊩ ∃x φ(x) meaning some open cover of U witnesses the disjunct or local section on each piece.
+
+**Problem.** Every intuitionistic higher-order theorem is sound in every sheaf topos, turning continuous families of algebraic objects into single internal objects of the topos.
+
+**How the definition helps.** Requiring witnesses only locally on an open cover matches the sheaf gluing axiom, so existence and disjunction stay preserved by restriction while global choice and excluded middle can fail (our own). Constructive proofs then automatically produce continuous, parametrized theorems.
+
+**Wikipedia:** [Sheaf (mathematics)](https://en.wikipedia.org/wiki/Sheaf_%28mathematics%29), [Topos](https://en.wikipedia.org/wiki/Topos). It says: “Such data are well-behaved in that they can be restricted to smaller open sets, and also the data assigned to an open set are equivalent to all collections of compatible data assigned to collections of smaller open sets covering the original open set”
+
+**Sources:**
+
+- Mac Lane &amp; Moerdijk, Sheaves in Geometry and Logic (1992)
+
+### Restricting to finite models makes validity non-r.e. (Trakhtenbrot's theorem)
+
+**Remember:** Finite structures can be enumerated by size, so encoding halting computations makes finite validity non-r.e.
+
+*Rules out counterexamples.* Rank \#4782. MSC 03C13 (Model theory of finite structures), 03D35. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** A first-order sentence is finitely valid if it holds in every finite structure, and finitely satisfiable if it has at least one finite model.
+
+**Problem.** Trakhtenbrot's theorem: the set of finitely valid first-order sentences is not recursively enumerable (hence no sound, complete proof system exists for finite validity), while finite satisfiability is r.e. but undecidable.
+
+**How the definition helps.** A halting Turing run is finite, so one first-order sentence asserts that a finite model encodes a halting run of machine M, making M halt iff the sentence is finitely satisfiable (our own). Since finite satisfiability is r.e. by enumerating finite models, its complement—finite validity—cannot be r.e.
+
+**Wikipedia:** [Trakhtenbrot's theorem](https://en.wikipedia.org/wiki/Trakhtenbrot%27s_theorem). It says: “In fact, the class of valid sentences over finite models is not recursively enumerable (though it is co-recursively enumerable). Trakhtenbrot's theorem implies that Gödel's completeness theorem (that is fundamental to first-order logic) does not hold in the finite case.”
+
+**Sources:**
+
+- Trakhtenbrot, Impossibility of an Algorithm for the Decision Problem in Finite Classes (1950)
+
+### Rado graph extension axioms force the first-order 0–1 law for finite graphs
+
+**Remember:** Finite vertex-extension axioms are ℵ₀-categorical and hold asymptotically a.s., forcing every sentence to prob 0 or 1.
+
+*True by definition.* Rank \#4816. MSC 03C13 (Model theory of finite structures), 03C35. arXiv math.LO, math.CO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The extension axiom E<sub>m,n</sub> asserts that for any disjoint m-set U and n-set V of vertices, some vertex is adjacent to every vertex in U and none in V; the countable model of all E<sub>m,n</sub> is the Rado (random) graph.
+
+**Problem.** Glebskii–Kogan–Liogon'kii–Talanov and Fagin 0–1 law: every first-order graph sentence holds on random n-vertex graphs with asymptotic probability either 0 or 1, matching its truth in the Rado graph.
+
+**How the definition helps.** Back-and-forth proves the theory of all E<sub>m,n</sub> is ℵ₀-categorical and hence complete, so every sentence φ or ¬φ follows from finitely many extension axioms (our own). Each single extension axiom holds with probability → 1 as n → ∞, dragging φ's probability to 1 or 0.
+
+**Wikipedia:** [Rado graph](https://en.wikipedia.org/wiki/Rado_graph). It says: “The first-order logic sentences that are true of the Rado graph are also true of almost all random finite graphs, and the sentences that are false for the Rado graph are also false for almost all finite graphs.”
+
+**Sources:**
+
+- Fagin, Probabilities on Finite Models (1976)
+
+### Atomic models realize only principal types, making them prime
+
+**Remember:** Realizing only formula-isolated types lets a countable model embed elementarily into every model of the theory.
+
+*True by definition.* Rank \#4843. MSC 03C15 (Model theory of denumerable and separable structures), 03C50. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A model M of a complete theory T is atomic if the complete type of every finite tuple in M is principal (isolated by a single formula); a model P is prime if it embeds elementarily into every model of T.
+
+**Problem.** Vaught's theorem: for a complete theory in a countable language, a model is prime if and only if it is countable and atomic, and any two prime models are isomorphic.
+
+**How the definition helps.** Enumerating an atomic countable model one element at a time, each element's type over earlier elements is isolated by a single consistent formula, whose witness exists in every model of T, building an elementary embedding inductively (our own). Conversely, any non-isolated type can be omitted by some model, blocking primeness.
+
+**Wikipedia:** [Atomic model (mathematical logic)](https://en.wikipedia.org/wiki/Atomic_model_%28mathematical_logic%29), [Prime model](https://en.wikipedia.org/wiki/Prime_model). It says: “In model theory, a subfield of mathematical logic, an atomic model is a model such that the complete type of every tuple is axiomatized by a single formula.”
+
+**Sources:**
+
+- Vaught, Denumerable Models of Complete Theories (1961)
+
+### Feferman–Vaught reduces product truth to Boolean combinations of factor sets
+
+**Remember:** Translating a product sentence into factor truth-sets inside the index Boolean algebra decides direct products.
+
+*Makes the theorem clean to state or prove.* Rank \#4872. MSC 03C20 (Ultraproducts and related constructions), 03B25. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** For a direct or generalized product ∏ᵢ Mᵢ, the Feferman–Vaught reduction associates to each formula φ a finite list of factor formulas ψ₁,…,ψₘ and a Boolean-algebra formula Φ about the index sets {i : Mᵢ ⊨ ψⱼ}.
+
+**Problem.** Feferman–Vaught theorem: truth of φ in ∏ᵢ Mᵢ is algorithmically determined by whether Φ holds of the truth-sets in 𝒫(I), so direct products preserve elementary equivalence and decidability.
+
+**How the definition helps.** Structural induction on φ handles Boolean connectives pointwise and replaces an existential quantifier on the product by partitioning the index set I among finitely many consistent factor behaviors (our own). Because the reduction is effective, decidability of factors transfers to their product.
+
+**Wikipedia:** [Feferman–Vaught theorem](https://en.wikipedia.org/wiki/Feferman%E2%80%93Vaught_theorem). It says: “The Feferman–Vaught theorem in model theory is a theorem by Solomon Feferman and Robert Lawson Vaught that shows how to reduce, in an algorithmic way, the first-order theory of a product of structures to the first-order theory of elements of the structure.”
+
+**Sources:**
+
+- Feferman &amp; Vaught, The First Order Properties of Products of Algebraic Systems (1959)
+
+### Universal sentences match semantic preservation under substructures
+
+**Remember:** A first-order sentence passes to every substructure iff it is equivalent to a universal sentence.
+
+*True by definition.* Rank \#4901. MSC 03C40 (Interpolation, preservation, definability), 03C07, 08C10. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A sentence is universal (∀₁) if it is in prenex form with only universal quantifiers; a sentence φ is preserved under substructures if whenever M ⊨ φ and A ⊆ M is a substructure, then A ⊨ φ.
+
+**Problem.** Łoś–Tarski preservation theorem: a first-order sentence is preserved under substructures if and only if it is logically equivalent to a universal sentence.
+
+**How the definition helps.** Universal sentences pass to substructures immediately because restricting relations leaves quantifier-free truth unchanged on fewer tuples (our own). Conversely, if φ is preserved under substructures, compactness on the universal consequences of φ plus an atomic diagram finds a superstructure forcing φ to match a finite conjunction of universal sentences.
+
+**Wikipedia:** [Łoś–Tarski preservation theorem](https://en.wikipedia.org/wiki/%C5%81o%C5%9B%E2%80%93Tarski_preservation_theorem). It says: “It states that a first-order sentence is preserved under substructures if and only if it is logically equivalent to a universal sentence.”
+
+**Sources:**
+
+- Łoś (1955); Tarski, Contributions to the Theory of Models (1954)
+
+### Interpretability transfers stability, NIP, and decidability between structures
+
+**Remember:** Defining M as a definable quotient inside N pulls back every M-formula to N, transferring stability and decidability.
+
+*True by definition.* Rank \#4933. MSC 03C68 (Other classical first-order model theory), 03C45. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A structure M is interpretable in a structure N if M is isomorphic to D/E for a definable subset D ⊆ Nᵏ and a definable equivalence relation E on D such that the preimages of M's operations and relations are definable in N.
+
+**Problem.** If M is interpretable in N, then stability, ω-stability, NIP, o-minimality-induced tameness, and decidability of Th(N) transfer automatically to Th(M).
+
+**How the definition helps.** Replacing every quantifier over M by a quantifier over D and every equality by E translates every L<sub>M</sub>-formula faithfully into an L<sub>N</sub>-formula (our own). Hence any order, independence property, or decision query in M reduces directly to one in N.
+
+**Wikipedia:** [Interpretation (model theory)](https://en.wikipedia.org/wiki/Interpretation_%28model_theory%29). It says: “Many model-theoretic properties are preserved under interpretability. For example, if the theory of N is stable and M is interpretable in N, then the theory of M is also stable.”
+
+**Sources:**
+
+- Hodges, Model Theory (1993)
+
+### The spectrum function I(T, κ) frames Shelah's main gap and Vaught's conjecture
+
+**Remember:** Tracking the model count I(T, κ) across cardinals reveals sharp dichotomies between classifiable and wild theories.
+
+*Makes the theorem clean to state or prove.* Rank \#4957. MSC 03C35 (Categoricity and completeness of theories), 03C45. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The spectrum function I(T, κ) of a complete theory T maps each infinite cardinal κ to the number of non-isomorphic models of T of cardinality κ.
+
+**Problem.** Shelah's Main Gap theorem shows that for uncountable κ, I(T, κ) is either the maximum 2<sup>κ</sup> for every κ or bounded strictly below 2<sup>κ</sup> by structural invariants; Vaught's conjecture asks whether I(T, ℵ₀) is always finite, ℵ₀, or 2<sup>ℵ₀</sup>.
+
+**How the definition helps.** Packaging model-theoretic complexity into one cardinal invariant I(T, κ) exposes clean structural thresholds—stability, superstability, and DOP—whose failure constructs 2<sup>κ</sup> non-isomorphic models via independent trees (our own).
+
+**Wikipedia:** [Spectrum of a theory](https://en.wikipedia.org/wiki/Spectrum_of_a_theory), [Vaught conjecture](https://en.wikipedia.org/wiki/Vaught_conjecture). It says: “More precisely, for any complete theory T in a language we write I(T, κ) for the number of models of T (up to isomorphism) of cardinality κ.”
+
+**Sources:**
+
+- Shelah, Classification Theory and the Number of Non-Isomorphic Models (1990)
+
+### Substructure completeness gives a semantic test for quantifier elimination
+
+**Remember:** A theory eliminates quantifiers iff fixing any substructure's quantifier-free facts makes the theory complete.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5748. MSC 03C10 (Quantifier elimination, model completeness, and related topics). arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** A theory T is substructure complete if, for every substructure A of a model of T, T plus all quantifier-free facts about A is complete. In words, all models of T that contain A agree on every statement about A.
+
+**Problem.** Allow empty substructures and the quantifier-free sentences true and false. Then a first-order theory eliminates quantifiers exactly when it is substructure complete.
+
+**How the definition helps.** Quantifier elimination reduces each statement about A to a quantifier-free fact, which the facts about A decide (our own). Conversely, tuples with the same quantifier-free type generate isomorphic substructures, so they get the same full type (our own). Compactness turns this into a quantifier-free equivalent for each formula (our own).
+
+**nLab:** [substructure complete theory](https://ncatlab.org/nlab/show/substructure+complete+theory). It says: “One wants an equivalent and purely semantic characterization of quantifier elimination.”
+
+**Sources:**
+
+- [David Marker, Model Theory: An Introduction, Graduate Texts in Mathematics 217, Springer, 2002 (theorem 3.14 as cited by the nLab)](https://doi.org/10.1007/b98860)
+
+### Existentially closed models capture generic solutions even without a companion
+
+**Remember:** Requiring every consistent existential system over M to be solved inside M yields Robinson's generic models.
+
+*True by definition.* Rank \#5770. MSC 03C25 (Model-theoretic forcing), 03C10. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A model M of an inductive theory T is existentially closed in T if every quantifier-free system of equations and relations with parameters from M that has a solution in some superstructure N ⊨ T already has a solution in M.
+
+**Problem.** Every model of an inductive theory embeds in an existentially closed model; in Robinson's model-theoretic forcing, generic models are always existentially closed even for theories like groups that lack a model companion.
+
+**How the definition helps.** Taking the union of a chain that adds witnesses for every consistent existential formula produces an existentially closed model by construction (our own). Model-theoretic forcing refines this chain via finite conditions to control which infinitary and first-order sentences the generic model satisfies.
+
+**Wikipedia:** [Existentially closed model](https://en.wikipedia.org/wiki/Existentially_closed_model). It says: “A model M of a theory T is called existentially closed in T if it is existentially closed in every superstructure N that is itself a model of T.”
+
+**Sources:**
+
+- Hirschfeld &amp; Wheeler, Forcing, Arithmetic, Division Rings (1975)
+
+### Elementary classes match closure under isomorphisms, ultraproducts, and ultraroots
+
+**Remember:** A class of structures is first-order axiomatizable iff it is closed under isomorphisms, ultraproducts, and ultraroots.
+
+*Makes the theorem clean to state or prove.* Rank \#5794. MSC 03C52 (Properties of classes of models), 03C20. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A class K of L-structures is an elementary class (EC\_Δ) if K is the class of all models of some set of first-order L-sentences, and basic elementary (EC) if one sentence suffices.
+
+**Problem.** Keisler–Shelah axiomatizability theorem: K is elementary iff K is closed under isomorphisms and ultraproducts while its complement is closed under ultrapowers (closure under ultraroots).
+
+**How the definition helps.** Łoś's theorem immediately forces every elementary class to be closed under ultraproducts and ultraroots (our own). Conversely, the Keisler–Shelah isomorphism theorem shows that any model of Th(K) shares an isomorphic ultrapower with an ultraproduct of members of K, pulling it back into K.
+
+**Wikipedia:** [Elementary class](https://en.wikipedia.org/wiki/Elementary_class). It says: “In model theory, a branch of mathematical logic, an elementary class (or axiomatizable class) is a class consisting of all structures satisfying a fixed first-order theory.”
+
+**Sources:**
+
+- Shelah, Every Two Elementarily Equivalent Models Have Isomorphic Ultrapowers (1971)
+
+### A model companion supplies a unique model-complete closure of a theory
+
+**Remember:** A mutually embeddable model-complete theory T\* is unique when it exists, unifying ACF, RCF, and DCF₀.
+
+*True by definition.* Rank \#6584. MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C25. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A theory T\* is a model companion of a theory T if T\* is model complete and T and T\* are mutually model-consistent (every model of T embeds in a model of T\* and vice versa, i.e., they have the same universal consequences).
+
+**Problem.** A theory T has at most one model companion up to logical equivalence, and when it exists its models are precisely the existentially closed models of T.
+
+**How the definition helps.** If T₁\* and T₂\* are both companions, mutual embeddability builds an alternating chain M₀ ⊆ N₀ ⊆ M₁ ⊆ N₁ ⊆ … whose stages are elementary inside their own theory, so the union models both and forces T₁\* ≡ T₂\* (our own).
+
+**Wikipedia:** [Model complete theory](https://en.wikipedia.org/wiki/Model_complete_theory). It says: “A companion of a theory T is a theory T\* such that every model of T can be embedded in a model of T\* and vice versa.”
+
+**Sources:**
+
+- Chang &amp; Keisler, Model Theory (1990)
+
+### Single conclusions make universal Horn sentences pass to reduced products
+
+**Remember:** Filters close under finite intersections, so Horn clauses with one conclusion survive in every reduced product.
+
+*Rules out counterexamples.* Rank \#6608. MSC 03C20 (Ultraproducts and related constructions), 08C15. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A universal Horn sentence says: for all x, if finitely many atomic formulas hold, then one atomic formula holds, or falsity. In a reduced product modulo a proper filter, an atomic formula holds when the set of factors where it holds lies in the filter (our own).
+
+**Problem.** A universal Horn sentence that is true in every factor is true in their reduced product.
+
+**How the definition helps.** A filter is closed under finite intersections, so the premises hold together on one filter set, and the single conclusion holds there too (our own). Falsity as conclusion would make that set empty, against properness (our own). Two conclusions fail: singleton factors satisfying only P and only Q both satisfy ∀x (P(x) ∨ Q(x)), but their direct product satisfies neither at its one point (our own).
+
+**Wikipedia:** [Horn clause](https://en.wikipedia.org/wiki/Horn_clause). It says: “From the model-theoretical point of view, Horn sentences are important since they are exactly (up to logical equivalence) those sentences preserved under reduced products”
+
+**Sources:**
+
+- [Alfred Horn, On sentences which are true of direct unions of algebras (1951)](https://doi.org/10.2307/2268661)
+
+### Amalgamation lets compatible structures glue into universal homogeneous models
+
+**Remember:** Gluing any two extensions of a common substructure powers Jónsson universal homogeneous models and Fraïssé limits.
+
+*True by definition.* Rank \#6632. MSC 03C50 (Models with special properties (saturated, rigid, etc.)), 03C15. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A class K of structures has the amalgamation property (AP) if whenever embeddings f : A → B and g : A → C exist in K, some D ∈ K and embeddings f' : B → D, g' : C → D satisfy f' ∘ f = g' ∘ g.
+
+**Problem.** Jónsson's theorem: an inductive class with JEP and AP has a unique universal homogeneous model in each sufficiently large regular cardinal κ = κ<sup>&lt;κ</sup>, generalizing saturated models.
+
+**How the definition helps.** Amalgamation guarantees that any partial isomorphism on a small substructure extends past one new element inside a larger model, so transfinite chains realize every possible extension and back-and-forth proves uniqueness (our own).
+
+**Wikipedia:** [Amalgamation property](https://en.wikipedia.org/wiki/Amalgamation_property). It says: “In the mathematical field of model theory, the amalgamation property is a property of collections of structures that guarantees, under certain conditions, that two structures in the collection can be regarded as substructures of a larger one.”
+
+**Sources:**
+
+- Jónsson, Universal Relational Systems (1956)
+
+### Computable and decidable structures make effective completeness precise
+
+**Remember:** Requiring a structure's atomic or elementary diagram to be computable makes effective Henkin models exact.
+
+*True by definition.* Rank \#6657. MSC 03C57 (Computable structure theory, computable model theory), 03D45. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A countable structure with domain ℕ is computable if its atomic diagram is computable, and decidable if its full elementary diagram (truth of all first-order formulas with parameters) is computable.
+
+**Problem.** Effective completeness theorem: every consistent decidable first-order theory has a decidable model, whereas consistent computable theories need only have a model computable in 0' (low basis theorem).
+
+**How the definition helps.** When the theory is decidable, each Henkin step effectively tests whether a sentence stays consistent before adding it, producing a computable elementary diagram directly (our own). Without decidability, consistency checks require the halting oracle 0'.
+
+**Wikipedia:** [Computable model theory](https://en.wikipedia.org/wiki/Computable_model_theory). It says: “Computable model theory introduces the ideas of computable and decidable models and theories, and one of the basic problems is discovering whether or not computable or decidable models fulfilling certain model-theoretic conditions can be shown to exist.”
+
+**Sources:**
+
+- Ash &amp; Knight, Computable Structures and the Hyperarithmetical Hierarchy (2000)
+
+### Naming every orbit of an oligomorphic group gives quantifier elimination
+
+**Remember:** With finitely many n-tuple orbits named by relations, every invariant formula is a finite disjunction of orbits.
+
+*True by definition. Confidence: medium.* Rank \#7525. MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C35, 20B07. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** A permutation group on a countable set is oligomorphic if it has finitely many orbits on n-tuples for every n. Its canonical structure has one relation for each orbit, interpreted as exactly that orbit (our own).
+
+**Problem.** The theory of the canonical structure of an oligomorphic permutation group eliminates quantifiers. That is, every formula is equivalent to a formula without quantifiers.
+
+**How the definition helps.** Every group element preserves the named orbits, so each parameter-free formula defines a union of orbits (our own). There are finitely many orbits, so that union is a finite disjunction of orbit relations, or false if it is empty (our own).
+
+**nLab:** [omega-categorical structure](https://ncatlab.org/nlab/show/omega-categorical+structure). It says: “The canonical (orbit) structure induced by an oligomorphic (finitely many orbits in each power) permutation group on a countable set is ω-categorical.”
+
+**Sources:** none listed.
+
+### Lindström quantifiers turn any isomorphism-closed class into a uniform quantifier
+
+**Remember:** Defining a quantifier Q<sub>K</sub> by membership of a definable tuple structure in class K unifies all logic extensions.
+
+*True by definition.* Rank \#7557. MSC 03C80 (Logic with extra quantifiers and operators), 03C95. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** Given any isomorphism-closed class K of relational structures of signature (r₁,…,rₘ), the Lindström quantifier Q<sub>K</sub> binds tuple variables so that M ⊨ Q<sub>K</sub> x̄₁…x̄ₘ (φ₁,…,φₘ) iff (\|M\|, φ₁<sup>M</sup>,…,φₘ<sup>M</sup>) ∈ K.
+
+**Problem.** Lindström quantifiers uniformly express every generalized quantifier—existence, counting, uncountability, graph connectivity, and Hamiltonian paths—and enable systematic study of extensions of first-order logic.
+
+**How the definition helps.** Encoding a quantifier directly by the isomorphism-closed class it tests makes every logic extension closed under isomorphisms by definition and reduces expressibility questions to generalized Ehrenfeucht–Fraïssé games (our own).
+
+**Wikipedia:** [Lindström quantifier](https://en.wikipedia.org/wiki/Lindstr%C3%B6m_quantifier). It says: “Lindström quantifiers generalize first-order quantifiers, such as the existential quantifier, the universal quantifier, and the counting quantifiers.”
+
+**Sources:**
+
+- Lindström, First Order Predicate Logic with Generalized Quantifiers (1966)
+
+### The joint embedding property turns model completeness into completeness
+
+**Remember:** Embedding any two models into a common third model forces every model-complete theory to be complete.
+
+*True by definition.* Rank \#8339. MSC 03C25 (Model-theoretic forcing), 03C10. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A theory T (or class of structures K) has the joint embedding property (JEP) if for any two models A and B of T, there exists a model C of T into which both A and B embed.
+
+**Problem.** A model-complete theory with the joint embedding property is complete, and JEP is one of the three exact axioms governing Fraïssé ages and generic forcing classes.
+
+**How the definition helps.** Given any two models A and B of T, JEP embeds both into a common model C; model completeness makes both embeddings elementary, so A ≡ C ≡ B and every sentence gets the same truth value in all models (our own).
+
+**Wikipedia:** [Joint embedding property](https://en.wikipedia.org/wiki/Joint_embedding_property). It says: “A complete theory has the joint embedding property. Conversely a model-complete theory with the joint embedding property is complete.”
+
+**Sources:**
+
+- Hodges, Model Theory (1993)
+
+### Quasivarieties generalize varieties to conditional equations via ultraproducts
+
+**Remember:** Dropping homomorphic images and adding ultraproducts characterizes classes defined by conditional equations.
+
+*Makes the theorem clean to state or prove.* Rank \#9097. MSC 03C05 (Equational classes, universal algebra in model theory), 08C15. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A quasivariety is a class of algebras definable by quasi-identities—universal Horn implications of the form (s₁ = t₁ ∧ ⋯ ∧ sₙ = tₙ) → s = t—such as torsion-free abelian groups or cancellative monoids.
+
+**Problem.** Mal'cev's theorem: a class of algebras is a quasivariety if and only if it contains the trivial algebra and is closed under isomorphisms, subalgebras, direct products, and ultraproducts.
+
+**How the definition helps.** Quasi-identities survive subalgebras, products, and ultraproducts (by Łoś's theorem) while failing under quotients; conversely, closure under these operations guarantees free algebras and compactness forces axiomatization by universal Horn implications (our own).
+
+**Wikipedia:** [Quasivariety](https://en.wikipedia.org/wiki/Quasivariety). It says: “In mathematics, a quasivariety is a class of algebraic structures generalizing the notion of variety by allowing equational conditions on the axioms defining the class.”
+
+**Sources:**
+
+- Mal'cev, Algebraic Systems (1973)
+
+### Existentially closed fields make the weak Nullstellensatz direct
+
+**Remember:** Being existentially closed means every polynomial system solvable in an extension already solves inside the field.
+
+*True by definition. Confidence: medium.* Rank \#10330. MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C60, 14A10. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A model M of a theory T is existentially closed if every existential statement with parameters in M that holds in some extension of M modelling T also holds in M.
+
+**Problem.** If polynomials generate a proper ideal in K\[x₁, …, xₙ\], with K algebraically closed, then they have a common zero in Kⁿ (the weak Nullstellensatz).
+
+**How the definition helps.** A proper ideal has a common zero in some extension field of K, namely the quotient by a maximal ideal containing it (our own). By Hilbert's basis theorem finitely many generators suffice, so this zero is an existential statement, and algebraically closed fields are existentially closed among fields (our own). That last fact follows from quantifier elimination for algebraically closed fields and the existence of algebraic closures (our own).
+
+**Wikipedia:** [Existentially closed model](https://en.wikipedia.org/wiki/Existentially_closed_model), [Model complete theory](https://en.wikipedia.org/wiki/Model_complete_theory). It says: “If A is a subfield of B, then A is existentially closed in B if and only if every system of polynomials over A that has a solution in B also has a solution in A.”
+
+**Sources:**
+
+- [Robinson, A. (1956). Complete Theories. Studies in Logic and the Foundations of Mathematics, North-Holland, Amsterdam.](https://doi.org/10.1016/S0049-237X(08)X7071-5)
+
+### Shelah's T<sup>eq</sup> adds definable quotients to eliminate imaginaries
+
+**Remember:** Adjoining a sort for every ∅-definable equivalence relation codes every definable quotient as a single element.
+
+*True by definition. Confidence: medium.* Rank \#10347. MSC 03C45 (Classification theory, stability, and related concepts in model theory), 03C40. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** An imaginary of a theory T is an equivalence class of a definable equivalence relation E on tuples (our own). Tᵉᵠ adds to T a sort of E-classes for every such E without parameters, with a map sending each tuple to its class (our own). A theory eliminates imaginaries if a tuple of its own elements codes each imaginary (our own).
+
+**Problem.** Tᵉᵠ eliminates imaginaries. It is a conservative extension of T and is universal among the theories that interpret T and eliminate imaginaries.
+
+**How the definition helps.** A quotient of imaginary tuples pulls back along the class maps to a quotient of real tuples, which already has a sort (our own). Every model of T expands uniquely by its actual quotients, which gives conservativity (our own). An interpretation in a theory that eliminates imaginaries extends along the quotient codes, uniquely up to definable isomorphism (our own).
+
+**nLab:** [elimination of imaginaries](https://ncatlab.org/nlab/show/elimination+of+imaginaries). It says: “Shelah found he needed to eliminate imaginaries in a universal way, so he found a way to conservatively interpret each theory T in a theory Tᵉᵠ which eliminated all the imaginaries of T.”
+
+**Sources:**
+
+- [Bruno Poizat, Une théorie de Galois imaginaire, Journal of Symbolic Logic 48 no. 4 (1983) 1151–1170](https://doi.org/10.2307/2273680)
+
+### Diophantine sets coincide with c.e. sets, refuting Hilbert's tenth problem
+
+**Remember:** Defining Diophantine sets as existential projections of integer polynomials makes them match all c.e. sets (MRDP theorem).
+
+*Makes the theorem clean to state or prove.* Rank \#525. MSC 03D35 (Undecidability and degrees of sets of sentences), 11U05. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A subset S ⊆ ℕ<sup>j</sup> is Diophantine if some integer polynomial P satisfies x ∈ S exactly when there exist y<sub>1</sub>, …, y<sub>k</sub> ∈ ℕ with P(x, y) = 0.
+
+**Problem.** The Matiyasevich–Robinson–Davis–Putnam (MRDP) theorem proves every computably enumerable set is Diophantine, so no algorithm decides solvability of arbitrary Diophantine equations (Hilbert's tenth problem).
+
+**How the definition helps.** Equating polynomial existential projections with c.e. sets transfers the undecidable halting set directly into a single universal Diophantine equation. The hard work is giving a polynomial-only definition of exponential growth via Pell/Fibonacci recurrences (our own).
+
+**Wikipedia:** [Diophantine set](https://en.wikipedia.org/wiki/Diophantine_set). It says: “A Diophantine set is a subset S of ℕj, the set of all j-tuples of natural numbers, so that for some Diophantine equation P(x, y) = 0, x¯∈S⟺(∃y¯∈ℕk)(P(x¯,y¯)=0). That is, a parameter value is in the Diophantine set S if and only if the associated Diophantine equation is satisfiable under that parameter value.”
+
+**Sources:**
+
+- Matiyasevich, Enumerable sets are Diophantine (1970)
+
+### The Turing jump climbs degrees and matches the arithmetical hierarchy
+
+**Remember:** The halting set X′ of oracle machines with oracle X strictly climbs Turing degrees and indexes Σ⁰<sub>n</sub> via Post.
+
+*Makes the theorem clean to state or prove.* Rank \#717. MSC 03D28 (Other Turing degree structures), 03D30. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** For any set X ⊆ ℕ, the Turing jump X′ is the set of codes e of oracle Turing machines that halt on input e when given X as an oracle. Iterating gives ∅<sup>(n)</sup>.
+
+**Problem.** For every X, X′ is strictly above X in Turing reducibility; and by Post's theorem, a set is Σ⁰<sub>n+1</sub> iff it is c.e. in ∅<sup>(n)</sup>, and Δ⁰<sub>n+1</sub> iff it is Turing-reducible to ∅<sup>(n)</sup>.
+
+**How the definition helps.** Relativizing the halting problem diagonalization shows X′ is never X-computable, while enumerating halting runs with oracle X makes X′ complete for X-c.e. sets (our own). Induction on n aligns each quantifier alternation with one jump (our own).
+
+**Wikipedia:** [Turing jump](https://en.wikipedia.org/wiki/Turing_jump). It says: “Post's theorem establishes a relationship between the Turing jump operator and the arithmetical hierarchy of sets of natural numbers.”
+
+**Sources:**
+
+- Post, E. L. (1948). Degrees of recursive unsolvability. Bull. Amer. Math. Soc. 54, 641–642.
+- Soare, R. I. (2016). Turing Computability: Theory and Applications. Springer.
+
+### Coding full histories makes Kleene's halting check primitive recursive
+
+**Remember:** Kleene's primitive-recursive T(e, i, x) verifies full runs, giving every computable function with one μ-search.
+
+*True by definition.* Rank \#1339. MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D10. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Kleene's T predicate T(e, i, x) says that x codes a whole halting computation of program e on input i. The function U reads the output off such a code x.
 
@@ -3230,84 +3287,47 @@
 
 - [Kleene, S. C. (1943). Recursive predicates and quantifiers. Transactions of the American Mathematical Society 53, 41–73.](https://doi.org/10.1090/S0002-9947-1943-0007371-8)
 
-### Productive sets turn Gödel's first incompleteness theorem into one sentence
+### Büchi acceptance turns monadic second-order logic on ω into automata
 
-**Remember:** A set P is productive if a computable function f maps every index e with Wₑ ⊆ P to an element f(e) in P outside Wₑ.
+**Remember:** Repeating an accepting state infinitely often on ω-words matches ω-regular sets to decidable S1S logic.
 
-*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03F40. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#3164. MSC 03D05 (Automata and formal grammars in connection with logical questions), 03B25. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** A set P is productive if a computable function f escapes every computably enumerable subset of P. That is, whenever the e-th computably enumerable set Wₑ lies inside P, f(e) lies in P but not in Wₑ.
+**Definition.** A Büchi automaton is a finite-state machine over infinite words that accepts an ω-word if some run visits an accepting state infinitely many times.
 
-**Problem.** Gödel's first incompleteness theorem: no sound, effectively axiomatized theory proves all true sentences of arithmetic.
+**Problem.** Büchi's theorem shows ω-regular languages are closed under complementation and coincide with S1S-definable sets, making the monadic second-order theory of (ℕ, &lt;) decidable.
 
-**How the definition helps.** The set of true arithmetic sentences is productive, so no effective list of truths is complete (our own). The theorems of a sound, effectively axiomatized theory form such a list, so some true sentence is missing (our own).
+**How the definition helps.** Translating logical connectives and set quantifiers into Boolean operations and projection on Büchi automata reduces S1S validity to checking whether a finite graph has a reachable accepting cycle. The hard work is proving complementation via Ramsey-type congruence partitions (our own).
 
-**Wikipedia:** [Creative and productive sets](https://en.wikipedia.org/wiki/Creative_and_productive_sets). It says: “whenever W is a recursively enumerable set of true sentences, there is at least one true sentence that is not in W.”
-
-**Sources:**
-
-- [Post, E. L. (1944). Recursively enumerable sets of positive integers and their decision problems. Bulletin of the American Mathematical Society 50, 284–316.](https://doi.org/10.1090/S0002-9904-1944-08111-1)
-- [Myhill, J. (1955). Creative sets. Zeitschrift für mathematische Logik und Grundlagen der Mathematik 1, 97–108.](https://doi.org/10.1002/malq.19550010205)
-
-### Simple sets are noncomputable by definition
-
-**Remember:** A simple set is computably enumerable with an infinite complement containing no infinite computably enumerable subset.
-
-*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A set S is simple if it is computably enumerable, its complement is infinite, and its complement contains no infinite computably enumerable set.
-
-**Problem.** Every simple set is computably enumerable but not computable.
-
-**How the definition helps.** Computable enumerability is part of simplicity. If S were computable, its infinite complement would itself be computably enumerable, contrary to the defining condition (our own).
-
-**Wikipedia:** [Simple set](https://en.wikipedia.org/wiki/Simple_set). It says: “He succeeded in the first part (which is obvious by definition), but for the other part, he managed only to prove nonexistence of a many-one reduction.”
+**Wikipedia:** [Büchi automaton](https://en.wikipedia.org/wiki/B%C3%BCchi_automaton). It says: “The machine accepts an input if and only if it will pass through an accepting state infinitely many times as it reads the input. ... Büchi automata recognize the ω-regular languages, the infinite word version of regular languages.”
 
 **Sources:**
 
-- [Post, E. L. (1944). Recursively enumerable sets of positive integers and their decision problems. Bulletin of the American Mathematical Society 50, 284–316.](https://doi.org/10.1090/S0002-9904-1944-08111-1)
+- Büchi, On a decision method in restricted second order arithmetic (1962)
 
-### Martin-Löf random sequences pass every test an algorithm can make
+### Generator-independent word problems bring undecidability into group theory
 
-**Remember:** A Martin-Löf test is a uniformly computably enumerable sequence of open sets Uₙ of fair-coin measure ≤ 2⁻ⁿ; a sequence is Martin-Löf random if it misses some Uₙ in every test.
+**Remember:** Testing word equality in any finite generating set gives a group invariant, letting Novikov–Boone embed undecidability.
 
-*Rules out counterexamples.* MSC 03D32 (Algorithmic randomness and dimension). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#3184. MSC 03D40 (Word problems, etc. in computability and recursion theory), 20F10. arXiv math.GR, math.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** A Martin-Löf test is a uniformly computably enumerable sequence of open sets Uₙ of binary sequences, each of fair-coin measure at most 2⁻ⁿ. A sequence is Martin-Löf random if no test catches it, that is, for every test it lies outside some Uₙ (our own).
+**Definition.** The word problem for a finitely generated group G asks for an algorithm deciding whether a word in its generators and their inverses represents the identity element of G.
 
-**Problem.** Almost every infinite binary sequence is Martin-Löf random. Every random sequence obeys every probability-one law with effectively null exceptions, including the large-number and iterated-logarithm laws for fair coin tosses.
+**Problem.** Decidability of the word problem is independent of the chosen finite generating set, and Novikov and Boone proved there exist finitely presented groups with undecidable word problem.
 
-**How the definition helps.** Each test catches only a null set, and there are countably many tests, so almost every sequence is random (our own). Effective forms of the large-number and iterated-logarithm laws cover their exceptions by tests (our own). Allowing all null sets would exclude every sequence, since each singleton is null (our own).
+**How the definition helps.** Rewriting generators from one finite generating set as fixed words in another translates any decision procedure across presentations in one step, making solvability an algebraic invariant. The hard work is encoding Turing machine steps inside group relations without collapsing the group (our own).
 
-**Wikipedia:** [Algorithmically random sequence](https://en.wikipedia.org/wiki/Algorithmically_random_sequence). It says: “defined "Martin-Löf randomness" by only allowing laws of randomness that are Turing-computable.”
-
-**Sources:**
-
-- [Martin-Löf, P. (1966). The definition of random sequences. Information and Control 9(6), 602–619.](https://doi.org/10.1016/S0019-9958(66)80018-9)
-
-### Prefix-free programs make the halting probability a real number
-
-**Remember:** Chaitin's constant Ω sums 2<sup>-\|p\|</sup> over prefix-free halting programs p of a universal machine, where none begins another.
-
-*True by definition.* MSC 03D32 (Algorithmic randomness and dimension), 68Q30. arXiv math.LO, cs.IT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Chaitin's constant Ω is the sum of 2 to the power −\|p\| over all halting programs p of a universal machine. The halting programs must be prefix-free, meaning that no halting program is the start of another.
-
-**Problem.** Chaitin's constant Ω, the halting probability of a prefix-free universal machine, is a real number between 0 and 1.
-
-**How the definition helps.** Prefix-free programs mark disjoint sets of infinite binary sequences, of measure 2 to the power −\|p\| (our own), so the sum is at most 1 by Kraft's inequality. Universality gives a halting program, so Ω &gt; 0. If Ω were 1, enumerating halting programs until the sum passes 1 − 2⁻ⁿ would decide halting for all programs of length n, which is impossible (our own).
-
-**Wikipedia:** [Chaitin's constant](https://en.wikipedia.org/wiki/Chaitin%27s_constant), [Kraft–McMillan inequality](https://en.wikipedia.org/wiki/Kraft%E2%80%93McMillan_inequality). It says: “The requirement that the domain be prefix-free, together with Kraft's inequality, ensures that this sum converges to a real number between 0 and 1.”
+**Wikipedia:** [Word problem for groups](https://en.wikipedia.org/wiki/Word_problem_for_groups). It says: “If B is another finite generating set for G, then the word problem over the generating set B is equivalent to the word problem over the generating set A. Thus one can speak unambiguously of the decidability of the word problem for the finitely generated group G.”
 
 **Sources:**
 
-- [Chaitin, G. J. (1975). A theory of program size formally identical to information theory. Journal of the ACM 22, 329–340.](https://doi.org/10.1145/321892.321894)
+- Boone, The word problem (1959)
 
-### Bounded quantifiers in Σ₀ make Σ₁ sets exactly the computably enumerable sets
+### Bounded quantifiers in Σ₀ make Σ₁ sets exactly the c.e. sets
 
-**Remember:** A bounded formula bounds quantifiers by terms free of their variable, and a Σ⁰₁ set of naturals is defined by existential quantifiers ahead of a bounded formula.
+**Remember:** Restricting Σ₀ formulas to bounded quantifiers makes them decidable, so adding ∃ captures exactly the c.e. sets.
 
-*True by definition. Confidence: medium.* MSC 03D55 (Hierarchies of computability and definability), 03D25. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition. Confidence: medium.* Rank \#3886. MSC 03D55 (Hierarchies of computability and definability), 03D25. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A bounded formula has only quantifiers bounded by terms that do not contain the quantified variable. A set of natural numbers is Σ⁰₁ if a block of existential quantifiers in front of a bounded formula defines membership (our own).
 
@@ -3321,11 +3341,245 @@
 
 - [Kleene, S. C. (1943). Recursive predicates and quantifiers. Transactions of the American Mathematical Society 53, 41–73.](https://doi.org/10.1090/S0002-9947-1943-0007371-8)
 
-### Define computable reals by approximations, not by digits
+### Infinite-tree automata reduce Rabin's S2S logic to finite emptiness
 
-**Remember:** A real number a is computable if an algorithm takes any rational ε &gt; 0 and outputs a rational r with \|r − a\| ≤ ε.
+**Remember:** Finite-state acceptance along every infinite branch reduces monadic second-order tree logic S2S to emptiness.
 
-*Makes the theorem clean to state or prove.* MSC 03D78 (Computation over the reals, computable analysis). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3919. MSC 03D05 (Automata and formal grammars in connection with logical questions), 03B25. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** An infinite-tree automaton is a finite-state machine whose transitions branch along the children of an infinite labeled tree, accepting when every branch satisfies an infinitary acceptance condition.
+
+**Problem.** Rabin's tree theorem proves the monadic second-order theory of the infinite binary tree (S2S) is decidable, yielding decidability for dozens of logical theories.
+
+**How the definition helps.** Because sets of tree nodes encode as binary tree labellings, S2S formulas compile inductively into tree automata whose emptiness is decidable. The hard work is proving complementation of infinite-tree automata via determinacy of parity or Rabin games (our own).
+
+**Wikipedia:** [Infinite-tree automaton](https://en.wikipedia.org/wiki/Infinite-tree_automaton). It says: “A finite automaton which runs on an infinite tree was first used by Michael Rabin for proving decidability of S2S, the monadic second-order theory with two successors. It has been further observed that tree automata and logical theories are closely connected and it allows decision problems in logic to be reduced into decision problems for automata.”
+
+**Sources:**
+
+- Rabin, Decidability of second-order theories and automata on infinite trees (1969)
+
+### Function quantifiers extend arithmetic into the analytical hierarchy
+
+**Remember:** Counting alternating function quantifiers classifies lightface projective sets and pins hyperarithmetical sets to Δ¹<sub>1</sub>.
+
+*Makes the theorem clean to state or prove.* Rank \#3951. MSC 03D55 (Hierarchies of computability and definability), 03E15. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The analytical hierarchy stratifies formulas of second-order arithmetic into Σ¹<sub>n</sub> and Π¹<sub>n</sub> by the number of alternating quantifiers over functions ℕ → ℕ in front of an arithmetical kernel.
+
+**Problem.** Kleene's hierarchy theorem shows every level Σ¹<sub>n</sub> is strict, and Suslin–Kleene identifies Δ¹<sub>1</sub> sets of natural numbers with the hyperarithmetical sets.
+
+**How the definition helps.** Grouping number quantifiers inside the arithmetical base and counting only function-quantifier alternations aligns logical complexity with trees, well-foundedness (Π¹<sub>1</sub>), and projective sets. The hard work is coding universal Σ¹<sub>n</sub> predicates to diagonalize each level (our own).
+
+**Wikipedia:** [Analytical hierarchy](https://en.wikipedia.org/wiki/Analytical_hierarchy). It says: “The analytical hierarchy of formulas includes formulas in the language of second-order arithmetic, which can have quantifiers over both the set of natural numbers, ℕ, and over functions from ℕ to ℕ. The analytical hierarchy of sets classifies sets by the formulas that can be used to define them; it is the lightface version of the projective hierarchy.”
+
+**Sources:**
+
+- Kleene, Arithmetical predicates and function quantifiers (1955)
+
+### Martin-Löf random sequences pass every effective null test
+
+**Remember:** Uniformly c.e. open covers U<sub>n</sub> of measure ≤ 2⁻ⁿ admit a universal null test, giving well-defined random sequences.
+
+*Rules out counterexamples.* Rank \#4985. MSC 03D32 (Algorithmic randomness and dimension). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A Martin-Löf test is a uniformly computably enumerable sequence of open sets Uₙ of binary sequences, each of fair-coin measure at most 2⁻ⁿ. A sequence is Martin-Löf random if no test catches it, that is, for every test it lies outside some Uₙ (our own).
+
+**Problem.** Almost every infinite binary sequence is Martin-Löf random. Every random sequence obeys every probability-one law with effectively null exceptions, including the large-number and iterated-logarithm laws for fair coin tosses.
+
+**How the definition helps.** Each test catches only a null set, and there are countably many tests, so almost every sequence is random (our own). Effective forms of the large-number and iterated-logarithm laws cover their exceptions by tests (our own). Allowing all null sets would exclude every sequence, since each singleton is null (our own).
+
+**Wikipedia:** [Algorithmically random sequence](https://en.wikipedia.org/wiki/Algorithmically_random_sequence). It says: “defined "Martin-Löf randomness" by only allowing laws of randomness that are Turing-computable.”
+
+**Sources:**
+
+- [Martin-Löf, P. (1966). The definition of random sequences. Information and Control 9(6), 602–619.](https://doi.org/10.1016/S0019-9958(66)80018-9)
+
+### Low paths through infinite computable binary trees power the low basis theorem
+
+**Remember:** Forcing jump-halting formulas on infinite computable binary trees yields a path whose Turing jump stays as weak as ∅′.
+
+*Makes the theorem clean to state or prove.* Rank \#5011. MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D28. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A set A ⊆ ℕ is low if its Turing jump A′ has the same Turing degree as the halting problem ∅′; a Π⁰<sub>1</sub> class is the set of infinite paths through a computable binary tree.
+
+**Problem.** The Jockusch–Soare low basis theorem proves that every nonempty Π⁰<sub>1</sub> class (every infinite computable binary tree) contains a low path.
+
+**How the definition helps.** Because the halting question for an oracle machine along a tree defines an open condition, intersecting with an infinite subtree decides each jump bit with only a ∅′ oracle, forcing A′ ≤<sub>T</sub> ∅′ step by step. The hard work is organizing the compactness test for infinite subtrees inside ∅′ (our own).
+
+**Wikipedia:** [Low basis theorem](https://en.wikipedia.org/wiki/Low_basis_theorem). It says: “The low basis theorem is one of several basis theorems in computability theory, each of which show that, given an infinite subtree of the binary tree 2&lt;ω, it is possible to find an infinite path through the tree with particular computability properties. The low basis theorem, in particular, shows that there must be a path which is low; that is, the Turing jump of the path is Turing equivalent to the halting problem ∅︀′.”
+
+**Sources:**
+
+- Jockusch &amp; Soare, Π⁰₁ classes and degrees of theories (1972)
+
+### Alternating Turing machines unify NP, co-NP, and PSPACE via branching
+
+**Remember:** Labeling states existential or universal generalizes NP and co-NP so alternating polynomial time equals PSPACE.
+
+*Makes the theorem clean to state or prove.* Rank \#5818. MSC 03D15 (Complexity of computation (including implicit computational complexity)), 03D10. arXiv cs.CC, math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** An alternating Turing machine is a nondeterministic Turing machine whose states are partitioned into existential states (accepting if some branch accepts) and universal states (accepting if all branches accept).
+
+**Problem.** Chandra, Kozen, and Stockmeyer proved AP = PSPACE and ALOGSPACE = P, equating parallel alternating time with deterministic space.
+
+**How the definition helps.** Baking quantifier alternation directly into machine transitions mirrors Savitch's midpoint recursion and quantified Boolean formulas, turning space-bounded reachability into short alternating trees. The hard work is simulating alternating trees in deterministic space by depth-first evaluation (our own).
+
+**Wikipedia:** [Alternating Turing machine](https://en.wikipedia.org/wiki/Alternating_Turing_machine). It says: “In computational complexity theory, an alternating Turing machine (ATM) is a non-deterministic Turing machine (NTM) with a rule for accepting computations that generalizes the rules used in the definition of the complexity classes NP and co-NP.”
+
+**Sources:**
+
+- Chandra, Kozen &amp; Stockmeyer, Alternation (1981)
+
+### Mutual 1-reductions give a computable bijection via Myhill's theorem
+
+**Remember:** Injective computable reductions both ways yield a computable bijection, giving an effective Schröder–Bernstein.
+
+*True by definition.* Rank \#5837. MSC 03D50 (Recursive equivalence types of sets and structures, isols), 03D45, 03D25. arXiv math.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** Two sets A, B ⊆ ℕ are 1-equivalent if there are injective total computable functions reducing A to B and B to A; they are computably isomorphic if a computable bijection of ℕ maps A onto B.
+
+**Problem.** Myhill's isomorphism theorem proves two sets are 1-equivalent if and only if they are computably isomorphic, anchoring recursive equivalence types and creative-set uniqueness.
+
+**How the definition helps.** Injectivity lets a back-and-forth chase resolve collisions in finitely many steps, turning two one-to-one reductions into a single total computable permutation. The hard work is checking that every forward-backward orbit escapes previously paired elements cleanly (our own).
+
+**Wikipedia:** [Myhill isomorphism theorem](https://en.wikipedia.org/wiki/Myhill_isomorphism_theorem). It says: “In computability theory the Myhill isomorphism theorem, named after John Myhill, provides a characterization for two numberings to induce the same notion of computability on a set. It is reminiscent of the Schröder–Bernstein theorem in set theory and has been called a constructive version of it.”
+
+**Sources:**
+
+- Myhill, Creative sets (1955)
+
+### Admissible numberings make computability independent of the programming language
+
+**Remember:** Requiring computable translation to and from the standard indexing makes all admissible numberings computably isomorphic.
+
+*True by definition.* Rank \#6679. MSC 03D45 (Theory of numerations, effectively presented structures), 03D20. arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** An admissible (acceptable) numbering of the partial computable functions is an enumeration that has computable translation functions in both directions to the standard Gödel numbering (equivalently satisfying universal and s-m-n properties).
+
+**Problem.** Rogers's isomorphism theorem shows any two admissible numberings are linked by a computable bijection of indices, making index-set theorems language-independent.
+
+**How the definition helps.** Mutual computable translation turns any two acceptable programming systems into effective embeddings of each other, which padding upgrades to a computable bijection. The hard work is the back-and-forth construction (Myhill's theorem) pairing indices one-to-one (our own).
+
+**Wikipedia:** [Admissible numbering](https://en.wikipedia.org/wiki/Admissible_numbering). It says: “In computability theory, admissible numberings are enumerations (numberings) of the set of partial computable functions that can be converted to and from the standard numbering of partial computable functions. ... Rogers' equivalence theorem shows that all acceptable programming systems are equivalent to each other in the formal sense of numbering theory.”
+
+**Sources:**
+
+- Rogers, Gödel numberings of partial recursive functions (1958)
+
+### Kleene's O provides canonical codes for every computable ordinal
+
+**Remember:** Inductively coding zero, successors, and computable limit sequences builds canonical notations for all ordinals below ω<sub>1</sub><sup>CK</sup>.
+
+*Makes the theorem clean to state or prove.* Rank \#7582. MSC 03D55 (Hierarchies of computability and definability), 03F15. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** Kleene's 𝒪 is the inductively generated set of natural-number notations assigning 1 to 0, 2<sup>a</sup> to \|a\| + 1, and 3·5<sup>e</sup> to the supremum of a computable increasing sequence of notations φ<sub>e</sub>(n).
+
+**Problem.** Kleene's 𝒪 represents every computable ordinal below ω<sub>1</sub><sup>CK</sup>, is Π¹<sub>1</sub>-complete, and indexes the transfinite Turing jump hierarchy of hyperarithmetical sets.
+
+**How the definition helps.** Packing the limit-producing algorithm directly into the code 3·5<sup>e</sup> makes effective transfinite recursion along 𝒪 work uniformly across all computable ordinals. The hard work is proving Spector's uniqueness theorem that the resulting jump degree depends only on the ordinal, not the notation (our own).
+
+**Wikipedia:** [Kleene's O](https://en.wikipedia.org/wiki/Kleene%27s_O). It says: “Kleene's 𝒪 is a canonical subset of the natural numbers when regarded as ordinal notations. It contains ordinal notations for every computable ordinal, that is, ordinals below Church–Kleene ordinal, ω1CK.”
+
+**Sources:**
+
+- Kleene, On notation for ordinal numbers (1938)
+
+### Every computable function on the real numbers is continuous
+
+**Remember:** Computable real functions read finite rational name prefixes, forcing every output bound to depend continuously on input.
+
+*True by definition. Confidence: medium.* Rank \#8365. MSC 03D78 (Computation over the reals, computable analysis). arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A name for x is a rational sequence (qₙ) satisfying \|qₙ − x\| ≤ 2⁻ⁿ for every natural number n. A function f is computable if one algorithm, reading any name for any x, produces a name for f(x).
+
+**Problem.** Every computable function from ℝ to ℝ is continuous.
+
+**How the definition helps.** An algorithm writes each output approximation after reading finitely many input terms, so points close to x get that same approximation (our own). Precisely, take a name of x with strict error bounds. Every nearby point has a name with the same first terms, so its value lies within twice that output error of f(x).
+
+**Wikipedia:** [Computable analysis](https://en.wikipedia.org/wiki/Computable_analysis). It says: “One of the basic results of computable analysis is that every computable function from ℝ to ℝ is continuous.”
+
+**Sources:**
+
+- [K. Weihrauch, Computable Analysis: An Introduction, Springer (2000)](https://doi.org/10.1007/978-3-642-56999-9)
+
+### Effective Polish spaces unify computable analysis via computable dense nets
+
+**Remember:** A numbered dense sequence with computable rational distances unifies computable analysis on Polish spaces.
+
+*Makes the theorem clean to state or prove.* Rank \#8395. MSC 03D78 (Computation over the reals, computable analysis), 03E15. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** An effective Polish space is a complete separable metric space with a numbered dense sequence (c<sub>i</sub>) for which the rational distance comparisons d(c<sub>i</sub>, c<sub>j</sub>) ≤ m/(k+1) and d(c<sub>i</sub>, c<sub>j</sub>) &lt; m/(k+1) are computable.
+
+**Problem.** Effective Polish spaces provide a unified setting for effective descriptive set theory, computable probability, and computable analysis on ℝ, 2<sup>ℕ</sup>, and ℕ<sup>ℕ</sup>.
+
+**How the definition helps.** Reducing metric topology to computable rational balls around a numbered dense skeleton lets every point be named by fast Cauchy sequences of indices, transferring recursion theory across analysis. The hard work is proving effective analogues of Baire category and Borel isomorphism theorems (our own).
+
+**Wikipedia:** [Effective Polish space](https://en.wikipedia.org/wiki/Effective_Polish_space). It says: “Formally, an effective Polish space is a complete separable metric space X with metric d such that there is a countable dense subset C=(c0,c1,…) of X that makes the following two relations on ℕ4 computable: P(i,j,k,m)⟺d(ci,cj)≤mk+1,Q(i,j,k,m)⟺d(ci,cj)&lt;mk+1.”
+
+**Sources:**
+
+- Moschovakis, Descriptive Set Theory (1980)
+
+### Computable presentations turn algebraic structures into effective objects
+
+**Remember:** Presenting countable models on ℕ with computable operations makes effective categoricity sharp and testable.
+
+*Makes the theorem clean to state or prove.* Rank \#9700. MSC 03D45 (Theory of numerations, effectively presented structures), 03C57. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A computable presentation of a countable structure has domain ℕ (or a computable subset) with all basic functions and relations computable uniformly.
+
+**Problem.** Computable model theory determines which classical structures (fields, groups, linear orders) admit computable or decidable copies and whether copies are computably isomorphic.
+
+**How the definition helps.** Pinning elements to natural-number codes lets priority arguments and effective Henkin constructions measure the exact algorithmic cost of algebraic invariants like transcendence bases or Scott ranks. The hard work is building non-computably-isomorphic computable copies via injury constructions (our own).
+
+**Wikipedia:** [Computable model theory](https://en.wikipedia.org/wiki/Computable_model_theory). It says: “Computable model theory introduces the ideas of computable and decidable models and theories, and one of the basic problems is discovering whether or not computable or decidable models fulfilling certain model-theoretic conditions can be shown to exist.”
+
+**Sources:**
+
+- Ash &amp; Knight, Computable Structures and the Hyperarithmetical Hierarchy (2000)
+
+### Higher-order functionals lift computability from integers to function inputs
+
+**Remember:** Treating functions as inputs to higher-type functionals extends recursion to operators of arbitrary finite type.
+
+*Makes the theorem clean to state or prove.* Rank \#9727. MSC 03D65 (Higher-type and set recursion theory), 03B40. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** A higher-order function (functional) takes one or more functions as arguments or returns a function as output, carrying finite types built by τ<sub>1</sub> → τ<sub>2</sub>.
+
+**Problem.** Kleene's higher-type recursion and typed λ-calculus extend computability and proof-theoretic functionals smoothly across all finite types.
+
+**How the definition helps.** Allowing procedures to invoke function arguments as sub-computations unifies oracle recursion, System T, and bar recursion inside a single typed hierarchy. The hard work is characterizing continuity and extensionality for type-3 and higher functionals (our own).
+
+**Wikipedia:** [Higher-order function](https://en.wikipedia.org/wiki/Higher-order_function). It says: “In mathematics and computer science, a higher-order function (HOF) is a function that does at least one of the following: takes one or more functions as arguments (i.e. a procedural parameter, which is a parameter of a procedure that is itself a procedure), returns a function as its result. ... in a typed lambda calculus, from which most functional programming languages are derived, higher-order functions that take one function as argument are values with types of the form (τ1→τ2)→τ3.”
+
+**Sources:**
+
+- Kleene, Recursive functionals and quantifiers of finite types I (1959)
+
+### Truth-table reductions freeze oracle queries into a finite Boolean formula
+
+**Remember:** Fixing all oracle queries and their Boolean table in advance strictly refines adaptive Turing reducibility.
+
+*True by definition.* Rank \#10365. MSC 03D30 (Other degrees and reducibilities in computability and recursion theory). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A set A is truth-table reducible to B if a total computable function maps each x to finitely many query elements and a Boolean formula (truth table) whose value on B's answers decides x ∈ A.
+
+**Problem.** Truth-table reducibility is strictly stronger than Turing reducibility and corresponds to total continuous functionals on Cantor space (Nerode's theorem).
+
+**How the definition helps.** Removing adaptive query dependence guarantees termination on every oracle, turning a reduction into a uniformly continuous map on 2<sup>ℕ</sup> and exposing strict separations from Turing degrees. The hard work is building a set Turing-reducible but not truth-table reducible to another (our own).
+
+**Wikipedia:** [Truth-table reduction](https://en.wikipedia.org/wiki/Truth-table_reduction). It says: “In contrast, a truth-table reduction or a weak truth-table reduction must present all of its (finitely many) oracle queries at the same time. In a truth-table reduction, the reduction also gives a boolean formula (a truth table) that, when given the answers to the queries, will produce the final answer of the reduction.”
+
+**Sources:**
+
+- Post, Recursively enumerable sets of positive integers and their decision problems (1944)
+
+### Defining computable reals by approximations avoids digit traps
+
+**Remember:** Defining computable reals by ε-rational approximations avoids infinite carry traps, keeping addition computable.
+
+*Makes the theorem clean to state or prove.* Rank \#10830. MSC 03D78 (Computation over the reals, computable analysis). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A real number a is computable if some algorithm, given any positive rational error bound ε, returns a rational r with \|r − a\| ≤ ε.
 
@@ -3340,483 +3594,102 @@
 - [Turing, A. M. (1936/1937). On computable numbers, with an application to the Entscheidungsproblem. Proc. London Math. Soc. (2) 42, 230–265.](https://doi.org/10.1112/plms/s2-42.1.230)
 - [Hirst, J. L. (2007). Representations of reals in reverse mathematics. Bull. Polish Acad. Sci. Math. 55(4), 303–316.](https://doi.org/10.4064/ba55-4-2)
 
-### Every computable function on the real numbers is continuous
+### Enumeration reducibility compares sets using only positive membership facts
 
-**Remember:** A name for x is a rational sequence (qₙ) with \|qₙ − x\| ≤ 2⁻ⁿ for all n, and f is computable if one algorithm turns any name for x into a name for f(x).
+**Remember:** Transforming any enumeration of B into one of A extends reducibility to partial information and preserves c.e. sets.
 
-*True by definition. Confidence: medium.* MSC 03D78 (Computation over the reals, computable analysis). arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10859. MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03D25. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
-**Definition.** A name for x is a rational sequence (qₙ) satisfying \|qₙ − x\| ≤ 2⁻ⁿ for every natural number n. A function f is computable if one algorithm, reading any name for any x, produces a name for f(x).
+**Definition.** A set A is enumeration-reducible to B if an effective procedure turns every enumeration of B (in any order) into an enumeration of A, using only finite subsets of B as positive axioms.
 
-**Problem.** Every computable function from ℝ to ℝ is continuous.
+**Problem.** Enumeration degrees embed the Turing degrees faithfully while capturing partial-function computability and preserving computable enumerability downward.
 
-**How the definition helps.** An algorithm writes each output approximation after reading finitely many input terms, so points close to x get that same approximation (our own). Precisely, take a name of x with strict error bounds. Every nearby point has a name with the same first terms, so its value lies within twice that output error of f(x).
+**How the definition helps.** Dropping negative oracle queries turns reducibility into a monotone c.e. operator on finite sets, so computably enumerable sets sit cleanly at the bottom degree. The hard work is constructing quasiminimal enumeration degrees that lie above no nonzero total degree (our own).
 
-**Wikipedia:** [Computable analysis](https://en.wikipedia.org/wiki/Computable_analysis). It says: “One of the basic results of computable analysis is that every computable function from ℝ to ℝ is continuous.”
-
-**Sources:**
-
-- [K. Weihrauch, Computable Analysis: An Introduction, Springer (2000)](https://doi.org/10.1007/978-3-642-56999-9)
-
-### Cardinals as initial ordinals make the supremum of cardinals their union
-
-**Remember:** Each well-orderable cardinal is represented by its initial ordinal, an ordinal with no bijection to any smaller ordinal.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** Represent each well-orderable cardinal by its initial ordinal, an ordinal with no bijection to any smaller ordinal.
-
-**Problem.** The union of any set of initial ordinals is an initial ordinal, and it is their least upper bound.
-
-**How the definition helps.** The union of a set of ordinals is already their least ordinal upper bound, so only initiality needs checking (our own). If a smaller ordinal β had a bijection with the union U, then β lies below some member κ, and κ ⊆ U injects into β (our own). The Schröder–Bernstein theorem then puts κ in bijection with β &lt; κ, which contradicts that κ is initial (our own).
-
-**Paper or page:** [Proposition 1.9.](https://builds.openlogicproject.org/open-logic-complete.pdf). It says: “If every member of X is a cardinal, then ⋃ X is a cardinal.”
-
-**Sources:** none listed.
-
-### Cofinality as the shortest unbounded sequence is always a regular ordinal
-
-**Remember:** The cofinality cf(α) of a nonzero limit ordinal α is the shortest length of a nondecreasing sequence unbounded below α, and α is regular when cf(α) = α.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
-
-**Definition.** The cofinality cf(α) of a nonzero limit ordinal α is the length of the shortest nondecreasing sequence in α with no upper bound below α. A nonzero limit ordinal is regular if it equals its cofinality.
-
-**Problem.** For every nonzero limit ordinal α, cf(α) is regular, that is, cf(cf(α)) = cf(α).
-
-**How the definition helps.** Composing two nondecreasing unbounded maps gives another one, so an unbounded sequence in cf(α) shorter than cf(α) would give a shorter unbounded sequence in α (our own). Here cf(α) is a nonzero limit, since a sequence with a last value is bounded. The identity on cf(α) gives the other inequality.
-
-**nLab:** [cofinality](https://ncatlab.org/nlab/show/cofinality). It says: “In general, an ordinal number α such that ocf(α) = α is called regular, so every ordinal cofinality is regular.”
-
-**Sources:** none listed.
-
-### Constructive well-orders are transitive, extensional and well-founded, not total
-
-**Remember:** A constructive well-order on S is a transitive relation ≺ where identical predecessors force equality and any subset containing x whenever it has x's predecessors equals S.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03F65. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
-
-**Definition.** A constructive well-order is a transitive relation ≺ on a set S in which elements with the same predecessors are equal and induction holds. Induction says that any subset of S containing each x whose predecessors all lie in it is all of S.
-
-**Problem.** With this definition, every well-ordered set has an ordinal, by well-founded recursion without excluded middle. Under excluded middle, the definition agrees with the classical one.
-
-**How the definition helps.** Induction allows well-founded recursion, which sends each element to the set of values of its predecessors (our own). Extensionality makes this map injective and transitivity makes its image an ordinal, without excluded middle, and with excluded middle totality follows by comparing ordinals. Totality is left out because a classical well-order on any set with two unequal elements would imply excluded middle.
-
-**nLab:** [well-order](https://ncatlab.org/nlab/show/well-order). It says: “A classically well-ordered set is a choice set, and so if any set with at least 2 unequal elements has a classical well-order, then excluded middle follows.”
+**Wikipedia:** [Enumeration reducibility](https://en.wikipedia.org/wiki/Enumeration_reducibility). It says: “Roughly speaking, A is enumeration-reducible to B if an enumeration of B can be algorithmically converted to an enumeration of A. In particular, if B is computably enumerable, then A also is.”
 
 **Sources:**
 
-- [P. Taylor, Intuitionistic sets and ordinals, Journal of Symbolic Logic 61 (1996)](https://doi.org/10.2307/2275781)
+- Friedberg &amp; Rogers, Reducibility and completeness for sets of integers (1959)
 
-### Continuity at limits gives every normal function arbitrarily large fixed points
+### Prefix-free programs make Chaitin's halting probability Ω converge
 
-**Remember:** An ordinal function f is normal if it is strictly increasing and at every nonzero limit ordinal γ, f(γ) is the supremum of f(ν) for ν &lt; γ.
+**Remember:** Forbidding any program from being a prefix of another forces ∑ 2<sup>-\|p\|</sup> ≤ 1, making Chaitin's Ω converge.
 
-*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#11300. MSC 03D32 (Algorithmic randomness and dimension), 68Q30. arXiv math.LO, cs.IT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
-**Definition.** A function f on the ordinals is normal if it is strictly increasing and continuous at limits. Continuity means that, at every nonzero limit ordinal γ, f(γ) is the supremum of the values f(ν) for ν &lt; γ.
+**Definition.** Chaitin's constant Ω is the sum of 2 to the power −\|p\| over all halting programs p of a universal machine. The halting programs must be prefix-free, meaning that no halting program is the start of another.
 
-**Problem.** Every normal function has arbitrarily large fixed points. For example, α ↦ ℵ\_α is normal, so some cardinals κ satisfy κ = ℵ\_κ.
+**Problem.** Chaitin's constant Ω, the halting probability of a prefix-free universal machine, is a real number between 0 and 1.
 
-**How the definition helps.** Iterate f from any ordinal: the iterates increase to a limit, and continuity makes that limit a fixed point (our own). Strict increase gives f(α) ≥ α, so the iterates never decrease. The successor map α ↦ α + 1 is strictly increasing but not continuous at limits, and it has no fixed point.
+**How the definition helps.** Prefix-free programs mark disjoint sets of infinite binary sequences, of measure 2 to the power −\|p\| (our own), so the sum is at most 1 by Kraft's inequality. Universality gives a halting program, so Ω &gt; 0. If Ω were 1, enumerating halting programs until the sum passes 1 − 2⁻ⁿ would decide halting for all programs of length n, which is impossible (our own).
 
-**Wikipedia:** [Normal function](https://en.wikipedia.org/wiki/Normal_function). It says: “But f(α) = α + 1 is not normal because it is not continuous at any limit ordinal”
-
-**Sources:**
-
-- [Veblen, O. (1908). Continuous increasing functions of finite and transfinite ordinals. Transactions of the American Mathematical Society 9, 280–292.](https://doi.org/10.1090/S0002-9947-1908-1500814-9)
-
-### Hartogs numbers make trichotomy of cardinals imply the axiom of choice
-
-**Remember:** The Hartogs number of a set X is the least ordinal that does not inject into X.
-
-*Makes the theorem clean to state or prove.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The Hartogs number of a set X is the least ordinal that does not inject into X.
-
-**Problem.** If any two cardinalities are comparable, then every set can be well-ordered. So trichotomy for cardinals is equivalent to the axiom of choice.
-
-**How the definition helps.** If cardinalities are comparable, X must inject into its Hartogs number, since that ordinal does not inject into X (our own). Hartogs' theorem shows, without the axiom of choice, that every set has a Hartogs number. Pulling back the ordinal order along this injection well-orders X, and the well-ordering theorem turns this into choice. Conversely, under choice every cardinality is an initial ordinal, and ordinals are comparable.
-
-**Wikipedia:** [Hartogs number](https://en.wikipedia.org/wiki/Hartogs_number). It says: “Conversely, trichotomy for cardinal numbers (the statement that any two cardinal numbers are comparable) thus implies that every set can be well-ordered, and hence implies the axiom of choice.”
+**Wikipedia:** [Chaitin's constant](https://en.wikipedia.org/wiki/Chaitin%27s_constant), [Kraft–McMillan inequality](https://en.wikipedia.org/wiki/Kraft%E2%80%93McMillan_inequality). It says: “The requirement that the domain be prefix-free, together with Kraft's inequality, ensures that this sum converges to a real number between 0 and 1.”
 
 **Sources:**
 
-- [Hartogs, F. (1915). Über das Problem der Wohlordnung. Mathematische Annalen 76, 438–443.](https://doi.org/10.1007/BF01458215)
+- [Chaitin, G. J. (1975). A theory of program size formally identical to information theory. Journal of the ACM 22, 329–340.](https://doi.org/10.1145/321892.321894)
 
-### Regular cardinals defined by small unions keep small colimits small
+### Medvedev reducibility compares mass problems by one uniform oracle machine
 
-**Remember:** An infinite cardinal κ is regular if every disjoint union of fewer than κ sets each of size &lt; κ also has size &lt; κ.
+**Remember:** Requiring one oracle machine to map any solution of Q to one of P gives mass problems a Brouwer-algebra degree lattice.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers), 18A30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#11321. MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03B20. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
-**Definition.** An infinite cardinal κ is regular if every disjoint union of fewer than κ sets of size less than κ has size less than κ.
+**Definition.** A mass problem P ⊆ ℕ<sup>ℕ</sup> is Medvedev-reducible to Q if a single oracle Turing machine computes some function in P whenever supplied with any function from Q as oracle.
 
-**Problem.** Let κ be a regular cardinal. Every diagram of fewer than κ sets, each of size less than κ, has a colimit, the sets glued along the diagram's maps, of size less than κ.
+**Problem.** The Medvedev degrees form a distributive lattice with a dual Heyting structure that interprets intuitionistic propositional logic as a calculus of computational problems.
 
-**How the definition helps.** The colimit is a quotient of the disjoint union of the diagram's sets, and regularity makes that union smaller than κ (our own). A quotient is no larger than its source, since a well-order of the union picks one element from each class.
+**How the definition helps.** Demanding uniformity across all solutions in Q makes joins and meets mirror logical conjunction and disjunction directly, generalizing Turing degrees from singletons to solution sets. The hard work is matching the lattice identities to Jankov's logic rather than pure IPC (our own).
 
-**nLab:** [regular cardinal](https://ncatlab.org/nlab/show/regular+cardinal). It says: “has all colimits (or just all coproducts) of size &lt; κ.”
-
-**Sources:** none listed.
-
-### Scott's trick defines cardinality as the lowest-rank sets of that size
-
-**Remember:** The Scott cardinal of X collects all lowest-rank sets bijective with X, where rank is the least α with every element in power-set stage V\_α.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The stages V\_α of the set hierarchy are built from ∅ by repeated power sets. The rank of a set is the least ordinal α such that V\_α contains every element of the set. The Scott cardinal of a set X is the collection of sets in bijection with X whose rank is least among all such sets.
-
-**Problem.** With the axiom of foundation and without the axiom of choice, the Scott cardinal of every set is a set. Two sets have the same Scott cardinal exactly when they are in bijection.
-
-**How the definition helps.** Foundation gives every set a rank, so the sets in bijection with X have a least rank ρ (our own). All sets of rank ρ lie in the stage V<sub>ρ+1</sub>, so separation collects the Scott cardinal from that stage without choice (our own). Sets in bijection have the same Scott cardinal, since they are in bijection with the same sets. Conversely, equal Scott cardinals share a member, and composing bijections through it gives a bijection.
-
-**nLab:** [cardinal number](https://ncatlab.org/nlab/show/cardinal+number). It says: “This will follow directly from the axiom of foundation; it will also follow from the axiom of choice, since then every set is isomorphic to a von Neumann ordinal.”
+**Wikipedia:** [Medvedev reducibility](https://en.wikipedia.org/wiki/Medvedev_reducibility). It says: “In computability theory, a set P of functions ℕ→ℕ is said to be Medvedev-reducible to another set Q of functions ℕ→ℕ when there exists an oracle Turing machine that computes some function in P whenever it is given some function from Q as an oracle.”
 
 **Sources:**
 
-- [Dana Scott, Definitions by abstraction in axiomatic set theory (abstract), Bulletin of the American Mathematical Society 61 (1955) 442](https://doi.org/10.1090/S0002-9904-1955-09941-5)
+- Medvedev, Degrees of difficulty of the mass problem (1955)
 
-### Sign expansions make the surreal numbers totally ordered by first difference
+### Productive sets make Gödel's first incompleteness one sentence
 
-**Remember:** A surreal number in sign form is an ordinal-indexed sequence of − and +, ordered at the first difference by − &lt; empty &lt; +.
+**Remember:** A productive set has a computable witness f(e) ∈ P \\ W<sub>e</sub> for every W<sub>e</sub> ⊆ P, blocking any c.e. complete arithmetic.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 12J15. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#11886. MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03F40. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
-**Definition.** In sign form, a surreal number is a sequence of signs − and + indexed by the positions below some ordinal. Two such sequences compare at their first difference, where − is below an empty place and an empty place is below +.
+**Definition.** A set P is productive if a computable function f escapes every computably enumerable subset of P. That is, whenever the e-th computably enumerable set Wₑ lies inside P, f(e) lies in P but not in Wₑ.
 
-**Problem.** Any two surreal numbers x and y satisfy exactly one of x &lt; y, x = y and y &lt; x.
+**Problem.** Gödel's first incompleteness theorem: no sound, effectively axiomatized theory proves all true sentences of arithmetic.
 
-**How the definition helps.** Two different sequences have a first difference because their positions are ordinals, which are well-ordered (our own). At that position the sign order decides exactly one direction, and identical sequences are equal. The equivalence with Conway's recursive definition carries this order to his surreal numbers.
+**How the definition helps.** The set of true arithmetic sentences is productive, so no effective list of truths is complete (our own). The theorems of a sound, effectively axiomatized theory form such a list, so some true sentence is missing (our own).
 
-**Wikipedia:** [Surreal number](https://en.wikipedia.org/wiki/Surreal_number). It says: “For surreal numbers, define the binary relation &lt; to be lexicographic order”
-
-**Sources:**
-
-- [Harry Gonshor, An Introduction to the Theory of Surreal Numbers (1986)](https://doi.org/10.1017/cbo9780511629143)
-
-### The Hessenberg sum makes ordinal addition commutative
-
-**Remember:** In Cantor normal form, the Hessenberg or natural sum adds like ω-power coefficients, and the natural product multiplies termwise adding exponents and terms by natural sum.
-
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The Cantor normal form writes an ordinal as a polynomial in ω, with ordinal exponents and natural number coefficients. The natural sum of two ordinals, also called the Hessenberg sum, adds the coefficients of matching powers of ω. The natural product multiplies the two polynomials term by term, adds exponents by natural sum, and collects the terms by natural sum.
-
-**Problem.** The natural sum is commutative and associative, and the natural product distributes over it.
-
-**How the definition helps.** Both operations work coefficient by coefficient, so they inherit the laws of natural number arithmetic (our own). Adding coefficients is commutative and associative. Multiplying out and collecting equal exponents gives distributivity, as for polynomials.
-
-**Wikipedia:** [Ordinal arithmetic](https://en.wikipedia.org/wiki/Ordinal_arithmetic). It says: “The natural sum and product are commutative and associative, and natural product distributes over natural sum.”
-
-**Sources:** none listed.
-
-### Analytic sets repair Lebesgue's false claim about projections of Borel sets
-
-**Remember:** A Polish space is separable and completely metrizable, and an analytic subset of X is the projection onto X of a Borel subset of X × Y for some Polish space Y.
-
-*Makes the theorem clean to state or prove.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A Polish space is a separable topological space whose topology comes from a complete metric, such as ℝ. A subset of a Polish space X is analytic if it is the projection onto X of a Borel subset of X × Y, for some Polish space Y.
-
-**Problem.** The projection of a Borel subset of the plane is analytic, though not always Borel. Analytic sets are universally measurable: measurable for the completion of every Borel probability measure.
-
-**How the definition helps.** A projection of a Borel subset of the plane is analytic by the definition, with X = Y = ℝ (our own). Suslin found such a projection that is not Borel. The theorem that analytic sets are universally measurable gives the last claim.
-
-**Wikipedia:** [Mikhail Suslin](https://en.wikipedia.org/wiki/Mikhail_Suslin), [Analytic set](https://en.wikipedia.org/wiki/Analytic_set), [Universally measurable set](https://en.wikipedia.org/wiki/Universally_measurable_set). It says: “he found an error in an argument of Lebesgue, who believed he had proved that for any Borel set in ℝ², the projection onto the real axis was also a Borel set.”
-
-**Sources:** none listed.
-
-### Defining analytic sets as continuous images makes their continuous images analytic
-
-**Remember:** A subset of a Polish space is analytic if it is a continuous image of a Polish space, a separable completely metrizable space.
-
-*True by definition.* MSC 03E15 (Descriptive set theory), 54H05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A subset A of a Polish space is analytic if it is the image of a continuous map from some Polish space, a separable space with a complete metric.
-
-**Problem.** Let A be an analytic set, and let f be a continuous map from A into a Polish space. Then the image f(A) is analytic.
-
-**How the definition helps.** Continuous maps compose, so the map that parametrizes A, followed by f, parametrizes f(A) (our own). In symbols, if g maps a Polish space continuously onto A, then f ∘ g maps it continuously onto f(A).
-
-**Wikipedia:** [Analytic set](https://en.wikipedia.org/wiki/Analytic_set). It says: “closed under countable unions and intersections, continuous images, and inverse images”
+**Wikipedia:** [Creative and productive sets](https://en.wikipedia.org/wiki/Creative_and_productive_sets). It says: “whenever W is a recursively enumerable set of true sentences, there is at least one true sentence that is not in W.”
 
 **Sources:**
 
-- [Alexander S. Kechris, Classical Descriptive Set Theory (1995)](https://doi.org/10.1007/978-1-4612-4190-4)
+- [Post, E. L. (1944). Recursively enumerable sets of positive integers and their decision problems. Bulletin of the American Mathematical Society 50, 284–316.](https://doi.org/10.1090/S0002-9904-1944-08111-1)
+- [Myhill, J. (1955). Creative sets. Zeitschrift für mathematische Logik und Grundlagen der Mathematik 1, 97–108.](https://doi.org/10.1002/malq.19550010205)
 
-### Defining Borel sets as analytic with analytic complement makes Borel bijections isomorphisms
+### Post's simple sets are noncomputable c.e. sets by definition
 
-**Remember:** In a Polish space, a subset is Borel when both it and its complement are analytic, each a continuous image of a separable completely metrizable space.
+**Remember:** A simple set is c.e. with infinite complement holding no infinite c.e. subset, so its complement cannot be c.e.
 
-*True by definition.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12277. MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
-**Definition.** A Polish space is a separable topological space whose topology comes from a complete metric. A subset of a Polish space is analytic if it is the image of a Polish space under a continuous map. Call a subset of a Polish space Borel if both it and its complement are analytic.
+**Definition.** A set S is simple if it is computably enumerable, its complement is infinite, and its complement contains no infinite computably enumerable set.
 
-**Problem.** Let f be a measurable bijection between standard Borel spaces, spaces whose measurable sets are the Borel sets of a Polish topology. Then the inverse of f is measurable.
+**Problem.** Every simple set is computably enumerable but not computable.
 
-**How the definition helps.** The inverse is measurable when f sends Borel sets to Borel sets, so f must send each Borel set and its complement to analytic sets (our own). Each image is a projection of the Borel graph of f, and bijectivity makes the two images complements. Souslin's theorem matches this definition with the usual one.
+**How the definition helps.** Computable enumerability is part of simplicity. If S were computable, its infinite complement would itself be computably enumerable, contrary to the defining condition (our own).
 
-**Wikipedia:** [Standard Borel space](https://en.wikipedia.org/wiki/Standard_Borel_space). It says: “a set that is both analytic and coanalytic is necessarily Borel”
-
-**Sources:**
-
-- [Alexander S. Kechris, Classical Descriptive Set Theory (1995)](https://doi.org/10.1007/978-1-4612-4190-4)
-
-### Defining standard Borel spaces through Borel subsets makes Borel subspaces standard
-
-**Remember:** A standard Borel space is a measurable space isomorphic to a Borel subset of a separable completely metrizable Polish space with induced measurable sets.
-
-*True by definition. Confidence: medium.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A standard Borel space is a measurable space isomorphic to a Borel subset of a Polish space, with the induced measurable sets. A Polish space is a separable topological space whose topology comes from a complete metric.
-
-**Problem.** Let X be a standard Borel space, and let B be a measurable subset of X. Then B, with the induced measurable sets, is a standard Borel space.
-
-**How the definition helps.** The isomorphism sends B to a Borel subset of a Borel subset, which is Borel in the whole Polish space (our own). The usual definition asks for a Polish topology on the space itself, so B would need its own Polish topology with the same Borel sets (our own). That is the theorem that every Borel subset of a Polish space is standard Borel.
-
-**nLab:** [standard Borel space](https://ncatlab.org/nlab/show/standard+Borel+space). It says: “Every Borel subset of a Polish space, equipped with the induced sigma-algebra, is standard Borel.”
+**Wikipedia:** [Simple set](https://en.wikipedia.org/wiki/Simple_set). It says: “He succeeded in the first part (which is obvious by definition), but for the other part, he managed only to prove nonexistence of a many-one reduction.”
 
 **Sources:**
 
-- [Alexander S. Kechris, Classical Descriptive Set Theory (1995)](https://doi.org/10.1007/978-1-4612-4190-4)
+- [Post, E. L. (1944). Recursively enumerable sets of positive integers and their decision problems. Bulletin of the American Mathematical Society 50, 284–316.](https://doi.org/10.1090/S0002-9904-1944-08111-1)
 
-### The game definition of Wadge reducibility turns Borel determinacy into Wadge's lemma
+### Gödel's constructible sets L come with a definable well-order
 
-**Remember:** A Wadge-reduces to B when player two, allowed to pass, has a strategy building an infinite y with y ∈ B exactly when x ∈ A.
+**Remember:** Building L\_α from definable subsets gives L a canonical well-order, proving Con(ZF) implies Con(ZFC + GCH).
 
-*True by definition.* MSC 03E15 (Descriptive set theory), 03E60. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
-
-**Definition.** A set A of infinite sequences of natural numbers Wadge-reduces to a set B if the second player has a winning strategy in this game. The players alternately write natural numbers, building sequences x and y respectively, and only the second player may pass. The second player wins exactly when y is infinite and x ∈ A holds exactly when y ∈ B.
-
-**Problem.** Let A and B be Borel subsets of Baire space, the space of infinite sequences of natural numbers. Then A Wadge-reduces to B, or B Wadge-reduces to the complement of A.
-
-**How the definition helps.** Borel determinacy gives one player a winning strategy, and a second-player win is a Wadge reduction of A to B by definition. A winning first-player strategy turns each y continuously into an x with x ∉ A exactly when y ∈ B (our own). By the Wadge game characterization, such a continuous map gives a Wadge reduction of B to the complement of A.
-
-**Wikipedia:** [Wadge hierarchy](https://en.wikipedia.org/wiki/Wadge_hierarchy). It says: “Since Borel determinacy is proved in ZFC, ZFC implies Wadge's lemma for Borel sets.”
-
-**Sources:**
-
-- [Donald A. Martin, Borel Determinacy (1975)](https://doi.org/10.2307/1971035)
-
-### The nested partition definition gives every standard Borel space a compact topology
-
-**Remember:** A standard Borel space has refining finite measurable partitions separating points, generating its σ-algebra, with nonempty nested intersections.
-
-*True by definition.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A measurable space is standard Borel if it has a sequence of ever finer finite measurable partitions that separate points and generate its σ-algebra. Also, every nested choice of one part from each partition must have nonempty intersection.
-
-**Problem.** Every standard Borel space has a compact metrizable topology whose Borel sets are exactly its measurable sets.
-
-**How the definition helps.** Each point has a path of nested parts, one from each partition, and this sends the space into the set of all such paths. The paths form a closed subset of a countable product of finite discrete spaces, which is compact and metrizable (our own). Separation and nonempty intersection make this map a bijection onto the paths, and generation makes the Borel sets match the measurable sets. Under the usual definition, the classification of standard Borel spaces supplies such partitions.
-
-**nLab:** [standard Borel space](https://ncatlab.org/nlab/show/standard+Borel+space). It says: “The compatibility conditions are closed conditions, so K is a closed subspace of a countable product of finite discrete spaces.”
-
-**Sources:** none listed.
-
-### The tree definition reduces every analytic set to the ill-founded trees
-
-**Remember:** An analytic subset of Baire space is the set of infinite sequences x paired at every prefix with some y in a prefix-closed tree of equal-length pairs.
-
-*True by definition. Confidence: medium.* MSC 03E15 (Descriptive set theory), 54H05. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
-
-**Definition.** A tree T on pairs is a set of pairs of equally long finite sequences of natural numbers, closed under prefixes. Its projection is the set of infinite sequences x such that some y has every prefix pair (x↾n, y↾n) in T. A subset of Baire space, the space of infinite sequences of natural numbers, is analytic if it is the projection of a tree on pairs.
-
-**Problem.** Every analytic subset of Baire space is the preimage, under a continuous map, of the set of trees with an infinite branch. Here the trees on ℕ form a space whose basic open sets fix finitely many membership questions.
-
-**How the definition helps.** For each x, the tree of witnesses T(x) holds the finite sequences t with (x↾n, t) ∈ T, where n is the length of t. Then T(x) has an infinite branch exactly when x is in the projection A of T (our own). Deciding whether t is in T(x) reads only the first n terms of x, so x ↦ T(x) is continuous.
-
-**Wikipedia:** [Analytic set](https://en.wikipedia.org/wiki/Analytic_set). It says: “the projections of trees”
-
-**Sources:**
-
-- [Alexander S. Kechris, Classical Descriptive Set Theory (1995)](https://doi.org/10.1007/978-1-4612-4190-4)
-
-### Tree codes make disjoint analytic sets stay disjoint after forcing
-
-**Remember:** In any forcing extension, a tree on equal-length sequence pairs projects to all infinite x in the extension whose prefixes pair with some y there.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E15 (Descriptive set theory), 03E40. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
-
-**Definition.** A tree on pairs is a set of pairs of equally long finite sequences of natural numbers, closed under prefixes. Its projection is the set of infinite sequences x such that some y has every prefix pair (x↾n, y↾n) in the tree. In a forcing extension, the same tree defines its projection from the sequences of that extension.
-
-**Problem.** Let S and T be trees on pairs whose projections are disjoint. Then their projections stay disjoint in every forcing extension.
-
-**How the definition helps.** Two projections meet exactly when the tree of triples (s, t, u), with (s, t) ∈ S and (s, u) ∈ T, has an infinite branch (our own). Disjointness in the ground model makes this tree well-founded, so it has a rank function into the ordinals. The rank function survives forcing and still rules out a branch.
-
-**Wikipedia:** [Analytic set](https://en.wikipedia.org/wiki/Analytic_set). It says: “the projections of trees”
-
-**Sources:**
-
-- [Thomas Jech, Set Theory (2003)](https://doi.org/10.1007/3-540-44761-X)
-
-### Two adjoints make preimages preserve unions and intersections
-
-**Remember:** Monotone maps g, h are left and right adjoints when g(a) ≤ b exactly when a ≤ h(b), while preimage f⁻¹(B) collects all x ∈ S with f(x) ∈ B.
-
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 06A15. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A monotone map g between ordered sets is a left adjoint of a monotone map h if g(a) ≤ b exactly when a ≤ h(b). Then h is a right adjoint of g. The preimage f⁻¹(B) of B ⊆ T under f: S → T is the set of x ∈ S with f(x) ∈ B.
-
-**Problem.** Preimage preserves all unions and intersections. Direct image preserves all unions but need not preserve intersections.
-
-**How the definition helps.** Preimage is both a left adjoint and a right adjoint, and left adjoints preserve all unions while right adjoints preserve all intersections (our own). It is a right adjoint of direct image, since f(A) ⊆ B exactly when A ⊆ f⁻¹(B). It is a left adjoint, since f⁻¹(B) ⊆ A exactly when B ⊆ T ∖ f(S ∖ A). Direct image is only a left adjoint, and two distinct points with the same image give disjoint singletons whose images meet.
-
-**Wikipedia:** [Galois connection](https://en.wikipedia.org/wiki/Galois_connection). It says: “If f : X → Y is a function, then for any subset M of X we can form the image”
-
-**Paper or page:** [Inverse Image Mapping is Upper Adjoint to Direct Image Mapping](https://proofwiki.org/wiki/Inverse_Image_Mapping_is_Upper_Adjoint_to_Direct_Image_Mapping), [Inverse Image Mapping is Lower Adjoint to Composite Involving Direct Image Mapping](https://proofwiki.org/wiki/Inverse_Image_Mapping_is_Lower_Adjoint_to_Composite_Involving_Direct_Image_Mapping). It says: “f←: 𝒫(T) → 𝒫(S) is the upper adjoint to f→: 𝒫(S) → 𝒫(T)”
-
-**Sources:** none listed.
-
-### Ackermann coding makes the natural numbers a model of finite set theory
-
-**Remember:** Ackermann coding encodes each finite set built hereditarily from ∅ as the sum of 2<sup>c</sup> over the codes c of its elements.
-
-*True by definition.* MSC 03E30 (Axiomatics of classical set theory and its fragments), 03C62. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** Ackermann coding numbers each hereditarily finite set, a finite set built from ∅ whose elements are again such sets. The code of a set is the sum of 2<sup>c</sup> over the codes c of its elements, so the elements are read off from the 1-bits.
-
-**Problem.** Define i ∈ j on the natural numbers to hold exactly when bit i of j is 1, counting bits from zero. With this membership, the natural numbers model Zermelo–Fraenkel set theory without infinity.
-
-**How the definition helps.** The coding is a bijection that turns membership into this bit test, so it carries the model of hereditarily finite sets to the natural numbers (our own). Uniqueness of binary expansion makes it bijective, and the 1-bit positions of n are smaller than n, so decoding works by induction.
-
-**Wikipedia:** [Hereditarily finite set](https://en.wikipedia.org/wiki/Hereditarily_finite_set). It says: “The Ackermann coding can be used to construct a model of finitary set theory in the natural numbers.”
-
-**Sources:**
-
-- [Ackermann, W. (1937). Die Widerspruchsfreiheit der allgemeinen Mengenlehre. Mathematische Annalen 114, 305–315.](https://doi.org/10.1007/bf01594179)
-
-### Extensional well-founded relations collapse to membership on a unique transitive class
-
-**Remember:** A relation is well-founded if nonempty subsets have minimal elements, set-like if element predecessors form sets, and extensional if distinct elements differ in predecessors.
-
-*Rules out counterexamples.* MSC 03E30 (Axiomatics of classical set theory and its fragments), 03E20. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A relation R on a class is well-founded if every nonempty subset has an R-minimal element, and set-like if the predecessors of each element form a set. It is extensional if different elements always have different sets of R-predecessors.
-
-**Problem.** Every set-like, well-founded, extensional relation is isomorphic to the membership relation on a transitive class, a class that contains every element of its elements. The transitive class and the isomorphism are both unique.
-
-**How the definition helps.** Well-founded recursion defines the collapse, which sends each x to the set of images of its R-predecessors, and extensionality is exactly what makes it one-to-one. Without extensionality, two elements with no predecessors both go to ∅ (our own example). Without well-foundedness the lemma fails, as for a model of ZF that is not well-founded.
-
-**Wikipedia:** [Mostowski collapse lemma](https://en.wikipedia.org/wiki/Mostowski_collapse_lemma). It says: “The homomorphism F is an isomorphism if and only if R is extensional.”
-
-**Sources:**
-
-- [Mostowski, A. (1949). An undecidable arithmetical statement. Fundamenta Mathematicae 36, 143–164.](https://doi.org/10.4064/fm-36-1-143-164)
-
-### A complete Boolean algebra gives quantified formulas a truth value
-
-**Remember:** A Boolean algebra is complete if every subset has both a supremum, its join, and an infimum, its meet.
-
-*Makes the theorem clean to state or prove.* MSC 03E40 (Other aspects of forcing and Boolean-valued models), 03C90, 06E10. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A Boolean algebra B is complete if every subset of B has a supremum, called its join, and an infimum, called its meet.
-
-**Problem.** Let B be a complete Boolean algebra in a model of ZFC, and let Vᴮ be its class of B-valued names for sets. Then every set-theoretic formula with parameters in Vᴮ has a truth value in B, and every ZFC axiom has truth value 1.
-
-**How the definition helps.** The truth value of ∃x φ(x) is the join of the truth values of φ(a) over all names a, and ∀ uses the meet (our own). These families of truth values can be infinite, so completeness is what makes the joins and meets exist. Atomic formulas and connectives have recursive clauses, so every formula gets a truth value. The Boolean-valued model theorem then gives every ZFC axiom truth value 1.
-
-**Wikipedia:** [Boolean-valued model](https://en.wikipedia.org/wiki/Boolean-valued_model). It says: “The completeness of the Boolean algebra is required to define truth values for quantified formulas.”
-
-**Sources:** none listed.
-
-### Defining forcing by Boolean values makes densely forced sentences forced
-
-**Remember:** In a complete Boolean algebra, a nonzero condition p forces a sentence φ precisely when p ≤ ‖φ‖, the Boolean value of φ.
-
-*True by definition. Confidence: medium.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** In a complete Boolean algebra B, a condition is a nonzero element, and p forces φ exactly when p ≤ ‖φ‖, the Boolean value of φ.
-
-**Problem.** Suppose every condition below p has a stronger condition that forces φ. Then p forces φ.
-
-**How the definition helps.** Forcing is now the inequality p ≤ ‖φ‖, and a join of elements below ‖φ‖ is below ‖φ‖ (our own). The conditions below p that force φ are dense below p, so their join is p (our own). Each of them lies below ‖φ‖, so p does too (our own).
-
-**Wikipedia:** [Boolean-valued model](https://en.wikipedia.org/wiki/Boolean-valued_model). It says: “The truth value of a formula is an element of the complete Boolean algebra B.”
-
-**Sources:**
-
-- [Thomas Jech, Set Theory (2003)](https://doi.org/10.1007/3-540-44761-X)
-
-### Defining properness by preserved stationary sets makes two-step iterations proper
-
-**Remember:** A forcing order is proper if on every uncountable X it preserves stationary families of countable subsets that meet every unbounded family closed under increasing ω-unions.
-
-*True by definition.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A forcing order is proper if, for every uncountable set X, it keeps every stationary family of countable subsets of X stationary (our own formulation). A family is stationary if it meets every family of countable subsets that is unbounded under inclusion and closed under unions of increasing ω-sequences.
-
-**Problem.** Let P be proper, and suppose P forces that Q is proper. Then the two-step iteration, P followed by Q, is proper.
-
-**How the definition helps.** Preservation done twice is still preservation (our own). P preserves ω₁, so X stays uncountable, and a stationary family stays stationary after P and again after Q. Shelah's theorem matches this definition with the usual definition of properness.
-
-**Wikipedia:** [Proper forcing axiom](https://en.wikipedia.org/wiki/Proper_forcing_axiom). It says: “forcing with P preserves stationary subsets”
-
-**Sources:**
-
-- [Thomas Jech, Set Theory (2003)](https://doi.org/10.1007/3-540-44761-X)
-
-### Perfect trees make the Sacks fusion lemma statable by splitting levels
-
-**Remember:** A perfect tree is a nonempty prefix-closed set of finite binary strings where each node extends to a splitting node with both one-bit extensions, nth when n proper prefixes split.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
-
-**Definition.** A perfect tree is a nonempty set of finite binary strings, closed under prefixes, in which every node extends to a splitting node. A splitting node is a node whose two one-bit extensions are both in the tree. It is an nth splitting node if exactly n splitting nodes are proper prefixes of it.
-
-**Problem.** Let p₀ ⊇ p₁ ⊇ … be perfect trees such that each pₙ₊₁ keeps every nth splitting node of pₙ as a splitting node. Then their intersection is a perfect tree, so it is again a condition of Sacks forcing.
-
-**How the definition helps.** Keeping the nth splitting nodes keeps every earlier one too, since each earlier one extends to an nth one (our own). For a node t of the intersection, take n greater than its length, so some nth splitting node of pₙ extends t. Every later tree keeps that node splitting, so it splits in the intersection.
-
-**Wikipedia:** [List of forcing notions](https://en.wikipedia.org/wiki/List_of_forcing_notions). It says: “A tree p is stronger than q if p is contained in q.”
-
-**Sources:**
-
-- [Gerald E. Sacks, Forcing with perfect closed sets (1971)](https://doi.org/10.1090/pspum/013.1/0276079)
-
-### The countable chain condition stops forcing from collapsing cardinals
-
-**Remember:** A forcing partial order has the countable chain condition when every antichain of conditions lacking pairwise common extensions is countable.
-
-*Rules out counterexamples.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A partial order of forcing conditions has the countable chain condition, or is ccc, if every antichain is countable. An antichain is a set of conditions in which no two have a common extension.
-
-**Problem.** Forcing with a ccc partial order preserves all cardinals. In particular, Cohen's forcing that adds ℵ₂ new real numbers keeps ℵ₁ and ℵ₂ as cardinals.
-
-**How the definition helps.** Under ccc, each value f(α) of a function in the extension has only countably many possible values in the ground model (our own). So a surjection in the extension from an infinite cardinal λ onto a larger cardinal κ gives λ countable ground-model sets that cover κ. Their union has size λ, which is impossible. Finite partial maps from ω to ω₁ are not ccc, and their generic union maps ω onto ω₁.
-
-**Wikipedia:** [Forcing (mathematics)](https://en.wikipedia.org/wiki/Forcing_%28mathematics%29), [Countable chain condition](https://en.wikipedia.org/wiki/Countable_chain_condition). It says: “In the theory of forcing, ccc partial orders are used because forcing with any generic set over such an order preserves cardinals and cofinalities.”
-
-**Sources:**
-
-- [Cohen, P. J. (1963). The independence of the continuum hypothesis. Proceedings of the National Academy of Sciences 50, 1143–1148.](https://doi.org/10.1073/pnas.50.6.1143)
-
-### The splitting condition makes every generic filter genuinely new
-
-**Remember:** A forcing order satisfies the splitting condition if every condition has two incompatible extensions, and a filter is generic over M if it meets every dense set in M.
-
-*Rules out counterexamples.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A forcing order satisfies the splitting condition if every condition p has two extensions that are incompatible with each other. A filter G is generic over a model M if G meets every dense subset of the order that lies in M.
-
-**Problem.** If the order satisfies the splitting condition, then no filter that is generic over M lies in M. So M\[G\] is a proper extension of M.
-
-**How the definition helps.** Splitting makes the complement of any filter dense, since two incompatible extensions cannot both lie in a filter (our own). If G were in M, its complement would be a dense set in M that G misses. In the one-condition order, splitting fails, and the whole order is a generic filter that lies in M.
-
-**Wikipedia:** [Forcing (mathematics)](https://en.wikipedia.org/wiki/Forcing_%28mathematics%29). It says: “Due to the splitting condition on ℙ, if G is a filter, then ℙ ∖ G is dense. If G ∈ M, then ℙ ∖ G ∈ M because M is a model of ZFC.”
-
-**Sources:**
-
-- [Cohen, P. J. (1963). The independence of the continuum hypothesis. Proceedings of the National Academy of Sciences 50, 1143–1148.](https://doi.org/10.1073/pnas.50.6.1143)
-
-### Constructible sets come with their own well-order
-
-**Remember:** A constructible set belongs to some ordinal stage of L, built from ∅ by taking unions at limits and parameter-definable subsets of the previous stage at successors.
-
-*True by definition.* MSC 03E45 (Inner models, including constructibility, ordinal definability, and core models), 03E35, 03E50. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#194. MSC 03E45 (Inner models, including constructibility, ordinal definability, and core models), 03E35, 03E50. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The constructible universe L is built in stages indexed by the ordinals, starting from ∅ and taking unions at limit stages. Each successor stage consists of the subsets of the previous stage that are definable over it with parameters. A set is constructible if it belongs to some stage.
 
@@ -3830,30 +3703,66 @@
 
 - [Gödel, K. (1938). The consistency of the axiom of choice and of the generalized continuum-hypothesis. Proceedings of the National Academy of Sciences 24, 556–557.](https://doi.org/10.1073/pnas.24.12.556)
 
-### Grothendieck universes make every set small in a large enough universe
+### Generic extensions V\[G\] prove the independence of CH and AC by forcing
 
-**Remember:** A Grothendieck universe U contains ∅, elements, pairs, power sets, and member-indexed unions of its members, and a set is U-small when it lies in U.
+**Remember:** Adjoining a filter G meeting every ground-model dense set builds a ZFC extension V\[G\] whose truth is decided inside V.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E55 (Large cardinals), 18A15. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#200. MSC 03E35 (Consistency and independence results), 03E40. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** A Grothendieck universe U is a set that contains ∅ and contains every element of each of its members. It also contains every pair and every power set of its members, and the union of every family of members indexed by a member. A set is U-small if it belongs to U.
+**Definition.** For a poset P in a ground model M, a generic extension M\[G\] evaluates P-names using a filter G ⊆ P that intersects every dense subset of P belonging to M.
 
-**Problem.** Assume the axiom of universes: every set belongs to some Grothendieck universe. Then the category of U-small sets and their functions is small in a larger universe W: its objects and its arrows form W-small sets.
+**Problem.** Cohen used forcing extensions to prove the Continuum Hypothesis and the Axiom of Choice are independent of ZF and ZFC.
 
-**How the definition helps.** The axiom of universes puts U inside a larger universe W, and W contains U and all functions between its members (our own). So the objects and arrows of the category of U-small sets form sets in W, and the category is small there.
+**How the definition helps.** Because every sentence true in M\[G\] is already forced by some single condition p ∈ G via a relation definable inside M, checking ZFC axioms and cardinalities in M\[G\] reduces to combinatorics of P in M. The hard work is proving the Truth and Definability Lemmas for the forcing relation (our own).
 
-**nLab:** [Grothendieck universe](https://ncatlab.org/nlab/show/Grothendieck+universe). It says: “In other words, every set is small if your universe is large enough!”
+**Wikipedia:** [Forcing (mathematics)](https://en.wikipedia.org/wiki/Forcing_%28mathematics%29). It says: “Intuitively, forcing can be thought of as a technique to expand the set theoretical universe V to a larger universe V\[G\] by introducing a new "generic" object G. Forcing was first used by Paul Cohen in 1963, to prove the independence of the axiom of choice and the continuum hypothesis from Zermelo–Fraenkel set theory.”
 
 **Sources:**
 
-- [Pierre Gabriel, Des catégories abéliennes, Bulletin de la Société Mathématique de France 90 (1962) 323–448](http://www.numdam.org/item?id=BSMF_1962__90__323_0)
-- [Saunders Mac Lane, One universe as a foundation for category theory, Reports of the Midwest Category Seminar III, Lecture Notes in Mathematics 106 (1969) 192–200](https://doi.org/10.1007/BFb0059147)
+- Cohen, The independence of the continuum hypothesis (1963)
 
-### Measurable cardinals are the critical points of embeddings of the universe
+### The countable chain condition stops forcing from collapsing cardinals
 
-**Remember:** An elementary embedding j: V → M preserves first-order truth into a transitive class M, and its critical point is the least ordinal κ with j(κ) ≠ κ.
+**Remember:** Requiring every antichain of forcing conditions to be countable preserves all cardinals and cofinalities.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#393. MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A partial order of forcing conditions has the countable chain condition, or is ccc, if every antichain is countable. An antichain is a set of conditions in which no two have a common extension.
+
+**Problem.** Forcing with a ccc partial order preserves all cardinals. In particular, Cohen's forcing that adds ℵ₂ new real numbers keeps ℵ₁ and ℵ₂ as cardinals.
+
+**How the definition helps.** Under ccc, each value f(α) of a function in the extension has only countably many possible values in the ground model (our own). So a surjection in the extension from an infinite cardinal λ onto a larger cardinal κ gives λ countable ground-model sets that cover κ. Their union has size λ, which is impossible. Finite partial maps from ω to ω₁ are not ccc, and their generic union maps ω onto ω₁.
+
+**Wikipedia:** [Forcing (mathematics)](https://en.wikipedia.org/wiki/Forcing_%28mathematics%29), [Countable chain condition](https://en.wikipedia.org/wiki/Countable_chain_condition). It says: “In the theory of forcing, ccc partial orders are used because forcing with any generic set over such an order preserves cardinals and cofinalities.”
+
+**Sources:**
+
+- [Cohen, P. J. (1963). The independence of the continuum hypothesis. Proceedings of the National Academy of Sciences 50, 1143–1148.](https://doi.org/10.1073/pnas.50.6.1143)
+
+### Stationary sets meet every club, powering Fodor's lemma
+
+**Remember:** Calling S ⊆ κ stationary when it meets every club makes every regressive map constant on a stationary subset.
+
+*Makes the theorem clean to state or prove.* Rank \#945. MSC 03E05 (Other combinatorial set theory). arXiv math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** For a regular uncountable cardinal κ, a subset C ⊆ κ is club if it is unbounded and closed under limits below κ. A subset S ⊆ κ is stationary if S intersects every club subset of κ.
+
+**Problem.** Fodor's pressing-down lemma: if f: S → κ is regressive (f(α) &lt; α for all α ∈ S) on a stationary set S ⊆ κ, then f is constant on some stationary subset of S.
+
+**How the definition helps.** Because the club filter on regular uncountable κ is closed under diagonal intersections, if every fiber f⁻¹({γ}) missed some club C\_γ, the diagonal intersection Δ\_γ C\_γ would be a club disjoint from S—contradicting stationarity (our own).
+
+**Wikipedia:** [Stationary set](https://en.wikipedia.org/wiki/Stationary_set). It says: “If κ is a cardinal of uncountable cofinality, S ⊆ κ, and S intersects every club set in κ, then S is called a stationary set.”
+
+**Sources:**
+
+- Fodor, G. (1956). Eine Bemerkung zur Theorie der regressiven Funktionen. Acta Sci. Math. (Szeged) 17, 139–142.
+- Jech, T. (2003). Set Theory (3rd Millennium ed.). Springer.
+
+### Measurable cardinals are critical points of embeddings of V
+
+**Remember:** The least ordinal κ moved by an elementary embedding j: V → M carries the κ-complete ultrafilter {A : κ ∈ j(A)}.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#961. MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An elementary embedding j: V → M maps the universe V of all sets into a transitive class M and preserves truth. That is, a first-order formula holds of sets in V exactly when it holds of their images in M. The critical point of j is the least ordinal κ with j(κ) ≠ κ.
 
@@ -3865,29 +3774,117 @@
 
 **Sources:** none listed.
 
-### Measurable cardinals need non-principal ultrafilters and uncountability
+### Extensional well-founded relations collapse to a transitive set
 
-**Remember:** An uncountable cardinal κ is measurable if an ultrafilter on κ avoids all singletons and contains every intersection of fewer than κ members.
+**Remember:** Defining π(x) = {π(y) : y E x} on a well-founded extensional relation produces a unique Mostowski collapse.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1358. MSC 03E30 (Axiomatics of classical set theory and its fragments), 03E20. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** An uncountable cardinal κ is measurable if some ultrafilter on κ contains no singleton and contains every intersection of fewer than κ members.
+**Definition.** A relation R on a class is well-founded if every nonempty subset has an R-minimal element, and set-like if the predecessors of each element form a set. It is extensional if different elements always have different sets of R-predecessors.
 
-**Problem.** Every measurable cardinal κ is regular: it is not a union of fewer than κ sets, each of size less than κ.
+**Problem.** Every set-like, well-founded, extensional relation is isomorphic to the membership relation on a transitive class, a class that contains every element of its elements. The transitive class and the isomorphism are both unique.
 
-**How the definition helps.** The ultrafilter contains the complement of each singleton, and intersecting fewer than κ of these puts the complement of every set of size less than κ in it (our own). If fewer than κ such small sets covered κ, the empty intersection of their complements would be in the ultrafilter. A principal ultrafilter would let singular cardinals such as ℵω qualify (our own).
+**How the definition helps.** Well-founded recursion defines the collapse, which sends each x to the set of images of its R-predecessors, and extensionality is exactly what makes it one-to-one. Without extensionality, two elements with no predecessors both go to ∅ (our own example). Without well-foundedness the lemma fails, as for a model of ZF that is not well-founded.
 
-**Wikipedia:** [Measurable cardinal](https://en.wikipedia.org/wiki/Measurable_cardinal). It says: “Equivalently, κ is a measurable cardinal if and only if it is an uncountable cardinal with a κ-complete, non-principal ultrafilter.”
+**Wikipedia:** [Mostowski collapse lemma](https://en.wikipedia.org/wiki/Mostowski_collapse_lemma). It says: “The homomorphism F is an isomorphism if and only if R is extensional.”
 
 **Sources:**
 
-- [Ulam, S. (1930). Zur Masstheorie in der allgemeinen Mengenlehre. Fundamenta Mathematicae 16, 140–150.](https://doi.org/10.4064/fm-16-1-140-150)
+- [Mostowski, A. (1949). An undecidable arithmetical statement. Fundamenta Mathematicae 36, 143–164.](https://doi.org/10.4064/fm-36-1-143-164)
 
-### Requiring inaccessible cardinals to be uncountable keeps ℵ₀ out
+### Martin's axiom extends Baire category to fewer than continuum dense sets
 
-**Remember:** A cardinal κ is strongly inaccessible if uncountable, regular so κ is no union of fewer than κ smaller sets, and strong limit with 2<sup>λ</sup> &lt; κ for λ &lt; κ.
+**Remember:** Extending Rasiowa–Sikorski to &lt; 2<sup>ℵ<sub>0</sub></sup> dense sets in ccc posets settles Suslin's problem without assuming CH.
 
-*Rules out counterexamples.* MSC 03E55 (Large cardinals), 03E30. arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#1370. MSC 03E50 (Continuum hypothesis and Martin's axiom), 03E57, 54A35. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** Martin's axiom MA(κ) asserts that for every ccc partial order P and every family D of at most κ dense subsets of P, there exists a filter in P meeting every member of D; MA states MA(κ) for all κ &lt; 2<sup>ℵ<sub>0</sub></sup>.
+
+**Problem.** Solovay and Tennenbaum proved MA + ¬CH is consistent with ZFC, and MA(ℵ<sub>1</sub>) refutes the existence of Suslin trees and forces unions of &lt; 2<sup>ℵ<sub>0</sub></sup> null or meager sets to stay null or meager.
+
+**How the definition helps.** Packaging iterated ccc forcing into one combinatorial axiom lets mathematicians construct generic objects meeting &lt; 2<sup>ℵ<sub>0</sub></sup> requirements just like a countable Rasiowa–Sikorski diagonalization. The hard work is Solovay–Tennenbaum's theorem that finite-support iterations of ccc forcings stay ccc (our own).
+
+**Wikipedia:** [Martin's axiom](https://en.wikipedia.org/wiki/Martin%27s_axiom). It says: “Informally, it says that all cardinals less than the cardinality of the continuum, 𝔠, behave roughly like ℵ0. The intuition behind this can be understood by studying the proof of the Rasiowa–Sikorski lemma. It is a principle that is used to control certain forcing arguments.”
+
+**Sources:**
+
+- Martin &amp; Solovay, Internal Cohen extensions (1970)
+
+### The axiom of determinacy makes every set of reals regular via infinite games
+
+**Remember:** Winning strategies for all ω-games force every set of reals to be Lebesgue measurable and have the perfect set property.
+
+*Makes the theorem clean to state or prove.* Rank \#1848. MSC 03E60 (Determinacy principles), 03E15, 28E15. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** The axiom of determinacy (AD) states that for every subset A ⊆ ℕ<sup>ℕ</sup>, one of the two players has a winning strategy in the infinite perfect-information game where players alternate choosing natural numbers.
+
+**Problem.** Under ZF + AD, every subset of ℝ is Lebesgue measurable, has the Baire property, and has the perfect set property; Martin–Steel–Woodin proved AD holds in L(ℝ) from infinitely many Woodin cardinals.
+
+**How the definition helps.** Encoding regularity properties as tailor-made games (Banach–Mazur, unfolding, covering games) turns a winning strategy for either player directly into a witnessing open set, null cover, or perfect tree. The hard work is Martin–Steel–Woodin's proof of projective and L(ℝ) determinacy from large cardinals (our own).
+
+**Wikipedia:** [Axiom of determinacy](https://en.wikipedia.org/wiki/Axiom_of_determinacy). It says: “AD states that every game of a certain type is determined; that is, one of the two players has a winning strategy. ... Mycielski and Stanisław Świerczkowski contributed another one: AD implies that all sets of real numbers are Lebesgue measurable.”
+
+**Sources:**
+
+- Mycielski &amp; Steinhaus, A mathematical axiom contradicting the axiom of choice (1962)
+
+### Complete Boolean algebras give quantified formulas truth values
+
+**Remember:** Having arbitrary joins and meets lets ‖∃x φ(x)‖ be the join over names, powering Boolean-valued models of ZFC.
+
+*Makes the theorem clean to state or prove.* Rank \#2459. MSC 03E40 (Other aspects of forcing and Boolean-valued models), 03C90, 06E10. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A Boolean algebra B is complete if every subset of B has a supremum, called its join, and an infimum, called its meet.
+
+**Problem.** Let B be a complete Boolean algebra in a model of ZFC, and let Vᴮ be its class of B-valued names for sets. Then every set-theoretic formula with parameters in Vᴮ has a truth value in B, and every ZFC axiom has truth value 1.
+
+**How the definition helps.** The truth value of ∃x φ(x) is the join of the truth values of φ(a) over all names a, and ∀ uses the meet (our own). These families of truth values can be infinite, so completeness is what makes the joins and meets exist. Atomic formulas and connectives have recursive clauses, so every formula gets a truth value. The Boolean-valued model theorem then gives every ZFC axiom truth value 1.
+
+**Wikipedia:** [Boolean-valued model](https://en.wikipedia.org/wiki/Boolean-valued_model). It says: “The completeness of the Boolean algebra is required to define truth values for quantified formulas.”
+
+**Sources:** none listed.
+
+### The Lévy hierarchy makes bounded Δ<sub>0</sub> formulas absolute across transitive models
+
+**Remember:** Bounding Δ<sub>0</sub> quantifiers to set members makes Δ<sub>0</sub> truth absolute across transitive models and anchors reflection.
+
+*True by definition.* Rank \#3204. MSC 03E47 (Other notions of set-theoretic definability), 03E30. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** The Lévy hierarchy puts formulas with only bounded quantifiers (∀x ∈ y, ∃x ∈ y) in Δ<sub>0</sub>, and builds Σ<sub>n</sub> and Π<sub>n</sub> by alternating unbounded existential and universal quantifiers.
+
+**Problem.** Every Δ<sub>0</sub> formula is absolute between transitive models of set theory, so Σ<sub>1</sub> formulas are upward absolute and basic set operations keep their meaning in L, V\_α, and forcing extensions.
+
+**How the definition helps.** Transitivity guarantees every element of a set in M is already in M, so bounded quantifiers never see outside M and Δ<sub>0</sub> truth cannot change upon moving to a larger transitive universe. The hard work is checking which mathematical properties (like well-foundedness) can be rewritten in Δ<sub>1</sub> form (our own).
+
+**Wikipedia:** [Lévy hierarchy](https://en.wikipedia.org/wiki/L%C3%A9vy_hierarchy). It says: “In set theory and mathematical logic, the Lévy hierarchy, introduced by Azriel Lévy in 1965, is a hierarchy of formulas in the formal language of the Zermelo–Fraenkel set theory (ZFC), which is typically called just the language of set theory.”
+
+**Sources:**
+
+- Lévy, A hierarchy of formulas in set theory (1965)
+
+### Sunflowers (Δ-systems) prove the countable chain condition for Cohen forcing
+
+**Remember:** Forcing all pairwise intersections to equal one root kernel lets the Δ-system lemma prove Cohen forcing is ccc in two lines.
+
+*True by definition.* Rank \#3223. MSC 03E05 (Other combinatorial set theory), 03E40. arXiv math.LO, math.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A sunflower (Δ-system) is a family of sets whose pairwise intersections all equal one common set, called the kernel (or root).
+
+**Problem.** The Δ-system lemma guarantees that any uncountable family of finite sets contains an uncountable sunflower, proving product Cohen forcing has the countable chain condition.
+
+**How the definition helps.** Once an uncountable family of finite partial functions has domains forming a sunflower, uncountably many must agree on the finite kernel and are therefore pairwise compatible. The hard work is the pigeonhole induction on finite set size extracting the sunflower (our own).
+
+**Wikipedia:** [Sunflower (mathematics)](https://en.wikipedia.org/wiki/Sunflower_%28mathematics%29). It says: “In the mathematical fields of set theory and extremal combinatorics, a sunflower or Δ-system is a collection of sets in which the intersection of any two distinct sets is the same. This common intersection is called the kernel of the sunflower.”
+
+**Sources:**
+
+- Shanidze / Erdős &amp; Rado, Intersection theorems for systems of sets (1960)
+
+### Uncountability keeps ℵ₀ out of strongly inaccessible cardinals
+
+**Remember:** Requiring an inaccessible cardinal to be uncountable, regular, and strong limit makes V\_κ an unprovable ZFC model.
+
+*Rules out counterexamples.* Rank \#3983. MSC 03E55 (Large cardinals), 03E30. arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A cardinal κ is strongly inaccessible if it is uncountable, regular and a strong limit. Regular means that κ is not a union of fewer than κ sets, each smaller than κ. Strong limit means that 2<sup>λ</sup> &lt; κ for every cardinal λ &lt; κ.
 
@@ -3902,11 +3899,189 @@
 - [Sierpiński, W. and Tarski, A. (1930). Sur une propriété caractéristique des nombres inaccessibles. Fundamenta Mathematicae 15, 292–300.](https://doi.org/10.4064/fm-15-1-292-300)
 - [Zermelo, E. (1930). Über Grenzzahlen und Mengenbereiche. Fundamenta Mathematicae 16, 29–47.](https://doi.org/10.4064/fm-16-1-29-47)
 
+### Alternating projections and complements build the projective hierarchy of reals
+
+**Remember:** Alternating projections and complements from Borel sets builds the projective hierarchy tied to large cardinals.
+
+*Makes the theorem clean to state or prove.* Rank \#4010. MSC 03E47 (Other notions of set-theoretic definability), 03E15, 54H05. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** In a Polish space X, Σ¹<sub>1</sub> sets are analytic (projections of Borel sets), Π¹<sub>n</sub> sets are complements of Σ¹<sub>n</sub> sets, and Σ¹<sub>n+1</sub> sets are projections of Π¹<sub>n</sub> sets in X × Y.
+
+**Problem.** Lusin's projective hierarchy classifies definable subsets of ℝ beyond Borel sets, where ZFC settles level 1 while projective determinacy (from Woodin cardinals) settles regularity at all levels.
+
+**How the definition helps.** Mirroring existential and negation steps geometrically as projection and complementation links real analysis directly to second-order arithmetic and infinite games. The hard work is establishing universal sets at each level and proving determinacy from large cardinals (our own).
+
+**Wikipedia:** [Projective hierarchy](https://en.wikipedia.org/wiki/Projective_hierarchy). It says: “In the mathematical field of descriptive set theory, a subset A of a Polish space X is projective if it is Σ1n for some positive integer n. Here A is Σ11 if A is analytic, Π1n if the complement of A is Σ1n, Σ1n+1 if there is a Polish space Y and a Π1n subset C⊆X×Y such that A is the projection of C onto X”
+
+**Sources:**
+
+- Kechris, Classical Descriptive Set Theory (1995)
+
+### Jensen's diamond principle guesses every subset on a stationary set
+
+**Remember:** A sequence ⟨A\_α⟩ guessing every X ⊆ ω<sub>1</sub> stationarily often builds Suslin trees in one transfinite recursion.
+
+*Makes the theorem clean to state or prove.* Rank \#4038. MSC 03E65 (Other set-theoretic hypotheses and axioms), 03E05, 03E45. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** Jensen's diamond principle ◊ asserts the existence of a sequence ⟨A\_α ⊆ α : α &lt; ω<sub>1</sub>⟩ such that for every subset X ⊆ ω<sub>1</sub>, the set {α &lt; ω<sub>1</sub> : X ∩ α = A\_α} is stationary in ω<sub>1</sub>.
+
+**Problem.** ◊ holds in Gödel's constructible universe L, implies CH, and directly yields a Suslin tree, an Ostaszewski space, and non-free Whitehead groups.
+
+**How the definition helps.** Anticipating every future antichain or map at a stationary set of countable stages lets a transfinite construction diagonalize against all ℵ<sub>1</sub>-sized objects using only local countable decisions. The hard work is Jensen's fine-structural proof that ◊ holds in L (our own).
+
+**Wikipedia:** [Diamond principle](https://en.wikipedia.org/wiki/Diamond_principle). It says: “In set theory, the diamond principle, denoted ◊, is a combinatorial principle introduced by Ronald Jensen that holds in the constructible universe and that implies the continuum hypothesis. Jensen extracted the diamond principle from his proof that the axiom of constructibility implies the existence of a Suslin tree.”
+
+**Sources:**
+
+- Jensen, The fine structure of the constructible hierarchy (1972)
+
+### Cofinality as shortest unbounded sequence is always regular
+
+**Remember:** Defining cf(α) as the least length of a cofinal sequence in α forces cf(cf(α)) = cf(α) by composing sequences.
+
+*True by definition. Confidence: medium.* Rank \#5038. MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** The cofinality cf(α) of a nonzero limit ordinal α is the length of the shortest nondecreasing sequence in α with no upper bound below α. A nonzero limit ordinal is regular if it equals its cofinality.
+
+**Problem.** For every nonzero limit ordinal α, cf(α) is regular, that is, cf(cf(α)) = cf(α).
+
+**How the definition helps.** Composing two nondecreasing unbounded maps gives another one, so an unbounded sequence in cf(α) shorter than cf(α) would give a shorter unbounded sequence in α (our own). Here cf(α) is a nonzero limit, since a sequence with a last value is bounded. The identity on cf(α) gives the other inequality.
+
+**nLab:** [cofinality](https://ncatlab.org/nlab/show/cofinality). It says: “In general, an ordinal number α such that ocf(α) = α is called regular, so every ordinal cofinality is regular.”
+
+**Sources:** none listed.
+
+### Separating sets from proper classes makes NBG finitely axiomatizable
+
+**Remember:** Restricting class comprehension to set-quantified formulas makes NBG a finitely axiomatized conservative extension.
+
+*True by definition.* Rank \#5063. MSC 03E70 (Nonclassical and second-order set theories), 03E30. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** Von Neumann–Bernays–Gödel set theory (NBG) distinguishes sets (classes that belong to some class) from proper classes, allowing comprehension only for formulas whose quantifiers range over sets.
+
+**Problem.** NBG is a finitely axiomatizable conservative extension of ZFC: it proves the exact same set-theoretic sentences as ZFC while naming proper classes like V and Ord.
+
+**How the definition helps.** Because every predicative formula is assembled from membership, equality, Boolean connectives, and set projection, finitely many Bernays–Gödel class operations generate all definable classes by induction on formula length. The hard work is verifying conservativity over ZFC via forcing or model-theoretic expansion (our own).
+
+**Wikipedia:** [Von Neumann–Bernays–Gödel set theory](https://en.wikipedia.org/wiki/Von_Neumann%E2%80%93Bernays%E2%80%93G%C3%B6del_set_theory). It says: “NBG introduces the notion of class, which is a collection of sets defined by a formula whose quantifiers range only over sets. ... NBG is finitely axiomatizable, while ZFC and MK are not. A key theorem of NBG is the class existence theorem, which states that for every formula whose quantifiers range only over sets, there is a class consisting of the sets satisfying the formula.”
+
+**Sources:**
+
+- Gödel, The Consistency of the Continuum Hypothesis (1940)
+
+### Partition calculus arrow notation lifts Ramsey's theorem to uncountable cardinals
+
+**Remember:** Packaging homogeneous-set existence into κ → (λ)<sup>r\_μ</sup> lets Erdős–Rado step up iterated power cardinals cleanly.
+
+*Makes the theorem clean to state or prove.* Rank \#5086. MSC 03E02 (Partition relations), 05D10. arXiv math.LO, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The partition relation κ → (λ)<sup>r\_μ</sup> asserts that every coloring of r-element subsets of κ with μ colors has a homogeneous subset of size λ whose r-subsets all get the same color.
+
+**Problem.** The Erdős–Rado theorem proves (ℶ<sub>r</sub>(κ))<sup>+</sup> → (κ<sup>+</sup>)<sup>r+1</sup>\_κ for every infinite cardinal κ, extending Ramsey's theorem throughout the transfinite cardinal hierarchy.
+
+**How the definition helps.** Abstracting homogeneous-set guarantees into arrow calculus turns iterated branching-tree arguments into an induction on exponent r with exact beth-number jumps. The hard work is constructing the end-homogeneous splitting tree of height κ<sup>+</sup> (our own).
+
+**Wikipedia:** [Erdős–Rado theorem](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Rado_theorem). It says: “In partition calculus, part of combinatorial set theory, a branch of mathematics, the Erdős–Rado theorem is a basic result extending Ramsey's theorem to uncountable sets.”
+
+**Sources:**
+
+- Erdős &amp; Rado, A partition calculus in set theory (1956)
+
+### Aronszajn trees separate König's lemma at ω from uncountable cardinals
+
+**Remember:** An ω<sub>1</sub>-tree with countable levels and no uncountable branch refutes König's lemma at ℵ<sub>1</sub> and tests compactness.
+
+*Rules out counterexamples.* Rank \#5862. MSC 03E05 (Other combinatorial set theory), 03E55. arXiv math.LO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A κ-Aronszajn tree is a tree of height κ in which every level has size less than κ yet every branch has height less than κ; an Aronszajn tree is an ℵ<sub>1</sub>-Aronszajn tree.
+
+**Problem.** Aronszajn proved in ZFC that an ℵ<sub>1</sub>-Aronszajn tree exists, refuting the uncountable analogue of König's lemma, whereas the absence of κ-Aronszajn trees (the tree property) characterizes weak compactness among inaccessibles.
+
+**How the definition helps.** Building rational-indexed bounded increasing sequences of countable ordinals keeps levels countable while preventing any ω<sub>1</sub>-branch from embedding into ℚ. The hard work is maintaining extendability at limit levels inductively (our own).
+
+**Wikipedia:** [Aronszajn tree](https://en.wikipedia.org/wiki/Aronszajn_tree). It says: “In set theory, an Aronszajn tree is a tree of uncountable height with no uncountable branches and no uncountable levels. ... A cardinal κ for which no κ-Aronszajn trees exist is said to have the tree property”
+
+**Sources:**
+
+- Kurepa, Ensembles ordonnés et ramifiés (1935)
+
+### Defining properness by preserved stationary sets makes iterations proper
+
+**Remember:** Proper forcings preserve every stationary set of countable subsets, a property closed under two-step iterations.
+
+*True by definition.* Rank \#5886. MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A forcing order is proper if, for every uncountable set X, it keeps every stationary family of countable subsets of X stationary (our own formulation). A family is stationary if it meets every family of countable subsets that is unbounded under inclusion and closed under unions of increasing ω-sequences.
+
+**Problem.** Let P be proper, and suppose P forces that Q is proper. Then the two-step iteration, P followed by Q, is proper.
+
+**How the definition helps.** Preservation done twice is still preservation (our own). P preserves ω₁, so X stays uncountable, and a stationary family stays stationary after P and again after Q. Shelah's theorem matches this definition with the usual definition of properness.
+
+**Wikipedia:** [Proper forcing axiom](https://en.wikipedia.org/wiki/Proper_forcing_axiom). It says: “forcing with P preserves stationary subsets”
+
+**Sources:**
+
+- [Thomas Jech, Set Theory (2003)](https://doi.org/10.1007/3-540-44761-X)
+
+### Cardinal characteristics stratify the continuum between ℵ<sub>1</sub> and 2<sup>ℵ<sub>0</sub></sup>
+
+**Remember:** Minimum sizes of unbounded or dominating real families turn continuum combinatorics into sharp cardinal bounds.
+
+*Makes the theorem clean to state or prove.* Rank \#6703. MSC 03E17 (Cardinal characteristics of the continuum), 03E35. arXiv math.LO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** A cardinal characteristic of the continuum is an infinite cardinal invariant defined from combinatorial or analytic properties of ℝ (such as the bounding number 𝔟 and dominating number 𝔡) lying between ℵ<sub>1</sub> and 2<sup>ℵ<sub>0</sub></sup>.
+
+**Problem.** ZFC proves a rich web of inequalities among continuum characteristics while iterated forcing separates almost every compatible pair consistently.
+
+**How the definition helps.** Pinpointing the smallest family witnessing failure of an ℵ<sub>0</sub>-property (like eventual domination or splitting) turns vague questions about the size of the continuum into sharp cardinal invariants. The hard work is constructing specialized forcing notions (Hechler, Mathias, Cohen, Random) to separate specific pairs (our own).
+
+**Wikipedia:** [Cardinal characteristic of the continuum](https://en.wikipedia.org/wiki/Cardinal_characteristic_of_the_continuum). It says: “In the mathematical discipline of set theory, a cardinal characteristic of the continuum is an infinite cardinal number that may consistently lie strictly between ℵ0 (the cardinality of the set of natural numbers), and the cardinality of the continuum, that is, the cardinality of the set ℝ of all real numbers.”
+
+**Sources:**
+
+- Blass, Combinatorial cardinal characteristics of the continuum (2010)
+
+### Scott's trick defines cardinality as the lowest-rank sets of that size
+
+**Remember:** Collecting only minimal-rank sets bijective with X makes cardinals actual sets in ZF without choice.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7606. MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The stages V\_α of the set hierarchy are built from ∅ by repeated power sets. The rank of a set is the least ordinal α such that V\_α contains every element of the set. The Scott cardinal of a set X is the collection of sets in bijection with X whose rank is least among all such sets.
+
+**Problem.** With the axiom of foundation and without the axiom of choice, the Scott cardinal of every set is a set. Two sets have the same Scott cardinal exactly when they are in bijection.
+
+**How the definition helps.** Foundation gives every set a rank, so the sets in bijection with X have a least rank ρ (our own). All sets of rank ρ lie in the stage V<sub>ρ+1</sub>, so separation collects the Scott cardinal from that stage without choice (our own). Sets in bijection have the same Scott cardinal, since they are in bijection with the same sets. Conversely, equal Scott cardinals share a member, and composing bijections through it gives a bijection.
+
+**nLab:** [cardinal number](https://ncatlab.org/nlab/show/cardinal+number). It says: “This will follow directly from the axiom of foundation; it will also follow from the axiom of choice, since then every set is isomorphic to a von Neumann ordinal.”
+
+**Sources:**
+
+- [Dana Scott, Definitions by abstraction in axiomatic set theory (abstract), Bulletin of the American Mathematical Society 61 (1955) 442](https://doi.org/10.1090/S0002-9904-1955-09941-5)
+
+### Hereditarily ordinal definable sets build a ZFC inner model without V = L
+
+**Remember:** Collecting sets hereditarily definable from ordinals yields an inner model HOD of ZFC with a canonical well-order.
+
+*True by definition.* Rank \#7630. MSC 03E45 (Inner models, including constructibility, ordinal definability, and core models), 03E47. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A set is ordinal definable (OD) if it is definable in some V\_α from finitely many ordinals by a first-order formula; HOD consists of all sets whose transitive closure contains only OD sets.
+
+**Problem.** In ZF alone, HOD is an inner model of ZFC that preserves large cardinals much better than L and proves the relative consistency of AC directly.
+
+**How the definition helps.** Because every ordinal-definable set is uniquely named by its least (α, formula, ordinal tuple) code, HOD inherits a global definable well-ordering automatically. The hard work is verifying Reflection to define OD inside ZF without violating Tarski's undefinability of truth (our own).
+
+**Wikipedia:** [Ordinal definable set](https://en.wikipedia.org/wiki/Ordinal_definable_set). It says: “In mathematical set theory, a set S is said to be ordinal definable if, informally, it can be defined in terms of a finite number of ordinals by a first-order formula. Ordinal definable sets were introduced by Gödel (1965).”
+
+**Sources:**
+
+- Myhill &amp; Scott, Ordinal definability (1971)
+
 ### The compactness definition gives weakly compact cardinals the tree property
 
-**Remember:** An inaccessible cardinal κ is weakly compact if every κ-sized theory in L<sub>κ,κ</sub>, allowing &lt; κ-long connectives and quantifiers, has a model when all &lt; κ subtheories do.
+**Remember:** Defining weak compactness by L<sub>κ,κ</sub> compactness yields branches in every κ-tree from consistent level conditions.
 
-*True by definition. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#7659. MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An inaccessible cardinal κ is weakly compact if the following holds for every theory T of κ sentences of L<sub>κ,κ</sub>. If each subtheory of T with fewer than κ sentences has a model, then T has a model. In L<sub>κ,κ</sub>, conjunctions, disjunctions and quantifier blocks may have any length less than κ.
 
@@ -3918,29 +4093,101 @@
 
 **Sources:** none listed.
 
-### The embedding definition makes λ-supercompactness imply μ-supercompactness for smaller μ
+### Cichoń's diagram organizes measure and category via four ideal invariants
 
-**Remember:** For κ ≤ λ, κ is λ-supercompact if an elementary embedding j: V → M into a transitive class has critical point κ, j(κ) &gt; λ, and M closed under λ-sequences.
+**Remember:** Measuring additivity, covering, uniformity, and cofinality of null and meager ideals unifies real-line cardinal inequalities.
 
-*True by definition. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#8420. MSC 03E17 (Cardinal characteristics of the continuum), 03E15. arXiv math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
-**Definition.** For cardinals κ ≤ λ, κ is λ-supercompact if some elementary (truth-preserving) embedding j: V → M into a transitive class has these properties. The least ordinal that j moves, called its critical point, is κ, and j(κ) &gt; λ. Every sequence of length λ of elements of M is itself an element of M.
+**Definition.** Cichoń's diagram arranges ten cardinal invariants of the continuum: additivity, covering, uniformity, and cofinality of the Lebesgue null ideal and the meager ideal, together with 𝔟 and 𝔡.
 
-**Problem.** Suppose κ is λ-supercompact and κ ≤ μ ≤ λ. Then κ is μ-supercompact.
+**Problem.** ZFC proves every arrow in Cichoń's diagram (including Bartoszyński's add(𝒩) ≤ add(ℳ)), and forcing proves all remaining consistent separations.
 
-**How the definition helps.** The same embedding works for μ, since M is also closed under shorter sequences and j(κ) &gt; λ ≥ μ (our own). To see this closure, pad a μ-sequence of elements of M to length λ, then restrict the resulting member of M back to μ inside M.
+**How the definition helps.** Applying the same four ideal operators (add, cov, non, cof) to both null and meager sets exposes exact measure-category dualities and forces inequalities to fall out of Tukey connections. The hard work is proving the nontrivial cross-ideal inequalities (Bartoszyński, Miller) and ten-value forcing separations (our own).
 
-**Paper or page:** [Prikry type forcings and the Bukovský-Dehornoy phenomena](https://arxiv.org/abs/2308.05553v1). It says: “if and only if there is an elementary embedding”
+**Wikipedia:** [Cichoń's diagram](https://en.wikipedia.org/wiki/Cicho%C5%84%27s_diagram). It says: “In set theory, Cichoń's diagram or Cichon's diagram is a table of 10 infinite cardinal numbers related to the set theory of the reals displaying the provable relations between these cardinal characteristics of the continuum. ... Four cardinals describe properties of the ideal of sets of measure zero; four more describe the corresponding properties of the ideal of meager sets (first category sets).”
 
 **Sources:**
 
-- [Yair Hayut, Prikry type forcings and the Bukovský-Dehornoy phenomena (arXiv 2023)](https://arxiv.org/abs/2308.05553v1)
+- Bartoszyński &amp; Judah, Set Theory: On the Structure of the Real Line (1995)
 
-### The filter extension definition makes strongly compact cardinals measurable at once
+### Ramsey cardinals generalize infinite homogeneity to all finite subsets at once
 
-**Remember:** An uncountable regular cardinal κ is strongly compact if every proper κ-complete filter on any set—closed under &lt; κ intersections—extends to a κ-complete ultrafilter.
+**Remember:** Requiring one κ-sized set homogeneous simultaneously for all finite tuple lengths forces 0\# to exist and refutes V = L.
 
-*True by definition.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8447. MSC 03E02 (Partition relations), 03E55. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** An uncountable cardinal κ is Ramsey if every 2-coloring of all finite subsets \[κ\]<sup>&lt;ω</sup> admits a subset A of size κ such that for every n, all n-element subsets of A receive the same color.
+
+**Problem.** Every Ramsey cardinal implies the existence of 0\# (Silver indiscernibles for L), proving V ≠ L and surpassing all weakly compact cardinals.
+
+**How the definition helps.** Simultaneous homogeneity across all arities n supplies a full set of order indiscernibles for L\_κ directly from Skolem hull truth colorings. The hard work is extracting the canonical blueprint 0\# from those indiscernibles (our own).
+
+**Wikipedia:** [Ramsey cardinal](https://en.wikipedia.org/wiki/Ramsey_cardinal). It says: “A cardinal number κ is called Ramsey if, for every function f: \[κ\]&lt;ω → {0, 1} there is a set A of cardinality κ that is homogeneous for f. That is, for every n, the function f is constant on the subsets of cardinality n from A. ... The existence of any of these kinds of Ramsey cardinal is sufficient to prove the existence of 0\#”
+
+**Sources:**
+
+- Erdős &amp; Hajnal, Some remarks concerning our paper 'On the structure of set-mappings' (1962)
+
+### Bi-analytic Borel sets make Borel bijections into isomorphisms
+
+**Remember:** By Suslin's theorem, Borel equals analytic with analytic complement, so injective Borel images stay Borel.
+
+*True by definition.* Rank \#9122. MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A Polish space is a separable topological space whose topology comes from a complete metric. A subset of a Polish space is analytic if it is the image of a Polish space under a continuous map. Call a subset of a Polish space Borel if both it and its complement are analytic.
+
+**Problem.** Let f be a measurable bijection between standard Borel spaces, spaces whose measurable sets are the Borel sets of a Polish topology. Then the inverse of f is measurable.
+
+**How the definition helps.** The inverse is measurable when f sends Borel sets to Borel sets, so f must send each Borel set and its complement to analytic sets (our own). Each image is a projection of the Borel graph of f, and bijectivity makes the two images complements. Souslin's theorem matches this definition with the usual one.
+
+**Wikipedia:** [Standard Borel space](https://en.wikipedia.org/wiki/Standard_Borel_space). It says: “a set that is both analytic and coanalytic is necessarily Borel”
+
+**Sources:**
+
+- [Alexander S. Kechris, Classical Descriptive Set Theory (1995)](https://doi.org/10.1007/978-1-4612-4190-4)
+
+### Continuity at limits gives every normal function arbitrarily large fixed points
+
+**Remember:** Strictly increasing ordinal maps taking suprema at limits hit fixed points by iterating ω steps from any start.
+
+*Rules out counterexamples.* Rank \#9148. MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A function f on the ordinals is normal if it is strictly increasing and continuous at limits. Continuity means that, at every nonzero limit ordinal γ, f(γ) is the supremum of the values f(ν) for ν &lt; γ.
+
+**Problem.** Every normal function has arbitrarily large fixed points. For example, α ↦ ℵ\_α is normal, so some cardinals κ satisfy κ = ℵ\_κ.
+
+**How the definition helps.** Iterate f from any ordinal: the iterates increase to a limit, and continuity makes that limit a fixed point (our own). Strict increase gives f(α) ≥ α, so the iterates never decrease. The successor map α ↦ α + 1 is strictly increasing but not continuous at limits, and it has no fixed point.
+
+**Wikipedia:** [Normal function](https://en.wikipedia.org/wiki/Normal_function). It says: “But f(α) = α + 1 is not normal because it is not continuous at any limit ordinal”
+
+**Sources:**
+
+- [Veblen, O. (1908). Continuous increasing functions of finite and transfinite ordinals. Transactions of the American Mathematical Society 9, 280–292.](https://doi.org/10.1090/S0002-9947-1908-1500814-9)
+
+### Ackermann coding makes the natural numbers a model of finite set theory
+
+**Remember:** Encoding hereditarily finite sets as bitmasks ∑ 2<sup>c</sup> turns (ℕ, bit-in) directly into a model of ZF − Infinity.
+
+*True by definition.* Rank \#9176. MSC 03E30 (Axiomatics of classical set theory and its fragments), 03C62. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** Ackermann coding numbers each hereditarily finite set, a finite set built from ∅ whose elements are again such sets. The code of a set is the sum of 2<sup>c</sup> over the codes c of its elements, so the elements are read off from the 1-bits.
+
+**Problem.** Define i ∈ j on the natural numbers to hold exactly when bit i of j is 1, counting bits from zero. With this membership, the natural numbers model Zermelo–Fraenkel set theory without infinity.
+
+**How the definition helps.** The coding is a bijection that turns membership into this bit test, so it carries the model of hereditarily finite sets to the natural numbers (our own). Uniqueness of binary expansion makes it bijective, and the 1-bit positions of n are smaller than n, so decoding works by induction.
+
+**Wikipedia:** [Hereditarily finite set](https://en.wikipedia.org/wiki/Hereditarily_finite_set). It says: “The Ackermann coding can be used to construct a model of finitary set theory in the natural numbers.”
+
+**Sources:**
+
+- [Ackermann, W. (1937). Die Widerspruchsfreiheit der allgemeinen Mengenlehre. Mathematische Annalen 114, 305–315.](https://doi.org/10.1007/bf01594179)
+
+### Filter extension makes strongly compact cardinals measurable at once
+
+**Remember:** Extending every κ-complete filter to a κ-complete ultrafilter immediately turns the co-bounded filter into a measure.
+
+*True by definition.* Rank \#9203. MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An uncountable regular cardinal κ is strongly compact if every proper κ-complete filter on any set extends to a κ-complete ultrafilter there. A filter is κ-complete if it contains every intersection of fewer than κ members.
 
@@ -3954,27 +4201,99 @@
 
 - [Thomas Jech, Set Theory (2003)](https://doi.org/10.1007/3-540-44761-X)
 
-### Weakly compact cardinals must be uncountable to keep ℵ₀ out
+### Game Wadge reducibility turns Borel determinacy into Wadge's lemma
 
-**Remember:** A cardinal κ is weakly compact if it is uncountable and every 2-colouring of pairs from κ has a monochromatic subset of size κ.
+**Remember:** Defining A ≤<sub>W</sub> B by a passing-allowed game turns Borel determinacy directly into linear Wadge comparison.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03E55 (Large cardinals), 03E02. arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9752. MSC 03E15 (Descriptive set theory), 03E60. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
-**Definition.** A cardinal κ is weakly compact if it is uncountable and has the following partition property. Whenever each pair of elements of κ gets one of two colours, some subset of size κ has all its pairs the same colour.
+**Definition.** A set A of infinite sequences of natural numbers Wadge-reduces to a set B if the second player has a winning strategy in this game. The players alternately write natural numbers, building sequences x and y respectively, and only the second player may pass. The second player wins exactly when y is infinite and x ∈ A holds exactly when y ∈ B.
 
-**Problem.** Every weakly compact cardinal κ is inaccessible: it is regular, and 2<sup>λ</sup> &lt; κ for every cardinal λ &lt; κ. So, if ZFC is consistent, ZFC cannot prove that a weakly compact cardinal exists.
+**Problem.** Let A and B be Borel subsets of Baire space, the space of infinite sequences of natural numbers. Then A Wadge-reduces to B, or B Wadge-reduces to the complement of A.
 
-**How the definition helps.** Uncountability excludes ℵ₀, which has this partition property by Ramsey's theorem but is not inaccessible (our own). For uncountable cardinals, the Erdős–Tarski theorem turns the partition property into strong inaccessibility. Then Vκ is a model of ZFC, and Gödel's second incompleteness theorem gives the unprovability.
+**How the definition helps.** Borel determinacy gives one player a winning strategy, and a second-player win is a Wadge reduction of A to B by definition. A winning first-player strategy turns each y continuously into an x with x ∉ A exactly when y ∈ B (our own). By the Wadge game characterization, such a continuous map gives a Wadge reduction of B to the complement of A.
 
-**Wikipedia:** [Weakly compact cardinal](https://en.wikipedia.org/wiki/Weakly_compact_cardinal). It says: “a cardinal κ is defined to be weakly compact if it is uncountable”
+**Wikipedia:** [Wadge hierarchy](https://en.wikipedia.org/wiki/Wadge_hierarchy). It says: “Since Borel determinacy is proved in ZFC, ZFC implies Wadge's lemma for Borel sets.”
+
+**Sources:**
+
+- [Donald A. Martin, Borel Determinacy (1975)](https://doi.org/10.2307/1971035)
+
+### Aczel's anti-foundation axiom gives every pointed graph a unique circular set
+
+**Remember:** Declaring every accessible pointed graph to have a unique decoration makes circular and coinductive sets uniquely solvable.
+
+*True by definition.* Rank \#9778. MSC 03E70 (Nonclassical and second-order set theories), 03E65. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** Aczel's anti-foundation axiom (AFA) replaces Regularity by stating that every accessible pointed directed graph has a unique decoration assigning a set to each node whose elements are the sets of its children.
+
+**Problem.** Under ZFC⁻ + AFA, every system of set equations (such as Ω = {Ω}) has a unique solution, giving coinductive streams, processes, and bisimulation a canonical set-theoretic universe.
+
+**How the definition helps.** Unique graph decorations turn the Mostowski collapse into a universal principle for arbitrary (not just well-founded) graphs, so bisimilar graphs collapse to equal sets immediately. The hard work is proving relative consistency of AFA with ZFC⁻ by quotienting graphs by bisimulation inside ZFC (our own).
+
+**Wikipedia:** [Aczel's anti-foundation axiom](https://en.wikipedia.org/wiki/Aczel%27s_anti-foundation_axiom). It says: “In the foundations of mathematics, Aczel's anti-foundation axiom is an axiom set forth by Peter Aczel (1988), as an alternative to the axiom of foundation in Zermelo–Fraenkel set theory. It states that every accessible pointed directed graph corresponds to exactly one set.”
+
+**Sources:**
+
+- Aczel, Non-Well-Founded Sets (1988)
+
+### Perfect trees make the Sacks fusion lemma statable by splitting levels
+
+**Remember:** Perfect binary trees always extend to splitting nodes, letting level-by-level fusion keep intersections perfect.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10386. MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A perfect tree is a nonempty set of finite binary strings, closed under prefixes, in which every node extends to a splitting node. A splitting node is a node whose two one-bit extensions are both in the tree. It is an nth splitting node if exactly n splitting nodes are proper prefixes of it.
+
+**Problem.** Let p₀ ⊇ p₁ ⊇ … be perfect trees such that each pₙ₊₁ keeps every nth splitting node of pₙ as a splitting node. Then their intersection is a perfect tree, so it is again a condition of Sacks forcing.
+
+**How the definition helps.** Keeping the nth splitting nodes keeps every earlier one too, since each earlier one extends to an nth one (our own). For a node t of the intersection, take n greater than its length, so some nth splitting node of pₙ extends t. Every later tree keeps that node splitting, so it splits in the intersection.
+
+**Wikipedia:** [List of forcing notions](https://en.wikipedia.org/wiki/List_of_forcing_notions). It says: “A tree p is stronger than q if p is contained in q.”
+
+**Sources:**
+
+- [Gerald E. Sacks, Forcing with perfect closed sets (1971)](https://doi.org/10.1090/pspum/013.1/0276079)
+
+### The Hessenberg sum makes ordinal addition commutative
+
+**Remember:** Adding Cantor normal forms like polynomials in ω makes Hessenberg ordinal addition commutative and associative.
+
+*True by definition.* Rank \#10889. MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** The Cantor normal form writes an ordinal as a polynomial in ω, with ordinal exponents and natural number coefficients. The natural sum of two ordinals, also called the Hessenberg sum, adds the coefficients of matching powers of ω. The natural product multiplies the two polynomials term by term, adds exponents by natural sum, and collects the terms by natural sum.
+
+**Problem.** The natural sum is commutative and associative, and the natural product distributes over it.
+
+**How the definition helps.** Both operations work coefficient by coefficient, so they inherit the laws of natural number arithmetic (our own). Adding coefficients is commutative and associative. Multiplying out and collecting equal exponents gives distributivity, as for polynomials.
+
+**Wikipedia:** [Ordinal arithmetic](https://en.wikipedia.org/wiki/Ordinal_arithmetic). It says: “The natural sum and product are commutative and associative, and natural product distributes over natural sum.”
 
 **Sources:** none listed.
 
-### The Banach–Mazur game definition makes determinacy give the Baire property
+### Hartogs numbers make cardinal trichotomy imply the axiom of choice
 
-**Remember:** A set A has the Baire property if from every finite string the Banach–Mazur game—alternately appending nonempty finite strings, player one winning in A—has a winning strategy.
+**Remember:** The least ordinal ℵ(X) not injecting into X must inject X if sizes compare, well-ordering X directly.
 
-*True by definition.* MSC 03E60 (Determinacy principles), 54E52, 91A44. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#11628. MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** The Hartogs number of a set X is the least ordinal that does not inject into X.
+
+**Problem.** If any two cardinalities are comparable, then every set can be well-ordered. So trichotomy for cardinals is equivalent to the axiom of choice.
+
+**How the definition helps.** If cardinalities are comparable, X must inject into its Hartogs number, since that ordinal does not inject into X (our own). Hartogs' theorem shows, without the axiom of choice, that every set has a Hartogs number. Pulling back the ordinal order along this injection well-orders X, and the well-ordering theorem turns this into choice. Conversely, under choice every cardinality is an initial ordinal, and ordinals are comparable.
+
+**Wikipedia:** [Hartogs number](https://en.wikipedia.org/wiki/Hartogs_number). It says: “Conversely, trichotomy for cardinal numbers (the statement that any two cardinal numbers are comparable) thus implies that every set can be well-ordered, and hence implies the axiom of choice.”
+
+**Sources:**
+
+- [Hartogs, F. (1915). Über das Problem der Wohlordnung. Mathematische Annalen 76, 438–443.](https://doi.org/10.1007/BF01458215)
+
+### Banach–Mazur games make determinacy yield the Baire property
+
+**Remember:** Characterizing the Baire property via winning strategies on finite strings makes determinacy yield Baire sets.
+
+*True by definition.* Rank \#11648. MSC 03E60 (Determinacy principles), 54E52, 91A44. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A set A of infinite sequences of natural numbers has the Baire property if its Banach–Mazur game is determined from every finite starting string. In that game the players alternately append nonempty finite strings, and the first player wins exactly when the infinite result lies in A. A game is determined if one of the players has a winning strategy.
 
@@ -3988,11 +4307,29 @@
 
 - [Alexander S. Kechris, Classical Descriptive Set Theory (1995)](https://doi.org/10.1007/978-1-4612-4190-4)
 
-### Proofs without the cut rule contain only parts of their conclusion
+### Tree codes keep disjoint analytic sets disjoint after forcing
 
-**Remember:** A cut-free derivation is a Gentzen sequent proof without the cut rule, which infers Γ,Π ⊢ Δ,Λ from Γ ⊢ Δ,A and A,Π ⊢ Λ.
+**Remember:** Coding analytic sets by trees on sequence pairs turns disjointness into an ordinal rank that survives forcing.
 
-*True by definition.* MSC 03F05 (Cut-elimination and normal-form theorems), 03F07. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12817. MSC 03E15 (Descriptive set theory), 03E40. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A tree on pairs is a set of pairs of equally long finite sequences of natural numbers, closed under prefixes. Its projection is the set of infinite sequences x such that some y has every prefix pair (x↾n, y↾n) in the tree. In a forcing extension, the same tree defines its projection from the sequences of that extension.
+
+**Problem.** Let S and T be trees on pairs whose projections are disjoint. Then their projections stay disjoint in every forcing extension.
+
+**How the definition helps.** Two projections meet exactly when the tree of triples (s, t, u), with (s, t) ∈ S and (s, u) ∈ T, has an infinite branch (our own). Disjointness in the ground model makes this tree well-founded, so it has a rank function into the ordinals. The rank function survives forcing and still rules out a branch.
+
+**Wikipedia:** [Analytic set](https://en.wikipedia.org/wiki/Analytic_set). It says: “the projections of trees”
+
+**Sources:**
+
+- [Thomas Jech, Set Theory (2003)](https://doi.org/10.1007/3-540-44761-X)
+
+### Cut-free proofs contain only subformulas of their conclusion
+
+**Remember:** Dropping Gentzen's cut rule confines proofs to subformulas of the conclusion, making consistency immediate.
+
+*True by definition.* Rank \#206. MSC 03F05 (Cut-elimination and normal-form theorems), 03F07. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A cut-free derivation is a proof tree in Gentzen's sequent calculus that never uses cut. Cut is the one rule whose premises contain a formula A that need not be a subformula of its conclusion (our own). From Γ ⊢ Δ,A and A,Π ⊢ Λ it infers Γ,Π ⊢ Δ,Λ.
 
@@ -4006,100 +4343,11 @@
 
 - [Gerhard Gentzen, Untersuchungen über das logische Schließen I, Mathematische Zeitschrift 39 (1935) 176–210](https://doi.org/10.1007/BF01201353)
 
-### Generalized axioms and shared contexts make weakening keep proof height
+### Three derivability conditions prove Gödel's second theorem cleanly
 
-**Remember:** A sequent calculus has generalized axioms if initial sequents are Γ, A ⇒ A, Δ, and shared contexts if every rule copies Γ and Δ unchanged into all premises.
+**Remember:** Requiring □ to obey necessitation, distribution, and □φ → □□φ reduces Gödel's second theorem to a few lines.
 
-*True by definition. Confidence: medium.* MSC 03F07 (Structure of proofs), 03F05. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A sequent calculus has generalized axioms if its initial sequents are Γ, A ⇒ A, Δ for every formula A and all multisets Γ and Δ. It has shared contexts if each rule copies the contexts Γ and Δ of its conclusion unchanged into every premise.
-
-**Problem.** In a sequent calculus with generalized axioms and shared contexts, suppose Γ ⇒ Δ has a proof of height n. Then Γ, C ⇒ Δ has a proof of height at most n.
-
-**How the definition helps.** Adding C to the left of every sequent in the proof gives a proof of the same height (our own). Leaves stay initial sequents because these allow any context, and each rule still applies because it copies contexts. First rename eigenvariables so that none occurs free in C.
-
-**Wikipedia:** [Sequent calculus](https://en.wikipedia.org/wiki/Sequent_calculus). It says: “Any weakening that appears in a derivation can then be moved to the beginning of the proof.”
-
-**Sources:**
-
-- [Negri and von Plato (2001), Structural Proof Theory, Cambridge University Press](https://doi.org/10.1017/CBO9780511527340)
-
-### Hereditary base notation lets ordinals prove Goodstein's theorem
-
-**Remember:** Hereditary base b notation expands a number and its exponents in base b, and a Goodstein sequence starts in base 2, replaces each base b with b + 1, subtracts 1, and stops at 0.
-
-*Makes the theorem clean to state or prove.* MSC 03F15 (Recursive ordinals and ordinal notations), 03F30, 03E10. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The hereditary base b notation of a natural number expands it in base b, then expands each exponent in base b, and so on. A Goodstein sequence starts from a natural number written in hereditary base 2. Each step replaces every b by b + 1, where b is the current base, then subtracts one, and the sequence stops at zero.
-
-**Problem.** Every Goodstein sequence reaches zero.
-
-**How the definition helps.** Replacing the base by ω turns each term into an ordinal that the base change does not alter, and subtracting one strictly lowers it (our own). The ordinal reading preserves order at a fixed base, by comparing at the largest differing exponent, recursively. Ordinals have no infinite strictly decreasing sequence, so the sequence reaches zero.
-
-**Wikipedia:** [Goodstein's theorem](https://en.wikipedia.org/wiki/Goodstein%27s_theorem). It says: “This notation is very similar to usual base-n positional notation for natural numbers, but the usual notation does not suffice for the purposes of Goodstein's theorem.”
-
-**Sources:**
-
-- [Goodstein, R. L. (1944). On the restricted ordinal theorem. Journal of Symbolic Logic 9, 33–41.](https://doi.org/10.2307/2268019)
-- [Kirby, L.; Paris, J. (1982). Accessible independence results for Peano arithmetic. Bulletin of the London Mathematical Society 14, 285–293.](https://doi.org/10.1112/blms/14.4.285)
-
-### Adding congruence predicates gives Presburger arithmetic quantifier elimination
-
-**Remember:** Presburger arithmetic is the theory of ℕ with 0, 1, and addition, extended here by order and congruence modulo n for every n ≥ 2.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F30 (First-order arithmetic and fragments), 03C10, 03B25. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
-
-**Definition.** Presburger arithmetic is the theory of the natural numbers with 0, 1 and addition. Add to its language the order and, for each n ≥ 2, congruence modulo n, both already definable from addition.
-
-**Problem.** Presburger arithmetic is decidable and complete.
-
-**How the definition helps.** In the expanded language every formula is equivalent to one without quantifiers, by Presburger's theorem, so every sentence reduces effectively to closed arithmetic tests (our own). Evaluating those tests decides the sentence, and the theory proves each result, which gives completeness. The new predicates are definable from addition, so this holds for the original language.
-
-**Wikipedia:** [Presburger arithmetic](https://en.wikipedia.org/wiki/Presburger_arithmetic). It says: “The decidability of Presburger arithmetic can be shown using quantifier elimination, supplemented by reasoning about arithmetical congruence.”
-
-**Sources:** none listed.
-
-### Robinson's finite arithmetic Q makes first-order validity undecidable
-
-**Remember:** Robinson arithmetic Q is a first-order theory of seven axioms governing 0, successor, addition, and multiplication.
-
-*True by definition.* MSC 03F30 (First-order arithmetic and fragments), 03D35. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Robinson arithmetic Q is a first-order theory with seven axioms about 0, successor, addition and multiplication.
-
-**Problem.** Church's theorem: no algorithm decides which first-order sentences are valid, that is, true in every structure.
-
-**How the definition helps.** Q has finitely many axioms, so their conjunction θ is a single sentence. By the completeness theorem, Q proves φ exactly when θ → φ is valid (our own). It is a theorem that no algorithm decides which sentences Q proves. So an algorithm for validity would decide Q, which is impossible.
-
-**Wikipedia:** [Robinson arithmetic](https://en.wikipedia.org/wiki/Robinson_arithmetic). It says: “Q is important and interesting because it is a finitely axiomatized fragment of PA that is recursively incompletable and essentially undecidable.”
-
-**Sources:**
-
-- [Church, A. (1936). A note on the Entscheidungsproblem. Journal of Symbolic Logic 1, 40–41.](https://doi.org/10.2307/2269326)
-
-### Gödel's β function codes finite sequences with only addition and multiplication
-
-**Remember:** Gödel's β function defines β(a, b, i) as the remainder of a when divided by 1 + (i + 1)b.
-
-*Makes the theorem clean to state or prove.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03D20. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Gödel's β function is defined by letting β(a, b, i) be the remainder of a on division by 1 + (i + 1)b.
-
-**Problem.** Every primitive recursive function, built from simple functions by composition and recursion, is definable in the language of addition and multiplication. This lets Gödel's incompleteness theorem apply to Peano arithmetic without an exponent symbol.
-
-**How the definition helps.** By the Chinese remainder theorem, every finite sequence of numbers is β(a, b, 0), …, β(a, b, n) for suitable a and b. So a quantifier over two numbers ranges over all finite computation histories, and primitive recursion becomes definable (our own). Remainders are definable from addition and multiplication, so a formula can say that a history starts correctly, follows each recursion step and ends with the value. Basic functions and composition are already definable, and induction on the construction finishes the proof.
-
-**Wikipedia:** [Gödel's β function](https://en.wikipedia.org/wiki/G%C3%B6del%27s_%CE%B2_function). It says: “The β function is used, in particular, in showing that the class of arithmetically definable functions is closed under primitive recursion, and therefore includes all primitive recursive functions.”
-
-**Sources:**
-
-- [Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I. Monatshefte für Mathematik und Physik 38, 173–198.](https://doi.org/10.1007/BF01700692)
-
-### Three derivability conditions make Gödel's second theorem a few lines
-
-**Remember:** The derivability conditions on provability □φ state that if T proves φ then T proves □φ, and T always proves □(φ → ψ) → (□φ → □ψ) and □φ → □□φ.
-
-*True by definition.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03F45. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#293. MSC 03F40 (Gödel numberings and issues of incompleteness), 03F45. arXiv math.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The derivability conditions are three conditions on □φ, the sentence of arithmetic that says that the theory T proves φ. First, if T proves φ, then T proves □φ. Also, T proves □(φ → ψ) → (□φ → □ψ) and □φ → □□φ for all sentences φ and ψ.
 
@@ -4113,11 +4361,297 @@
 
 - [Löb, M. H. (1955). Solution of a problem of Leon Henkin. Journal of Symbolic Logic 20, 115–118.](https://doi.org/10.2307/2266895)
 
-### Realizers carry witnesses, so Heyting arithmetic has the existence property
+### Subsystems of second-order arithmetic turn theorems into exact axiom equivalences
 
-**Remember:** Realizability with truth recursively assigns realizers to Heyting arithmetic formulas, making a realizer of ∃x A(x) a pair of a witness n and a realizer of true A(n).
+**Remember:** Working over a computable base RCA<sub>0</sub> turns classical theorems into exact equivalences with five axiom systems.
 
-*True by definition.* MSC 03F50 (Metamathematics of constructive systems), 03F55, 03F30. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1385. MSC 03F35 (Second- and higher-order arithmetic and fragments), 03D28. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Reverse mathematics classifies theorems of countable mathematics over the base theory RCA<sub>0</sub> by identifying the weakest comprehension subsystem (RCA<sub>0</sub>, WKL<sub>0</sub>, ACA<sub>0</sub>, ATR<sub>0</sub>, Π¹<sub>1</sub>-CA<sub>0</sub>) that proves them.
+
+**Problem.** Remarkably many theorems across analysis, algebra, and combinatorics reverse to one of the Big Five subsystems—for example, Bolzano–Weierstrass and König's lemma are equivalent to ACA<sub>0</sub>.
+
+**How the definition helps.** Fixing a minimal recursive base theory lets a mathematician prove the axiom back from the theorem by coding Turing jumps or trees inside standard mathematical objects (like sequences or ideals). The hard work is designing clean codings that keep every step inside RCA<sub>0</sub> (our own).
+
+**Wikipedia:** [Reverse mathematics](https://en.wikipedia.org/wiki/Reverse_mathematics). It says: “Reverse mathematics is a program in mathematical logic that seeks to determine which axioms are required to prove theorems of mathematics. Its defining method can briefly be described as "going backwards from the theorems to the axioms", in contrast to the ordinary mathematical practice of deriving theorems from axioms. ... Reverse mathematics is usually carried out using subsystems of second-order arithmetic”
+
+**Sources:**
+
+- Simpson, Subsystems of Second Order Arithmetic (1999)
+
+### Double-negation translation embeds Peano into Heyting arithmetic
+
+**Remember:** Double-negating atoms, ∨, and ∃ turns every classical Peano proof into a constructive Heyting proof.
+
+*Makes the theorem clean to state or prove.* Rank \#1866. MSC 03F50 (Metamathematics of constructive systems), 03F25. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** The Gödel–Gentzen negative translation maps each first-order formula φ to φ<sup>N</sup> by placing ¬¬ before atomic formulas, replacing A ∨ B with ¬(¬A<sup>N</sup> ∧ ¬B<sup>N</sup>) and ∃x A with ¬∀x ¬A<sup>N</sup>, while preserving ∧, →, ¬, and ∀.
+
+**Problem.** Peano arithmetic PA proves φ if and only if intuitionistic Heyting arithmetic HA proves φ<sup>N</sup>; in particular, PA is consistent if and only if HA is consistent.
+
+**How the definition helps.** Every translated formula is intuitionistically equivalent to its own double negation, so classical excluded middle and double-negation elimination become derivable in HA (our own). Since ⊥<sup>N</sup> is still ⊥, any contradiction in PA translates directly into one in HA (our own).
+
+**Wikipedia:** [Double-negation translation](https://en.wikipedia.org/wiki/Double-negation_translation). It says: “If a formula φ is provable from the axioms of Peano arithmetic then φN is provable from the axioms of Heyting arithmetic. This result shows that if Heyting arithmetic is consistent then so is Peano arithmetic.”
+
+**Sources:**
+
+- Gödel, K. (1933). Zur intuitionistischen Arithmetik und Zahlentheorie. Ergeb. Math. Kolloq. 4, 34–38.
+
+### Herbrand's theorem reduces first-order validity to finite propositional disjunctions
+
+**Remember:** A cut-free proof of an existential sentence extracts a finite disjunction of closed instances that is already a tautology.
+
+*Makes the theorem clean to state or prove.* Rank \#1883. MSC 03F05 (Cut-elimination and normal-form theorems), 03B35. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A Herbrand disjunction for an existential prenex sentence ∃x<sub>1</sub>⋯∃x<sub>k</sub> φ(x<sub>1</sub>, …, x<sub>k</sub>) is a finite disjunction ⋁i φ(t{i,1}, …, t<sub>i,k</sub>) of quantifier-free substitution instances.
+
+**Problem.** Herbrand's theorem proves an existential first-order sentence is valid if and only if some finite Herbrand disjunction of its instances is a propositional tautology.
+
+**How the definition helps.** In Gentzen's midsequent theorem, moving all quantifier inferences below propositional steps in a cut-free proof leaves a propositional tautology at the midsequent whose witness terms form the Herbrand disjunction. The hard work is Gentzen's cut-elimination theorem producing the cut-free proof (our own).
+
+**Wikipedia:** [Herbrand's theorem](https://en.wikipedia.org/wiki/Herbrand%27s_theorem). It says: “Herbrand's theorem is a fundamental result of mathematical logic obtained by Jacques Herbrand (1930). It essentially allows a certain kind of reduction of first-order logic to propositional logic. Herbrand's theorem is the logical foundation for most automatic theorem provers.”
+
+**Sources:**
+
+- Herbrand, Recherches sur la théorie de la démonstration (1930)
+
+### Adding congruence predicates gives Presburger arithmetic quantifier elimination
+
+**Remember:** Expanding (ℕ, 0, 1, +) with order and mod-n congruences eliminates every quantifier, making Presburger decidable.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2476. MSC 03F30 (First-order arithmetic and fragments), 03C10, 03B25. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** Presburger arithmetic is the theory of the natural numbers with 0, 1 and addition. Add to its language the order and, for each n ≥ 2, congruence modulo n, both already definable from addition.
+
+**Problem.** Presburger arithmetic is decidable and complete.
+
+**How the definition helps.** In the expanded language every formula is equivalent to one without quantifiers, by Presburger's theorem, so every sentence reduces effectively to closed arithmetic tests (our own). Evaluating those tests decides the sentence, and the theory proves each result, which gives completeness. The new predicates are definable from addition, so this holds for the original language.
+
+**Wikipedia:** [Presburger arithmetic](https://en.wikipedia.org/wiki/Presburger_arithmetic). It says: “The decidability of Presburger arithmetic can be shown using quantifier elimination, supplemented by reasoning about arithmetical congruence.”
+
+**Sources:** none listed.
+
+### Gödel's Dialectica reduces arithmetic consistency to System T functionals
+
+**Remember:** Translating each formula into ∃x ∀y A<sub>D</sub>(x, y) over finite-type functionals extracts witnesses and proves consistency of PA.
+
+*Makes the theorem clean to state or prove.* Rank \#2495. MSC 03F10 (Functionals in proof theory), 03F50, 03D65. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** Gödel's Dialectica interpretation assigns each formula A of Heyting arithmetic a quantifier-free formula A<sub>D</sub>(x, y) over finite-type functionals in System T, reading A as ∃x ∀y A<sub>D</sub>(x, y).
+
+**Problem.** Combined with the double-negation translation, Dialectica proves the consistency of Peano arithmetic relative to System T and characterizes PA's provably total functions (and powers proof mining).
+
+**How the definition helps.** Turning implications into pairs of higher-type functionals that transform witnesses forward and counterexamples backward preserves every HA inference rule structurally, reducing 0 = 1 to evaluating closed terms. The hard work is showing System T terms normalize to numerals (our own).
+
+**Wikipedia:** [Dialectica interpretation](https://en.wikipedia.org/wiki/Dialectica_interpretation). It says: “In proof theory, the Dialectica interpretation is a proof interpretation of intuitionistic logic (Heyting arithmetic) into a finite type extension of primitive recursive arithmetic, the so-called System T. It was developed by Kurt Gödel to provide a consistency proof of arithmetic.”
+
+**Sources:**
+
+- Gödel, Über eine bisher noch nicht benützte Erweiterung des finiten Standpunktes (1958)
+
+### Proof-theoretic ordinals calibrate consistency strength and provably total functions
+
+**Remember:** Assigning countable ordinals to derivations makes cut reduction strictly decrease rank, measuring a theory's exact strength.
+
+*Makes the theorem clean to state or prove.* Rank \#2514. MSC 03F15 (Recursive ordinals and ordinal notations), 03F05. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The proof-theoretic ordinal \|T\| of an arithmetic theory T is the supremum of the order types of primitive recursive well-orderings that T proves to be well-founded (e.g. ε<sub>0</sub> for PA).
+
+**Problem.** Gentzen's ordinal analysis proves Con(PA) by quantifier-free transfinite induction up to ε<sub>0</sub> and classifies PA's provably total functions via the fast-growing hierarchy below ε<sub>0</sub>.
+
+**How the definition helps.** Unfolding finite derivations into infinitary ω-rule trees with ordinal height bounds turns cut elimination into an explicit ordinal collapse (from height α and cut-rank n to ω<sub>n</sub>(α)). The hard work is building recursive notation systems and collapsing functions for impredicative theories (our own).
+
+**Wikipedia:** [Ordinal analysis](https://en.wikipedia.org/wiki/Ordinal_analysis). It says: “In proof theory, ordinal analysis assigns ordinals (often large countable ordinals) to mathematical theories as a measure of their strength. If theories have the same proof-theoretic ordinal they are often equiconsistent, and if one theory has a larger proof-theoretic ordinal than another it can often prove the consistency of the second theory.”
+
+**Sources:**
+
+- Gentzen, Die Widerspruchsfreiheit der reinen Zahlentheorie (1936)
+
+### Craig interpolants isolate shared vocabulary from cut-free sequent splits
+
+**Remember:** Requiring an intermediate formula in the shared language of φ and ψ lets cut-free sequent induction build interpolants.
+
+*Makes the theorem clean to state or prove.* Rank \#3245. MSC 03F05 (Cut-elimination and normal-form theorems), 03C40. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** An interpolant for a valid implication φ → ψ is a formula ρ using only non-logical symbols occurring in both φ and ψ such that φ → ρ and ρ → ψ are both valid.
+
+**Problem.** Craig's interpolation theorem proves every valid first-order implication has an interpolant, immediately yielding Beth's definability theorem and Robinson's joint consistency lemma.
+
+**How the definition helps.** Splitting every sequent in a cut-free proof into left (φ-side) and right (ψ-side) partitions lets Maehara's lemma construct the interpolant by a straightforward structural induction on the proof tree. The hard work is cut elimination ensuring no foreign symbols ever enter the proof (our own).
+
+**Wikipedia:** [Craig interpolation](https://en.wikipedia.org/wiki/Craig_interpolation). It says: “Roughly stated, the theorem says that if a formula φ implies a formula ψ, and the two have at least one atomic variable symbol in common, then there is a formula ρ, called an interpolant, such that every non-logical symbol in ρ occurs both in φ and ψ, φ implies ρ, and ρ implies ψ.”
+
+**Sources:**
+
+- Craig, Three uses of the Herbrand–Gentzen theorem in relating model theory and proof theory (1957)
+
+### Cook–Reckhow proof systems equate polynomial-size proofs with NP = co-NP
+
+**Remember:** Defining a propositional proof system as any poly-time map onto TAUT makes polynomial proof bounds equivalent to NP = co-NP.
+
+*True by definition.* Rank \#3263. MSC 03F20 (Complexity of proofs), 03D15, 68Q15. arXiv cs.CC, math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A Cook–Reckhow propositional proof system is a polynomial-time computable function whose range is precisely the set TAUT of all propositional tautologies; it is polynomially bounded if every tautology has a polynomial-length proof.
+
+**Problem.** Cook and Reckhow proved that NP = co-NP holds if and only if some propositional proof system is polynomially bounded, founding proof complexity.
+
+**How the definition helps.** Abstracting a proof system to its polynomial-time proof checker turns TAUT membership with polynomial witnesses into the exact definition of NP, uniting logic with complexity lower bounds. The hard work is proving superpolynomial proof-length lower bounds for strong concrete systems like Frege (our own).
+
+**Wikipedia:** [Proof complexity](https://en.wikipedia.org/wiki/Proof_complexity). It says: “Systematic study of proof complexity began with the work of Stephen Cook and Robert Reckhow (1979), who provided the basic definition of a propositional proof system from the perspective of computational complexity. Specifically, Cook and Reckhow observed that proving proof size lower bounds on stronger and stronger propositional proof systems can be viewed as a step towards separating NP from co-NP”
+
+**Sources:**
+
+- Cook &amp; Reckhow, The relative efficiency of propositional proof systems (1979)
+
+### Controlling contraction and weakening turns logic into Girard's linear resources
+
+**Remember:** Controlling weakening and contraction splits connectives into resources and decomposes A → B as !A ⊸ B.
+
+*True by definition.* Rank \#3287. MSC 03F52 (Proof-theoretic aspects of linear logic and other substructural logics), 03B47. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** Linear logic removes the structural rules of weakening and contraction from sequent calculus, restoring controlled reuse only through explicit exponential modalities !A and ?A.
+
+**Problem.** Linear logic refines both classical and intuitionistic logic via involutive duality and decomposes intuitionistic implication as A → B ≡ (!A) ⊸ B, powering proof nets and game semantics.
+
+**How the definition helps.** Tracking each hypothesis as a single-use resource makes classical involutive negation compatible with constructive proof-transformation and reveals why conjunction splits into tensor ⊗ and with &amp;. The hard work is proving cut elimination in the presence of the exponentials (our own).
+
+**Wikipedia:** [Linear logic](https://en.wikipedia.org/wiki/Linear_logic). It says: “Proof-theoretically, it derives from an analysis of classical sequent calculus in which uses of (the structural rules) contraction and weakening are carefully controlled. Operationally, this means that logical deduction is no longer merely about an ever-expanding collection of persistent "truths", but also a way of manipulating resources that cannot always be duplicated or thrown away at will.”
+
+**Sources:**
+
+- Girard, Linear logic (1987)
+
+### Relatively large Ramsey sets give a natural true theorem unprovable in PA
+
+**Remember:** Requiring the homogeneous set H to satisfy \|H\| ≥ min(H) turns finite Ramsey into a true Π⁰<sub>2</sub> statement unprovable in PA.
+
+*Makes the theorem clean to state or prove.* Rank \#4057. MSC 03F30 (First-order arithmetic and fragments), 05D10, 03F40. arXiv math.LO, math.CO. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+
+**Definition.** A finite set H of natural numbers is relatively large if \|H\| ≥ min(H); the strengthened finite Ramsey theorem asks for a relatively large homogeneous set for any coloring of r-subsets of {1, …, N}.
+
+**Problem.** The Paris–Harrington theorem proves that strengthened finite Ramsey is true (by infinite Ramsey + compactness) yet unprovable in first-order Peano arithmetic.
+
+**How the definition helps.** The single extra condition \|H\| ≥ min(H) boosts the threshold function N(r, k, m) past every PA-provably recursive function (equivalently yielding a nonstandard initial segment modeling PA). The hard work is extracting indicators or matching the threshold growth rate to ε<sub>0</sub> (our own).
+
+**Wikipedia:** [Paris–Harrington theorem](https://en.wikipedia.org/wiki/Paris%E2%80%93Harrington_theorem). It says: “In mathematical logic, the Paris–Harrington theorem states that a certain claim in Ramsey theory, namely the strengthened finite Ramsey theorem, which is expressible in Peano arithmetic, is not provable in this system. That Ramsey-theoretic claim is, however, provable in slightly stronger systems.”
+
+**Sources:**
+
+- Paris &amp; Harrington, A mathematical incompleteness in Peano arithmetic (1977)
+
+### Relative interpretability transfers consistency and undecidability between theories
+
+**Remember:** Translating a theory's symbols and domain inside another preserves proofs, transferring consistency directly.
+
+*True by definition.* Rank \#5911. MSC 03F25 (Relative consistency and interpretations), 03D35. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A theory T<sub>1</sub> is relatively interpretable in T<sub>2</sub> if T<sub>2</sub> defines a nonempty domain formula and interpretations of T<sub>1</sub>'s symbols under which every axiom of T<sub>1</sub> becomes a theorem of T<sub>2</sub>.
+
+**Problem.** Relative interpretability immediately transfers consistency from T<sub>2</sub> to T<sub>1</sub> and essential undecidability from T<sub>1</sub> to T<sub>2</sub> (Tarski–Mostowski–Robinson).
+
+**How the definition helps.** Replacing every symbol of a T<sub>1</sub>-proof by its T<sub>2</sub>-translation produces a valid T<sub>2</sub>-proof of the translated conclusion, turning semantic model-building into a purely syntactic reduction. The hard work is constructing faithful codings (such as Robinson arithmetic Q inside a target algebraic theory) (our own).
+
+**Wikipedia:** [Interpretability](https://en.wikipedia.org/wiki/Interpretability). It says: “In mathematical logic, interpretability is a relation between formal theories that expresses the possibility of interpreting or translating one into the other.”
+
+**Sources:**
+
+- Tarski, Mostowski &amp; Robinson, Undecidable Theories (1953)
+
+### Friedman's A-translation extracts Π⁰<sub>2</sub> conservativity of PA over HA in one shift
+
+**Remember:** Replacing every atomic formula P by P ∨ A preserves intuitionistic proofs, proving PA and HA share all Π⁰<sub>2</sub> theorems.
+
+*True by definition.* Rank \#5933. MSC 03F50 (Metamathematics of constructive systems), 03F30. arXiv math.LO. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+
+**Definition.** The Friedman A-translation replaces every atomic formula P (including ⊥) in a formula φ by P ∨ A, shifting falsity to a fixed target formula A.
+
+**Problem.** Combined with the double-negation translation, Friedman's A-translation gives an elementary proof that Peano arithmetic is Π⁰<sub>2</sub>-conservative over Heyting arithmetic (every PA-provably total function is HA-provably total).
+
+**How the definition helps.** Applying the translation with A equal to the target existential formula ∃y R(x, y) turns ¬¬A into (A → A) → A, which collapses straight to A inside HA without cut elimination or realizability. The hard work is checking inductively that all Heyting arithmetic axioms survive the A-translation (our own).
+
+**Wikipedia:** [Friedman translation](https://en.wikipedia.org/wiki/Friedman_translation). It says: “In mathematical logic, the Friedman translation is a certain transformation of formulas. Among other things it can be used to show that the Π02-theorems of various first-order theories of classical mathematics are also theorems of intuitionistic mathematics.”
+
+**Sources:**
+
+- Friedman, Classically and intuitionistically provably recursive functions (1978)
+
+### Specker sequences show recursive analysis needs explicit convergence moduli
+
+**Remember:** A computable bounded increasing rational sequence with no computable limit proves convergence needs a modulus.
+
+*Rules out counterexamples.* Rank \#6731. MSC 03F60 (Constructive and recursive analysis), 03D78. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A Specker sequence is a computable, bounded, monotonically increasing sequence of rational numbers whose real supremum is not a computable real number.
+
+**Problem.** Specker's construction refutes the least upper bound principle in recursive analysis, showing why Bishop's constructive reals require an explicit modulus of convergence.
+
+**How the definition helps.** Summing 2<sup>-f(k)</sup> over a computable enumeration f of an undecidable c.e. set makes the limit encode membership in that set, so no algorithm can compute the supremum. The hard work is decoding c.e. membership back from any rational approximation of the binary expansion (our own).
+
+**Wikipedia:** [Specker sequence](https://en.wikipedia.org/wiki/Specker_sequence). It says: “In computability theory, a Specker sequence is a computable, monotonically increasing, bounded sequence of rational numbers whose supremum is not a computable real number. ... A common way to resolve this difficulty is to consider only sequences that are accompanied by a modulus of convergence; no Specker sequence has a computable modulus of convergence.”
+
+**Sources:**
+
+- Specker, Nicht konstruktiv beweisbare Sätze der Analysis (1949)
+
+### The Church–Kleene ordinal ω<sub>1</sub><sup>CK</sup> bounds all computable ordinal notations
+
+**Remember:** Taking the least non-computable ordinal ω<sub>1</sub><sup>CK</sup> gives the first admissible ordinal above ω and caps recursive notations.
+
+*True by definition.* Rank \#6754. MSC 03F15 (Recursive ordinals and ordinal notations), 03D60. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A recursive ordinal is the order type of a computable well-ordering of ℕ; the Church–Kleene ordinal ω<sub>1</sub><sup>CK</sup> is the least non-recursive ordinal (supremum of all recursive ordinals).
+
+**Problem.** ω<sub>1</sub><sup>CK</sup> is the exact closure ordinal of positive arithmetical inductive definitions, the first admissible ordinal beyond ω, and the length of the hyperarithmetical hierarchy.
+
+**How the definition helps.** Because every computable well-ordering has a countable ordinal type and there are only countably many Turing machines, their supremum is countable yet unreachable by any computable notation system. The hard work is proving L\_{ω<sub>1</sub><sup>CK</sup>} models Kripke–Platek set theory (our own).
+
+**Wikipedia:** [Nonrecursive ordinal](https://en.wikipedia.org/wiki/Nonrecursive_ordinal). It says: “In mathematics, particularly set theory, non-recursive ordinals are large countable ordinals greater than all the recursive ordinals, and therefore can not be expressed using recursive ordinal notations.”
+
+**Sources:**
+
+- Church &amp; Kleene, Formal definitions in the theory of ordinal numbers (1937)
+
+### Bounded arithmetic aligns restricted induction with polynomial-time computation
+
+**Remember:** Limiting induction quantifiers to bounded terms matches provably total functions of Buss's S¹<sub>2</sub> exactly to polynomial time.
+
+*True by definition.* Rank \#7685. MSC 03F30 (First-order arithmetic and fragments), 03F20, 03D15. arXiv math.LO, cs.CC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** Bounded arithmetic theories (such as IΔ<sub>0</sub> and Buss's S¹<sub>2</sub>) restrict induction to formulas whose quantifiers are bounded by arithmetic terms (∀x ≤ t, ∃x ≤ t).
+
+**Problem.** Buss's witnessing theorem proves that the Σ<sup>b</sup><sub>1</sub>-definable provably total functions of S¹<sub>2</sub> are precisely the polynomial-time computable functions, mirroring propositional proof systems.
+
+**How the definition helps.** Bounding quantifiers prevents proofs from invoking exponential-growth induction steps, so cut-free derivations extract polynomial-time witnesses directly. The hard work is establishing the witnessing theorem via free-cut elimination in sequent calculus for S¹<sub>2</sub> (our own).
+
+**Wikipedia:** [Bounded arithmetic](https://en.wikipedia.org/wiki/Bounded_arithmetic). It says: “Such theories are typically obtained by requiring that quantifiers be bounded in the induction axiom or equivalent postulates (a bounded quantifier is of the form ∀x ≤ t or ∃x ≤ t, where t is a term not containing x). The main purpose is to characterize one or another class of computational complexity in the sense that a function is provably total if and only if it belongs to a given complexity class.”
+
+**Sources:**
+
+- Buss, Bounded Arithmetic (1986)
+
+### Finite Robinson arithmetic Q makes first-order validity undecidable
+
+**Remember:** Conjoining Q's seven axioms into one sentence reduces arithmetic provability to first-order validity via deduction.
+
+*True by definition.* Rank \#8479. MSC 03F30 (First-order arithmetic and fragments), 03D35. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Robinson arithmetic Q is a first-order theory with seven axioms about 0, successor, addition and multiplication.
+
+**Problem.** Church's theorem: no algorithm decides which first-order sentences are valid, that is, true in every structure.
+
+**How the definition helps.** Q has finitely many axioms, so their conjunction θ is a single sentence. By the completeness theorem, Q proves φ exactly when θ → φ is valid (our own). It is a theorem that no algorithm decides which sentences Q proves. So an algorithm for validity would decide Q, which is impossible.
+
+**Wikipedia:** [Robinson arithmetic](https://en.wikipedia.org/wiki/Robinson_arithmetic). It says: “Q is important and interesting because it is a finitely axiomatized fragment of PA that is recursively incompletable and essentially undecidable.”
+
+**Sources:**
+
+- [Church, A. (1936). A note on the Entscheidungsproblem. Journal of Symbolic Logic 1, 40–41.](https://doi.org/10.2307/2269326)
+
+### Kleene realizers carry witnesses, giving HA the existence property
+
+**Remember:** Assigning a program code pairing witness n with a realizer of A(n) extracts explicit witnesses from Heyting proofs.
+
+*True by definition.* Rank \#9231. MSC 03F50 (Metamathematics of constructive systems), 03F55, 03F30. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Realizability with truth assigns to each formula of Heyting arithmetic a set of numbers, called its realizers, by recursion on the formula. A realizer of ∃x A(x) is a pair of a witness n and a realizer of A(n), and A(n) must also be true (our own variant).
 
@@ -4131,11 +4665,102 @@
 
 - [Kleene, S. C. (1945). On the interpretation of intuitionistic number theory. Journal of Symbolic Logic 10, 109–124.](https://doi.org/10.2307/2269016)
 
+### Bar induction reduces choice-sequence theorems to inductive finite prefixes
+
+**Remember:** Inducting backward from a bar hitting every infinite sequence derives Brouwer's fan theorem and uniform continuity.
+
+*Makes the theorem clean to state or prove.* Rank \#9257. MSC 03F55 (Intuitionistic mathematics). arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A bar is a set of finite sequences that intersects every infinite sequence; bar induction asserts that any hereditary property holding on a decidable (or monotone) bar holds at the empty root.
+
+**Problem.** Bar induction derives Brouwer's fan theorem, which in turn proves the intuitionistic uniform continuity theorem for all functions on \[0, 1\].
+
+**How the definition helps.** Turning statements about infinite paths into backward induction on finite tree nodes lets intuitionistic proofs avoid excluded middle and classical König's lemma. The hard work is justifying the bar-induction schema itself from Brouwer's analysis of canonical proofs (our own).
+
+**Wikipedia:** [Bar induction](https://en.wikipedia.org/wiki/Bar_induction). It says: “Bar induction is a reasoning principle used in intuitionistic mathematics, introduced by L. E. J. Brouwer. Bar induction's main use is the intuitionistic derivation of the fan theorem, a key result used in the derivation of the uniform continuity theorem. ... The goal of the principle is to prove properties for all infinite sequences of natural numbers (called choice sequences in intuitionistic terminology), by inductively reducing them to properties of finite lists.”
+
+**Sources:**
+
+- Brouwer, Über Definitionsbereiche von Funktionen (1927)
+
+### Choice sequences replace completed infinities with open-ended finite prefixes
+
+**Remember:** Treating infinite sequences as unfolding finite prefixes forces every total intuitionistic map on ℝ to be continuous.
+
+*Makes the theorem clean to state or prove.* Rank \#9804. MSC 03F55 (Intuitionistic mathematics). arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** In Brouwer's intuitionism, a choice sequence is a potentially infinite sequence of natural numbers generated step-by-step without necessarily being fixed in advance by a law.
+
+**Problem.** Because only a finite initial segment of a free choice sequence is ever available at any moment, every total intuitionistic function ℕ<sup>ℕ</sup> → ℕ is locally constant (Brouwer's continuity principle).
+
+**How the definition helps.** Withholding completed infinite information turns continuity from an extra hypothesis into a built-in consequence of constructive computation on sequences. The hard work is axiomatizing lawless and lawlike choice sequences consistently inside intuitionistic analysis (Troelstra–Kreisel) (our own).
+
+**Wikipedia:** [Choice sequence](https://en.wikipedia.org/wiki/Choice_sequence). It says: “Since the Intuitionistic school of mathematics, as formulated by L. E. J. Brouwer, rejects the idea of a completed infinity, in order to use a sequence (which is, in classical mathematics, an infinite object), we must have a formulation of a finite, constructible object that can serve the same purpose as a sequence. Thus, Brouwer formulated the choice sequence”
+
+**Sources:**
+
+- Troelstra, Choice Sequences: A Chapter of Intuitionistic Mathematics (1977)
+
+### Magari algebras algebraize provability logic with Löb's equational identity
+
+**Remember:** Adding Löb's equation □(−□x ∨ x) = □x to a modal algebra turns arithmetic provability fixed points into explicit polynomials.
+
+*True by definition.* Rank \#9835. MSC 03F45 (Provability logics and related algebras (e.g., diagonalizable algebras)), 03G25. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A Magari algebra (diagonalizable algebra) is a modal Boolean algebra ⟨A, ∧, ∨, −, 0, 1, □⟩ satisfying the Löb identity □(−□x ∨ x) = □x.
+
+**Problem.** Magari algebras form the exact algebraic semantics of Gödel–Löb provability logic GL, in which modalized fixed points exist uniquely and explicitly (Bernardi–Sambin).
+
+**How the definition helps.** Expressing Löb's theorem as a single equational identity lets algebraic calculation compute self-referential Gödel and Rosser fixed points uniformly across all theories extending PA. The hard work is proving the explicit fixed-point theorem and completeness with respect to finite irreflexive transitive frames (our own).
+
+**Wikipedia:** [Modal algebra](https://en.wikipedia.org/wiki/Modal_algebra). It says: “A Magari algebra (or diagonalizable algebra) is a modal algebra satisfying ◻(−◻x∨x)=◻x. Magari algebras correspond to provability logic and are named after Roberto Magari.”
+
+**Sources:**
+
+- Magari, The diagonalizable algebras (1975)
+
+### Löb's modal axiom captures arithmetic provability in system GL
+
+**Remember:** Adding □(□p → p) → □p to modal logic K gives GL, whose theorems are exactly the provable modal laws of PA.
+
+*True by definition.* Rank \#10912. MSC 03F45 (Provability logics and related algebras (e.g., diagonalizable algebras)), 03B45. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** Gödel–Löb provability logic GL is the normal modal logic obtained from K by adding Löb's axiom □(□p → p) → □p, where □ is read as formal provability in Peano arithmetic.
+
+**Problem.** Solovay's arithmetical completeness theorem: a modal formula is a theorem of GL if and only if every substitution of Peano arithmetic sentences for its propositional variables is provable in PA.
+
+**How the definition helps.** Löb's axiom encodes Löb's theorem—and hence Gödel's second incompleteness theorem—as a single modal schema, and forces Kripke frames to be transitive and conversely well-founded (our own). Solovay embeds finite conversely well-founded countermodels into PA via self-reference to prove completeness (our own).
+
+**Wikipedia:** [Provability logic](https://en.wikipedia.org/wiki/Provability_logic). It says: “The basic system is generally referred to as GL (for Gödel–Löb) or L or K4W (W stands for well-foundedness). It can be obtained by adding the modal version of Löb's theorem to the logic K (or K4).”
+
+**Sources:**
+
+- Solovay, R. M. (1976). Provability interpretations of modal logic. Israel J. Math. 25, 287–304.
+- Boolos, G. (1993). The Logic of Provability. Cambridge University Press.
+
+### Proof-theoretic semantics defines connective meaning directly from inference rules
+
+**Remember:** Defining connective meaning by inferential harmony separates valid rules from Prior's explosive tonk.
+
+*Makes the theorem clean to state or prove.* Rank \#10935. MSC 03F03 (Proof theory in general (including proof-theoretic semantics)), 03A05. arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** Proof-theoretic semantics defines the meaning of logical connectives by their canonical introduction rules and determines valid inferences via provability over atomic rule bases (base-extension semantics).
+
+**Problem.** Logical harmony (inversion principles) separates legitimate connectives from Prior's explosive connective tonk and provides an inferential completeness semantics for intuitionistic logic.
+
+**How the definition helps.** Requiring elimination rules to extract no more than introduction rules put in makes local soundness and conservative extension direct consequences of rule harmony. The hard work is proving completeness of base-extension semantics for full intuitionistic logic (our own).
+
+**Wikipedia:** [Proof-theoretic semantics](https://en.wikipedia.org/wiki/Proof-theoretic_semantics). It says: “Proof-theoretic semantics is a branch of proof theory and an approach to the semantics of logic in which the meaning of propositions and logical connectives is explained by the role they play within a system of inference.”
+
+**Sources:**
+
+- Prawitz, Ideas and results in proof theory (1971)
+
 ### Finiteness by a covering list survives surjections without excluded middle
 
-**Remember:** A set is finitely indexed when a finite list x₁, …, xₙ allowing repeats contains every element, equivalently when {1, …, n} maps onto it.
+**Remember:** Defining finiteness by a surjection from {1, …, n} makes surjective images stay finite constructively.
 
-*True by definition.* MSC 03F65 (Other constructive mathematics), 03E20. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12100. MSC 03F65 (Other constructive mathematics), 03E20. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A set is finitely indexed if some finite list x₁, …, xₙ, with repeats allowed, contains every element of the set. Equivalently, some map from {1, …, n} onto the set exists.
 
@@ -4147,11 +4772,11 @@
 
 **Sources:** none listed.
 
-### With Heyting fields, the real numbers form a field constructively
+### Heyting fields make the real numbers a field constructively
 
-**Remember:** A Heyting field is a commutative local ring with 0 ≠ 1—where x + y invertible implies x or y is invertible—in which every non-invertible element is 0.
+**Remember:** Defining a field as a local ring whose only non-unit is 0 makes the constructive reals a field without excluded middle.
 
-*Rules out counterexamples.* MSC 03F65 (Other constructive mathematics), 26E40. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12822. MSC 03F65 (Other constructive mathematics), 26E40. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Heyting field is a commutative local ring with 0 ≠ 1 in which every element that lacks an inverse equals zero. Local means that whenever x + y is invertible, x is invertible or y is invertible.
 
@@ -4166,115 +4791,137 @@
 - [Peter Johnstone, Rings, Fields, and Spectra, Journal of Algebra 49 (1977) 238–260](https://doi.org/10.1016/0021-8693(77)90284-8)
 - [Ray Mines, Fred Richman, Wim Ruitenburg, A Course in Constructive Algebra, Springer (1988)](https://doi.org/10.1007/978-1-4419-8640-5)
 
-### Glivenko's theorem follows from the Boolean reflection of a Heyting algebra
+### A subobject classifier equips any elementary topos with higher-order internal logic
 
-**Remember:** A Heyting algebra is a lattice with implication ⇒ and ¬x = x ⇒ 0, whose Boolean reflection consists of elements with ¬¬x = x under operations followed by ¬¬.
+**Remember:** Finite limits, exponentials, and a subobject classifier Ω equip a category with higher-order internal logic.
 
-*Makes the theorem clean to state or prove.* MSC 03G05 (Logical aspects of Boolean algebras), 03F55, 03F25. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#734. MSC 03G30 (Categorical logic, topoi), 18B25. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
-**Definition.** A Heyting algebra is a lattice with an implication ⇒, the algebraic form of intuitionistic logic, and ¬x means x ⇒ 0. The Boolean reflection of a Heyting algebra H is the set of its elements with ¬¬x = x. Its operations are those of H followed by ¬¬, and the map x ↦ ¬¬x sends H onto it.
+**Definition.** An elementary topos is a cartesian closed category with finite limits and a subobject classifier true: 1 → Ω such that every monomorphism is uniquely a pullback of true.
 
-**Problem.** Glivenko's theorem: a propositional formula p is a classical tautology if and only if ¬¬p is an intuitionistic tautology. In particular, p ⇒ q is a classical tautology if and only if ¬¬p ⇒ ¬¬q is an intuitionistic tautology.
+**Problem.** Lawvere and Tierney showed that every elementary topos interprets higher-order intuitionistic type theory (Mitchell–Bénabou language), unifying sheaves, forcing models, and realizability.
 
-**How the definition helps.** The Boolean reflection is a Boolean algebra, and the map x ↦ ¬¬x preserves the operations. So the Boolean reflection of the free Heyting algebra is the free Boolean algebra. Hence p is a classical tautology exactly when ¬¬p equals 1 in the free Heyting algebra (our own). For an implication, ¬¬(p ⇒ q) = 1 exactly when ¬¬p ≤ ¬¬q, which is intuitionistic validity of ¬¬p ⇒ ¬¬q.
+**How the definition helps.** Classifying subobjects by morphisms into Ω turns power objects into exponentials Ω<sup>X</sup> and makes logical connectives and quantifiers emerge automatically from adjunctions. The hard work is verifying Kripke–Joyal forcing semantics and checking that sheafification and realizability satisfy the topos axioms (our own).
 
-**nLab:** [double negation translation](https://ncatlab.org/nlab/show/double+negation+translation). It says: “To say p ⇒ q is a classical tautology means that 1 ≤ (p ⇒ q) holds when interpreted in Bool(S). But since Bool(S) = Heyt(S)\_¬¬, this is equivalent to saying that”
-
-**Sources:** none listed.
-
-### A classifying topos defined by its universal model tests geometric sequents
-
-**Remember:** For geometric theory T, a classifying topos S\[T\] is a Grothendieck topos with a T-model U so f ↦ f\*(U) gives an equivalence from geometric morphisms E → S\[T\] to T-models in E.
-
-*True by definition.* MSC 03G30 (Categorical logic, topoi), 18B25. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A classifying topos for a geometric theory T is a Grothendieck topos S\[T\] with a universal T-model U. For every Grothendieck topos E, sending a geometric morphism f: E → S\[T\] to f\*(U) is an equivalence onto the T-models in E.
-
-**Problem.** A geometric sequent holds in every model of T in every Grothendieck topos exactly when it holds in the universal model.
-
-**How the definition helps.** Every model is a pullback f\*(U) of the one model U, so checking U suffices (our own). Inverse images keep geometric sequents true, so truth in U passes to every model, and the converse holds because U is itself a model (our own).
-
-**nLab:** [classifying topos](https://ncatlab.org/nlab/show/classifying+topos). It says: “f\* maps the T-model U to the model X.”
+**Wikipedia:** [Topos](https://en.wikipedia.org/wiki/Topos). It says: “Topoi behave much like the category of sets and possess a notion of localization. Grothendieck topoi find applications in algebraic geometry. They are generalized by elementary topoi, which are used in logic.”
 
 **Sources:**
 
-- [Saunders Mac Lane and Ieke Moerdijk, Sheaves in Geometry and Logic, Springer (1992; Universitext printing 1994)](https://doi.org/10.1007/978-1-4612-0927-0)
+- Mac Lane &amp; Moerdijk, Sheaves in Geometry and Logic (1992)
 
-### Cartesian logic quantifies only over unique witnesses, so images always exist
+### Rasiowa–Sikorski generic filters bridge Boolean algebras, completeness, and forcing
 
-**Remember:** A cartesian theory builds sequents from atomic formulas, truth, finite ∧, and ∃x φ only when it proves φ(x) ∧ φ(y) ⊢ x = y.
+**Remember:** A filter hitting countably many dense sets exists in any poset, yielding both Boolean completeness and forcing.
 
-*Rules out counterexamples.* MSC 03G30 (Categorical logic, topoi), 18C30, 18C10. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#1904. MSC 03G05 (Logical aspects of Boolean algebras), 03E40. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** A cartesian theory uses sequents built from atomic formulas, truth, finite conjunction and existential quantification. A formula ∃x φ is allowed only when the theory proves its witness unique, φ(x) ∧ φ(y) ⊢ x = y, with the other variables fixed.
+**Definition.** For a family D of dense subsets of a poset (P, ≤), a filter F is D-generic if F ∩ E ≠ ∅ for every E ∈ D.
 
-**Problem.** Every cartesian theory has a sound interpretation in any category with finite limits.
+**Problem.** The Rasiowa–Sikorski lemma guarantees a D-generic filter through any p ∈ P whenever D is countable, yielding both Boolean-algebraic completeness of first-order logic and generic filters over countable transitive models.
 
-**How the definition helps.** Uniqueness makes the projection from the solutions of φ to their context a monomorphism, so it is its own image (our own). Unrestricted ∃ would need the image of a projection, which a category with finite limits may lack. Finite limits interpret the other operations (our own).
+**How the definition helps.** Enumerating the dense sets E<sub>0</sub>, E<sub>1</sub>, … lets a single descending chain p ≥ p<sub>0</sub> ≥ p<sub>1</sub> ≥ … hit every dense set in ω steps, whose upward closure is the desired filter. The hard work in completeness is encoding quantifier witnesses as countably many suprema in the Lindenbaum algebra (our own).
 
-**nLab:** [cartesian logic](https://ncatlab.org/nlab/show/cartesian+logic). It says: “the existential quantifier is interpreted as an image factorization, but the subterminality side condition ensures the image exists even in an arbitrary category with finite limits.”
-
-**Sources:**
-
-- [E. Palmgren, S. Vickers, Partial Horn logic and cartesian categories, Annals of Pure and Applied Logic 145 (2007) 314–353](https://doi.org/10.1016/j.apal.2006.10.001)
-
-### Defining classifying toposes by a universal model makes base change a composite
-
-**Remember:** A classifying topos for T is a Grothendieck topos S\[T\] with a T-model U where f ↦ f\*(U) is an equivalence from geometric morphisms E → S\[T\] to T-models in E.
-
-*True by definition. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 18F10. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A classifying topos for a geometric theory T is a Grothendieck topos S\[T\] with a T-model U. For every Grothendieck topos E, sending a geometric morphism f: E → S\[T\] to f\*(U) is an equivalence onto the T-models in E.
-
-**Problem.** Let g from E to S\[T\] classify a model X in E, and let f be a geometric morphism from F to E. Then g∘f classifies the pulled-back model f\*X.
-
-**How the definition helps.** A map into S\[T\] is fixed by the model it pulls back, and pulling back along a composite is pulling back twice (our own). In symbols, (g∘f)\*U ≅ f\*(g\*U) ≅ f\*X (our own).
-
-**nLab:** [classifying topos](https://ncatlab.org/nlab/show/classifying+topos). It says: “the classifying topos for the geometric theory T is a Grothendieck topos S\[T\] equipped with a "universal model U of T".”
-
-**Sources:** none listed.
-
-### Geometric logic is chosen so that inverse images preserve its formulas
-
-**Remember:** Geometric formulas combine atomic formulas and equality with finite ∧, set-indexed ∨, and ∃, and geometric sequents state φ ⊢ ψ in shared context.
-
-*True by definition.* MSC 03G30 (Categorical logic, topoi), 18B25. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** Geometric formulas are built from atomic formulas, including equality, by finite conjunctions, set-indexed disjunctions and existential quantification. A geometric sequent says that one such formula implies another in their shared context.
-
-**Problem.** Inverse image along a geometric morphism sends models of a geometric theory to models and keeps geometric sequents true.
-
-**How the definition helps.** Inverse images preserve finite limits by definition and all colimits as left adjoints, so they preserve the conjunctions, unions and images that interpret geometric formulas (our own). They therefore preserve the subobject inclusions that interpret sequents, and they carry models to models.
-
-**nLab:** [geometric morphism](https://ncatlab.org/nlab/show/geometric+morphism), [geometric theory](https://ncatlab.org/nlab/show/geometric+theory). It says: “necessarily preserves all constructions in geometric logic.”
+**Wikipedia:** [Rasiowa–Sikorski lemma](https://en.wikipedia.org/wiki/Rasiowa%E2%80%93Sikorski_lemma). It says: “If D is a set of dense subsets of P, then a filter F in P is called D-generic if F ∩ E ≠ ∅ for all E ∈ D. Now we can state the Rasiowa–Sikorski lemma: Let (P, ≤) be a poset and p ∈ P. If D is a countable set of dense subsets of P then there exists a D-generic filter F in P such that p ∈ F.”
 
 **Sources:**
 
-- [Saunders Mac Lane and Ieke Moerdijk, Sheaves in Geometry and Logic, Springer (1992; Universitext printing 1994)](https://doi.org/10.1007/978-1-4612-0927-0)
+- Rasiowa &amp; Sikorski, A proof of the completeness theorem of Gödel (1950)
 
-### Morleyization turns Deligne's theorem into classical completeness
+### Complete Heyting algebras unify intuitionistic logic with point-free topology
 
-**Remember:** Morleyization adds predicates for each formula and its negation, with coherent axioms in atoms, finite ∧, finite ∨, and ∃ enforcing complementarity and the logical clauses.
+**Remember:** Complete lattices where finite meets distribute over arbitrary joins model both intuitionistic logic and frames.
 
-*Makes the theorem clean to state or prove.* MSC 03G30 (Categorical logic, topoi), 03B10, 18F10. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4077. MSC 03G10 (Logical aspects of lattices and related structures), 06D22, 54A05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
-**Definition.** A coherent theory has axioms of the form φ ⊢ ψ, where φ and ψ use only atomic formulas, finite ∧, finite ∨ and ∃. The Morleyization of a classical first-order theory adds a predicate for each first-order formula and one for its negation. Coherent axioms make the two predicates complementary and match the clauses for atoms, ∧, ∨ and ∃.
+**Definition.** A complete Heyting algebra (frame) is a complete lattice in which finite meets distribute over arbitrary joins, uniquely determining Heyting implication a → b as the join of all x with x ∧ a ≤ b.
 
-**Problem.** Gödel's completeness theorem: in classical first-order logic, a statement that holds in every model in Set is provable.
+**Problem.** Complete Heyting algebras model propositional and geometric intuitionistic logic and form the category of locales, where Tychonoff's theorem holds constructively without the axiom of choice.
 
-**How the definition helps.** Morleyization turns classical provability and truth in Set-models into coherent provability and truth. Deligne's theorem gives the classifying topos of the coherent theory enough points, which are models in Set, so models in Set detect coherent provability. Morleyization translates this back into classical completeness.
+**How the definition helps.** The infinite distributive law makes implication exist automatically by the adjoint functor theorem and matches the exact lattice axioms of open sets in a topological space, freeing topology from points. The hard work is constructing spatial covers and proving constructive localic Tychonoff (our own).
 
-**nLab:** [coherent logic](https://ncatlab.org/nlab/show/coherent+logic). It says: “It follows that models in Set are sufficient to detect provability in coherent logic. By Morleyization, we can obtain from this the classical completeness theorem for first-order logic.”
+**Wikipedia:** [Complete Heyting algebra](https://en.wikipedia.org/wiki/Complete_Heyting_algebra). It says: “In mathematics, especially in order theory, a complete Heyting algebra is a Heyting algebra that is complete as a lattice. Complete Heyting algebras are the objects of three different categories; the category CHey, the category Loc of locales, and its opposite, the category Frm of frames. ... Locales and frames form the foundation of pointless topology”
 
 **Sources:**
 
-- [M. Makkai, G. E. Reyes, First Order Categorical Logic, Lecture Notes in Mathematics 611, Springer (1977)](https://doi.org/10.1007/BFb0066201)
+- Johnstone, Stone Spaces (1982)
+
+### Modal algebras turn normal modal logics into varieties dual to Kripke frames
+
+**Remember:** Equipping a Boolean algebra with a meet-preserving □ turns normal modal logics into varieties dual to general Kripke frames.
+
+*True by definition.* Rank \#5111. MSC 03G25 (Other algebras related to logic), 03B45, 06E25. arXiv math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** A modal algebra is a Boolean algebra equipped with a unary operator □ satisfying □1 = 1 and □(x ∧ y) = □x ∧ □y.
+
+**Problem.** The lattice of normal modal logics is dually isomorphic to the lattice of varieties of modal algebras, and Jónsson–Tarski duality represents every modal algebra inside the complex algebra of a Kripke frame.
+
+**How the definition helps.** Turning □ into a finite-meet-preserving operator lets ultrafilter spaces carry a canonical accessibility relation R(u, v) ⇔ (□a ∈ u ⇒ a ∈ v), uniting algebraic and relational modal semantics. The hard work is proving canonical equations survive completion (Sahlqvist correspondence) (our own).
+
+**Wikipedia:** [Modal algebra](https://en.wikipedia.org/wiki/Modal_algebra). It says: “In particular, the variety of all modal algebras is the equivalent algebraic semantics of the modal logic K in the sense of abstract algebraic logic, and the lattice of its subvarieties is dually isomorphic to the lattice of normal modal logics. Stone's representation theorem can be generalized to the Jónsson–Tarski duality, which ensures that each modal algebra can be represented as the algebra of admissible sets in a modal general frame.”
+
+**Sources:**
+
+- Jónsson &amp; Tarski, Boolean algebras with operators I (1951)
+
+### Residuated lattices unify substructural, fuzzy, and Heyting logics in one variety
+
+**Remember:** Adjoining left and right adjoint residuals to a lattice-ordered monoid captures implication across all substructural logics.
+
+*True by definition.* Rank \#5134. MSC 03G10 (Logical aspects of lattices and related structures), 06F05. arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** A residuated lattice is a lattice with a monoid operation • possessing left and right residuals \\ and / satisfying x • y ≤ z iff y ≤ x \\ z iff x ≤ z / y.
+
+**Problem.** Residuated lattices form a single algebraic variety encompassing Boolean, Heyting, MV-, BL-, and relation algebras, providing equivalent algebraic semantics for substructural logics.
+
+**How the definition helps.** Defining implication by adjunction (residuation) to the monoid product automatically makes • preserve all joins and translates modus ponens and deduction rules into order-theoretic adjunctions. The hard work is classifying subvarieties matching structural rules like contraction, weakening, and exchange (our own).
+
+**Wikipedia:** [Residuated lattice](https://en.wikipedia.org/wiki/Residuated_lattice). It says: “In abstract algebra, a residuated lattice is an algebraic structure that is simultaneously a lattice x ≤ y and a monoid x•y that admits operations x\\z and z/y, loosely analogous to division or implication, when x•y is viewed as multiplication or conjunction, respectively. ... Examples, some of which existed prior to the general concept, include Boolean algebras, Heyting algebras, residuated Boolean algebras, relation algebras, and MV-algebras.”
+
+**Sources:**
+
+- Galatos, Jipsen, Kowalski &amp; Ono, Residuated Lattices: An Algebraic Glimpse at Substructural Logics (2007)
+
+### Chang's MV-algebras give equational completeness for Łukasiewicz logic
+
+**Remember:** A commutative monoid with involution and Chang's axiom gives equational completeness for Łukasiewicz logic.
+
+*True by definition.* Rank \#5969. MSC 03G20 (Logical aspects of ?ukasiewicz and Post algebras), 03B50, 06D35. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** An MV-algebra is a commutative monoid (A, ⊕, 0) with a unary negation ¬ satisfying ¬¬x = x, x ⊕ ¬0 = ¬0, and ¬(¬x ⊕ y) ⊕ y = ¬(¬y ⊕ x) ⊕ x.
+
+**Problem.** Chang's completeness theorem proves that an equation holds in all MV-algebras if and only if it holds in the standard algebra on \[0, 1\], establishing completeness of ℵ<sub>0</sub>-valued Łukasiewicz logic.
+
+**How the definition helps.** Chang's axiom forces every subdirectly irreducible MV-algebra to be totally ordered, reducing universal equations to the unit interval \[0, 1\] (and matching Mundici's functor to abelian ℓ-groups). The hard work is proving every totally ordered MV-algebra embeds elementarily into \[0, 1\] via divisible ordered abelian groups (our own).
+
+**Wikipedia:** [MV-algebra](https://en.wikipedia.org/wiki/MV-algebra). It says: “In abstract algebra, a branch of pure mathematics, an MV-algebra is an algebraic structure with a binary operation ⊕, a unary operation ¬, and the constant 0, satisfying certain axioms. MV-algebras are the algebraic semantics of Łukasiewicz logic; the letters MV refer to the many-valued logic of Łukasiewicz.”
+
+**Sources:**
+
+- Chang, Algebraic analysis of many valued logics (1958)
+
+### The Leibniz operator classifies logics by their largest theory-compatible congruence
+
+**Remember:** Taking the largest theory-compatible congruence Ω(T) generalizes Lindenbaum–Tarski to classify all logics.
+
+*True by definition.* Rank \#6781. MSC 03G27 (Abstract algebraic logic), 08C15. arXiv math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** For a deductive theory T on a formula algebra, the Leibniz congruence Ω(T) is the largest congruence relation θ on the algebra that never equates a member of T with a non-member of T.
+
+**Problem.** Blok and Pigozzi proved a propositional logic is algebraizable if and only if its Leibniz operator Ω is injective and continuous on theories, organizing all logics into the Leibniz hierarchy.
+
+**How the definition helps.** Defining congruence compatibility purely from membership in T removes any dependence on an explicit biconditional connective, making algebraic semantics definable for arbitrary structural consequence relations. The hard work is proving the isomorphism between the theory lattice and the congruence lattice of the equivalent quasivariety (our own).
+
+**Wikipedia:** [Leibniz operator](https://en.wikipedia.org/wiki/Leibniz_operator). It says: “The Leibniz operator was introduced by Wim Blok and Don Pigozzi, two of the founders of the field, as a means to abstract the well-known Lindenbaum–Tarski process, that leads to the association of Boolean algebras to classical propositional calculus, and make it applicable to as wide a variety of sentential logics as possible. It is an operator that assigns to a given theory of a given sentential logic, perceived as a term algebra with a consequence operation on its universe, the largest congruence on the algebra that is compatible with the theory.”
+
+**Sources:**
+
+- Blok &amp; Pigozzi, Algebraizable Logics (1989)
 
 ### Natural numbers as an initial algebra make successor injective and never zero
 
-**Remember:** The natural numbers ℕ with 0 and s form an initial algebra: every set X with a point a and self-map f admits a unique map h: ℕ → X with h(0) = a and h∘s = f∘h.
+**Remember:** Uniqueness of recursion out of (ℕ, 0, s) proves 0 is not a successor and s is injective purely categorically.
 
-*True by definition.* MSC 03G30 (Categorical logic, topoi), 18A30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#7718. MSC 03G30 (Categorical logic, topoi), 18A30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The natural numbers are a set ℕ with a point 0 and a self-map s that is initial among such sets. That is, let X be any set with a point a and a self-map f. Then exactly one map h: ℕ → X satisfies h(0) = a and h∘s = f∘h.
 
@@ -4288,323 +4935,298 @@
 
 - [Joachim Lambek, A fixpoint theorem for complete categories (1968)](https://doi.org/10.1007/bf01110627)
 
-### Defining sets as a terminal coalgebra makes anti-foundation hold
+### Geometric logic is chosen so that inverse images preserve its formulas
 
-**Remember:** The terminal coalgebra V⁰∞ is a graph with small child sets receiving a unique map from any such graph that matches each image's children to the images of its children.
+**Remember:** Allowing finite ∧, arbitrary ∨, and ∃ matches exactly the operations preserved by topos inverse-image functors.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03E65, 18A30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8502. MSC 03G30 (Categorical logic, topoi), 18B25. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
-**Definition.** The terminal coalgebra V⁰∞ is a graph whose nodes each have a small set of children, and it is universal among such graphs. That is, every graph whose nodes each have a small set of children has exactly one structure-preserving map into V⁰∞. A map preserves structure if the children of each image node are exactly the images of the original node’s children.
+**Definition.** Geometric formulas are built from atomic formulas, including equality, by finite conjunctions, set-indexed disjunctions and existential quantification. A geometric sequent says that one such formula implies another in their shared context.
 
-**Problem.** In V⁰∞, every graph with a small set of children at each node has exactly one decoration. A decoration assigns sets to nodes so that each node’s set has exactly its children’s sets as members.
+**Problem.** Inverse image along a geometric morphism sends models of a geometric theory to models and keeps geometric sequents true.
 
-**How the definition helps.** A decoration is exactly a structure-preserving map from the graph into V⁰∞, so terminality gives exactly one (our own account of the standard argument). The hard work is to build V⁰∞ and to show that its membership is extensional. This work needs propositional resizing, an extra axiom.
+**How the definition helps.** Inverse images preserve finite limits by definition and all colimits as left adjoints, so they preserve the conjunctions, unions and images that interpret geometric formulas (our own). They therefore preserve the subobject inclusions that interpret sequents, and they carry models to models.
 
-**Paper or page:** [Terminal Coalgebras and Non-wellfounded Sets in Homotopy Type Theory](https://arxiv.org/abs/2001.06696), [Terminal Coalgebras and Non-wellfounded Sets in Homotopy Type Theory](https://arxiv.org/abs/2001.06696). It says: “The ∈-structure (V⁰∞, ∈), with any ordered pairing structure, satisfies anti-foundation.”
-
-**Sources:**
-
-- [Håkon Robbestad Gylterud, Elisabeth Stenholm and Niccolò Veltri, Terminal Coalgebras and Non-wellfounded Sets in Homotopy Type Theory, arXiv:2001.06696](https://arxiv.org/abs/2001.06696)
-
-### Defining surreals as a higher inductive type makes Conway's equality real equality
-
-**Remember:** The surreal type NO is built with its order from cuts with every left option strictly below every right option, plus an identification constructor whenever x ≤ y and y ≤ x.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 12J15, 03E10. arXiv math.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
-
-**Definition.** The surreal type NO is built together with its order: each cut whose left options all lie strictly below its right options gives a number. An extra identification constructor makes x and y equal whenever x ≤ y and y ≤ x.
-
-**Problem.** Suppose z lies strictly between all left and right options of x, but no option of z does. Then x = z in NO.
-
-**How the definition helps.** The identification constructor turns the two order inequalities directly into equality in NO, so no quotient step is needed. Conway’s simplicity argument proves x ≤ z and z ≤ x for the given cut (our own).
-
-**nLab:** [surreal number](https://ncatlab.org/nlab/show/surreal+number). It says: “In homotopy type theory, the surreal numbers can be defined as a higher inductive type, roughly following Conway's definition but imposing the "defined" notion of equality as the "actual" equality with an identification-constructor.”
-
-**Paper or page:** [HoTT Book: Reals](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Reals](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf), [HoTT Book: Reals](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf). It says: “Suppose x and z are surreal numbers defined by cuts, and that the following hold. xᴸ &lt; z &lt; xᴿ for all L and R. … Then x = z.”
+**nLab:** [geometric morphism](https://ncatlab.org/nlab/show/geometric+morphism), [geometric theory](https://ncatlab.org/nlab/show/geometric+theory). It says: “necessarily preserves all constructions in geometric logic.”
 
 **Sources:**
 
-- [The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics (the HoTT Book), Institute for Advanced Study (2013)](https://hott.github.io/book/hott-online-78-g0bb33d2.pdf)
+- [Saunders Mac Lane and Ieke Moerdijk, Sheaves in Geometry and Logic, Springer (1992; Universitext printing 1994)](https://doi.org/10.1007/978-1-4612-0927-0)
 
-### Groups as pointed connected 1-types let Nielsen–Schreier be stated in HoTT
+### Relation algebras eliminate variables from binary-relation logic and set theory
 
-**Remember:** A group G is a pointed connected type with set path types and base loops G, and a subgroup is a set family over it with connected total space and a point over the base.
+**Remember:** Combining Boolean algebra with composition, identity, and converse algebraizes binary relations and even variable-free ZFC.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 55R35, 20E05. arXiv math.LO, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9289. MSC 03G15 (Cylindric and polyadic algebras; relation algebras), 06E25. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** A group G is represented by its delooping, a pointed connected type whose path types are sets and whose loops at the base point form G. A subgroup is then a cover of the delooping: a set-valued family over it with connected total space and a chosen point over the base point.
+**Definition.** A relation algebra is a Boolean algebra expanded with an associative binary composition ;, an identity constant 1′, and an involutive converse ˘ satisfying the Peirce/De Morgan residuation laws.
 
-**Problem.** In homotopy type theory, every finite index subgroup of a free group is free, without the axiom of choice. With the axiom of choice, every subgroup of a free group is free.
+**Problem.** Tarski and Givant proved that ZFC set theory can be formalized purely equationally in relation algebra without any variables or quantifiers.
 
-**How the definition helps.** For a free group the delooping is presented by a graph, and its cover is again presented by a graph (our own). A spanning tree shows that the cover’s loop group is free on the remaining edges. The paper proves the finite-index case constructively and uses choice for the general case.
+**How the definition helps.** Encoding ordered pairing via conjugated projections inside binary relations lets three-variable first-order formulas compile into variable-free relation terms. The hard work is separating representable relation algebras from abstract ones (Lyndon and Monk's non-finite axiomatizability) (our own).
 
-**Paper or page:** [On the Nielsen-Schreier Theorem in Homotopy Type Theory](https://arxiv.org/abs/2010.01187), [On the Nielsen-Schreier Theorem in Homotopy Type Theory](https://arxiv.org/abs/2010.01187). It says: “We give a formulation of the Nielsen-Schreier theorem (subgroups of free groups are free) in homotopy type theory using the presentation of groups as pointed connected 1-truncated types. We show the special case of finite index subgroups holds constructively”
-
-**Sources:**
-
-- [Andrew W. Swan, On the Nielsen-Schreier Theorem in Homotopy Type Theory, Logical Methods in Computer Science 18(1) (2022), arXiv:2010.01187](https://arxiv.org/abs/2010.01187)
-
-### In homotopy type theory, the epimorphisms are exactly the acyclic maps
-
-**Remember:** A map f: A → B is an epimorphism if precomposition from maps B → X to A → X has proposition fibers for every X, and acyclic if each fiber has contractible suspension.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 55P10. arXiv cs.LO, math.AT. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A map f : A → B is an epimorphism if, for every type X, precomposition with f is an embedding. Precomposition sends maps B → X to maps A → X, and an embedding is a map whose fibers are propositions. A map is acyclic if the suspension of each of its fibers is contractible.
-
-**Problem.** In homotopy type theory, a map of types is an epimorphism exactly when it is acyclic.
-
-**How the definition helps.** A general lemma shows that f is an epimorphism exactly when the folding map, from two copies of B glued along A back to B, is an equivalence. Over each point of B, this glued type is the suspension of the fiber of f, so the condition says each suspension is contractible (our own reading of the theorem).
-
-**Paper or page:** [Epimorphisms and Acyclic Types in Univalent Foundations](https://arxiv.org/abs/2401.14106v3). It says: “We characterize the epimorphisms in homotopy type theory (HoTT) as the fiberwise acyclic maps and develop a type-theoretic treatment of acyclic maps and types in the context of synthetic homotopy theory as developed in univalent foundations.”
+**Wikipedia:** [Relation algebra](https://en.wikipedia.org/wiki/Relation_algebra). It says: “In mathematics and abstract algebra, a relation algebra is a residuated Boolean algebra expanded with an involution called converse, a unary operation. ... Tarski and Givant (1987) applied relation algebra to a variable-free treatment of axiomatic set theory, with the implication that mathematics founded on set theory could itself be conducted without variables.”
 
 **Sources:**
 
-- [Ulrik Buchholtz, Tom de Jong, Egbert Rijke, Epimorphisms and Acyclic Types in Univalent Foundations, arXiv:2401.14106 (2024)](https://arxiv.org/abs/2401.14106v3)
+- Tarski &amp; Givant, A Formalization of Set Theory without Variables (1987)
 
-### Instantiating polymorphic types only with variables makes type checking decidable
+### Continuous t-norms define Hájek's basic fuzzy logic BL and its BL-algebras
 
-**Remember:** Atomic System F is the polymorphic lambda calculus fragment where ∀X.A terms can be instantiated only at type variables, never at compound types.
+**Remember:** Capturing all continuous t-norms by divisibility and prelinearity unites Łukasiewicz, Gödel, and Product fuzzy logics in BL.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03B38 (Type theory), 03B40. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#9857. MSC 03G25 (Other algebras related to logic), 03B52. arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
-**Definition.** Atomic System F is the fragment of the polymorphic lambda calculus in which a term of type ∀X.A may be instantiated only at type variables, never at compound types.
+**Definition.** Hájek's basic fuzzy logic BL is the logic of all continuous t-norms on \[0, 1\] and their residua, algebraized by BL-algebras (bounded commutative residuated lattices satisfying prelinearity and divisibility).
 
-**Problem.** For unannotated terms in atomic System F, typability coincides with simple typability, and checking against a given type is decidable. Checking unannotated terms against a given type in full System F is undecidable.
+**Problem.** Cignoli–Esteva–Godo–Torrens proved that BL is complete with respect to continuous t-norms on \[0, 1\], unifying Łukasiewicz, Gödel, and Product logics as its three principal extensions.
 
-**How the definition helps.** With only variable instantiations, erasing quantifiers and identifying type variables turns every typing into a simple typing (our own reading). Every simple typing already belongs to the fragment. A separate algorithm checks a term against a given type. Full System F allows compound instantiations, and there Curry-style type checking is undecidable.
+**How the definition helps.** Prelinearity decomposes every BL-algebra into subdirect products of chains, while divisibility matches the Mostert–Shields ordinal-sum decomposition of continuous t-norms. The hard work is embedding arbitrary BL-chains into ordinal sums of the three standard t-norms (our own).
 
-**Paper or page:** [What's Decidable about (Atomic) Polymorphism](https://arxiv.org/abs/2105.00748v1). It says: “In this paper we investigate System Fat, or atomic System F, a very weak predicative fragment of System F whose typable terms coincide with the simply typable ones. We show that the type-checking problem for Fat is decidable”
-
-**Sources:**
-
-- [Paolo Pistone, Luca Tranchini, What's Decidable about (Atomic) Polymorphism, arXiv:2105.00748 (2021)](https://arxiv.org/abs/2105.00748v1)
-
-### Iterative sets give univalent foundations a universe that is a set
-
-**Remember:** An iterative set in V⁰ is a well-founded tree whose node children embed a small indexing type into V⁰, and each tree decodes to its indexing type.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 03F65. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An iterative set is a well-founded tree in which the children of each node are indexed without repetition. That is, the children are given by an embedding of a small type into the type V⁰ of all such trees. Each tree decodes to the indexing type of its children.
-
-**Problem.** The type V⁰ of iterative sets is an h-set, a type in which any two proofs of an equality are equal. It forms a category with families that models extensional type theory inside homotopy type theory, which the type of all h-sets cannot do.
-
-**How the definition helps.** Because children are indexed by an embedding, equality of trees is a proposition, so V⁰ is an h-set by Gylterud’s theorem (our own). The paper then builds the category with families and the operations of extensional type theory. In the type of all h-sets, univalence turns distinct automorphisms into distinct self-identifications.
-
-**Paper or page:** [The Category of Iterative Sets in Homotopy Type Theory and Univalent Foundations](https://arxiv.org/abs/2402.04893v1). It says: “This enables us to organize it into a category with families with the structure necessary to model extensional type theory internally in HoTT/UF.”
+**Wikipedia:** [BL (logic)](https://en.wikipedia.org/wiki/BL_%28logic%29). It says: “In mathematical logic, basic fuzzy logic (or shortly BL), the logic of the continuous t-norms, is one of the t-norm fuzzy logics. It belongs to the broader class of substructural logics, or logics of residuated lattices; it extends the logic MTL of all left-continuous t-norms.”
 
 **Sources:**
 
-- [Daniel Gratzer, Håkon Gylterud, Anders Mörtberg, Elisabeth Stenholm, The Category of Iterative Sets in Homotopy Type Theory and Univalent Foundations, Math. Struct. Comp. Sci. 34 (2024) 945–970, arXiv:2402.04893](https://arxiv.org/abs/2402.04893v1)
+- Hájek, Metamathematics of Fuzzy Logic (1998)
 
-### Local universes make type formers commute strictly with substitution
+### Morleyization turns Deligne's theorem into classical completeness
 
-**Remember:** A local universe type over Γ pairs a type A over Δ with a map f: Γ → Δ, and substituting along g into Γ replaces f with f∘g while keeping Δ and A fixed.
+**Remember:** Adding complementary predicates for every formula converts classical logic into coherent logic so Deligne gives models.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03G30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10404. MSC 03G30 (Categorical logic, topoi), 03B10, 18F10. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** A local universe type over a context Γ is a type A over some context Δ together with a map f from Γ to Δ. It stands for the type A with the substitution f delayed. Substituting along a map g into Γ replaces f by f∘g and leaves Δ and A unchanged.
+**Definition.** A coherent theory has axioms of the form φ ⊢ ψ, where φ and ψ use only atomic formulas, finite ∧, finite ∨ and ∃. The Morleyization of a classical first-order theory adds a predicate for each first-order formula and one for its negation. Coherent axioms make the two predicates complementary and match the clauses for atoms, ∧, ∨ and ∃.
 
-**Problem.** Under the hypotheses of the Lumsdaine–Warren coherence theorem, each type former of the original model lifts to local universe types. The lifted type formers, including dependent products when present, commute strictly with substitution.
+**Problem.** Gödel's completeness theorem: in classical first-order logic, a statement that holds in every model in Set is provable.
 
-**How the definition helps.** A lifted type former acts on A over Δ, so substitution changes only the map f (our own). Associativity of composition makes the results agree strictly. The Lumsdaine–Warren coherence theorem constructs the lifts under its hypotheses on the original model.
+**How the definition helps.** Morleyization turns classical provability and truth in Set-models into coherent provability and truth. Deligne's theorem gives the classifying topos of the coherent theory enough points, which are models in Set, so models in Set detect coherent provability. Morleyization translates this back into classical completeness.
 
-**nLab:** [categorical semantics of dependent type theory](https://ncatlab.org/nlab/show/categorical+semantics+of+dependent+type+theory). It says: “Type-theoretically, we can regard (f,A) as a type A with a "delayed substitution" f. This produces a split fibration (the chosen cartesian arrows are given by composition of morphisms in C), and it was proven by Lumsdaine &amp; Warren (2015) that essentially all type formers can be extended to it from E.”
-
-**Sources:**
-
-- [Lumsdaine and Warren (2015), The Local Universes Model](https://doi.org/10.1145/2754931)
-
-### Observational type theory defines equality separately for each type
-
-**Remember:** Observational type theory defines equality type by type: functions match when equal inputs give equal outputs, and universe propositions when each implies the other.
-
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
-
-**Definition.** Observational type theory defines equality type by type, as what can be observed. Two functions are equal when they give equal outputs on equal inputs, and two propositions in its specified universe are equal when each implies the other.
-
-**Problem.** In observational type theory, function extensionality (functions with equal values are equal) holds without extra axioms. So does propositional extensionality for a specified universe of propositions.
-
-**How the definition helps.** Both laws are the defining clauses of equality at function types and at the universe of propositions. Transport along input equalities turns pointwise equality into equality on equal inputs (our own).
-
-**nLab:** [observational type theory](https://ncatlab.org/nlab/show/observational+type+theory). It says: “Since equality is defined type-by-type, OTT enjoys function extensionality, and a form of propositional extensionality at least for a specified universe of propositions”
+**nLab:** [coherent logic](https://ncatlab.org/nlab/show/coherent+logic). It says: “It follows that models in Set are sufficient to detect provability in coherent logic. By Morleyization, we can obtain from this the classical completeness theorem for first-order logic.”
 
 **Sources:**
 
-- [Thorsten Altenkirch, Conor McBride, Wouter Swierstra, Observational Equality, Now!, PLPV 2007, 57–68](https://doi.org/10.1145/1292597.1292608)
+- [M. Makkai, G. E. Reyes, First Order Categorical Logic, Lecture Notes in Mathematics 611, Springer (1977)](https://doi.org/10.1007/BFb0066201)
 
-### On a univalent category, a representable presheaf map has unique representations
+### Polyadic algebras add variable substitutions to algebraize full first-order logic
 
-**Remember:** A category is univalent when object identifications are equivalent to isomorphisms, and a CwF is a presheaf map with chosen representing objects for pullbacks to representables.
+**Remember:** Pairing quantifiers with arbitrary variable substitutions yields Halmos's algebraic first-order completeness.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 18N45, 18F20. arXiv math.LO, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#10957. MSC 03G15 (Cylindric and polyadic algebras; relation algebras). arXiv math.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** A category is univalent if the canonical map from identifications of two objects to isomorphisms between them is an equivalence. A map of presheaves is representable if each of its pullbacks to a representable presheaf is representable. A CwF structure is such a map with a chosen representing object, called a context extension, for each of these pullbacks.
+**Definition.** A polyadic algebra is a Boolean algebra equipped with existential quantifiers ∃(J) for subsets of variables and Boolean endomorphisms S(τ) representing variable substitutions.
 
-**Problem.** If a category 𝒞 is univalent, the forgetful map from CwF structures to representable maps of presheaves on 𝒞 is an equivalence. So every representable map carries a unique choice of context extensions.
+**Problem.** Halmos's representation theorem proves every locally finite polyadic algebra of infinite degree is representable as an algebra of first-order relations, yielding Gödel's completeness algebraically.
 
-**How the definition helps.** Each context extension is a representing object, unique up to unique isomorphism, so univalence makes the type of such choices contractible once it is inhabited (our own). Representability inhabits it at each context and type, which inverts the forgetful map.
+**How the definition helps.** Making variable substitution a primitive algebraic action avoids the diagonal-element pathologies of finite-dimensional cylindric algebras and lets rich ultrafilters build models cleanly. The hard work is constructing the dilations and constants witnessing existential quantifiers (our own).
 
-**Paper or page:** [Categorical structures for type theory in univalent foundations](https://arxiv.org/abs/1705.04310). It says: “If 𝒞 is a univalent category, then the forgetful map from CwF structures to representable maps of presheaves on 𝒞 is an equivalence. That is, any representable map of presheaves on 𝒞 carries a unique choice of representing data.”
-
-**Sources:**
-
-- [Benedikt Ahrens, Peter LeFanu Lumsdaine and Vladimir Voevodsky, Categorical structures for type theory in univalent foundations, Logical Methods in Computer Science 14(3) (2018), arXiv:1705.04310](https://arxiv.org/abs/1705.04310)
-
-### Pointed maps into a homogeneous type are equal when their functions are
-
-**Remember:** A pointed type B with base point b₀ is homogeneous if every b ∈ B has a chosen self-equivalence e<sub>b</sub> of B and a path from e<sub>b</sub>(b₀) to b.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 55Q05. arXiv math.AT, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A pointed type B with base point b₀ is homogeneous if every point looks like the base point. Precisely, each b ∈ B has a chosen self-equivalence e<sub>b</sub> of B and a path from e<sub>b</sub>(b₀) to b.
-
-**Problem.** Let B be homogeneous and let f, g : A → B be pointed maps. If f = g as plain functions, then f = g as pointed maps.
-
-**How the definition helps.** The chosen equivalences let a homotopy between f and g be corrected so that it respects the base point (our own). Cavallo’s lemma gives this correction for every homogeneous target, and the corrected homotopy is an equality of pointed maps.
-
-**Paper or page:** [Symmetric Monoidal Smash Products in Homotopy Type Theory](https://arxiv.org/abs/2402.03523), [Computational Synthetic Cohomology Theory in Homotopy Type Theory](https://arxiv.org/abs/2401.16336). It says: “Let f ,g : A →⋆ B and let B be homogeneous. If f = g as plain functions, then f = g as pointed functions.”
+**Wikipedia:** [Polyadic algebra](https://en.wikipedia.org/wiki/Polyadic_algebra). It says: “Polyadic algebras (more recently called Halmos algebras) are algebraic structures introduced by Paul Halmos, designed to study first-order logic. ... The relationship between polyadic algebra and first-order logic is analogous to the relationship between Boolean algebras and propositional logic”
 
 **Sources:**
 
-- [Axel Ljungström, Symmetric Monoidal Smash Products in Homotopy Type Theory, Math. Struct. Comp. Sci. (2024), arXiv:2402.03523](https://doi.org/10.1017/s0960129524000318)
-- [Axel Ljungström, Anders Mörtberg, Computational Synthetic Cohomology Theory in Homotopy Type Theory, Math. Struct. Comp. Sci. 35 (2025) e16, arXiv:2401.16336](https://doi.org/10.1017/s0960129525000131)
+- Halmos, Algebraic Logic (1962)
 
-### Set-theoretic and type-theoretic ordinals coincide, and univalence makes them equal
+### A classifying topos tests geometric sequents via one universal model
 
-**Remember:** A type-theoretic ordinal is a set with a proposition-valued, transitive, extensional, well-founded relation; a set-theoretic one is a transitive set of transitive sets in V under ∈.
+**Remember:** A classifying topos S\[T\] with universal model U representing T-models makes U test every geometric sequent.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 03E10. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#11343. MSC 03G30 (Categorical logic, topoi), 18B25. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
-**Definition.** A type-theoretic ordinal is a set with a proposition-valued, transitive, extensional and well-founded relation. A set-theoretic ordinal is a transitive set of transitive sets in the cumulative hierarchy V, ordered by membership.
+**Definition.** A classifying topos for a geometric theory T is a Grothendieck topos S\[T\] with a universal T-model U. For every Grothendieck topos E, sending a geometric morphism f: E → S\[T\] to f\*(U) is an equivalence onto the T-models in E.
 
-**Problem.** The type Ord of type-theoretic ordinals and the type 𝕍ᵒʳᵈ of set-theoretic ordinals are isomorphic as type-theoretic ordinals. So, by univalence, they are equal.
+**Problem.** A geometric sequent holds in every model of T in every Grothendieck topos exactly when it holds in the universal model.
 
-**How the definition helps.** The ordinal comparison theorem gives an order isomorphism between the two types of ordinals, and univalence makes isomorphic type-theoretic ordinals equal (our own). The work is in the comparison, which must show that the map is onto and that it matches the two orders.
+**How the definition helps.** Every model is a pullback f\*(U) of the one model U, so checking U suffices (our own). Inverse images keep geometric sequents true, so truth in U passes to every model, and the converse holds because U is itself a model (our own).
 
-**Paper or page:** [Set-Theoretic and Type-Theoretic Ordinals Coincide](https://arxiv.org/abs/2301.10696v3). It says: “The ordinals Ord and 𝕍ᵒʳᵈ are isomorphic (as type-theoretic ordinals). Hence, by univalence, they are equal.”
-
-**Sources:**
-
-- [Tom de Jong, Nicolai Kraus, Fredrik Nordvall Forsberg, Chuangjie Xu, Set-Theoretic and Type-Theoretic Ordinals Coincide, LICS 2023, arXiv:2301.10696](https://doi.org/10.1109/LICS56636.2023.10175762)
-
-### Two-level type theory adds strict equality to define semisimplicial types
-
-**Remember:** Two-level type theory adds a strict outer equality to fibrant HoTT, so a strict semisimplicial diagram up to n has face maps dᵢ with strict dᵢ∘dⱼ = dⱼ₋₁∘dᵢ for i &lt; j.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 18N40. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Keep Derived Higher Data.
-
-**Definition.** Two-level type theory adds to homotopy type theory an outer level with a strict equality, and it calls the types of the inner level fibrant. A strict semisimplicial diagram up to dimension n assigns types to dimensions 0 to n and face maps dᵢ between consecutive dimensions. Its face identities dᵢ∘dⱼ = dⱼ₋₁∘dᵢ for i &lt; j hold as strict equalities, not as paths.
-
-**Problem.** In two-level type theory with two natural numbers types, there is a fibrant type of n-truncated semisimplicial types for each n. A semisimplicial type is the type version of a semisimplicial set, a simplicial set without degeneracy maps.
-
-**How the definition helps.** With strict face identities, the boundary of a simplex is finite data with no infinite tower of coherences (our own). Each stage adds a fibrant type of simplices indexed by compatible boundaries, and the two-level theory proves each stage fibrant.
-
-**nLab:** [two-level type theory](https://ncatlab.org/nlab/show/two-level+type+theory). It says: “Two-level type theories (including HTS and ACK) were motivated to a large extent by the technical difficulties encountered in formalizing semisimplicial types in default homotopy type theory (HoTT).”
+**nLab:** [classifying topos](https://ncatlab.org/nlab/show/classifying+topos). It says: “f\* maps the T-model U to the model X.”
 
 **Sources:**
 
-- [Danil Annenkov, Paolo Capriotti, Nicolai Kraus, Christian Sattler, Two-Level Type Theory and Applications, Mathematical Structures in Computer Science (2023); arXiv:1705.03307](https://arxiv.org/abs/1705.03307)
+- [Saunders Mac Lane and Ieke Moerdijk, Sheaves in Geometry and Logic, Springer (1992; Universitext printing 1994)](https://doi.org/10.1007/978-1-4612-0927-0)
 
-### Weakly constant endomaps give the generalized Hedberg theorem
+### Boolean reflection of a Heyting algebra yields Glivenko's theorem
 
-**Remember:** Weakly constant means all values are equal, not that one value exists.
+**Remember:** Regular elements ¬¬x = x of a Heyting algebra form a Boolean algebra, proving φ classically iff ¬¬φ intuitionistically.
 
-*Makes the theorem clean to state or prove.* MSC 03B38 (Type theory), 03F65. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#11909. MSC 03G05 (Logical aspects of Boolean algebras), 03F55, 03F25. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** A function f from A to B is weakly constant if any two of its values are equal: f(x) = f(y) for all x and y in A.
+**Definition.** A Heyting algebra is a lattice with an implication ⇒, the algebraic form of intuitionistic logic, and ¬x means x ⇒ 0. The Boolean reflection of a Heyting algebra H is the set of its elements with ¬¬x = x. Its operations are those of H followed by ¬¬, and the map x ↦ ¬¬x sends H onto it.
 
-**Problem.** A type A has a map from its propositional truncation ‖A‖ to A exactly when it has a weakly constant endomap. So A is a set exactly when every identity type of A has one, and in particular every type with decidable equality is a set.
+**Problem.** Glivenko's theorem: a propositional formula p is a classical tautology if and only if ¬¬p is an intuitionistic tautology. In particular, p ⇒ q is a classical tautology if and only if ¬¬p ⇒ ¬¬q is an intuitionistic tautology.
 
-**How the definition helps.** The fixed points of a weakly constant endomap form a proposition equivalent to ‖A‖, and projection gives a map ‖A‖ → A (our own). Conversely, composing truncation with a map ‖A‖ → A gives a weakly constant endomap. Decidable equality gives one on each identity type: return a chosen path when one exists.
+**How the definition helps.** The Boolean reflection is a Boolean algebra, and the map x ↦ ¬¬x preserves the operations. So the Boolean reflection of the free Heyting algebra is the free Boolean algebra. Hence p is a classical tautology exactly when ¬¬p equals 1 in the free Heyting algebra (our own). For an implication, ¬¬(p ⇒ q) = 1 exactly when ¬¬p ≤ ¬¬q, which is intuitionistic validity of ¬¬p ⇒ ¬¬q.
 
-**nLab:** [weakly constant function](https://ncatlab.org/nlab/show/weakly+constant+function), [Hedberg's theorem](https://ncatlab.org/nlab/show/Hedberg%27s+theorem), [split support](https://ncatlab.org/nlab/show/split+support). It says: “A type A has split support if and only if it admits a weakly constant endomap f:A→A.”
+**nLab:** [double negation translation](https://ncatlab.org/nlab/show/double+negation+translation). It says: “To say p ⇒ q is a classical tautology means that 1 ≤ (p ⇒ q) holds when interpreted in Bool(S). But since Bool(S) = Heyt(S)\_¬¬, this is equivalent to saying that”
 
-**Sources:**
+**Sources:** none listed.
 
-- [Nicolai Kraus, Martín Escardó, Thierry Coquand, Thorsten Altenkirch, Generalizations of Hedberg's theorem, TLCA 2013, Lecture Notes in Computer Science 7941](https://doi.org/10.1007/978-3-642-38946-7_14)
-- [Nicolai Kraus, Martín Escardó, Thierry Coquand, Thorsten Altenkirch, Notions of anonymous existence in Martin-Löf type theory, Logical Methods in Computer Science 13 (2017), arXiv:1610.03346](https://arxiv.org/abs/1610.03346)
+### Cylindric algebras algebraize first-order logic with equality
 
-### With univalence, Aczel's W-type with its identity type models multisets
+**Remember:** Adding cylindrification operators c<sub>i</sub> and diagonals d<sub>ij</sub> to a Boolean algebra turns quantifiers into algebra.
 
-**Remember:** In Aczel's W-type with its identity type, a multiset tree sup(A, f) pairs a small occurrence type A with subtrees f(a), and z ∈ sup(A, f) is the type of a with f(a) = z.
+*Makes the theorem clean to state or prove.* Rank \#12830. MSC 03G15 (Cylindric and polyadic algebras; relation algebras), 03C05. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03F50. arXiv math.LO. Level 4: research. Mechanism: Keep Derived Higher Data.
+**Definition.** A cylindric algebra of dimension α is a Boolean algebra equipped with unary cylindrification operators c<sub>i</sub> (modeling ∃v<sub>i</sub>) and distinguished diagonal elements d<sub>ij</sub> (modeling v<sub>i</sub> = v<sub>j</sub>) obeying equational laws for closure, commutation, and substitution.
 
-**Definition.** A multiset tree sup(A,f) has a small type A of occurrences and a subtree f(a) at each occurrence a. These trees form Aczel’s W-type, with equality given by its identity type. Membership z ∈ sup(A,f) is the type of occurrences a with an identification of f(a) with z, which counts how often z occurs.
+**Problem.** First-order theories with equality correspond to cylindric algebras, generalizing how Lindenbaum–Tarski Boolean algebras capture propositional logic, and representable cylindric algebras match set-theoretic models.
 
-**Problem.** With univalence, Aczel's W-type with its identity type is a model of multisets. In particular, two multisets x and y are equal exactly when, for every z, the types z ∈ x and z ∈ y are equivalent.
+**How the definition helps.** Geometrically, c<sub>i</sub> expands a relation set into a cylinder parallel to axis i, exactly matching existential projection, while d<sub>ij</sub> encodes the diagonal hyperplane v<sub>i</sub> = v<sub>j</sub> (our own). Logical laws become algebraic identities amenable to universal algebra (our own).
 
-**How the definition helps.** By univalence, two trees are equal when an equivalence of occurrence types matches their subtrees (our own). Such an equivalence is the same as an equivalence of membership types at every z, since it sums the fibers at each z. The model construction verifies the remaining multiset axioms.
-
-**Paper or page:** [Multisets in Type Theory](https://arxiv.org/abs/1610.08027), [Multisets in Type Theory](https://arxiv.org/abs/1610.08027). It says: “Our investigation takes this W-type and instead considers the identity type on it, which can be computed from the Univalence Axiom. Our thesis is that this gives a model of multisets.”
+**Wikipedia:** [Cylindric algebra](https://en.wikipedia.org/wiki/Cylindric_algebra). It says: “Cylindric algebras are Boolean algebras equipped with additional cylindrification operations that model quantification and equality.”
 
 **Sources:**
 
-- [Håkon Robbestad Gylterud, Multisets in Type Theory, arXiv:1610.08027 (2016)](https://arxiv.org/abs/1610.08027)
+- Henkin, L., Monk, J. D., &amp; Tarski, A. (1971/1985). Cylindric Algebras, Parts I–II. North-Holland.
 
-### Explicit substitutions without a composition rule keep strong normalization
+### Ultrapower hyperreals make the transfer principle a corollary of Łoś
 
-**Remember:** An explicit substitution M⟨x≔N⟩ records pending replacement of free x by N in M, and the Bloo–Rose calculus steps through constructors without composing nested substitutions.
+**Remember:** Defining \*ℝ as ℝ<sup>ℕ</sup> modulo a non-principal ultrafilter makes Leibniz's transfer principle follow from Łoś's theorem.
 
-*Rules out counterexamples.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#980. MSC 03H05 (Nonstandard models in mathematics), 03C20. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** An explicit substitution M⟨x≔N⟩ is a term that records a pending replacement of free occurrences of x in M by N. The Bloo–Rose calculus pushes substitutions through terms one constructor at a time and has no rule that composes nested substitutions.
+**Definition.** The hyperreal field \*ℝ is the ultrapower ℝ<sup>ℕ</sup>/U of the real numbers modulo a non-principal ultrafilter U on ℕ, identifying sequences that agree on a set in U. Infinitesimals are elements x with \|x\| &lt; 1/n for every positive integer n.
 
-**Problem.** In the Bloo–Rose calculus, every ordinary λ-term that is strongly normalizing remains strongly normalizing under explicit substitution. In particular, every reduction sequence from a simply typed λ-term is finite.
+**Problem.** Transfer principle: every first-order statement true in ℝ holds in \*ℝ, and \*ℝ is a non-Archimedean ordered field containing genuine nonzero infinitesimals (such as the class of (1/n)).
 
-**How the definition helps.** Without a composition rule, nested substitutions cannot interact, which removes Melliès’s typed counterexample (our own). Bloo and Rose prove that their rules preserve strong normalization, and simply typed terms are strongly normalizing.
+**How the definition helps.** By Łoś's theorem, the diagonal embedding ℝ ↪︎ ℝ<sup>ℕ</sup>/U is elementary, so transfer is immediate (our own). Non-principality means U contains all cofinite sets, so (1/n) is strictly positive yet smaller than every constant sequence 1/k (our own).
 
-**nLab:** [explicit substitution](https://ncatlab.org/nlab/show/explicit+substitution). It says: “such a rule is undesirable because it destroys the strong normalization property of the reduction system”
-
-**Sources:**
-
-- [M. Abadi, L. Cardelli, P.-L. Curien, J.-J. Lévy, Explicit substitutions, J. Funct. Program. 1 (1991) 375–416](https://doi.org/10.1017/S0956796800000186)
-- [P.-A. Melliès, Typed λ-calculi with explicit substitutions may not terminate, Typed Lambda Calculi and Applications (TLCA 1995), Lecture Notes in Computer Science 902 (1995) 328–334](https://doi.org/10.1007/bfb0014062)
-- [Roel Bloo, Kristoffer H. Rose, Preservation of strong normalisation in named lambda calculi with explicit substitution and garbage collection, CSN-95: Computer Science in the Netherlands (1995)](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.51.5026) (link not checked)
-
-### Strongly scoped syntax makes substitution avoid variable capture automatically
-
-**Remember:** A strongly scoped term carries an index V of allowed free variables, and a binder in context V must introduce disjoint names X so its body has context V ∪ X.
-
-*True by definition. Confidence: medium.* MSC 03B40 (Combinatory logic and lambda calculus), 03B38. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A strongly scoped term carries an index V that lists every variable that may occur free in it. A binder in a term of context V must introduce names X disjoint from V, and its body has context V ∪ X.
-
-**Problem.** In strongly scoped syntax, the substitution M\[N/x\] never captures a free variable of N under a binder of M.
-
-**How the definition helps.** Substituting N into M gives a term whose context contains the free names of N, so each binder must be fresh for them (our own). A conflicting binder is renamed before substitution enters its body, and disjointness then forbids capture.
-
-**nLab:** [Initiality Project - Raw Syntax](https://ncatlab.org/nlab/show/Initiality+Project+-+Raw+Syntax). It says: “Note that substitution is automatically "capture-avoiding" because of our "strong scoping" and local Barendregt convention.”
+**Wikipedia:** [Hyperreal number](https://en.wikipedia.org/wiki/Hyperreal_number). It says: “The transfer principle states that true first-order statements about ℝ are also valid in \*ℝ. ... The transfer principle for ultrapowers is a consequence of Łoś's theorem of 1955.”
 
 **Sources:**
 
-- [Robert Harper, Practical Foundations for Programming Languages, 2nd ed., Cambridge University Press, 2016](https://doi.org/10.1017/CBO9781316576892)
+- Robinson, A. (1966). Non-standard Analysis. North-Holland.
+- Goldblatt, R. (1998). Lectures on the Hyperreals. Springer.
 
-### An opremum detects modal irreducibility
+### Overspill coding makes every nonstandard model of PA noncomputable
 
-**Remember:** An opremum in a modal algebra, a Boolean algebra with finite-meet-preserving □, is an element c &lt; 1 where each a &lt; 1 has a ∧ □a ∧ ⋯ ∧ □ⁿa ≤ c for some natural n.
+**Remember:** Coding recursively inseparable c.e. sets via overspill proves no countable nonstandard PA model is computable.
 
-*True by definition.* MSC 03B45 (Modal logic (including the logic of norms)), 08B26. arXiv math.LO. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2534. MSC 03H15 (Nonstandard models of arithmetic), 03D45, 03C62. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
-**Definition.** A modal algebra is a Boolean algebra with an operation □ that preserves finite meets. An opremum of a modal algebra is an element c &lt; 1 that satisfies the following for every element a &lt; 1. Some natural number n has a ∧ □a ∧ ⋯ ∧ □ⁿa ≤ c.
+**Definition.** A countable model of arithmetic is computable (recursive) if its domain is ℕ and its addition and multiplication operations are computable functions.
 
-**Problem.** A modal algebra is subdirectly irreducible exactly when it has an opremum. Subdirect irreducibility means there is a least congruence strictly larger than equality.
+**Problem.** Tennenbaum's theorem proves that no countable nonstandard model of first-order Peano arithmetic is computable—in fact, neither its addition nor its multiplication can be computable.
 
-**How the definition helps.** A modal filter is a filter closed under □, and the one generated by a consists of the elements above some a ∧ □a ∧ ⋯ ∧ □ⁿa. So an opremum lies in every modal filter other than {1}, and it generates the least such filter (our own). Modal filters correspond to congruences, so a least filter above {1} is a least congruence above equality. Conversely, any c &lt; 1 in such a least filter is an opremum.
+**How the definition helps.** By overspill, a single nonstandard element c encodes via prime divisibility a separating set for a pair of recursively inseparable c.e. sets; any computable addition or multiplication would read off those prime-divisibility bits and compute a forbidden separator. The hard work is coding prime divisibility using addition alone via Euclidean division (our own).
 
-**Paper or page:** [Stable Canonical Rules and Formulas for Pre-transitive Logics via Definable Filtration](https://arxiv.org/abs/2510.22638v1). It says: “A modal algebra A is s.i. iff A has an opremum”
+**Wikipedia:** [Tennenbaum's theorem](https://en.wikipedia.org/wiki/Tennenbaum%27s_theorem). It says: “Tennenbaum's theorem, named for Stanley Tennenbaum who presented the theorem in 1959, is a result in mathematical logic that states that no countable nonstandard model of first-order Peano arithmetic (PA) can be recursive.”
 
 **Sources:**
 
-- [Tenyo Takahashi, Stable Canonical Rules and Formulas for Pre-transitive Logics via Definable Filtration, Proposition 2.1](https://arxiv.org/abs/2510.22638v1)
+- Tennenbaum, Non-Archimedean models for arithmetic (1959)
+
+### Loeb spaces turn internal hyperfinite counting into standard σ-additive measure
+
+**Remember:** Extending standard parts of internal finitely additive measures builds genuine σ-additive probability spaces.
+
+*Makes the theorem clean to state or prove.* Rank \#2561. MSC 03H05 (Nonstandard models in mathematics), 28E05, 54J05. arXiv math.LO, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** Given an internal finitely additive finite measure μ on an internal algebra in an ℵ<sub>1</sub>-saturated universe, the Loeb space is the Carathéodory completion of the real-valued pre-measure st(μ).
+
+**Problem.** Loeb's theorem proves st(μ) is automatically countably additive on the internal algebra, extending to a standard σ-additive measure space that yields Lebesgue measure and Wiener measure from uniform counting.
+
+**How the definition helps.** Countable saturation guarantees that any decreasing sequence of internal sets with empty intersection must become empty at a finite stage, forcing countable additivity vacuously. The hard work is connecting standard pushforwards (like st) to measurable lifting theorems (our own).
+
+**Wikipedia:** [Loeb space](https://en.wikipedia.org/wiki/Loeb_space). It says: “In mathematics, a Loeb space is a type of measure space introduced by Loeb (1975) using nonstandard analysis.”
+
+**Sources:**
+
+- Loeb, Conversion from nonstandard to standard measure spaces and applications in probability theory (1975)
+
+### Hyperfinite sets let infinite spaces inherit finite sums and extrema by transfer
+
+**Remember:** An internal bijection with {1, …, H} gives a hyperfinite set exact finite sums and extrema while approximating continua.
+
+*True by definition.* Rank \#4100. MSC 03H05 (Nonstandard models in mathematics), 26E35, 54J05. arXiv math.LO, math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** An internal set H is hyperfinite (\*-finite) if there exists an internal bijection between H and {1, 2, …, g} for some hypernatural number g ∈ \*ℕ.
+
+**Problem.** Every hyperfinite set has maxima, minima, and well-defined internal sums by transfer, turning Riemann integration, Fourier series, and differential equations into literal finite sums.
+
+**How the definition helps.** Because the defining property is first-order inside the nonstandard universe, every finite combinatorial identity transfers automatically to hyperfinite grids with infinitesimal mesh. The hard work is connecting standard parts of hyperfinite approximations back to classical limits and integrals (our own).
+
+**Wikipedia:** [Hyperfinite set](https://en.wikipedia.org/wiki/Hyperfinite_set). It says: “An internal set H of internal cardinality g ∈ \*N (the hypernaturals) is hyperfinite if and only if there exists an internal bijection between G = {1,2,3,...,g} and H. Hyperfinite sets share the properties of finite sets: A hyperfinite set has minimal and maximal elements ... The sum of the elements of any hyperfinite subset of \*R always exists, leading to the possibility of well-defined integration.”
+
+**Sources:**
+
+- Goldblatt, Lectures on the Hyperreals (1998)
+
+### Monads and standard parts turn continuity and compactness algebraic
+
+**Remember:** Grouping hyperreals infinitesimally close to x into its monad turns continuity and compactness into algebraic tests.
+
+*Makes the theorem clean to state or prove.* Rank \#5162. MSC 03H05 (Nonstandard models in mathematics), 54J05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The monad (or halo) of a hyperreal x is the set of all y ∈ \*ℝ such that x − y is infinitesimal. Every finite hyperreal x lies in the monad of a unique real number st(x), called its standard part.
+
+**Problem.** Robinson's characterizations: a real function f is continuous at c iff f maps the monad of c into the monad of f(c), and a set K ⊆ ℝ is compact iff every point of \*K has its standard part in K.
+
+**How the definition helps.** Infinitesimal closeness replaces nested ε–δ quantifiers with a single membership test y ≈ c ⇒ f(y) ≈ f(c) (our own). Completeness of ℝ guarantees every bounded hyperreal has a unique shadow st(x), turning open-cover compactness into nearstandardness (our own).
+
+**Wikipedia:** [Monad (nonstandard analysis)](https://en.wikipedia.org/wiki/Monad_%28nonstandard_analysis%29). It says: “Given a hyperreal number x in ℝ\*, the monad of x is the set monad(x) = {y ∈ ℝ\* \| x − y is infinitesimal}. If x is finite (limited), the unique real number in the monad of x is called the standard part of x.”
+
+**Sources:**
+
+- Robinson, A. (1966). Non-standard Analysis. North-Holland.
+
+### Internal Set Theory axiomatizes infinitesimals directly inside ZFC
+
+**Remember:** Adding one predicate 'standard' with axioms I, S, T gives nonstandard analysis directly inside ZFC.
+
+*Makes the theorem clean to state or prove.* Rank \#5997. MSC 03H05 (Nonstandard models in mathematics), 03E70, 54J05. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** Nelson's Internal Set Theory (IST) enriches ZFC with a single undefined unary predicate 'standard' governed by three axiom schemas: Idealization (I), Standardization (S), and Transfer (T).
+
+**Problem.** IST is a conservative extension of ZFC in which ℝ itself already contains infinitesimals and unlimited numbers, letting analysts use nonstandard methods without constructing superstructures or ultrapowers.
+
+**How the definition helps.** Separating internal (pure ZFC) formulas from external ones mentioning 'standard' lets Idealization supply infinitesimals while Transfer keeps all classical theorems intact. The hard work is Powell's proof that IST is conservative over ZFC via iterated ultrapowers (our own).
+
+**Wikipedia:** [Internal set theory](https://en.wikipedia.org/wiki/Internal_set_theory). It says: “Instead of adding new elements to the real numbers, Nelson's approach modifies the axiomatic foundations through syntactic enrichment. Thus, the axioms introduce a new term, "standard", which can be used to make discriminations not possible under the conventional ZFC axioms for sets. Thus, IST is an enrichment of ZFC: all axioms of ZFC are satisfied for all classical predicates, while the new unary predicate "standard" satisfies three additional axioms I, S, and T.”
+
+**Sources:**
+
+- Nelson, Internal set theory: a new approach to nonstandard analysis (1977)
+
+### Countable saturation keeps nested internal sets intersecting in hyperreal ultrapowers
+
+**Remember:** ℵ<sub>1</sub>-saturation keeps nested nonempty internal sets intersecting, powering Loeb measure and sequential lifting.
+
+*True by definition.* Rank \#6806. MSC 03H05 (Nonstandard models in mathematics), 03C50, 54J05. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A nonstandard universe is ℵ<sub>1</sub>-saturated if every countable family of internal sets with the finite intersection property has a nonempty intersection.
+
+**Problem.** Countable ultrapowers of ℝ are automatically ℵ<sub>1</sub>-saturated, yielding Robinson's sequential lemma (extending standard sequences internally while preserving infinitesimality) and Loeb's countable additivity.
+
+**How the definition helps.** Requiring countable descending internal chains to stay nonempty guarantees that diagonal witnesses exist internally without ever stepping outside the nonstandard model. The hard work is choosing a non-principal ultrafilter (or countably incomplete ultrafilter) that forces ℵ<sub>1</sub>-saturation (our own).
+
+**Wikipedia:** [Saturated model](https://en.wikipedia.org/wiki/Saturated_model). It says: “For example, an ultrapower model of the hyperreals is ℵ1-saturated, meaning that every descending nested sequence of internal sets has a nonempty intersection.”
+
+**Sources:**
+
+- Luxemburg, A general theory of monads (1969)
+
+### Kripke's partial truth predicate lets a language state its own truth
+
+**Remember:** Leaving paradoxical sentences undefined makes Kripke's jump monotone, yielding an internal fixed-point truth predicate.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#11189. MSC 03A05 (Philosophical and critical aspects of logic and foundations), 03B60. arXiv math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A partial truth predicate is a pair of disjoint sets T and F of sentence codes, the sentences called true and the sentences called false. All other sentences are undefined. Kripke’s jump re-evaluates every sentence by the strong Kleene rules, which may leave a sentence undefined, and gives the next pair.
+
+**Problem.** Kripke's jump has a least fixed point. This fixed point is a consistent partial truth predicate of a language for its own sentences, in which the liar is undefined.
+
+**How the definition helps.** The jump is monotone, so iterating it from empty sets, with unions at limits, grows until it stops at a least fixed point. The liar cannot consistently enter T or F, so strong Kleene evaluation leaves it undefined (our own).
+
+**Wikipedia:** [Semantic theory of truth](https://en.wikipedia.org/wiki/Semantic_theory_of_truth). It says: “Based on partial logic (a logic of partially defined truth predicates instead of Tarski's logic of totally defined truth predicates), Kripke allows a language to contain its own truth predicate”
+
+**Sources:**
+
+- [Kripke, S. (1975). Outline of a theory of truth. Journal of Philosophy 72, 690–716.](https://doi.org/10.2307/2024634)
 
 ### In hybrid logic every pure axiom is complete for its frames
 
-**Remember:** In hybrid logic, nominals name single worlds, @ᵢ evaluates at i, ↓x binds x to the current world, and a pure sentence has no propositional variables or free state variables.
+**Remember:** Adding nominals that name single worlds lets variable-free pure axioms define frames with automatic completeness.
 
-*Makes the theorem clean to state or prove.* MSC 03B45 (Modal logic (including the logic of norms)). arXiv cs.LO, math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11209. MSC 03B45 (Modal logic (including the logic of norms)). arXiv cs.LO, math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In hybrid logic, nominals name single worlds, @ᵢ evaluates at the world named i, and ↓x binds x to the current world. A pure sentence has no ordinary propositional variables and no free state variables.
 
@@ -4619,11 +5241,11 @@
 - [Sahlqvist-Type Completeness Theory for Hybrid Logic with Binder, arXiv:2207.01288 (2022)](https://arxiv.org/abs/2207.01288v1)
 - [Patrick Blackburn, Balder ten Cate, Pure Extensions, Proof Rules, and Hybrid Axiomatics, Studia Logica (2006)](https://doi.org/10.1007/s11225-006-9009-6)
 
-### In the antithesis interpretation, one affine statement gives both constructive versions
+### In the antithesis interpretation, one affine proof gives two constructive ones
 
-**Remember:** The antithesis interpretation reads P as intuitionistic sides (P⁺, P⁻) that cannot both hold, with P entailing Q when P⁺ implies Q⁺ and Q⁻ implies P⁻ and negation swapping them.
+**Remember:** Reading P as disjoint proof-refutation pair (P⁺, P⁻) with negation swapping sides makes affine proofs yield both.
 
-*Makes the theorem clean to state or prove.* MSC 03B47 (Substructural logics (including relevance, entailment, linear logic, Lambek calculus, BCK and BCI logics)), 03F25, 03F65. arXiv math.LO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12412. MSC 03B47 (Substructural logics (including relevance, entailment, linear logic, Lambek calculus, BCK and BCI logics)), 03F25, 03F65. arXiv math.LO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The antithesis interpretation reads an affine proposition P as a pair (P⁺,P⁻) of intuitionistic propositions that cannot both hold. P⁺ is the proof side and P⁻ is the refutation side. P entails Q when P⁺ implies Q⁺ and Q⁻ implies P⁻, and linear negation swaps the two sides.
 
@@ -4637,29 +5259,261 @@
 
 - [M. Shulman, Affine logic for constructive mathematics, Bull. Symb. Logic 28 (2022) 327–386, arXiv:1805.07518](https://arxiv.org/abs/1805.07518)
 
-### Kripke's partial truth predicate lets a language talk about its own truth
+### Shelah's non-forking generalizes algebraic independence to all stable theories
 
-**Remember:** A partial truth predicate is disjoint sets (T, F) of true and false sentence codes leaving others undefined, and Kripke's jump updates it via strong Kleene evaluation.
+**Remember:** Defining free type extensions via non-forking imports symmetry, transitivity, and base monotonicity to stable theories.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03B60 (Other nonclassical logic), 03B50, 03A05. arXiv math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1164. MSC 03C45 (Classification theory, stability, and related concepts in model theory). arXiv math.LO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** A partial truth predicate is a pair of disjoint sets T and F of sentence codes, the sentences called true and the sentences called false. All other sentences are undefined. Kripke’s jump re-evaluates every sentence by the strong Kleene rules, which may leave a sentence undefined, and gives the next pair.
+**Definition.** A formula φ(x, b) divides over A if an A-indiscernible sequence of copies of b makes {φ(x, bᵢ)} k-inconsistent, and a type forks over A if it implies a finite disjunction of dividing formulas; a non-forking extension is as free as possible.
 
-**Problem.** Kripke's jump has a least fixed point. This fixed point is a consistent partial truth predicate of a language for its own sentences, in which the liar is undefined.
+**Problem.** In any stable theory, non-forking independence satisfies existence, stationarity over models, finite character, transitivity, and symmetry (a ⫫<sub>C</sub> b iff b ⫫<sub>C</sub> a).
 
-**How the definition helps.** The jump is monotone, so iterating it from empty sets, with unions at limits, grows until it stops at a least fixed point. The liar cannot consistently enter T or F, so strong Kleene evaluation leaves it undefined (our own).
+**How the definition helps.** Dividing captures the exact combinatorial obstruction to extending a type freely—generalizing linear dependence in vector spaces and algebraic dependence in fields (our own). Stability forbids infinite orders, which turns asymmetric dividing into a symmetric independence relation.
 
-**Wikipedia:** [Semantic theory of truth](https://en.wikipedia.org/wiki/Semantic_theory_of_truth). It says: “Based on partial logic (a logic of partially defined truth predicates instead of Tarski's logic of totally defined truth predicates), Kripke allows a language to contain its own truth predicate”
+**Wikipedia:** [Forking extension](https://en.wikipedia.org/wiki/Forking_extension). It says: “In model theory, a forking extension of a type is an extension of that type that is not free whereas a non-forking extension is an extension that is as free as possible. This can be used to extend the notions of linear or algebraic independence to stable theories.”
 
 **Sources:**
 
-- [Kripke, S. (1975). Outline of a theory of truth. Journal of Philosophy 72, 690–716.](https://doi.org/10.2307/2024634)
+- Shelah, Classification Theory (1978)
 
-### Coalgebras of the pebbling comonad are tree decompositions
+### O-minimal point counting splits algebraic and transcendental parts for André–Oort
 
-**Remember:** The pebbling comonad ℙₖA holds k-pebble plays on A, and a coalgebra is a homomorphism α: A → ℙₖA giving each a ∈ A a play ending at a whose prefixes are earlier elements' plays.
+**Remember:** Removing the algebraic part of an o-minimal definable set bounds its height-H rational points by O(H<sup>ε</sup>) to prove André–Oort.
 
-*Makes the theorem clean to state or prove.* MSC 03C13 (Model theory of finite structures), 18C15, 68Q19. arXiv cs.LO, math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2130. MSC 03C98 (Applications of model theory), 03C64, 11G18. arXiv math.LO, math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** For a set X ⊆ ℝⁿ definable in an o-minimal structure, its algebraic part X<sup>alg</sup> is the union of all infinite connected semialgebraic subsets of X, and its transcendental part is X<sup>trans</sup> = X \\ X<sup>alg</sup>.
+
+**Problem.** Pila–Wilkie theorem: for every ε &gt; 0, X<sup>trans</sup> contains at most c(X, ε) · H<sup>ε</sup> rational points of height ≤ H; combined with Galois lower bounds, this yields Pila–Zannier's unconditional proof of André–Oort for products of modular curves and Shimura varieties.
+
+**How the definition helps.** Because algebraic curves can hold polynomially many rational points, stripping X<sup>alg</sup> isolates the purely transcendental geometry where o-minimal smooth reparametrization forces rational points onto very few hypersurfaces (our own). Matching the subpolynomial upper bound against polynomial Galois orbits forces special points into algebraic subvarieties.
+
+**Wikipedia:** [Jonathan Pila](https://en.wikipedia.org/wiki/Jonathan_Pila), [André–Oort conjecture](https://en.wikipedia.org/wiki/Andr%C3%A9%E2%80%93Oort_conjecture). It says: “The conjecture concerns itself with a characterization of the Zariski closure of sets of special points in Shimura varieties.”
+
+**Sources:**
+
+- Pila &amp; Wilkie, The Rational Points of a Definable Set (2006); Pila (2011)
+
+### Wilkie's model completeness makes the real exponential field o-minimal
+
+**Remember:** Model completeness of (ℝ, +, ·, exp) turns Khovanskii's fewnomial bounds into o-minimality of ℝ<sub>exp</sub>.
+
+*Makes the theorem clean to state or prove.* Rank \#2843. MSC 03C64 (Model theory of ordered structures; o-minimality), 03C10. arXiv math.LO, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The real exponential field ℝ<sub>exp</sub> is the ordered field (ℝ, +, −, ·, &lt;, 0, 1, exp) expanded with the real exponential function.
+
+**Problem.** Wilkie's theorem: the first-order theory of ℝ<sub>exp</sub> is model complete, so every definable subset is the projection of an exponential variety and ℝ<sub>exp</sub> is o-minimal.
+
+**How the definition helps.** By model completeness, every 1-variable definable set is an existential projection of zeros of exponential polynomials (our own). Khovanskii's fewnomial theorem bounds the number of connected components of such varieties finitely, immediately forcing o-minimality.
+
+**Wikipedia:** [Wilkie's theorem](https://en.wikipedia.org/wiki/Wilkie%27s_theorem). It says: “In terms of model theory, Wilkie's theorem deals with Lexp=(+,−,⋅,&lt;,0,1,ex), the language of ordered rings with an exponential function ex.”
+
+**Sources:**
+
+- Wilkie, Model Completeness Results for Expansions of the Ordered Field of Real Numbers by Restricted Pfaffian Functions and the Exponential Function (1996)
+
+### Zariski geometries axiomatize algebraic curves via dimension of closed sets
+
+**Remember:** Axiomatizing Noetherian closed topologies with a dimension theorem forces a 1D non-modular geometry to be an algebraic curve.
+
+*Makes the theorem clean to state or prove.* Rank \#2863. MSC 03C65 (Models of other mathematical theories), 03C45, 14A10. arXiv math.LO, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A Zariski geometry is a 1-dimensional structure equipped with Noetherian topologies on all Cartesian powers Dⁿ whose closed sets satisfy projection, fiber-dimension, and smooth intersection-dimension axioms.
+
+**Problem.** Hrushovski–Zilber theorem: every ample (non-locally-modular) Zariski geometry comes from a smooth algebraic curve over an algebraically closed field.
+
+**How the definition helps.** The dimension theorem forces intersections of curves in D² to behave like algebraic tangencies, letting one construct a definable group and field purely from the topology (our own). This supplies the geometric engine behind Hrushovski's proof of Mordell–Lang.
+
+**Wikipedia:** [Zariski geometry](https://en.wikipedia.org/wiki/Zariski_geometry). It says: “In mathematics, a Zariski geometry consists of an abstract structure introduced by Ehud Hrushovski and Boris Zilber, in order to give a characterisation of the Zariski topology on an algebraic curve, and all its powers.”
+
+**Sources:**
+
+- Hrushovski &amp; Zilber, Zariski Geometries (1996)
+
+### NIP theories forbid shattering arbitrary sets, bringing VC-dimension to model theory
+
+**Remember:** Forbidding any formula from shattering arbitrarily large finite sets bounds type counts polynomially beyond stability.
+
+*Rules out counterexamples.* Rank \#3617. MSC 03C45 (Classification theory, stability, and related concepts in model theory). arXiv math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A complete theory T is NIP (has Not the Independence Property) if no formula φ(x, y) can shatter arbitrarily large finite sets—i.e., for every formula there is n such that no n-element set has all 2ⁿ subsets cut out by instances φ(x, b).
+
+**Problem.** NIP includes all stable, o-minimal, and p-adic field theories, and Sauer–Shelah gives polynomial bounds on definable set families and invariant Keisler measures.
+
+**How the definition helps.** Equating NIP with finite Vapnik–Chervonenkis dimension for every partitioned formula replaces stability's ban on linear orders with a purely combinatorial ban on random graphs (our own). That keeps dense orders like ℝ and ℚ<sub>p</sub> inside a tame framework.
+
+**Wikipedia:** [NIP (model theory)](https://en.wikipedia.org/wiki/NIP_%28model_theory%29). It says: “In model theory, a branch of mathematical logic, a complete theory T is said to satisfy NIP ("not the independence property") if none of its formulae satisfy the independence property—that is, if none of its formulae can pick out any given subset of an arbitrarily large finite set.”
+
+**Sources:**
+
+- Simon, A Guide to NIP Theories (2015)
+
+### Metric ultralimits give continuous model theory compactness for Banach spaces
+
+**Remember:** Replacing {0, 1} by \[0, 1\] and taking metric ultralimits extends Łoś's theorem and compactness to metric structures.
+
+*True by definition.* Rank \#3644. MSC 03C66 (Continuous model theory, model theory of metric structures), 03C20. arXiv math.LO, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** In continuous model theory, structures are complete bounded metric spaces with uniformly continuous operations, predicates take values in \[0, 1\], quantifiers are inf and sup, and the ultraproduct is the metric ultralimit modulo distance-0 equivalence.
+
+**Problem.** Continuous Łoś's theorem and compactness hold: a set of real-valued conditions is satisfiable in a complete metric structure iff every finite subset is approximately satisfiable.
+
+**How the definition helps.** Because \[0, 1\] is compact, every bounded sequence has a unique ultralimit along an ultrafilter U, so metric ultralimits commute with continuous connectives and inf/sup automatically (our own). This lets stability and saturation act directly on Hilbert spaces, Banach spaces, and C\*-algebras.
+
+**Wikipedia:** [Ultralimit](https://en.wikipedia.org/wiki/Ultralimit), [Model theory](https://en.wikipedia.org/wiki/Model_theory). It says: “The concept captures the limiting behavior of finite configurations in the Xn spaces employing an ultrafilter to bypass the need for repeated consideration of subsequences to ensure convergence.”
+
+**Sources:**
+
+- Ben Yaacov, Berenstein, Henson &amp; Usvyatsov, Model Theory for Metric Structures (2008)
+
+### Abstract elementary classes extend classification theory beyond first-order logic
+
+**Remember:** Axiomatizing strong substructures via Tarski–Vaught chains and Löwenheim–Skolem lets categoricity work syntax-free.
+
+*Makes the theorem clean to state or prove.* Rank \#4394. MSC 03C48 (Abstract elementary classes and related topics), 03C75. arXiv math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
+
+**Definition.** An abstract elementary class (AEC) is a class of structures K with a strong-substructure partial order ≺<sub>K</sub> closed under isomorphisms, satisfying coherence, the Tarski–Vaught union-of-chains axioms, and a Löwenheim–Skolem cardinality bound.
+
+**Problem.** AECs capture L<sub>ω₁,ω</sub> classes, Zilber's pseudo-exponentiation, and metric classes without compactness, enabling Shelah's presentation theorem and eventual categoricity transfer.
+
+**How the definition helps.** Extracting the purely structural properties of elementary substructures—chains, coherence, and small hulls—replaces syntactic formulas with orbital Galois types (our own). The hard work is rebuilding amalgamation and stability without the compactness theorem.
+
+**Wikipedia:** [Abstract elementary class](https://en.wikipedia.org/wiki/Abstract_elementary_class). It says: “In model theory, a discipline within mathematical logic, an abstract elementary class, or AEC for short, is a class of models with a partial order similar to the relation of an elementary substructure of an elementary class in first-order model theory.”
+
+**Sources:**
+
+- Shelah, Classification Theory for Abstract Elementary Classes (2009)
+
+### Countable admissible sets restore compactness for infinitary logic L<sub>A</sub>
+
+**Remember:** Replacing finite subsets with A-finite subsets on a countable admissible set A gives L<sub>A</sub> the Barwise compactness theorem.
+
+*Makes the theorem clean to state or prove.* Rank \#4420. MSC 03C70 (Logic on admissible sets), 03C75. arXiv math.LO. Level 4: research. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** An admissible set is a transitive model A of Kripke–Platek set theory (KP); the fragment L<sub>A</sub> consists of L<sub>∞,ω</sub> formulas that lie inside A, and A-finite subsets are the elements of A.
+
+**Problem.** Barwise compactness theorem: for any countable admissible set A and any Σ₁-on-A set T of L<sub>A</sub>-sentences, T has a model if and only if every A-finite subset of T has a model.
+
+**How the definition helps.** KP's Δ₀-collection guarantees that countable Henkin/consistency-property witnesses stay inside A, replacing literal finiteness with membership in A (our own). When A = HF (hereditarily finite sets), Barwise compactness recovers ordinary first-order compactness.
+
+**Wikipedia:** [Barwise compactness theorem](https://en.wikipedia.org/wiki/Barwise_compactness_theorem), [Admissible set](https://en.wikipedia.org/wiki/Admissible_set). It says: “In set theory, a discipline within mathematics, an admissible set is a transitive set A such that ⟨A,∈⟩ is a model of Kripke–Platek set theory (Barwise 1975).”
+
+**Sources:**
+
+- Barwise, Admissible Sets and Structures (1975)
+
+### The Löwenheim number calibrates downward size collapse for any abstract logic
+
+**Remember:** Defining ℓ(L) as the least cardinal forcing small models calibrates expressive strength across all abstract logics.
+
+*Makes the theorem clean to state or prove.* Rank \#7129. MSC 03C95 (Abstract model theory). arXiv math.LO. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** The Löwenheim number ℓ(L) of an abstract logic L is the least infinite cardinal κ such that every satisfiable L-sentence in a countable vocabulary has a model of cardinality at most κ.
+
+**Problem.** Every set-sized abstract logic has a well-defined Löwenheim number (for first-order logic ℓ = ℵ₀; for L<sub>ω₁,ω</sub> also ℵ₀), whereas second-order logic's Löwenheim number exceeds measurable and supercompact cardinals.
+
+**How the definition helps.** Taking the supremum of minimal model cardinalities across the set of satisfiable sentences in L guarantees ℓ(L) exists by replacement (our own). Comparing ℓ(L) with the Hanf number turns abstract model theory into cardinal arithmetic.
+
+**Wikipedia:** [Löwenheim number](https://en.wikipedia.org/wiki/L%C3%B6wenheim_number). It says: “In mathematical logic the Löwenheim number of an abstract logic is the smallest cardinal number for which a weak downward Löwenheim–Skolem theorem holds.”
+
+**Sources:**
+
+- Barwise &amp; Feferman, Model-Theoretic Logics (1985)
+
+### Two-cardinal types (α, β) link model-theoretic transfer to large cardinals
+
+**Remember:** Tracking both universe size and a predicate's size in type (α, β) connects downward transfer to Erdős cardinals.
+
+*Makes the theorem clean to state or prove.* Rank \#8037. MSC 03C55 (Set-theoretic model theory), 03E55. arXiv math.LO. Level 4: research. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A structure M in a language with a unary predicate U has two-cardinal type (α, β) if \|M\| = α and \|U<sup>M\|</sup> = β; the transfer relation (α, β) ↠ (γ, δ) says every type-(α, β) model has an elementary submodel of type (γ, δ).
+
+**Problem.** Chang's conjecture—that (ω₂, ω₁) ↠ (ω₁, ω) holds for every countable language—is independent of ZFC: it fails in L (V = L) and is equiconsistent with an ω₁-Erdős cardinal (Silver).
+
+**How the definition helps.** Measuring a distinguished subset's size alongside the full domain refines Löwenheim–Skolem into a sharp combinatorial principle whose failure is witnessed by Jensen's □ or morasses and whose consistency requires large-cardinal indiscernibles (our own).
+
+**Wikipedia:** [Chang's conjecture](https://en.wikipedia.org/wiki/Chang%27s_conjecture). It says: “A model is of type (α,β) if it is of cardinality α and a unary relation is represented by a subset of cardinality β. The usual notation is (ω2,ω1)↠(ω1,ω).”
+
+**Sources:**
+
+- Chang &amp; Keisler, Model Theory (1990)
+
+### Fullness is the exact condition for Łoś's theorem in Boolean-valued models
+
+**Remember:** Witnessing each existential value by a finite join of instances is necessary and sufficient for ultrafilter quotients.
+
+*True by definition. Confidence: medium.* Rank \#8825. MSC 03C90 (Nonclassical models (Boolean-valued, sheaf, etc.)), 03E40. arXiv math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A Boolean-valued model is full if each existential value is attained by finitely many witnesses together. For every formula φ(x) with parameters, some a₁,…,aₙ satisfy ‖φ(a₁)‖ ∨ ⋯ ∨ ‖φ(aₙ)‖ = ‖∃x φ(x)‖.
+
+**Problem.** A Boolean-valued model satisfies Łoś's theorem exactly when it is full. This theorem says that, for each ultrafilter G on the Boolean algebra, the quotient by G satisfies φ(\[a\]) exactly when ‖φ(a)‖ is in G.
+
+**How the definition helps.** An ultrafilter that contains a finite join contains one of its terms, so it contains the value of a witness, and induction on formulas gives Łoś’s theorem (our own). Conversely, if no finite join suffices, the existential value and the complements of all instance values have the finite intersection property. An ultrafilter containing them contains ‖∃x φ(x)‖ but no instance value, so Łoś’s theorem fails for ∃x φ(x).
+
+**Paper or page:** [Boolean valued models, presheaves, and étalé spaces](https://arxiv.org/abs/2006.14852). It says: “We also give an exact topological characterization (the so called fullness property) of which boolean valued models satisfy Loś Theorem”
+
+**Sources:**
+
+- [Moreno Pierobon and Matteo Viale, Boolean valued models, presheaves, and étalé spaces, arXiv:2006.14852 (2023)](https://arxiv.org/abs/2006.14852)
+
+### A geometric covering axiom pins down ℕ uniquely across all topoi
+
+**Remember:** Adding the infinite disjunction ∀x ⋁ₙ (x = sⁿ(0)) eliminates nonstandard numbers in every Grothendieck topos.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#8847. MSC 03C75 (Other infinitary logic), 03G30, 03C35. arXiv math.LO, math.CT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The standard successor theory has a sort N, a constant 0 and an injective successor s whose image omits 0. Its geometric covering axiom, an infinite disjunction over all natural numbers n, says that every element equals sⁿ(0) for some n.
+
+**Problem.** Set classifies the standard successor theory. Every Grothendieck topos therefore has a unique model up to isomorphism, its natural numbers object, and the theory has no proper consistent quotient.
+
+**How the definition helps.** The covering axiom leaves no elements beyond the numerals. Injectivity, with 0 outside the image of s, keeps the numerals distinct, so every model is one point per numeral (our own). This model is preserved by inverse images and has only the identity endomorphism, so Set classifies the theory. Set has no proper subtopos except the degenerate one, so no proper quotient is consistent.
+
+**nLab:** [geometric theory](https://ncatlab.org/nlab/show/geometric+theory). It says: “The classifying topos is Set. But due to the trivial subtopos lattice, theories classified by Set admit no consistent quotient theories; thus the geometric theory of natural numbers is complete!”
+
+**Sources:**
+
+- [Steven Vickers, Locales and Toposes as Spaces, in Handbook of Spatial Logics, Springer (2007) 429–496](https://doi.org/10.1007/978-1-4020-5587-4_8)
+
+### Finite-group axioms make definable injections on pseudofinite groups surjective
+
+**Remember:** Satisfying every sentence true of all finite groups imports pigeonhole surjectivity for every definable injection.
+
+*True by definition. Confidence: medium.* Rank \#9580. MSC 03C60 (Model-theoretic algebra), 20A15, 03C13. arXiv math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
+
+**Definition.** A group is pseudofinite if it is infinite and satisfies every first-order sentence that is true in all finite groups.
+
+**Problem.** In a pseudofinite group, every injective map from the group to itself that a formula defines, even with parameters, is surjective.
+
+**How the definition helps.** Fix a formula. One first-order sentence says that, for every choice of parameters, if the formula defines an injective self-map, then that map is surjective (our own). Every finite group satisfies this sentence by counting, so every pseudofinite group satisfies it too.
+
+**Paper or page:** [A note on pseudofinite groups of finite centraliser dimension](https://arxiv.org/abs/2106.05698v1). It says: “Let G ≡ ∏ᵢ∈I Gᵢ/U be a pseudofinite group with cd(G) = k.”
+
+**Sources:** none listed.
+
+### Jónsson cardinals forbid proper elementary submodels of the same size
+
+**Remember:** Requiring every countable-language algebra on κ to have a proper size-κ subalgebra ties algebra to large cardinals.
+
+*Rules out counterexamples.* Rank \#10135. MSC 03C55 (Set-theoretic model theory), 03E55. arXiv math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** An uncountable cardinal κ is a Jónsson cardinal if every algebra on κ with countably many finitary operations has a proper subalgebra of cardinality κ (equivalently, no Jónsson algebra exists on κ).
+
+**Problem.** Every measurable and every Rowbottom cardinal is Jónsson, while Erdős–Hajnal and Shelah showed many small cardinals like ℵ\_ω fail to be Jónsson in L, linking universal algebra to inner models.
+
+**How the definition helps.** Translating 'proper subalgebra of size κ' into Skolem functions on κ equates Jónsson cardinals directly to omitting a value on a size-κ subset for every function f : \[κ\]<sup>&lt;ω</sup> → κ (our own).
+
+**Wikipedia:** [Jónsson cardinal](https://en.wikipedia.org/wiki/J%C3%B3nsson_cardinal). It says: “An uncountable cardinal number κ is said to be Jónsson if for every function f:\[κ\]&lt;ω→κ there is a set H of order-type κ, such that for each n, f restricted to n-element subsets of H omits at least one value in κ.”
+
+**Sources:**
+
+- Jónsson, Algebras Whose Congruence Lattices Are Distributive (1967); Tryba (1984)
+
+### Coalgebras of the pebbling comonad characterize bounded tree-width
+
+**Remember:** Mapping each element to a consistent k-pebble play defines a tree decomposition, equating coalgebras to treewidth &lt; k.
+
+*Makes the theorem clean to state or prove.* Rank \#10160. MSC 03C13 (Model theory of finite structures), 18C15, 68Q19. arXiv cs.LO, math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The pebbling comonad sends a relational structure A to the structure ℙₖA of k-pebble plays on A. A play is a nonempty finite sequence of moves, each placing one of k pebbles on an element of A. A coalgebra is a homomorphism α : A → ℙₖA that gives each element a play ending at it, whose prefixes are the plays given to the earlier elements.
 
@@ -4676,135 +5530,65 @@
 - [Samson Abramsky, Luca Reggio, An invitation to game comonads, arXiv:2407.00606 (2024)](https://arxiv.org/abs/2407.00606v1)
 - [Yoàv Montacute, Nihil Shah, The Pebble-Relation Comonad in Finite Model Theory, Logical Methods in Computer Science 20(2) (2024), arXiv:2110.08196](https://arxiv.org/abs/2110.08196v6)
 
-### Beth definability for an infinitary logic gives Stone–Weierstrass
+### Admissible ordinals generalize recursion theory via Σ<sub>0</sub>-collection in L\_α
 
-**Remember:** Term Beth definability says an operation whose outputs are uniquely forced by its inputs under a theory is given by a term in those inputs wherever the theory holds.
+**Remember:** Defining α admissible by L\_α ⊧ KP makes α-finite sets act like finite sets, lifting computability to transfinite ordinals.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03C40 (Interpolation, preservation, definability), 08A65, 46E05. arXiv math.LO, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#7158. MSC 03D60 (Computability and recursion theory on ordinals, admissible sets, etc.), 03E45. arXiv math.LO. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A theory implicitly defines an operation if any two outputs that satisfy the theory for the same inputs coincide. Term Beth definability says that every implicitly defined operation is given by a term in its inputs wherever the theory holds.
+**Definition.** A limit ordinal α is admissible if Gödel's constructible level L\_α models Kripke–Platek set theory (equivalently L\_α satisfies Σ<sub>0</sub>-collection, so Σ<sub>1</sub> maps keep α-finite sets bounded below α).
 
-**Problem.** Let G be a family of continuous real functions on a compact Hausdorff space X that contains 1 and separates points. If G is closed under real scalar multiples, sums and maxima, then G is uniformly dense in the continuous real functions on X.
+**Problem.** Sacks–Simpson α-recursion theory lifts Post's problem, priority arguments, and Church–Kleene hyperarithmetic theory uniformly to every admissible ordinal α.
 
-**How the definition helps.** This theorem follows from term Beth definability for the equational logic of an infinitary variety Δ of algebras. In Δ, Beth definability means that every epimorphism is surjective. The paper’s algebraic Stone–Weierstrass theorem turns that surjectivity into uniform density of a separating function lattice, using its representation of these algebras (our own).
+**How the definition helps.** Σ<sub>0</sub>-collection replaces the finiteness axiom of ℕ by ensuring every α-recursive process over an α-finite domain finishes before stage α. The hard work is managing non-trivial projecta when α is not Σ<sub>2</sub>-admissible (our own).
 
-**Paper or page:** [Beth definability and the Stone-Weierstrass Theorem](https://arxiv.org/abs/2007.05281). It says: “We introduce an equational logic ⊨Δ associated with an infinitary variety Δ and show that the Stone-Weierstrass Theorem is a consequence of the Beth definability property of ⊨Δ, stating that every implicit definition can be made explicit.”
-
-**Sources:**
-
-- [Luca Reggio, Beth definability and the Stone-Weierstrass Theorem, arXiv:2007.05281 (2021)](https://arxiv.org/abs/2007.05281)
-
-### Defining pseudofinite groups by finite-group sentences makes definable injections surjective
-
-**Remember:** A pseudofinite group is an infinite group satisfying every first-order sentence that holds in all finite groups.
-
-*True by definition. Confidence: medium.* MSC 03C60 (Model-theoretic algebra), 20A15, 03C13. arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A group is pseudofinite if it is infinite and satisfies every first-order sentence that is true in all finite groups.
-
-**Problem.** In a pseudofinite group, every injective map from the group to itself that a formula defines, even with parameters, is surjective.
-
-**How the definition helps.** Fix a formula. One first-order sentence says that, for every choice of parameters, if the formula defines an injective self-map, then that map is surjective (our own). Every finite group satisfies this sentence by counting, so every pseudofinite group satisfies it too.
-
-**Paper or page:** [A note on pseudofinite groups of finite centraliser dimension](https://arxiv.org/abs/2106.05698v1). It says: “Let G ≡ ∏ᵢ∈I Gᵢ/U be a pseudofinite group with cd(G) = k.”
-
-**Sources:** none listed.
-
-### Bounded phase gives definable volumes
-
-**Remember:** For ℚ-rational f, ω on a closed real-ℚ-polynomial G ⊆ ℂⁿ, exp(−f)ω has bounded phase when on G, Im(f) is bounded, Re(f) is bounded below, and compact sets have compact f-preimages.
-
-*Makes the theorem clean to state or prove.* MSC 03C64 (Model theory of ordered structures; o-minimality), 14F40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** The integral of exp(−f)ω over G has bounded phase when, on G, f has bounded imaginary part, real part bounded below, and compact preimages of compact sets. Here G ⊆ ℂⁿ is closed, cut out by real polynomial conditions over ℚ and oriented on its smooth part. The forms f and ω are rational over ℚ and regular on G, and the degree of ω is the real dimension of G.
-
-**Problem.** With bounded phase, the real and imaginary parts of each such integral are, up to sign, volumes of compact sets. These sets are defined without extra real constants, using the ordered field operations, the exponential, and sine on \[0, 1\].
-
-**How the definition helps.** The imaginary part of f stays in a bounded interval, so the oscillation of exp(−f) needs sine and cosine only on that interval (our own). Angle addition reduces them to sine on \[0, 1\] (our own). The volume theorem then turns the real and imaginary parts into volumes of compact sets.
-
-**Wikipedia:** [Period (number theory)](https://en.wikipedia.org/wiki/Period_%28number_theory%29). It says: “Permitting the integrand Q to be the product of an algebraic function and the exponential of an algebraic function”
+**Wikipedia:** [Admissible ordinal](https://en.wikipedia.org/wiki/Admissible_ordinal). It says: “In set theory, an ordinal number α is an admissible ordinal if Lα is an admissible set (that is, a transitive model of Kripke–Platek set theory); in other words, α is admissible when α is a limit ordinal and Lα ⊧ Σ0-collection. ... Therefore, admissible ordinals seem to be the recursive analogue of regular cardinal numbers.”
 
 **Sources:**
 
-- [Commelin, Habegger and Huber, Exponential periods and o-minimality](https://aif.centre-mersenne.org/articles/10.5802/aif.3801/)
+- Sacks, Higher Recursion Theory (1990)
 
-### The geometric theory of natural numbers has only the standard model
+### Partial combinatory algebras abstract computability with just k and s
 
-**Remember:** The standard successor theory takes a sort N, 0, and an injective s omitting 0, plus the infinite disjunction axiom that every element equals sⁿ(0) for some n.
+**Remember:** Axiomatizing partial application with combinators k and s gives combinatory completeness and realizability without machines.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03C75 (Other infinitary logic), 03G30, 03C35. arXiv math.LO, math.CT. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#8865. MSC 03D75 (Abstract and axiomatic computability and recursion theory), 03F50, 03G30. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Encode in Richer Algebra.
 
-**Definition.** The standard successor theory has a sort N, a constant 0 and an injective successor s whose image omits 0. Its geometric covering axiom, an infinite disjunction over all natural numbers n, says that every element equals sⁿ(0) for some n.
+**Definition.** A partial combinatory algebra (PCA) is a set with a partial binary application and elements k, s satisfying kxy = x and sxy↓ with sxyz ≃ xz(yz).
 
-**Problem.** Set classifies the standard successor theory. Every Grothendieck topos therefore has a unique model up to isomorphism, its natural numbers object, and the theory has no proper consistent quotient.
+**Problem.** Every PCA supports λ-abstraction, a fixed-point recursion theorem, and a realizability topos modeling higher-order intuitionistic logic.
 
-**How the definition helps.** The covering axiom leaves no elements beyond the numerals. Injectivity, with 0 outside the image of s, keeps the numerals distinct, so every model is one point per numeral (our own). This model is preserved by inverse images and has only the identity endomorphism, so Set classifies the theory. Set has no proper subtopos except the degenerate one, so no proper quotient is consistent.
+**How the definition helps.** Encoding variable binding via k and s gives combinatory completeness in a few lines, unifying Kleene's first algebra, Scott's graph model, and oracle computability under one axiomatic roof. The hard work is constructing the realizability topos (tripos-to-topos) over an arbitrary PCA (our own).
 
-**nLab:** [geometric theory](https://ncatlab.org/nlab/show/geometric+theory). It says: “The classifying topos is Set. But due to the trivial subtopos lattice, theories classified by Set admit no consistent quotient theories; thus the geometric theory of natural numbers is complete!”
-
-**Sources:**
-
-- [Steven Vickers, Locales and Toposes as Spaces, in Handbook of Spatial Logics, Springer (2007) 429–496](https://doi.org/10.1007/978-1-4020-5587-4_8)
-
-### Fullness is exactly what Łoś's theorem needs in Boolean-valued models
-
-**Remember:** A Boolean-valued model is full if for every φ(x) with parameters, finitely many witnesses a₁, …, aₙ satisfy ‖φ(a₁)‖ ∨ ⋯ ∨ ‖φ(aₙ)‖ = ‖∃x φ(x)‖.
-
-*True by definition. Confidence: medium.* MSC 03C90 (Nonclassical models (Boolean-valued, sheaf, etc.)), 03E40. arXiv math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A Boolean-valued model is full if each existential value is attained by finitely many witnesses together. For every formula φ(x) with parameters, some a₁,…,aₙ satisfy ‖φ(a₁)‖ ∨ ⋯ ∨ ‖φ(aₙ)‖ = ‖∃x φ(x)‖.
-
-**Problem.** A Boolean-valued model satisfies Łoś's theorem exactly when it is full. This theorem says that, for each ultrafilter G on the Boolean algebra, the quotient by G satisfies φ(\[a\]) exactly when ‖φ(a)‖ is in G.
-
-**How the definition helps.** An ultrafilter that contains a finite join contains one of its terms, so it contains the value of a witness, and induction on formulas gives Łoś’s theorem (our own). Conversely, if no finite join suffices, the existential value and the complements of all instance values have the finite intersection property. An ultrafilter containing them contains ‖∃x φ(x)‖ but no instance value, so Łoś’s theorem fails for ∃x φ(x).
-
-**Paper or page:** [Boolean valued models, presheaves, and étalé spaces](https://arxiv.org/abs/2006.14852). It says: “We also give an exact topological characterization (the so called fullness property) of which boolean valued models satisfy Loś Theorem”
+**Wikipedia:** [Partial combinatory algebra](https://en.wikipedia.org/wiki/Partial_combinatory_algebra). It says: “In theoretical computer science and mathematical logic, specifically in realizability, a partial combinatory algebra (pca) is an algebraic structure which abstracts a model of computation. The definition of pcas uses an idea from combinatory logic. The realizability topos over a pca is a model of higher-order intuitionistic logic where informally every function is computable in the model of computation specified by the pca.”
 
 **Sources:**
 
-- [Moreno Pierobon and Matteo Viale, Boolean valued models, presheaves, and étalé spaces, arXiv:2006.14852 (2023)](https://arxiv.org/abs/2006.14852)
+- van Oosten, Realizability: An Introduction to its Categorical Side (2008)
 
-### Mixing supplies existential witnesses
+### Weihrauch reducibility calibrates the uniform computable strength of theorems
 
-**Remember:** A Boolean-valued model has mixing if for any elements aᵢ and pairwise disjoint nonzero Boolean values bᵢ, some element a satisfies bᵢ ≤ ‖a = aᵢ‖ for all i.
+**Remember:** Comparing multivalued problems by single-call computable wrappers measures the uniform strength of theorems.
 
-*Rules out counterexamples.* MSC 03C90 (Nonclassical models (Boolean-valued, sheaf, etc.)), 06E10. arXiv math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10675. MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03D78, 03F35. arXiv math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
 
-**Definition.** A Boolean-valued model has mixing if elements can be glued along disjoint Boolean values. For every family of elements aᵢ and pairwise disjoint nonzero values bᵢ, some element a has bᵢ ≤ ‖a = aᵢ‖ for every i.
+**Definition.** A multivalued problem f on represented spaces Weihrauch-reduces to g if computable maps H and K transform any input name x for f into an input K(x) for g and turn any solution y of g(K(x)) into a solution H(x, y) of f(x).
 
-**Problem.** In a Boolean-valued model with mixing, every existential truth value equals the value given by some single witness.
+**Problem.** Weihrauch degrees refine reverse mathematics by separating theorems (like Weak König's Lemma and Intermediate Value Theorem) by uniform single-use computable power.
 
-**How the definition helps.** Split the existential value into maximal disjoint nonzero pieces, each below the value of some witness, and glue those witnesses by mixing (our own). The glued element attains the whole existential value. Without mixing, a predicate on two distinct elements can take complementary nonzero values, and neither attains their join.
+**How the definition helps.** Allowing exactly one call to the oracle problem g prevents hidden iterations, sharply distinguishing parallel versus sequential computational resources across analysis. The hard work is building diagonal separating inputs in represented spaces for each non-reduction (our own).
 
-**Paper or page:** [Boolean valued models, presheaves, and étalé spaces](https://arxiv.org/abs/2006.14852v5). It says: “Assume that ℳ satisfies the κ-mixing property for some κ ≥ min {\|𝖡\|, \|M\|}. Then ℳ is full.”
-
-**Sources:**
-
-- [Boolean valued models, presheaves, and étalé spaces](https://arxiv.org/abs/2006.14852v5)
-
-### Effective discontinuity gives the Weihrauch lattice a weakest discontinuous problem
-
-**Remember:** A problem is effectively discontinuous if a continuous map turns each Baire-space solver code p into a valid input where the universal evaluator diverges or gives no allowed output.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03D78. arXiv math.LO. Level 4: research. Mechanism: Certify by Explicit Witness.
-
-**Definition.** A problem is effectively discontinuous if a continuous function turns each code p of a candidate solver into a valid input name on which that solver fails. Codes are read by a fixed universal evaluator for partial continuous functions on Baire space, and failure means divergence or no allowed output. The discontinuity problem asks, for each code p, for a sequence that differs from the value of the universal evaluator at p (our own).
-
-**Problem.** Under continuous Weihrauch reducibility, the discontinuity problem reduces to a problem exactly when that problem is effectively discontinuous. In ZF with dependent choice and determinacy, the discontinuity problem is therefore the weakest discontinuous problem.
-
-**How the definition helps.** The paper’s reduction theorem shows that a continuous Weihrauch reduction from the discontinuity problem is the same as such a counterexample function (our own reading). Its game determinacy theorem gives such a function for every discontinuous problem under the stated axioms, so the discontinuity problem is the weakest.
-
-**Paper or page:** [The Discontinuity Problem](https://arxiv.org/abs/2012.02143). It says: “We introduce the discontinuity problem, and we show that it is reducible exactly to the effectively discontinuous problems, defined in a suitable way.”
+**Wikipedia:** [Weihrauch reducibility](https://en.wikipedia.org/wiki/Weihrauch_reducibility). It says: “In computable analysis, Weihrauch reducibility is a notion of reducibility between multi-valued functions on represented spaces that roughly captures the uniform computational strength of computational problems.”
 
 **Sources:**
 
-- [Vasco Brattka, The Discontinuity Problem, Journal of Symbolic Logic 88(3) (2023) 1191–1212, arXiv:2012.02143](https://arxiv.org/abs/2012.02143)
+- Brattka &amp; Gherardi, Weihrauch degrees, omniscience principles and weak computability (2011)
 
 ### Church's thesis as an axiom gives synthetic proofs of Tennenbaum's theorem
 
-**Remember:** Church's thesis states that every function ℕ → ℕ is represented by an arithmetic formula that PA proves holds at each input numeral exclusively for the numeral of its output.
+**Remember:** Assuming every function ℕ → ℕ is representable in PA yields Tennenbaum's noncomputability theorem synthetically.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D75 (Abstract and axiomatic computability and recursion theory), 03B38, 03C62. arXiv math.LO. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12789. MSC 03D75 (Abstract and axiomatic computability and recursion theory), 03B38, 03C62. arXiv math.LO. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Church’s thesis, in the form used here, says that every function from ℕ to ℕ has a representing arithmetic formula. For each input numeral, Peano arithmetic proves that the formula holds of exactly the numeral for its output.
 
@@ -4818,189 +5602,65 @@
 
 - [Marc Hermes and Dominik Kirst, An Analysis of Tennenbaum's Theorem in Constructive Type Theory, Logical Methods in Computer Science 20(1) (2024), arXiv:2302.14699](https://arxiv.org/abs/2302.14699)
 
-### The relativized notion of computable type is the better behaved one
+### Possible cofinalities (pcf) unlock ZFC bounds on singular cardinal powers
 
-**Remember:** Compact metrizable X has strong computable type if for any Hilbert-cube copy K, an oracle A able to enumerate K's finite rational open covers can enumerate basic open balls meeting K.
+**Remember:** Collecting cofinalities of reduced products ∏a/D over regular cardinals yields Shelah's ZFC bound ℵ\_ω<sup>ℵ<sub>0</sub></sup> &lt; ℵ<sub>ω<sub>4</sub></sub>.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D78 (Computation over the reals, computable analysis), 54C56. arXiv math.LO, math.GN. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#1618. MSC 03E04 (Ordered sets and their cofinalities; pcf theory), 03E10. arXiv math.LO. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A compact metrizable space X has strong computable type if the following holds for every copy K of X in the Hilbert cube and every oracle A. If A can enumerate the finite rational open covers of K, then A can enumerate the basic open balls that meet K.
+**Definition.** For a progressive set a of regular cardinals (\|a\| &lt; min(a)), pcf(a) is the set of cofinalities of all ultraproducts ∏a / D over ultrafilters D on a.
 
-**Problem.** Let X be a compact metrizable space whose Čech cohomology in degree n is nonzero. If no proper compact subset of X has this property, then X has strong computable type.
+**Problem.** Shelah's pcf theory proves deep ZFC theorems on singular cardinal arithmetic, notably that if ℵ\_ω is a strong limit then 2<sup>ℵ\_ω</sup> &lt; ℵ<sub>ω<sub>4</sub></sub>.
 
-**How the definition helps.** Because the condition holds relative to every oracle, it depends only on topology, and the paper gives a topological criterion through a Σ⁰₂ invariant (our own account). A space with the invariant whose proper compact subsets lack it has strong computable type. The paper applies this to nonzero Čech cohomology in degree n.
+**How the definition helps.** Replacing exact cardinal exponentiation (which forcing bends wildly) with cofinalities of reduced products exposes rigid ZFC order structure (generators and scales) that traps 2<sup>ℵ\_ω</sup>. The hard work is constructing pcf generators and bounding \|pcf(a)\| (our own).
 
-**Paper or page:** [Strong computable type](https://arxiv.org/abs/2210.08309). It says: “We argue that the stronger, relativized version of computable type, is better behaved and prone to topological analysis. We obtain characterizations of strong computable type, related to the descriptive complexity of topological invariants, as well as purely topological criteria.”
-
-**Sources:**
-
-- [Djamel Eddine Amir and Mathieu Hoyrup, Strong computable type, arXiv:2210.08309 (2023)](https://arxiv.org/abs/2210.08309)
-
-### The elementary substructure test makes stationary families survive restriction
-
-**Remember:** A family S of countable subsets of X is stationary if every countable-language structure on X has an elementary substructure with universe in S.
-
-*True by definition. Confidence: medium.* MSC 03E05 (Other combinatorial set theory). arXiv math.LO. Level 4: research. Mechanism: Test Against Probes.
-
-**Definition.** A family S of countable subsets of X is stationary if every structure on X in a countable language has an elementary substructure whose universe lies in S.
-
-**Problem.** Let S be a stationary family of countable subsets of X, and let Y be an uncountable subset of X. Then the infinite sets x ∩ Y, for x in S, form a stationary family on Y.
-
-**How the definition helps.** Extend a structure on Y to one on X with a predicate for Y and constants for infinitely many points of Y (our own). Stationarity gives an elementary substructure with universe x ∈ S, and relativizing quantifiers to Y shows that x ∩ Y is elementary in the original. The constants make x ∩ Y infinite.
-
-**Wikipedia:** [Stationary set](https://en.wikipedia.org/wiki/Stationary_set). It says: “for any such structure M there is an elementary substructure of M that belongs to S”
-
-**Sources:** none listed.
-
-### By construction, X cannot be mapped onto its Lindenbaum number
-
-**Remember:** The Lindenbaum number ℵ\*(X) of a set X consists of 0 and every ordinal onto which X maps surjectively.
-
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** For a set X, its Lindenbaum number ℵ\*(X) consists of 0 and every ordinal onto which X maps surjectively (our own convention).
-
-**Problem.** Without the axiom of choice, there is no surjection from X onto ℵ\*(X). So ℵ\*(X) is a well-ordered set that is not a quotient of X.
-
-**How the definition helps.** This collection is an ordinal because every smaller positive ordinal is a quotient of every larger ordinal (our own). A surjection from X onto ℵ\*(X) would therefore put ℵ\*(X) inside itself, which no ordinal permits.
-
-**nLab:** [Lindenbaum number](https://ncatlab.org/nlab/show/Lindenbaum+number). It says: “By construction, if there were a surjection function X → ℵ\*(X), then ℵ\*(X) would be order isomorphic to one of its own elements, and hence to a proper initial segment of itself, which is impossible.”
+**Wikipedia:** [Pcf theory](https://en.wikipedia.org/wiki/Pcf_theory). It says: “Pcf theory is the name of a mathematical theory, introduced by Saharon Shelah (1978), that deals with the cofinality of the ultraproducts of ordered sets. It gives strong upper bounds on the cardinalities of power sets of singular cardinals, among other applications. The abbreviation "pcf" stands for "possible cofinalities".”
 
 **Sources:**
 
-- [A. Karagila, Embedding Posets Into Cardinals With DCκ, arXiv:1212.4396v1 (2012), where the name appears](https://arxiv.org/abs/1212.4396v1)
+- Shelah, Cardinal Arithmetic (1994)
 
-### Defining the surjection order by subquotients needs no empty-set exception
+### Solovay's symmetric Lévy collapse makes every set of reals measurable
 
-**Remember:** B is a subquotient of A, written \|B\| ≤\* \|A\|, when some set maps onto B and injects into A.
+**Remember:** Ordinal-real definable sets after collapsing an inaccessible yield a ZF+DC model where all real sets are measurable.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03F65. arXiv math.LO. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#3669. MSC 03E35 (Consistency and independence results), 03E40, 03E25. arXiv math.LO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** B is a subquotient of A, written \|B\| ≤\* \|A\|, when some set B′ maps onto B and injects into A. The classical definition asks instead for a surjection A → B, or for B to be empty.
+**Definition.** The Solovay model is the inner model HOD(ℝ)<sup>V\[G\]</sup> obtained after Lévy-collapsing an inaccessible cardinal κ to ω<sub>1</sub>, keeping only sets hereditarily definable from ordinals and reals.
 
-**Problem.** Constructively, \|B\| ≤ \|A\| implies \|B\| ≤\* \|A\|, with no separate case for the empty set. Here \|B\| ≤ \|A\| means that there is an injection B → A.
+**Problem.** Solovay proved that if ZFC + an inaccessible cardinal is consistent, then ZF + Dependent Choice is consistent with every subset of ℝ being Lebesgue measurable, having the Baire property, and having the perfect set property.
 
-**How the definition helps.** Take B′ = B and use the identity map onto B together with the given injection into A (our own). The same witnesses work when B is empty.
+**How the definition helps.** Homogeneity of the Lévy collapse means every real parameter sees only a small intermediate collapse, so every set of reals in the symmetric submodel is coded by a Borel set modulo a single random real. The hard work is factoring the collapse cleanly at every real and applying random-real absoluteness (our own).
 
-**nLab:** [surjection](https://ncatlab.org/nlab/show/surjection). It says: “To make this definition less piecemeal and more constructive, one can define \|B\| ≤\* \|A\| to mean B is a subquotient of A, in other words one has a surjection B′ → B and an injection B′ → A.”
-
-**Sources:** none listed.
-
-### Plump ordinals make x ≤ y &lt; z imply x &lt; z constructively
-
-**Remember:** An ordinal is plump if all its members are plump and it contains every plump ordinal C ≤ B for any member B.
-
-*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers), 03F65. arXiv math.LO. Level 4: research. Mechanism: Close Under Key Operations.
-
-**Definition.** Plump ordinals are defined recursively. An ordinal A is plump if every member B &lt; A is plump and the following holds. Every plump ordinal C with C ≤ B for some B &lt; A is itself a member, C &lt; A.
-
-**Problem.** Without excluded middle, plump ordinals satisfy the law that x ≤ y &lt; z implies x &lt; z. If this law held for all constructive ordinals, excluded middle would follow.
-
-**How the definition helps.** The second clause is the law itself, for plump x. For arbitrary ordinals, take y = 1, z = 2 and x = {0 ∣ P} for a proposition P (our own). Then x ≤ 1, but x &lt; 2 forces x = 0 or x = 1, which decides P (our own).
-
-**nLab:** [plump ordinal](https://ncatlab.org/nlab/show/plump+ordinal). It says: “However, Paul Taylor (Taylor) realized that this last property can be recovered by essentially "restricting to the subclass of ordinals z for which it holds hereditarily". These are the plump ordinals.”
+**Wikipedia:** [Solovay model](https://en.wikipedia.org/wiki/Solovay_model). It says: “In the mathematical field of set theory, the Solovay model is a model constructed by Robert M. Solovay in which all of the axioms of Zermelo–Fraenkel set theory (ZF) hold, exclusive of the axiom of choice, but in which all sets of real numbers are Lebesgue measurable. The construction relies on the existence of an inaccessible cardinal.”
 
 **Sources:**
 
-- [Paul Taylor, Intuitionistic Sets and Ordinals, Journal of Symbolic Logic 61 (1996) 705–744](http://www.paultaylor.eu/ordinals/)
+- Solovay, A model of set-theory in which every set of reals is Lebesgue measurable (1970)
 
-### The compact-space definition makes universally Baire sets closed under continuous preimages
+### Jensen's square principle captures incompactness via coherent small clubs
 
-**Remember:** A subset of Baire space is universally Baire if its preimage under every continuous map from a compact Hausdorff space has the Baire property.
+**Remember:** A coherent sequence of short clubs on limit ordinals below κ<sup>+</sup> blocks stationary reflection and builds κ<sup>+-Aronszajn</sup> trees.
 
-*True by definition.* MSC 03E15 (Descriptive set theory). arXiv math.LO. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#8067. MSC 03E65 (Other set-theoretic hypotheses and axioms), 03E45. arXiv math.LO. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A subset A of Baire space is universally Baire if every continuous preimage of it in a compact Hausdorff space has the Baire property. That is, for each compact Hausdorff K and continuous f from K to Baire space, f⁻¹(A) differs from an open set by a meager set.
+**Definition.** The square principle □\_κ asserts a sequence ⟨C\_α : α &lt; κ<sup>+</sup> limit⟩ where each C\_α is club in α of order type ≤ κ and coheres on limit points: β ∈ lim(C\_α) implies C\_β = C\_α ∩ β.
 
-**Problem.** Let g be a continuous map from Baire space to itself, and let A be universally Baire. Then the preimage of A under g is universally Baire.
+**Problem.** □\_κ holds for every infinite cardinal κ in L, yields special κ<sup>+-Aronszajn</sup> trees and non-reflecting stationary sets, and fails above a supercompact cardinal.
 
-**How the definition helps.** If f tests g⁻¹(A), then g ∘ f tests A, and f⁻¹(g⁻¹(A)) = (g ∘ f)⁻¹(A) has the Baire property (our own). The Feng–Magidor–Woodin theorem shows that this definition agrees with the tree formulation.
+**How the definition helps.** Coherence lets local constructions along C\_α glue cleanly at limits without ever threading into a club of full length κ<sup>+</sup>, turning fine structure into a modular combinatorial engine. The hard work is proving □\_κ in L via Jensen's fine structure and refuting it from large cardinals (our own).
 
-**Wikipedia:** [Universally Baire set](https://en.wikipedia.org/wiki/Universally_Baire_set). It says: “the preimage of A under f has the property of Baire in Ω.”
-
-**Sources:**
-
-- [Qi Feng, Menachem Magidor, and W. Hugh Woodin, Universally Baire Sets of Reals (1992)](https://doi.org/10.1007/978-1-4613-9754-0_15)
-
-### The increasing-union definition makes actions of locally finite groups hyperfinite
-
-**Remember:** A Borel equivalence relation is hyperfinite if it is an increasing union of Borel equivalence relations with finite classes.
-
-*True by definition.* MSC 03E15 (Descriptive set theory), 37A20. arXiv math.LO, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
-
-**Definition.** A Borel equivalence relation is hyperfinite if it is the union of an increasing sequence of Borel equivalence relations with finite classes.
-
-**Problem.** A countable group is locally finite if each of its finitely generated subgroups is finite. The orbit relation of every Borel action of a countable locally finite group on a standard Borel space is hyperfinite.
-
-**How the definition helps.** Enumerate G and let Fₙ be the finite subgroup generated by the first n elements (our own). Each Fₙ has a Borel orbit relation with finite classes. These relations increase and their union is the orbit relation of G.
-
-**Wikipedia:** [Hyperfinite equivalence relation](https://en.wikipedia.org/wiki/Hyperfinite_equivalence_relation). It says: “a filtration of the orbit equivalence relation of the action of G on X into finite Borel equivalence relations”
+**Wikipedia:** [Square principle](https://en.wikipedia.org/wiki/Square_principle). It says: “In mathematical set theory, a square principle is a combinatorial principle asserting the existence of a cohering sequence of short closed unbounded (club) sets so that no one (long) club set coheres with them all. As such they may be viewed as a kind of incompactness phenomenon. They were introduced by Ronald Jensen in his analysis of the fine structure of the constructible universe L.”
 
 **Sources:**
 
-- [Randall Dougherty, Steve Jackson, and Alexander S. Kechris, The structure of hyperfinite Borel equivalence relations (1994)](https://doi.org/10.1090/S0002-9947-1994-1149121-0)
-
-### The increasing-union definition makes every subrelation of a hyperfinite relation hyperfinite
-
-**Remember:** A Borel equivalence relation is hyperfinite if it is the union of an increasing sequence of Borel equivalence relations with finite classes.
-
-*True by definition.* MSC 03E15 (Descriptive set theory), 37A20. arXiv math.LO, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
-
-**Definition.** A Borel equivalence relation is hyperfinite if it is the union of an increasing sequence of Borel equivalence relations with finite classes.
-
-**Problem.** Let E be a hyperfinite Borel equivalence relation, and let F be a Borel equivalence relation contained in E. Then F is hyperfinite.
-
-**How the definition helps.** Write E as the increasing union of finite-class Borel equivalence relations Eₙ (our own). The intersections F ∩ Eₙ are Borel equivalence relations with finite classes. They increase and their union is F.
-
-**Wikipedia:** [Hyperfinite equivalence relation](https://en.wikipedia.org/wiki/Hyperfinite_equivalence_relation). It says: “A subequivalence relation of a hyperfinite equivalence relation is hyperfinite.”
-
-**Sources:**
-
-- [Randall Dougherty, Steve Jackson, and Alexander S. Kechris, The structure of hyperfinite Borel equivalence relations (1994)](https://doi.org/10.1090/S0002-9947-1994-1149121-0)
-
-### Tree pairs make the interpretation of a universally Baire set well defined
-
-**Remember:** A set of reals is universally Baire if for every forcing order, a tree pair projecting to it and its complement stays complementary in every extension.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E15 (Descriptive set theory), 03E40. arXiv math.LO. Level 4: research. Mechanism: Certify by Explicit Witness.
-
-**Definition.** A tree pair for a set A of reals is a pair of trees whose projections are A and the complement of A. A tree projects to the first coordinates of its infinite branches. The set A is universally Baire if, for every forcing order, some tree pair for A stays complementary in every extension by that order.
-
-**Problem.** Take two tree pairs for the same universally Baire set A. In any forcing extension where both pairs stay complementary, the two first trees project to the same set.
-
-**How the definition helps.** Combine the first tree of one pair with the second tree of the other along their real coordinate. The combined tree has no branch in the ground model, because the two projections are disjoint there (our own). Its ground-model rank function excludes branches in the extension, so the first projection of one pair stays disjoint from the second projection of the other. Complementarity turns this into one inclusion between the first projections, and exchanging the pairs gives the other inclusion.
-
-**Paper or page:** [Uniformization and Internal Absoluteness](https://arxiv.org/abs/2108.09688v4). It says: “A set of reals A is universally Baire if and only if for every ordinal λ”
-
-**Sources:**
-
-- [Qi Feng, Menachem Magidor, and W. Hugh Woodin, Universally Baire Sets of Reals (1992)](https://doi.org/10.1007/978-1-4613-9754-0_15)
-- [Sandra Müller and Philipp Schlicht, Uniformization and Internal Absoluteness (arXiv 2022)](https://arxiv.org/abs/2108.09688v4)
-
-### A choice principle weak enough to survive in every Grothendieck topos
-
-**Remember:** The axiom WISC says every set X has a set of surjections onto X such that every surjection onto X factors over X through one in the set.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E25 (Axiom of choice and related propositions), 03F65, 03G30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Relax Rigid Exactness.
-
-**Definition.** The axiom WISC (weakly initial set of covers) says that every set X has a set C of surjections onto X with the following property. Every surjection onto X is refined by a member of C. A surjection refines another if it factors through the other over X.
-
-**Problem.** Under WISC, the category of anafunctors between two small categories is essentially small, that is, equivalent to a small category. Every Grothendieck topos and every realizability topos inherits WISC from its base, so the result holds inside them too.
-
-**How the definition helps.** WISC gives a set of covers of the object set that is enough to represent every anafunctor up to isomorphism (our own). Here an anafunctor is a functor defined on a cover of the object set of its source category. The functor data on each cover form a set (our own). Van den Berg’s inheritance theorem gives WISC inside the stated toposes.
-
-**nLab:** [WISC](https://ncatlab.org/nlab/show/WISC). It says: “any Grothendieck topos or realizability topos inherits WISC from its base topos of sets (even if the latter is constructive or even predicative); see van den Berg.”
-
-**Sources:**
-
-- [B. van den Berg, Predicative toposes, 2012, arXiv:1207.0959](https://arxiv.org/abs/1207.0959)
-- [B. van den Berg, I. Moerdijk, The axiom of multiple choice and models for constructive set theory, 2012, arXiv:1204.4045](https://arxiv.org/abs/1204.4045)
+- Jensen, The fine structure of the constructible hierarchy (1972)
 
 ### Mathias's criterion makes infinite subsequences of Prikry sequences generic
 
-**Remember:** An increasing ω-sequence cofinal in κ is Prikry generic over M if every set in M's normal measure U on κ contains all but finitely many terms.
+**Remember:** Being eventually inside every set of a normal measure characterizes Prikry genericity and passes to subsequences.
 
-*True by definition. Confidence: medium.* MSC 03E40 (Other aspects of forcing and Boolean-valued models), 03E55. arXiv math.LO. Level 4: research. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#11552. MSC 03E40 (Other aspects of forcing and Boolean-valued models), 03E55. arXiv math.LO. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let M be a ground model with a normal measure U on a cardinal κ. An increasing ω-sequence cofinal in κ is Prikry generic over M if it lies eventually in every member of U. That is, each member of U contains all but finitely many terms of the sequence.
 
@@ -5014,47 +5674,29 @@
 
 - [A. R. D. Mathias, On sequences generic in the sense of Prikry (1973)](https://doi.org/10.1017/S1446788700028755)
 
-### The function definition of Woodin cardinals puts measurable cardinals in every club
+### Compact preimages make universally Baire sets closed under continuous pullback
 
-**Remember:** A cardinal δ is Woodin if for every f : δ → δ, some κ &lt; δ closed under f is critical for an elementary j : V → M with transitive M containing every set of rank below j(f)(κ).
+**Remember:** Requiring Baire property in every compact Hausdorff preimage makes universal Baireness survive continuous pullbacks.
 
-*True by definition.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#11814. MSC 03E15 (Descriptive set theory). arXiv math.LO. Level 4: research. Mechanism: Close Under Key Operations.
 
-**Definition.** A cardinal δ is Woodin if, for every function f : δ → δ, some κ &lt; δ has two properties. First, κ is closed under f, that is, f(α) &lt; κ for every α &lt; κ. Second, κ is the critical point of an elementary embedding j : V → M, where M is transitive and contains every set of rank below j(f)(κ).
+**Definition.** A subset A of Baire space is universally Baire if every continuous preimage of it in a compact Hausdorff space has the Baire property. That is, for each compact Hausdorff K and continuous f from K to Baire space, f⁻¹(A) differs from an open set by a meager set.
 
-**Problem.** Let δ be a Woodin cardinal and C a club in δ, a closed unbounded subset that contains each of its limit points below δ. Then C contains a measurable cardinal.
+**Problem.** Let g be a continuous map from Baire space to itself, and let A be universally Baire. Then the preimage of A under g is universally Baire.
 
-**How the definition helps.** Let f send each β &lt; δ to the least point of C above β (our own). A κ closed under f is a limit of points of C, so κ ∈ C, and a critical point is measurable.
+**How the definition helps.** If f tests g⁻¹(A), then g ∘ f tests A, and f⁻¹(g⁻¹(A)) = (g ∘ f)⁻¹(A) has the Baire property (our own). The Feng–Magidor–Woodin theorem shows that this definition agrees with the tree formulation.
 
-**Wikipedia:** [Woodin cardinal](https://en.wikipedia.org/wiki/Woodin_cardinal). It says: “preceded by a stationary set of measurable cardinals”
-
-**Sources:**
-
-- [Akihiro Kanamori, The Higher Infinite (2003)](https://doi.org/10.1007/978-3-540-88867-3)
-
-### The indiscernibles definition lets Ramsey cardinals handle fewer than κ colors
-
-**Remember:** An uncountable cardinal κ is Ramsey if every structure on κ in a language with fewer than κ symbols has κ order indiscernibles.
-
-*True by definition. Confidence: medium.* MSC 03E55 (Large cardinals), 03E02. arXiv math.LO. Level 4: research. Mechanism: Test Against Probes.
-
-**Definition.** An uncountable cardinal κ is Ramsey if every structure on κ in a language with fewer than κ symbols has a set of κ order indiscernibles. A set of elements is order indiscernible if all its increasing tuples of equal length satisfy the same parameter-free formulas.
-
-**Problem.** Let κ be a Ramsey cardinal, and color the finite subsets of κ with fewer than κ colors. Then some set H of size κ is homogeneous: all subsets of H of the same finite size have the same color.
-
-**How the definition helps.** Give each positive arity and color a relation that holds of the increasing tuples whose set has that color (our own). There are fewer than κ such relations, and indiscernibility makes each one constant on increasing tuples, which is homogeneity.
-
-**Paper or page:** [Large cardinal ideals](https://arxiv.org/abs/2102.09591v1). It says: “Every structure 𝒜 in a language of size less than κ”
+**Wikipedia:** [Universally Baire set](https://en.wikipedia.org/wiki/Universally_Baire_set). It says: “the preimage of A under f has the property of Baire in Ω.”
 
 **Sources:**
 
-- [Brent Cody, Large cardinal ideals (arXiv 2021)](https://arxiv.org/abs/2102.09591v1)
+- [Qi Feng, Menachem Magidor, and W. Hugh Woodin, Universally Baire Sets of Reals (1992)](https://doi.org/10.1007/978-1-4613-9754-0_15)
 
-### Martin's Maximum fixes the size of the continuum at ℵ₂, which Martin's axiom leaves open
+### Martin's Maximum fixes the continuum at ℵ₂
 
-**Remember:** Martin's Maximum states that any ℵ₁ dense sets in a poset preserving stationary subsets of ω₁ are met by a filter.
+**Remember:** Requiring generic filters for all stationary-preserving posets over ℵ₁ dense sets pushes the continuum to ℵ₂.
 
-*Makes the theorem clean to state or prove.* MSC 03E57 (Generic absoluteness and forcing axioms), 03E50, 03E35. arXiv math.LO. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#12246. MSC 03E57 (Generic absoluteness and forcing axioms), 03E50, 03E35. arXiv math.LO. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let P be a partially ordered set. A subset D is dense if every element of P has an element of D below it. A filter is a nonempty upward-closed subset in which any two elements have a common lower bound. Martin's axiom for ℵ₁ says: if P has no uncountable set of elements, no two with a common lower bound, then for any ℵ₁ dense sets some filter meets them all. Martin's Maximum says the same for every P that preserves stationary sets: subsets of ω₁ that meet every closed unbounded subset, and that must keep this property after forcing with P. For every other P the statement fails, hence the name.
 
@@ -5069,29 +5711,29 @@
 - [M. Foreman, M. Magidor and S. Shelah, Martin's maximum, saturated ideals, and non-regular ultrafilters. Part I, Ann. of Math. 127 (1988), 1–47](https://doi.org/10.2307/1971415)
 - [D. Asperó and R. Schindler, Martin's Maximum⁺⁺ implies Woodin's axiom (∗), Ann. of Math. 193 (2021), 793–835](https://doi.org/10.4007/annals.2021.193.3.3)
 
-### Strong extensionality makes simulations unique
+### Woodin cardinals put measurable cardinals in every club
 
-**Remember:** A relation ≺ is strongly extensional if every bisimulation matching ≺-predecessors relates only equal elements.
+**Remember:** Finding for every f: δ → δ a κ &lt; δ closed under f with a j(f)(κ)-strong embedding puts measurables in every club.
 
-*True by definition. Confidence: medium.* MSC 03E65 (Other set-theoretic hypotheses and axioms), 03E20. arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#12561. MSC 03E55 (Large cardinals). arXiv math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
 
-**Definition.** A bisimulation for a relation ≺ on a set T is a relation R on T that matches ≺-predecessors. That is, if x R y, every predecessor of x is R-related to some predecessor of y, and conversely. The relation ≺ is strongly extensional if every bisimulation relates only equal elements.
+**Definition.** A cardinal δ is Woodin if, for every function f : δ → δ, some κ &lt; δ has two properties. First, κ is closed under f, that is, f(α) &lt; κ for every α &lt; κ. Second, κ is the critical point of an elementary embedding j : V → M, where M is transitive and contains every set of rank below j(f)(κ).
 
-**Problem.** A relation ≺ on T is strongly extensional exactly when any two simulations from any S into T are equal. A simulation is a map that preserves ≺ and sends the ≺-predecessors of x onto the ≺-predecessors of its image.
+**Problem.** Let δ be a Woodin cardinal and C a club in δ, a closed unbounded subset that contains each of its limit points below δ. Then C contains a measurable cardinal.
 
-**How the definition helps.** For simulations f and g, the pairs (f(s), g(s)) form a bisimulation, since both maps send predecessors onto predecessors, so f = g (our own). Conversely, the two projections of any bisimulation, with the coordinatewise predecessor relation, are simulations, and uniqueness makes them equal (our own).
+**How the definition helps.** Let f send each β &lt; δ to the least point of C above β (our own). A κ closed under f is a limit of points of C, so κ ∈ C, and a critical point is measurable.
 
-**nLab:** [extensional relation](https://ncatlab.org/nlab/show/extensional+relation). It says: “Note that there is at most one simulation from S to T; in fact, strong extensionality for T is equivalent to saying that any two simulations S ⇉ T are equal.”
+**Wikipedia:** [Woodin cardinal](https://en.wikipedia.org/wiki/Woodin_cardinal). It says: “preceded by a stationary set of measurable cardinals”
 
 **Sources:**
 
-- [P. Aczel, Non-Well-Founded Sets, CSLI Lecture Notes 14 (1988), Chapter 4](https://web.archive.org/web/20161020002632/https://standish.stanford.edu/pdf/00000056.pdf)
+- [Akihiro Kanamori, The Higher Infinite (2003)](https://doi.org/10.1007/978-3-540-88867-3)
 
 ### Zadeh's fuzzy extension of a map commutes with taking iterates
 
-**Remember:** The Zadeh extension of a map f sends a fuzzy set u to the fuzzy set whose value at y is the supremum of u over f⁻¹(y), or 0 if empty.
+**Remember:** Defining the fuzzy image by supremum over fibers makes Zadeh's extension functorial under map iteration.
 
-*True by definition.* MSC 03E72 (Theory of fuzzy sets, etc.), 37B02. arXiv math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12932. MSC 03E72 (Theory of fuzzy sets, etc.), 37B02. arXiv math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A fuzzy set on a space gives each point a membership value in \[0, 1\]. The Zadeh extension of a map f sends a fuzzy set u to a new fuzzy set. Its value at y is the supremum of u over the preimage of y under f, or zero if that preimage is empty.
 
@@ -5105,11 +5747,29 @@
 
 - [Antoni López-Martínez, Topological dynamics for the endograph metric II: Extremely radical properties, arXiv:2510.19337 (2025)](https://arxiv.org/abs/2510.19337v1)
 
+### The Feferman–Schütte ordinal Γ<sub>0</sub> pinpoints the exact limit of predicativity
+
+**Remember:** The least fixed point of the Veblen hierarchy Γ<sub>0</sub> marks the exact proof-theoretic ordinal of predicative analysis and ATR<sub>0</sub>.
+
+*Makes the theorem clean to state or prove.* Rank \#8092. MSC 03F35 (Second- and higher-order arithmetic and fragments), 03F15. arXiv math.LO. Level 4: research. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The Feferman–Schütte ordinal Γ<sub>0</sub> is the least nonzero ordinal closed under the binary Veblen function φ(α, β), equivalently the first ordinal not reachable from below by iterating Veblen fixed points.
+
+**Problem.** Feferman and Schütte independently proved that Γ<sub>0</sub> is the supremum of all ordinals provably well-ordered in predicative ramified analysis (and is the proof-theoretic ordinal of ATR<sub>0</sub>).
+
+**How the definition helps.** Predicative definitions can only iterate ramified comprehension along ordinals already proven well-founded, closing off autonomously right at the first ordinal closed under Veblen iteration. The hard work is matching autonomous progressions of ramified theories against cut elimination up to Γ<sub>0</sub> (our own).
+
+**Wikipedia:** [Feferman–Schütte ordinal](https://en.wikipedia.org/wiki/Feferman%E2%80%93Sch%C3%BCtte_ordinal). It says: “In mathematics, the Feferman–Schütte ordinal (Γ0) is a large countable ordinal. It is the proof-theoretic ordinal of several mathematical theories, such as arithmetical transfinite recursion.”
+
+**Sources:**
+
+- Feferman, Systems of predicative analysis (1964)
+
 ### With display logic, one theorem gives cut elimination for many logics
 
-**Remember:** A sequent calculus has the display property if reversible structural rules can isolate any substructure as one entire side of a sequent.
+**Remember:** Reversible structural rules isolating any substructure as a full side let Belnap's theorem eliminate cut uniformly.
 
-*Makes the theorem clean to state or prove.* MSC 03F05 (Cut-elimination and normal-form theorems), 03F52. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11232. MSC 03F05 (Cut-elimination and normal-form theorems), 03F52. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A sequent calculus has the display property if reversible structural rules can isolate any substructure as an entire side of a sequent. A display calculus has structural connectives and rules with this property.
 
@@ -5123,29 +5783,11 @@
 
 - [N. D. Belnap, Display logic, Journal of Philosophical Logic 11 (1982) 375–417](https://doi.org/10.1007/BF00284976)
 
-### Focused proofs give each Tamari order sequent exactly one derivation
+### Proof nets forget rule order in linear logic and keep only links
 
-**Remember:** A focused Tamari derivation splits a leftmost product whenever possible, splits a right product only if its left premise starts with an atom, and restricts identity to atoms.
+**Remember:** Representing linear proofs as graphs of formula trees and axiom links quotients out irrelevant rule permutations.
 
-*Rules out counterexamples.* MSC 03F07 (Structure of proofs), 06A07. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
-
-**Definition.** The Tamari calculus is a sequent calculus for the Tamari order, whose left rule splits a product only when it is the leftmost formula (our own). A focused derivation in the Tamari calculus applies this left rule whenever possible. It applies the right product rule only when its left premise starts with an atom, and identity only to atoms.
-
-**Problem.** Every provable sequent in the Tamari calculus has exactly one focused derivation.
-
-**How the definition helps.** These restrictions make the last rule of a focused derivation determined by its sequent, so focused derivations are unique (our own gloss). Zeilberger’s focusing theorem gives a focused derivation for each provable sequent.
-
-**Paper or page:** [A sequent calculus for a semi-associative law](https://arxiv.org/abs/1803.10080v3). It says: “Every derivable sequent has exactly one focused derivation.”
-
-**Sources:**
-
-- [Noam Zeilberger (2019), A Sequent Calculus for a Semi-Associative Law, Logical Methods in Computer Science 15(1)](https://doi.org/10.23638/LMCS-15(1:9)2019)
-
-### Proof nets forget the order of rules and keep only the links
-
-**Remember:** In unit-free multiplicative linear logic, a proof net is a sequent's formula trees with dual-atom links coming from a cut-free sequent proof.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F52 (Proof-theoretic aspects of linear logic and other substructural logics), 18M45. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12799. MSC 03F52 (Proof-theoretic aspects of linear logic and other substructural logics), 18M45. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In unit-free multiplicative linear logic, a proof structure is the formula trees of a sequent together with links that pair each atom with a dual atom. A proof net is a proof structure that comes from a cut-free sequent proof. A switching of a proof structure keeps one of the two premise edges at each par and deletes the other.
 
@@ -5160,138 +5802,29 @@
 - [Jean-Yves Girard, Linear logic, Theoretical Computer Science 50 (1987) 1–101](https://doi.org/10.1016/0304-3975(87)90045-4)
 - [Vincent Danos, Laurent Regnier, The structure of multiplicatives, Archive for Mathematical Logic 28 (1989) 181–203](https://doi.org/10.1007/BF01622878)
 
-### Truncated existence keeps Brouwer's continuity principle consistent
+### An infinite orthonormal set forces an orthomodular space to be a Hilbert space
 
-**Remember:** Truncated continuity states that for every f : ℕ<sup>ℕ</sup> → ℕ and α, the type of moduli n fixing f(α) from the first n terms of α has inhabited propositional truncation.
+**Remember:** Adding just an infinite orthonormal sequence to an orthomodular form forces the base division ring to be ℝ, ℂ, or ℍ.
 
-*Rules out counterexamples.* MSC 03F55 (Intuitionistic mathematics), 03B38. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7187. MSC 03G12 (Quantum logic), 46C05, 81P10. arXiv math.LO, quant-ph. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
-**Definition.** A modulus of f : ℕ<sup>ℕ</sup> → ℕ at α is an n such that f(β) = f(α) whenever β agrees with α on the first n terms. Truncated continuity says that every f has a modulus at every α, but no chosen one. Formally, the propositional truncation of the type of moduli is inhabited.
+**Definition.** An orthomodular space is a Hermitian vector space over a \*-division ring in which every orthogonally closed subspace splits the space as W ⊕ W<sup>⊥</sup>.
 
-**Problem.** Truncated continuity holds in Johnstone’s topological topos, so it is consistent with intuitionistic type theory. The untruncated principle, which asks for a function that chooses a modulus, implies 0 = 1.
+**Problem.** Solèr's theorem proves that every orthomodular space containing an infinite orthonormal sequence must be a classical Hilbert space over ℝ, ℂ, or ℍ, completing Piron's quantum-logic reconstruction.
 
-**How the definition helps.** Truncation removes the function that chooses a modulus for each f and α, and Escardó and Xu derive 0 = 1 from that function (our own). Johnstone’s topological topos supplies a model of the truncated principle.
+**How the definition helps.** Purely algebraic orthomodularity plus an infinite orthogonal basis encodes completeness and Archimedean order inside the scalar division ring without mentioning continuity or the continuum. The hard work is Solèr's delicate construction of bounded operators forcing the division ring to embed ℝ (our own).
 
-**nLab:** [Brouwer's continuity principle](https://ncatlab.org/nlab/show/Brouwer%27s+continuity+principle), [BHK interpretation](https://ncatlab.org/nlab/show/BHK+interpretation). It says: “The statement that all functions from the Baire space of sequences ℕ<sup>ℕ</sup> to the natural numbers have a choice of modulus of pointwise continuity is inconsistent.”
-
-**Sources:**
-
-- [Martín Escardó, Chuangjie Xu, The inconsistency of a Brouwerian continuity principle with the Curry–Howard interpretation, TLCA 2015, LIPIcs 38, 153–164](https://doi.org/10.4230/LIPIcs.TLCA.2015.153)
-
-### Antisubalgebras give constructive quotients that keep an apartness
-
-**Remember:** An anticongruence R is an apartness on X where p ∈ R, q ∈ X² forces q ∈ R or apart coordinates, and f(a₁,…,aₙ) R f(b₁,…,bₙ) forces some aᵢ R bᵢ.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F65 (Other constructive mathematics), 08A30, 08A05. arXiv math.LO, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** On an algebra X with tight apartness \# and strongly extensional operations, an anticongruence R is an apartness on X satisfying two conditions. For every p ∈ R and q ∈ X², either q ∈ R or some corresponding coordinates of p and q are apart. For every basic operation f, if f(a₁,…,aₙ) R f(b₁,…,bₙ), then aᵢ R bᵢ for some i.
-
-**Problem.** Without excluded middle, the quotient of an algebra by an anticongruence carries a tight apartness, and its operations stay strongly extensional. A normal subgroup or ideal alone does not give an apartness on the quotient.
-
-**How the definition helps.** Make x and y equal in the quotient when ¬(x R y), and their classes apart when x R y (our own). The first condition makes this independent of representatives, and the quotient apartness is tight by construction. The operation condition lets operations descend and stay strongly extensional.
-
-**nLab:** [antisubalgebra](https://ncatlab.org/nlab/show/antisubalgebra). It says: “However, if we want the quotient algebra to inherit an apartness from the original algebra, then we need antisubgroups and antiideals.”
+**Wikipedia:** [Solèr's theorem](https://en.wikipedia.org/wiki/Sol%C3%A8r%27s_theorem). It says: “It states that any orthomodular form that has an infinite orthonormal set is a Hilbert space over the real numbers, complex numbers or quaternions. Originally proved by Maria Pia Solèr, the result is significant for quantum logic and the foundations of quantum mechanics.”
 
 **Sources:**
 
-- [A. S. Troelstra, D. van Dalen, Constructivism in Mathematics: An Introduction, Volume II, Studies in Logic and the Foundations of Mathematics 123, North-Holland (1988)](https://shop.elsevier.com/books/constructivism-in-mathematics-vol-2/troelstra/978-0-444-70358-3)
+- Solèr, Characterization of Hilbert spaces by orthomodular spaces (1995)
 
-### Quasidecidable propositions form a dominance without countable choice
+### Models as functors make elementary embeddings exactly natural transformations
 
-**Remember:** The quasidecidable truth values form the smallest set containing true and false that is closed under existential quantification over ℕ.
+**Remember:** Viewing first-order models as structure-preserving functors turns elementary embeddings into natural transformations.
 
-*Makes the theorem clean to state or prove.* MSC 03F65 (Other constructive mathematics), 18F70. arXiv math.LO, math.GN. Level 4: research. Mechanism: Define by Universal Property.
-
-**Definition.** The quasidecidable truth values are the smallest set of truth values that contains true and false and is closed under existential quantification over ℕ. Equivalently, they form the initial σ-frame, a lattice whose finite meets distribute over countable joins. A dominance is a set Σ of truth values that contains true and contains p ∧ q whenever p ∈ Σ and p implies that q ∈ Σ.
-
-**Problem.** Without countable choice, the quasidecidable propositions form a dominance that is closed under existential quantification over ℕ. The semidecidable propositions form one only under an extra axiom, such as countable choice.
-
-**How the definition helps.** Closure under existential quantification over ℕ holds by definition, so it needs no countable choice. The dominance theorem of Bidlingmaier, Faissole and Spitters supplies the rest of the dominance property. For semidecidable propositions, the same closure needs countable choice.
-
-**nLab:** [quasidecidable proposition](https://ncatlab.org/nlab/show/quasidecidable+proposition), [Smyth's dictionary](https://ncatlab.org/nlab/show/Smyth%27s+dictionary). It says: “unlike the set of semidecidable propositions, even in the absence of countable choice, the set of quasidecidable propositions is always an ℕ-overt dominance”
-
-**Sources:**
-
-- [Martin E. Bidlingmaier, Florian Faissole, Bas Spitters, Synthetic topology in homotopy type theory for probabilistic programming, Mathematical Structures in Computer Science 31 (2021), arXiv:1912.07339](https://arxiv.org/abs/1912.07339)
-
-### The axiom of fullness builds the Dedekind reals without choice
-
-**Remember:** The axiom of fullness states that for all sets X and Y, some set S of entire relations from X to Y has a member inside every entire relation from X to Y.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F65 (Other constructive mathematics), 03F60, 26E40. arXiv math.LO, math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
-
-**Definition.** An entire relation from X to Y, or multivalued function, relates every element of X to at least one element of Y. A set S of entire relations from X to Y is full if every entire relation from X to Y contains a member of S. The axiom of fullness says that a full set exists for all sets X and Y.
-
-**Problem.** With the axiom of fullness, the located Dedekind real numbers form a set, without the power set axiom, excluded middle or countable choice. A Dedekind real is located if, for all rationals q &lt; r, it is above q or below r.
-
-**How the definition helps.** Fullness lets one work with a set of multivalued approximations to each cut instead of a proper class (our own). Taking the regular multivalued sequences from such a set and identifying those that represent the same cut gives a set of located reals. Relations allow this without choosing one value at each index.
-
-**nLab:** [axiom of fullness](https://ncatlab.org/nlab/show/axiom+of+fullness). It says: “it is strong enough to construct the set ℝ of (located Dedekind) real numbers from the set ℕ of natural numbers without assuming excluded middle or countable choice.”
-
-**Sources:**
-
-- [M. Shulman, Comparing material and structural set theories, arXiv:1808.05204 (2018)](https://arxiv.org/abs/1808.05204)
-
-### An initial category with a natural numbers object gives IΣ₁'s total functions
-
-**Remember:** A parametrised natural numbers object N with 0 and s has, for each a : P → X and b : P × X → X, a unique h : P × N → X with h(p, 0) = a(p) and h(p, s(n)) = b(p, h(p, n)).
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 03F30, 03D20. arXiv math.LO, math.CT. Level 4: research. Mechanism: Define by Universal Property.
-
-**Definition.** A parametrised natural numbers object is an object N with zero 0 and successor s that allows primitive recursion with parameters. That is, for all maps a ∶ P→X and b ∶ P×X→X, exactly one map h ∶ P×N→X satisfies two equations. They are h(p,0) = a(p) and h(p,s(n)) = b(p,h(p,n)).
-
-**Problem.** Let 𝕋 be the Π₂ fragment of IΣ₁, which is Peano arithmetic with induction only for Σ₁ formulas. This theory presents the initial coherent category with a parametrised natural numbers object, so its provably total functions are exactly the primitive recursive functions.
-
-**How the definition helps.** The provably total functions of 𝕋 are the maps N → N in the category that 𝕋 presents. Parametrised recursion builds every primitive recursive function, and initiality maps the category to the paper’s category of primitive recursive data, so nothing more appears (our own). A coherent category is one that interprets the logic of ∧, ∨ and ∃. The same holds for IΣ₁, because 𝕋 is its Π₂ fragment.
-
-**Paper or page:** [Categorical Structure in Theory of Arithmetic](https://arxiv.org/abs/2304.05477). It says: “prove that 𝕋 presents the initial coherent category equipped with a parametrised natural number object. This allows us to derive the provably total functions in 𝕋 are exactly the primitive recursive ones”
-
-**Sources:**
-
-- [Lingyuan Ye, Categorical Structure in Theory of Arithmetic, arXiv:2304.05477 (2023)](https://arxiv.org/abs/2304.05477)
-
-### Equality in a hyperdoctrine is existential quantification along the diagonal
-
-**Remember:** Equality on A in a hyperdoctrine is ∃δ(⊤), the least predicate on A × A true on the diagonal δ : A → A × A.
-
-*True by definition. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 18C10. arXiv math.LO, math.CT. Level 4: research. Mechanism: Define by Universal Property.
-
-**Definition.** A hyperdoctrine gives each object A an ordered set of predicates, and gives each map a substitution operation on predicates. Equality on A is the predicate ∃δ(⊤): here ⊤ is truth and ∃δ is left adjoint to substitution along the diagonal δ ∶ A→A×A. Equivalently, it is the least predicate on A × A that is true on the diagonal.
-
-**Problem.** In a first-order hyperdoctrine with equality, this equality predicate gives a sound interpretation of first-order logic with equality, including reflexivity and substitution of equals.
-
-**How the definition helps.** Being least among predicates true on the diagonal gives exactly reflexivity and substitution of equals. The unit of the adjunction gives reflexivity, and the adjunction says that a predicate true on the diagonal holds on all equal pairs. The doctrine requires these adjoints to satisfy the Beck–Chevalley condition, which keeps this stable when parameters change.
-
-**nLab:** [first-order hyperdoctrine](https://ncatlab.org/nlab/show/first-order+hyperdoctrine). It says: “This assures that the equality predicate is well behaved in the sense that it allows a sound interpretation of first order logic with equality in the hyperdoctrine.”
-
-**Sources:**
-
-- [F. William Lawvere, Equality in hyperdoctrines and comprehension schema as an adjoint functor, in: Applications of Categorical Algebra, Proc. Sympos. Pure Math. 17, AMS (1970)](https://doi.org/10.1090/pspum/017/0257175)
-
-### In a constructively well-pointed topos, internal truth is truth for global elements
-
-**Remember:** A topos is constructively well-pointed if 1 is non-initial with only trivial coproduct splits, global elements lift through epimorphisms, and no proper subobject holds them all.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 18B25, 03F65. arXiv math.LO, math.CT. Level 4: research. Mechanism: Test Against Probes.
-
-**Definition.** A topos is constructively well-pointed if its global elements, the maps from the terminal object 1, behave like elements of sets. Exactly: 1 is not initial, and any decomposition of 1 as a coproduct has an initial summand. Also, global elements lift through epimorphisms, and a subobject that contains every global element is the whole object.
-
-**Problem.** In a constructively well-pointed topos, a statement of the internal logic holds exactly when it holds for all global elements. So the topos behaves like a category of sets.
-
-**How the definition helps.** Each condition handles one logical step in an induction on formulas (our own). A subobject that contains every global element is whole, so truth for all global elements is internal truth, and 1 not being initial handles falsehood. The coproduct condition handles disjunction, and lifting through epimorphisms supplies witnesses for existential statements.
-
-**nLab:** [well-pointed topos](https://ncatlab.org/nlab/show/well-pointed+topos). It says: “To maintain this logical result in constructive mathematics (that is, without excluded middle in the metalogic), one must add the following requirements:”
-
-**Sources:**
-
-- [P. Freyd, Aspects of topoi, Bulletin of the Australian Mathematical Society 7 (1972) 1–76](https://doi.org/10.1017/S0004972700044828)
-- [M. Shulman, Comparing material and structural set theories, Annals of Pure and Applied Logic 170 (2019) 465–504, arXiv:1808.05204](https://doi.org/10.1016/j.apal.2018.11.002)
-
-### Models as functors make elementary embeddings exactly the natural transformations
-
-**Remember:** The model functor of a first-order model sends each formula in context to its solution set and each definable function to its interpretation.
-
-*True by definition.* MSC 03G30 (Categorical logic, topoi), 03C07. arXiv math.LO, math.CT. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10190. MSC 03G30 (Categorical logic, topoi), 03C07. arXiv math.LO, math.CT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The model functor of a classical first-order model sends each formula in context to its solution set and each definable function to its interpretation. A natural transformation between two model functors gives a map on each solution set, and these maps commute with every definable function. The definable functions include the inclusions of a definable set and of its complement.
 
@@ -5305,9 +5838,9 @@
 
 ### Pretoposes are exactly the conceptually complete coherent categories
 
-**Remember:** A pretopos is a coherent category with disjoint, pullback-stable finite coproducts where every internal equivalence relation is the kernel pair of its quotient.
+**Remember:** Completing a coherent category with disjoint sums and quotients makes model-category equivalence force equivalence.
 
-*Makes the theorem clean to state or prove.* MSC 03G30 (Categorical logic, topoi), 18E08, 03C40. arXiv math.LO, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#10698. MSC 03G30 (Categorical logic, topoi), 18E08, 03C40. arXiv math.LO, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A coherent category is a category that interprets the logic of ∧, ∨ and ∃, with its objects as the sorts. A pretopos is a coherent category that already contains the sorts a theory can build by cases or by quotients. Exactly: it has disjoint, pullback-stable finite coproducts, and every internal equivalence relation is the kernel pair of its quotient map.
 
@@ -5321,11 +5854,29 @@
 
 - [M. Makkai, G. E. Reyes, First Order Categorical Logic, Lecture Notes in Math. 611, Springer (1977)](https://doi.org/10.1007/BFb0066201)
 
-### Program tracking makes natural-number maps in the effective topos computable
+### Equality in a hyperdoctrine is ∃ along the diagonal
 
-**Remember:** A map between realized sets in the effective topos is a function tracked by a program that halts on every input realizer and outputs a realizer of the value.
+**Remember:** Defining equality as the left adjoint ∃\_δ(⊤) along the diagonal δ: A → A × A derives Leibniz substitution directly.
 
-*True by definition. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 03D80. arXiv math.LO, math.CT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#11834. MSC 03G30 (Categorical logic, topoi), 18C10. arXiv math.LO, math.CT. Level 4: research. Mechanism: Define by Universal Property.
+
+**Definition.** A hyperdoctrine gives each object A an ordered set of predicates, and gives each map a substitution operation on predicates. Equality on A is the predicate ∃δ(⊤): here ⊤ is truth and ∃δ is left adjoint to substitution along the diagonal δ ∶ A→A×A. Equivalently, it is the least predicate on A × A that is true on the diagonal.
+
+**Problem.** In a first-order hyperdoctrine with equality, this equality predicate gives a sound interpretation of first-order logic with equality, including reflexivity and substitution of equals.
+
+**How the definition helps.** Being least among predicates true on the diagonal gives exactly reflexivity and substitution of equals. The unit of the adjunction gives reflexivity, and the adjunction says that a predicate true on the diagonal holds on all equal pairs. The doctrine requires these adjoints to satisfy the Beck–Chevalley condition, which keeps this stable when parameters change.
+
+**nLab:** [first-order hyperdoctrine](https://ncatlab.org/nlab/show/first-order+hyperdoctrine). It says: “This assures that the equality predicate is well behaved in the sense that it allows a sound interpretation of first order logic with equality in the hyperdoctrine.”
+
+**Sources:**
+
+- [F. William Lawvere, Equality in hyperdoctrines and comprehension schema as an adjoint functor, in: Applications of Categorical Algebra, Proc. Sympos. Pure Math. 17, AMS (1970)](https://doi.org/10.1090/pspum/017/0257175)
+
+### Program tracking makes maps ℕ → ℕ in the effective topos computable
+
+**Remember:** Requiring morphisms of realized sets to be tracked by halting programs makes Church's thesis hold internally.
+
+*True by definition. Confidence: medium.* Rank \#13117. MSC 03G30 (Categorical logic, topoi), 03D80. arXiv math.LO, math.CT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A realized set is a set in which each element has at least one realizer, a natural number that serves as its code. A map between realized sets in the effective topos is a function that some program tracks. The program halts on every realizer of each input and returns a realizer of the output.
 
@@ -5338,3 +5889,21 @@
 **Sources:**
 
 - [J. M. E. Hyland, The effective topos, in A. S. Troelstra, D. van Dalen (eds.), The L. E. J. Brouwer Centenary Symposium, North-Holland (1982), 165–216](https://doi.org/10.1016/S0049-237X(09)70129-6)
+
+### Hyperfinite random walks construct Brownian motion directly via Loeb measure
+
+**Remember:** Taking standard parts of a hyperfinite ±√dt coin walk under Loeb measure builds Brownian motion cleanly.
+
+*Makes the theorem clean to state or prove.* Rank \#8119. MSC 03H10 (Other applications of nonstandard models (economics, physics, etc.)), 60J65, 03H05. arXiv math.PR, math.LO. Level 4: research. Mechanism: Build from Canonical Atoms.
+
+**Definition.** Anderson's hyperfinite random walk takes H independent fair steps of size ±1/√H over time increments 1/H (for an infinite hyperinteger H) on the internal coin-flip space equipped with uniform Loeb probability.
+
+**Problem.** Anderson's theorem proves the standard part of this hyperfinite random walk is almost surely a standard continuous Brownian motion, and Itô stochastic integration reduces to ordinary hyperfinite Stieltjes sums.
+
+**How the definition helps.** Because the discrete step size is literally infinitesimal, Donsker's invariance principle collapses into taking the standard part of a finite coin-toss sum on a Loeb probability space. The hard work is checking almost-sure S-continuity of sample paths via hyperfinite Doob inequalities (our own).
+
+**Wikipedia:** [Influence of nonstandard analysis](https://en.wikipedia.org/wiki/Influence_of_nonstandard_analysis). It says: “together with Loeb measure theory allows one to define Brownian motion as a hyperfinite random walk, obviating the need for cumbersome measure-theoretic developments”
+
+**Sources:**
+
+- Anderson, A non-standard representation for Brownian motion and Itô integration (1976)

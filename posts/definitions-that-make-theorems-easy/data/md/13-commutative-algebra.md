@@ -1,8 +1,56 @@
-### Cancellation makes prime elements irreducible
+### Ideal absorption makes multiplication well-defined on quotient rings
 
-**Remember:** In an integral domain, a nonzero nonunit p is prime if p \| ab forces p \| a or p \| b, and irreducible if p = ab forces a or b to be a unit.
+**Remember:** An ideal absorbs products by all ring scalars, making coset multiplication independent of choices.
 
-*Rules out counterexamples.* MSC 13A05 (Divisibility and factorizations in commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#21. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
+
+**Definition.** An ideal I of a commutative ring R is an additive subgroup that absorbs multiplication. This means that rx lies in I for every x in I and r in R.
+
+**Problem.** In a commutative ring, the ideals are exactly the kernels of ring maps. In particular, the quotient map by an ideal has that ideal as its kernel.
+
+**How the definition helps.** By absorption, changing a factor by an element of I changes the product only by an element of I (our own). So multiplication of classes modulo I is well defined, and the quotient is a ring whose map has kernel exactly I (our own). Conversely, a ring map sends every multiple of a kernel element to zero (our own). For the subgroup ℤ of ℚ, 0 and 1 share a class, but their products with ½ do not (our own).
+
+**Paper or page:** [Kernel of Ring Homomorphism is Ideal](https://proofwiki.org/wiki/Kernel_of_Ring_Homomorphism_is_Ideal), [Quotient Ring is Ring](https://proofwiki.org/wiki/Quotient_Ring_is_Ring). It says: “The kernel of φ is an ideal of R₁.”
+
+**Sources:** none listed.
+
+### The quotient universal property collapses successive ring quotients
+
+**Remember:** Maps out of R/I match maps out of R killing I, making isomorphism theorems instant.
+
+*True by definition.* Rank \#196. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC, math.RA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+
+**Definition.** The quotient R/I comes with a map from R that sends I to zero. Every ring map from R that sends I to zero factors through it in exactly one way.
+
+**Problem.** Let J and K be ideals of R with J contained in K. Then first quotienting by J and then by the image of K gives a ring isomorphic to R/K.
+
+**How the definition helps.** Maps out of (R/J)/(K/J) and maps out of R/K both correspond to ring maps from R that send K to zero (our own). Two objects with the same mapping property are isomorphic, by uniqueness of the factorizations (our own).
+
+**Paper or page:** [Third Isomorphism Theorem/Rings](https://proofwiki.org/wiki/Third_Isomorphism_Theorem/Rings). It says: “(2): (R / J) / (K / J) ≅ R / K”
+
+**Sources:** none listed.
+
+### Prime characteristic makes the Frobenius map a ring homomorphism
+
+**Remember:** When p·1 = 0 for prime p, binomial middle terms vanish, making x ↦ xᵖ additive and multiplicative.
+
+*Rules out counterexamples.* Rank \#1412. MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure). arXiv math.AC. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** A ring has characteristic p when p copies of 1 add to zero and no fewer do, so p times any element is zero. The Frobenius map raises each element to the power p.
+
+**Problem.** Raising to the power p is a ring homomorphism in every commutative ring of prime characteristic p.
+
+**How the definition helps.** In the binomial expansion of (x + y)ᵖ, the middle coefficients are divisible by the prime p, so they vanish and (x + y)ᵖ = xᵖ + yᵖ. Commutativity gives (xy)ᵖ = xᵖyᵖ. Modulo 4, (1 + 1)⁴ = 0 but 1⁴ + 1⁴ = 2 (our own).
+
+**Wikipedia:** [Frobenius endomorphism](https://en.wikipedia.org/wiki/Frobenius_endomorphism). It says: “This shows that F is a ring homomorphism.”
+
+**Sources:** none listed.
+
+### Cancellation in a domain makes every prime element irreducible
+
+**Remember:** Dividing a product gives a factor; cancelling it in a domain forces the cofactor to be a unit.
+
+*Rules out counterexamples.* Rank \#3049. MSC 13A05 (Divisibility and factorizations in commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Work in an integral domain, a nonzero commutative ring with 1 where nonzero factors can be cancelled from products. A nonzero nonunit p is prime if p dividing ab forces p to divide a or b. It is irreducible if every factorization p = ab has a unit factor.
 
@@ -16,43 +64,27 @@
 
 **Sources:** none listed.
 
-### The sum of coprime ideals makes their intersection a product
+### Fraction fields embed every integral domain canonically in a field
 
-**Remember:** Ideals I, J of a commutative ring are coprime when I + J is the whole ring, and IJ is all finite sums of xy with x ∈ I and y ∈ J.
+**Remember:** No zero divisors makes ad = bc transitive on pairs a/b (b ≠ 0), embedding the domain into a field.
 
-*True by definition.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#1002. MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** Ideals I and J of a commutative ring are coprime when they add up to the whole ring. Then 1 = u + v for some u in I and v in J. The product IJ consists of finite sums of products xy with x in I and y in J.
+**Definition.** An integral domain is a nonzero commutative ring with 1 in which a product of nonzero elements is never zero. Its fractions are a/b with b ≠ 0, where a/b = c/d when ad = bc.
 
-**Problem.** In a commutative ring with 1, the product of two coprime ideals equals their intersection.
+**Problem.** A nonzero commutative ring with 1 embeds in a field exactly when it is an integral domain.
 
-**How the definition helps.** Any x in both ideals splits as x = xu + xv, and both terms lie in IJ (our own). Conversely, each product xy lies in both ideals (our own).
+**How the definition helps.** The domain condition keeps products of denominators nonzero and makes this equality transitive, so the usual fraction rules give a field containing each a as a/1 (our own). Conversely, a field has no zero divisors, so no subring has them (our own). Thus 2 and 3 modulo 6, with product 0, block any embedding (our own).
 
-**Paper or page:** [Product of Coprime Ideals equals Intersection](https://proofwiki.org/wiki/Product_of_Coprime_Ideals_equals_Intersection). It says: “Then their product equals their intersection: 𝔞𝔟 = 𝔞 ∩ 𝔟”
-
-**Sources:** none listed.
-
-### Prime characteristic makes Frobenius additive
-
-**Remember:** A ring has characteristic p when p is the fewest copies of 1 summing to zero, and the Frobenius map sends every x to xᵖ.
-
-*Rules out counterexamples.* MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure). arXiv math.AC. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A ring has characteristic p when p copies of 1 add to zero and no fewer do, so p times any element is zero. The Frobenius map raises each element to the power p.
-
-**Problem.** Raising to the power p is a ring homomorphism in every commutative ring of prime characteristic p.
-
-**How the definition helps.** In the binomial expansion of (x + y)ᵖ, the middle coefficients are divisible by the prime p, so they vanish and (x + y)ᵖ = xᵖ + yᵖ. Commutativity gives (xy)ᵖ = xᵖyᵖ. Modulo 4, (1 + 1)⁴ = 0 but 1⁴ + 1⁴ = 2 (our own).
-
-**Wikipedia:** [Frobenius endomorphism](https://en.wikipedia.org/wiki/Frobenius_endomorphism). It says: “This shows that F is a ring homomorphism.”
+**Wikipedia:** [Field of fractions](https://en.wikipedia.org/wiki/Field_of_fractions). It says: “the smallest field in which it can be embedded”
 
 **Sources:** none listed.
 
-### Domains keep root counts bounded
+### Integral domains bound polynomial root counts by degree
 
-**Remember:** An integral domain is a nonzero commutative ring with 1 where every product of nonzero elements is nonzero.
+**Remember:** With no zero divisors, factoring out (x − r) for each root caps roots of f at deg(f).
 
-*Rules out counterexamples.* MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3088. MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral domain is a nonzero commutative ring with 1 in which a product is zero only when a factor is zero.
 
@@ -66,11 +98,11 @@
 
 **Sources:** none listed.
 
-### Monic divisors make long division work
+### Monic divisors make polynomial long division work over any ring
 
-**Remember:** A monic polynomial is one whose leading coefficient is 1.
+**Remember:** A leading coefficient of 1 needs no division in the base ring, so Euclid's division algorithm still terminates.
 
-*Rules out counterexamples.* MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5691. MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A polynomial is monic if its leading coefficient is 1.
 
@@ -82,61 +114,81 @@
 
 **Sources:** none listed.
 
-### Domains embed in fraction fields
+### Giving zero degree −∞ makes polynomial degree rules exception-free
 
-**Remember:** An integral domain is a nonzero commutative ring with 1 where nonzero elements never multiply to zero, giving fractions a/b = c/d when ad = bc for b, d ≠ 0.
+**Remember:** Setting deg(0) = −∞ makes deg(fg) = deg(f) + deg(g) and deg(f+g) ≤ max hold without special cases.
 
-*Rules out counterexamples.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#11603. MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
-**Definition.** An integral domain is a nonzero commutative ring with 1 in which a product of nonzero elements is never zero. Its fractions are a/b with b ≠ 0, where a/b = c/d when ad = bc.
+**Definition.** Give the zero polynomial degree −∞, below every integer, with −∞ + a = −∞ for every a, including a = −∞. Nonzero polynomials keep their usual degree, the largest exponent with a nonzero coefficient.
 
-**Problem.** A nonzero commutative ring with 1 embeds in a field exactly when it is an integral domain.
+**Problem.** Over an integral domain, all polynomials f and g satisfy deg(fg) = deg f + deg g. They also satisfy deg(f + g) ≤ max(deg f, deg g).
 
-**How the definition helps.** The domain condition keeps products of denominators nonzero and makes this equality transitive, so the usual fraction rules give a field containing each a as a/1 (our own). Conversely, a field has no zero divisors, so no subring has them (our own). Thus 2 and 3 modulo 6, with product 0, block any embedding (our own).
+**How the definition helps.** If f or g is zero, both sides of the product formula are −∞ (our own). Otherwise the leading coefficients have nonzero product in a domain, and a sum creates no higher term, with −∞ covering a sum that cancels completely (our own).
 
-**Wikipedia:** [Field of fractions](https://en.wikipedia.org/wiki/Field_of_fractions). It says: “the smallest field in which it can be embedded”
-
-**Sources:** none listed.
-
-### Polynomial degree makes long division Euclidean over a field
-
-**Remember:** A Euclidean domain is an integral domain with a nonnegative integer size on nonzero elements so dividing by any b ≠ 0 leaves remainder 0 or smaller in size.
-
-*Makes the theorem clean to state or prove.* MSC 13F07 (Euclidean rings and generalizations), 13F20. arXiv math.AC. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A Euclidean domain is an integral domain with a size, a nonnegative integer for each nonzero element. Division by any nonzero b must leave a remainder that is zero or smaller in size than b. For polynomials over a field, the size is the degree.
-
-**Problem.** The ring of polynomials in one variable over a field is a Euclidean domain.
-
-**How the definition helps.** Long division of polynomials leaves a remainder that is zero or of lower degree than the divisor (our own). Each step divides by the nonzero leading coefficient of the divisor, which is invertible in a field, to cancel the top term (our own).
-
-**Paper or page:** [Polynomial Forms over Field is Euclidean Domain](https://proofwiki.org/wiki/Polynomial_Forms_over_Field_is_Euclidean_Domain). It says: “Then F\[X\] is a Euclidean domain.”
-
-**Sources:** none listed.
-
-### Formal power series need no convergence
-
-**Remember:** A formal power series over a commutative ring R is an infinite sequence ∑ aₙXⁿ added termwise and multiplied with Xⁿ-coefficient ∑<sub>i+j=n</sub> aᵢbⱼ.
-
-*Makes the theorem clean to state or prove.* MSC 13F25 (Formal power series rings), 05A15. arXiv math.CO, math.AC. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
-
-**Definition.** A formal power series over a commutative ring R is just its sequence of coefficients a₀, a₁, a₂, … in R, written ∑ aₙXⁿ. Sums add coefficients, and the coefficient of Xⁿ in a product is the finite sum of aᵢbⱼ over i + j = n.
-
-**Problem.** Generating functions can be multiplied, inverted, differentiated and composed as formal power series, where these operations are defined. The resulting identities hold even when the series has radius of convergence zero, such as Σ n! Xⁿ.
-
-**How the definition helps.** An identity of formal series means equal coefficients, so no value of X and no convergence is needed. Each operation finds every coefficient in finitely many steps: inversion needs a unit constant term and composition needs a zero inner constant term (our own).
-
-**Wikipedia:** [Generating function](https://en.wikipedia.org/wiki/Generating_function), [Formal power series](https://en.wikipedia.org/wiki/Formal_power_series). It says: “Unlike an ordinary series, the formal power series is not required to converge: in fact, the generating function is not actually regarded as a function, and the "variable" remains an indeterminate.”
+**Wikipedia:** [Degree of a polynomial](https://en.wikipedia.org/wiki/Degree_of_a_polynomial). It says: “The 0 polynomial is declared to have degree −∞ so that exceptions are not needed for various reasonable results.”
 
 **Sources:**
 
-- [I. Niven, Formal power series, The American Mathematical Monthly 76 (1969), 871–889, doi:10.1080/00029890.1969.12000359](https://doi.org/10.1080/00029890.1969.12000359)
+- [S. Axler, Linear Algebra Done Right, Springer (1997), p. 64](https://doi.org/10.1007/b97662)
+
+### Formal polynomial rings give evaluation maps by universal property
+
+**Remember:** A polynomial ring R\[x\] is the free commutative R-algebra on x, turning values into ring maps.
+
+*True by definition. Confidence: medium.* Rank \#576. MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials). arXiv math.AC. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+
+**Definition.** A formal polynomial over a commutative ring R in variables Xⱼ is a finite sum of coefficients in R times monomials in the Xⱼ. Two such sums are equal only when all their coefficients agree, and monomials multiply by adding exponents. Polynomials add termwise, and multiplication distributes over sums.
+
+**Problem.** Let R and S be commutative rings with 1, let ψ be a ring map from R to S, and choose elements sⱼ of S. There is a unique ring homomorphism from the ring of formal polynomials over R to S that extends ψ and sends each Xⱼ to sⱼ.
+
+**How the definition helps.** A ring map extending ψ with Xⱼ ↦ sⱼ must send rX₁<sup>a₁⋯</sup> to ψ(r)s₁<sup>a₁⋯</sup>, so it is unique (our own). Because a formal polynomial determines its coefficients and S is commutative, this rule is well defined and respects sums and products (our own).
+
+**Paper or page:** [Universal Property of Polynomial Ring/Free Monoid on Set](https://proofwiki.org/wiki/Universal_Property_of_Polynomial_Ring/Free_Monoid_on_Set). It says: “Then there exists a unique evaluation homomorphism φ: R\[{Xⱼ: j ∈ J}\] → S at (sⱼ) extending ψ.”
+
+**Sources:**
+
+- [ProofWiki, Universal Property of Polynomial Ring/Free Monoid on Set](https://proofwiki.org/wiki/Universal_Property_of_Polynomial_Ring/Free_Monoid_on_Set)
+
+### Excluding 0 = 1 makes integral domains match prime ideals
+
+**Remember:** An integral domain has 1 ≠ 0 and no nonzero zero divisors, so R/P is a domain iff P is prime.
+
+*Rules out counterexamples.* Rank \#286. MSC 13G05 (Integral domains), 13A15. arXiv math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** An integral domain is a nonzero commutative ring with identity in which products of nonzero elements are nonzero. A prime ideal P is proper and satisfies ab ∈ P only if a ∈ P or b ∈ P, for all ring elements a,b.
+
+**Problem.** For an ideal P of a commutative ring R with identity, R/P is an integral domain exactly when P is prime. For each positive integer n, ℤ/nℤ is an integral domain exactly when n is prime.
+
+**How the definition helps.** A product vanishes in R/P exactly when ab ∈ P, so primality is the no-zero-divisor rule in R/P, and properness makes R/P nonzero (our own). For ℤ/nℤ, Euclid’s lemma makes (n) prime exactly when n is prime, and ℤ/1ℤ is excluded as the zero ring (our own).
+
+**Wikipedia:** [Zero ring](https://en.wikipedia.org/wiki/Zero_ring), [Prime ideal](https://en.wikipedia.org/wiki/Prime_ideal). It says: “Second, this way, for a positive integer n, the ring Z/nZ is a domain if and only if n is prime, but 1 is not prime.”
+
+**Sources:** none listed.
+
+### Inverting nonzero elements universally embeds any domain in its fraction field
+
+**Remember:** Quotienting R × (R \\ {0}) by ad = bc embeds any domain in its smallest field; no zero divisors ensures transitivity.
+
+*True by definition.* Rank \#294. MSC 13G05 (Integral domains), 13B30. arXiv math.AC. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+
+**Definition.** For an integral domain R, the field of fractions Frac(R) consists of equivalence classes a/b of pairs (a, b) with b ≠ 0 under the relation (a, b) \~ (c, d) iff ad = bc, with componentwise fraction addition and multiplication.
+
+**Problem.** Every integral domain R embeds injectively into a field Frac(R), and every injective ring homomorphism from R into a field F extends uniquely to Frac(R) → F.
+
+**How the definition helps.** Because R has no zero divisors, cancellation makes (a, b) \~ (c, d) transitive and ensures b ≠ 0, d ≠ 0 implies bd ≠ 0 (our own). Sending a/b to φ(a)φ(b)⁻¹ is then forced and well-defined, proving the universal property immediately (our own).
+
+**Wikipedia:** [Field of fractions](https://en.wikipedia.org/wiki/Field_of_fractions). It says: “In abstract algebra, the field of fractions of an integral domain is the smallest field in which it can be embedded. The construction of the field of fractions is modeled on the relationship between the integral domain of integers and the field of rational numbers. Intuitively, it consists of ratios between integral domain elements.”
+
+**Sources:**
+
+- Dummit &amp; Foote, Abstract Algebra (2004)
 
 ### Cancellation makes every finite integral domain a field
 
-**Remember:** An integral domain is a nonzero commutative ring with 1 in which multiplication by every nonzero element is injective.
+**Remember:** In an integral domain, multiplying by a ≠ 0 is injective, hence bijective on any finite set.
 
-*True by definition.* MSC 13G05 (Integral domains). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6372. MSC 13G05 (Integral domains). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral domain is a nonzero commutative ring with 1 in which multiplication by a nonzero element is injective: ab = ac forces b = c. Equivalently, nonzero elements have nonzero products.
 
@@ -148,27 +200,99 @@
 
 **Sources:** none listed.
 
-### A nontrivial idempotent splits a ring into two factors
+### No zero divisors force a domain's characteristic to be zero or prime
 
-**Remember:** An idempotent of a ring is an element e satisfying e² = e, and it is nontrivial when e is neither 0 nor 1.
+**Remember:** With ab = 0 forcing a = 0 or b = 0, composite n·1 = 0 splits into zero divisors, so characteristic is 0 or prime.
 
-*Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#6403. MSC 13G05 (Integral domains). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
-**Definition.** An idempotent of a ring is an element e with e² = e. It is nontrivial if it is neither 0 nor 1.
+**Definition.** An integral domain is a commutative ring with 1 ≠ 0 in which ab = 0 forces a = 0 or b = 0. Its characteristic is the least n &gt; 0 with n·1 = 0, or 0 if there is none.
 
-**Problem.** A commutative ring with 1 is a product of two nonzero rings exactly when it has a nontrivial idempotent.
+**Problem.** Every integral domain, and so every field, has characteristic 0 or a prime number.
 
-**How the definition helps.** Both e and 1 − e are idempotents, and their product is 0 (our own). So r ↦ (er, (1 − e)r) is a ring isomorphism from R onto eR × (1 − e)R (our own). Nontriviality makes both factors nonzero (our own). Conversely, (1, 0) is a nontrivial idempotent in a product of two nonzero rings (our own).
+**How the definition helps.** If the characteristic were n = ab with 1 &lt; a, b &lt; n, then a·1 and b·1 are nonzero by minimality, yet their product is 0 (our own). Characteristic 1 would mean 1 = 0 (our own). In ℤ/6ℤ, 2·3 = 0 shows the failure (our own).
 
-**Paper or page:** [Direct Product iff Nontrivial Idempotent](https://proofwiki.org/wiki/Direct_Product_iff_Nontrivial_Idempotent). It says: “contains an idempotent element”
+**Paper or page:** [Characteristic of Integral Domain is Zero or Prime](https://proofwiki.org/wiki/Characteristic_of_Integral_Domain_is_Zero_or_Prime), [Null Ring iff Characteristic is One](https://proofwiki.org/wiki/Null_Ring_iff_Characteristic_is_One), [Characteristic of Field is Zero or Prime](https://proofwiki.org/wiki/Characteristic_of_Field_is_Zero_or_Prime). It says: “Let D be an integral domain. Let Char D be the characteristic of D. Then Char D is either 0 or a prime number.”
+
+**Sources:**
+
+- [ProofWiki, Characteristic of Integral Domain is Zero or Prime](https://proofwiki.org/wiki/Characteristic_of_Integral_Domain_is_Zero_or_Prime)
+- [ProofWiki, Null Ring iff Characteristic is One](https://proofwiki.org/wiki/Null_Ring_iff_Characteristic_is_One)
+- [ProofWiki, Characteristic of Field is Zero or Prime](https://proofwiki.org/wiki/Characteristic_of_Field_is_Zero_or_Prime)
+
+### Order-compatible ring operations force squares nonnegative and characteristic zero
+
+**Remember:** Requiring a ≤ b ⇒ a + c ≤ b + c and a, b ≥ 0 ⇒ ab ≥ 0 forces x² ≥ 0 for every element and excludes finite characteristic.
+
+*True by definition.* Rank \#6439. MSC 13J25 (Ordered rings), 06F25. arXiv math.AC, math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** An ordered ring is a ring R equipped with a total order ≤ such that a ≤ b implies a + c ≤ b + c for all c, and 0 ≤ a, 0 ≤ b implies 0 ≤ ab.
+
+**Problem.** In every nonzero ordered ring, every square satisfies x² ≥ 0, 1 &gt; 0, no sum of squares equals −1, and the ring has characteristic 0.
+
+**How the definition helps.** If x ≥ 0 then x² ≥ 0 directly; if x ≤ 0 then −x ≥ 0 so x² = (−x)² ≥ 0 (our own). Thus 1 = 1² &gt; 0, and adding 1 repeatedly produces a strictly increasing chain 0 &lt; 1 &lt; 2 &lt; ⋯, ruling out positive characteristic immediately (our own).
+
+**Wikipedia:** [Ordered ring](https://en.wikipedia.org/wiki/Ordered_ring). It says: “In abstract algebra, an ordered ring is a (usually commutative) ring R with a total order ≤ such that for all a, b, and c in R: if a ≤ b then a + c ≤ b + c. if 0 ≤ a and 0 ≤ b then 0 ≤ ab.”
+
+**Sources:**
+
+- Lam, Introduction to Quadratic Forms over Fields (2005)
+
+### Maximal ideals are exactly the ideals whose quotient is a field
+
+**Remember:** An ideal M ⊊ R is maximal iff R/M has no proper nonzero ideals, meaning R/M is a field.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#158. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** An ideal M of a commutative ring R with identity is maximal if M ≠ R and no ideal lies strictly between M and R.
+
+**Problem.** An ideal M of a commutative ring R with identity is maximal exactly when R/M is a field.
+
+**How the definition helps.** For a outside M, maximality gives M + Ra = R, so some multiple ra is 1 modulo M (our own). So every nonzero class of R/M has an inverse (our own). Properness keeps R/M from being the zero ring, and the converse reverses these steps (our own).
+
+**nLab:** [maximal ideal](https://ncatlab.org/nlab/show/maximal+ideal), [too simple to be simple](https://ncatlab.org/nlab/show/too+simple+to+be+simple), [field](https://ncatlab.org/nlab/show/field). It says: “The improper ideal is not a maximal ideal or even a prime ideal.”
+
+**Sources:** none listed.
+
+### Comaximal ideals give the Chinese remainder theorem in any ring
+
+**Remember:** Ideals with I + J = R admit a + b = 1, directly building witnesses that split R/(I ∩ J) ≅ R/I × R/J.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#469. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 11A07. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** Two two-sided ideals I and J of a ring R with identity are comaximal if I + J = R. Equivalently, a + b = 1 for some a in I and b in J.
+
+**Problem.** Let I₁, …, Iₖ be pairwise comaximal two-sided ideals in a ring R with identity. The residue map induces an isomorphism R/(I₁ ∩ … ∩ Iₖ) ≅ R/I₁ × … × R/Iₖ.
+
+**How the definition helps.** If a + b = 1 with a in I and b in J, then b is 1 modulo I and 0 modulo J (our own). For each m, multiply such elements for Iₘ and each other ideal: the product is 1 modulo Iₘ and 0 modulo the others (our own). Sums of these products times chosen representatives give every tuple, and the kernel of the residue map is the intersection (our own).
+
+**Wikipedia:** [Chinese remainder theorem](https://en.wikipedia.org/wiki/Chinese_remainder_theorem). It says: “This relation plays the role of Bézout's identity in the proofs related to this generalization, which otherwise are very similar.”
+
+**Sources:**
+
+- [M. F. Atiyah and I. G. Macdonald, Introduction to Commutative Algebra, Addison-Wesley (1969), Proposition 1.10; reissued by CRC Press (2018)](https://doi.org/10.1201/9780429493621)
+
+### The nilradical equals the intersection of all prime ideals
+
+**Remember:** Nilpotent elements lie in every prime, and non-nilpotents avoid some prime maximal off {xⁿ}.
+
+*True by definition. Confidence: medium.* Rank \#835. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+
+**Definition.** The nilradical of a commutative ring is the intersection of all its prime ideals. An element is nilpotent if some positive power of it is zero.
+
+**Problem.** A polynomial over a commutative ring is nilpotent exactly when every coefficient is nilpotent.
+
+**How the definition helps.** Modulo any prime P, a nilpotent polynomial becomes a nilpotent polynomial over the domain R/P, hence zero, so every coefficient lies in P (our own). So each coefficient lies in the nilradical, which is exactly the set of nilpotent elements (our own). Conversely, a finite sum of commuting nilpotent terms is nilpotent (our own).
+
+**Wikipedia:** [Nilradical of a ring](https://en.wikipedia.org/wiki/Nilradical_of_a_ring). It says: “The nilradical of a commutative ring is the intersection of all prime ideals.”
 
 **Sources:** none listed.
 
 ### Adjoining an inverse reduces the strong Nullstellensatz to the weak one
 
-**Remember:** Adjoining an inverse to a polynomial f means introducing a new variable t together with the relation ft = 1.
+**Remember:** Adding a variable t with tf = 1 turns vanishing of f on V(I) into an empty zero set, yielding fⁿ ∈ I.
 
-*Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AG. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#1114. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Adjoining an inverse of a polynomial f means adding a new variable t and the equation ft = 1.
 
@@ -182,11 +306,11 @@
 
 - [J. L. Rabinowitsch, Zum Hilbertschen Nullstellensatz, Mathematische Annalen 102 (1930), p. 520.](https://link.springer.com/article/10.1007/BF01782361)
 
-### Asking for a 1 gives every nonzero ring a maximal ideal
+### Requiring a unity gives every nonzero ring a maximal ideal
 
-**Remember:** A proper ideal is one not equal to the whole ring, which in a ring with 1 means an ideal that does not contain 1.
+**Remember:** In a ring with 1, proper ideals omit 1, so unions of chains stay proper and Zorn yields a maximal ideal.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1559. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An ideal of a ring is proper if it is not the whole ring. In a ring with identity 1, an ideal is proper exactly when it does not contain 1.
 
@@ -201,195 +325,46 @@
 - [W. Krull, Idealtheorie in Ringen ohne Endlichkeitsbedingungen, Mathematische Annalen 101 (1929) 729–744](https://doi.org/10.1007/BF01454872)
 - [W. Hodges, Krull implies Zorn, Journal of the London Mathematical Society (2) 19 (1979) 285–287](https://doi.org/10.1112/jlms/s2-19.2.285)
 
-### Coprime ideals give the Chinese remainder theorem in any ring
+### Graded rings split ideals into homogeneous degree pieces
 
-**Remember:** Two-sided ideals I and J of a ring R with 1 are comaximal when I + J = R, equivalently a + b = 1 for some a ∈ I and b ∈ J.
+**Remember:** Decomposing R = ⊕ Rᵢ with RᵢRⱼ ⊆ Rᵢ₊ⱼ reduces ideals and modules to finite-dimensional degree pieces.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 11A07. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#4048. MSC 13A02 (Graded rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** Two two-sided ideals I and J of a ring R with identity are comaximal if I + J = R. Equivalently, a + b = 1 for some a in I and b in J.
+**Definition.** A graded ring is a commutative ring decomposed as a direct sum R = ⊕ Rᵢ over a monoid (usually ℕ or ℤ) such that RᵢRⱼ ⊆ Rᵢ₊ⱼ. An ideal is homogeneous if it is generated by elements of pure degree.
 
-**Problem.** Let I₁, …, Iₖ be pairwise comaximal two-sided ideals in a ring R with identity. The residue map induces an isomorphism R/(I₁ ∩ … ∩ Iₖ) ≅ R/I₁ × … × R/Iₖ.
+**Problem.** An ideal of a graded ring is homogeneous if and only if whenever a sum lies in the ideal, each of its homogeneous degree components also lies in the ideal, so the quotient ring inherits the grading.
 
-**How the definition helps.** If a + b = 1 with a in I and b in J, then b is 1 modulo I and 0 modulo J (our own). For each m, multiply such elements for Iₘ and each other ideal: the product is 1 modulo Iₘ and 0 modulo the others (our own). Sums of these products times chosen representatives give every tuple, and the kernel of the residue map is the intersection (our own).
+**How the definition helps.** Splitting elements into degree components turns ring equations into degree-by-degree equations (our own). When every generator is homogeneous, every combination decomposes into homogeneous parts still inside the ideal, so R/I splits as ⊕ Rᵢ/(I ∩ Rᵢ) (our own). This unlocks degree-wise counting via Hilbert functions and projective geometry (our own).
 
-**Wikipedia:** [Chinese remainder theorem](https://en.wikipedia.org/wiki/Chinese_remainder_theorem). It says: “This relation plays the role of Bézout's identity in the proofs related to this generalization, which otherwise are very similar.”
+**Wikipedia:** [Graded ring](https://en.wikipedia.org/wiki/Graded_ring). It says: “a graded ring is a ring such that the underlying additive group is a direct sum of abelian groups Rᵢ such that RᵢRⱼ ⊆ Rᵢ₊ⱼ.”
 
 **Sources:**
 
-- [M. F. Atiyah and I. G. Macdonald, Introduction to Commutative Algebra, Addison-Wesley (1969), Proposition 1.10; reissued by CRC Press (2018)](https://doi.org/10.1201/9780429493621)
+- M. F. Atiyah and I. G. Macdonald, Introduction to Commutative Algebra (1969)
+- D. Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry (1995)
 
-### Ideal absorption makes multiplication work on quotient classes
+### Nontrivial idempotents split a ring into direct product factors
 
-**Remember:** An ideal of a commutative ring R is an additive subgroup I containing rx for every x ∈ I and r ∈ R.
+**Remember:** An element with e² = e makes e and 1 − e orthogonal projections, splitting R into eR × (1 − e)R.
 
-*Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#4912. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
-**Definition.** An ideal I of a commutative ring R is an additive subgroup that absorbs multiplication. This means that rx lies in I for every x in I and r in R.
+**Definition.** An idempotent of a ring is an element e with e² = e. It is nontrivial if it is neither 0 nor 1.
 
-**Problem.** In a commutative ring, the ideals are exactly the kernels of ring maps. In particular, the quotient map by an ideal has that ideal as its kernel.
+**Problem.** A commutative ring with 1 is a product of two nonzero rings exactly when it has a nontrivial idempotent.
 
-**How the definition helps.** By absorption, changing a factor by an element of I changes the product only by an element of I (our own). So multiplication of classes modulo I is well defined, and the quotient is a ring whose map has kernel exactly I (our own). Conversely, a ring map sends every multiple of a kernel element to zero (our own). For the subgroup ℤ of ℚ, 0 and 1 share a class, but their products with ½ do not (our own).
+**How the definition helps.** Both e and 1 − e are idempotents, and their product is 0 (our own). So r ↦ (er, (1 − e)r) is a ring isomorphism from R onto eR × (1 − e)R (our own). Nontriviality makes both factors nonzero (our own). Conversely, (1, 0) is a nontrivial idempotent in a product of two nonzero rings (our own).
 
-**Paper or page:** [Kernel of Ring Homomorphism is Ideal](https://proofwiki.org/wiki/Kernel_of_Ring_Homomorphism_is_Ideal), [Quotient Ring is Ring](https://proofwiki.org/wiki/Quotient_Ring_is_Ring). It says: “The kernel of φ is an ideal of R₁.”
-
-**Sources:** none listed.
-
-### Ideal cosets make the first ring isomorphism theorem immediate
-
-**Remember:** The quotient ring R/I identifies elements whose difference lies in I, adding and multiplying classes via representatives.
-
-*True by definition.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** The quotient ring R/I groups together elements whose difference lies in the ideal I. It adds and multiplies these classes through representatives.
-
-**Problem.** For a ring map φ from R, the quotient R/ker φ is isomorphic to the image of φ. The kernel ker φ is the set of elements that φ sends to zero.
-
-**How the definition helps.** Since φ(a) = φ(b) exactly when a − b lies in ker φ, the classes of R/ker φ are exactly the sets of inputs with one output (our own). Sending each class to that output is a bijection onto the image that preserves both operations (our own).
-
-**Paper or page:** [First Isomorphism Theorem/Rings](https://proofwiki.org/wiki/First_Isomorphism_Theorem/Rings). It says: “Im φ ≅ R / ker φ”
+**Paper or page:** [Direct Product iff Nontrivial Idempotent](https://proofwiki.org/wiki/Direct_Product_iff_Nontrivial_Idempotent). It says: “contains an idempotent element”
 
 **Sources:** none listed.
 
-### Ideal quotients give equations for the closure of a difference
+### Rank-one valuations have Archimedean, hence real, value groups
 
-**Remember:** The ideal quotient I : J is the polynomials f with fg ∈ I for all g ∈ J, while V(J) is the common zero set of J.
+**Remember:** Having no proper nonzero convex subgroup forces the value group to be Archimedean and embed in ℝ<sub>&gt;0</sub>.
 
-*Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The ideal quotient I : J consists of the polynomials f with fg in I for every g in J. Write V(J) for the set of common zeros of J.
-
-**Problem.** Over an algebraically closed field, if I is radical, I : J is the vanishing ideal of V(I) outside V(J). Its zero set is the Zariski closure of that difference.
-
-**How the definition helps.** Because I is radical, the strong Nullstellensatz says fg lies in I exactly when fg vanishes on V(I) (our own). At a point outside V(J) some g in J is nonzero, so the products vanish there only if f does (our own). On V(J) the products vanish anyway, so f lies in I : J exactly when f vanishes on V(I) outside V(J) (our own).
-
-**Wikipedia:** [Ideal quotient](https://en.wikipedia.org/wiki/Ideal_quotient). It says: “The ideal quotient corresponds to set difference in algebraic geometry.”
-
-**Sources:** none listed.
-
-### Maximal ideals are exactly the ideals whose quotient is a field
-
-**Remember:** An ideal M of a commutative ring R with 1 is maximal when M ≠ R and no ideal lies strictly between M and R.
-
-*Rules out counterexamples. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An ideal M of a commutative ring R with identity is maximal if M ≠ R and no ideal lies strictly between M and R.
-
-**Problem.** An ideal M of a commutative ring R with identity is maximal exactly when R/M is a field.
-
-**How the definition helps.** For a outside M, maximality gives M + Ra = R, so some multiple ra is 1 modulo M (our own). So every nonzero class of R/M has an inverse (our own). Properness keeps R/M from being the zero ring, and the converse reverses these steps (our own).
-
-**nLab:** [maximal ideal](https://ncatlab.org/nlab/show/maximal+ideal), [too simple to be simple](https://ncatlab.org/nlab/show/too+simple+to+be+simple), [field](https://ncatlab.org/nlab/show/field). It says: “The improper ideal is not a maximal ideal or even a prime ideal.”
-
-**Sources:** none listed.
-
-### Radical ideals leave no nonzero nilpotents in their quotients
-
-**Remember:** In a commutative ring with 1, an ideal I is radical if xⁿ ∈ I for some n ≥ 1 forces x ∈ I, and an element is nilpotent if xⁿ = 0 for some n ≥ 1.
-
-*Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An ideal I of a commutative ring R with 1 is radical if xⁿ in I for some n ≥ 1 forces x in I. An element is nilpotent if some positive power of it is zero.
-
-**Problem.** The quotient ring R/I has no nonzero nilpotent elements exactly when I is radical.
-
-**How the definition helps.** The class of x is nilpotent when some xⁿ lies in I, and nonzero when x is not in I (our own). So nonzero nilpotent classes exist exactly when I is not radical (our own). For example, modulo 4, the class of 2 is nonzero with square zero (our own).
-
-**Paper or page:** [Radical Ideal iff Quotient Ring is Reduced](https://proofwiki.org/wiki/Radical_Ideal_iff_Quotient_Ring_is_Reduced). It says: “the quotient ring R / J is a reduced ring.”
-
-**Sources:** none listed.
-
-### The nilradical as an intersection of primes detects nilpotent coefficients
-
-**Remember:** The nilradical of a commutative ring is the intersection of all its prime ideals, and an element is nilpotent when some positive power is zero.
-
-*True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
-
-**Definition.** The nilradical of a commutative ring is the intersection of all its prime ideals. An element is nilpotent if some positive power of it is zero.
-
-**Problem.** A polynomial over a commutative ring is nilpotent exactly when every coefficient is nilpotent.
-
-**How the definition helps.** Modulo any prime P, a nilpotent polynomial becomes a nilpotent polynomial over the domain R/P, hence zero, so every coefficient lies in P (our own). So each coefficient lies in the nilradical, which is exactly the set of nilpotent elements (our own). Conversely, a finite sum of commuting nilpotent terms is nilpotent (our own).
-
-**Wikipedia:** [Nilradical of a ring](https://en.wikipedia.org/wiki/Nilradical_of_a_ring). It says: “The nilradical of a commutative ring is the intersection of all prime ideals.”
-
-**Sources:** none listed.
-
-### The quotient mapping property makes successive ring quotients collapse
-
-**Remember:** The quotient R/I has a map from R sending I to zero through which every ring map from R vanishing on I factors uniquely.
-
-*True by definition.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** The quotient R/I comes with a map from R that sends I to zero. Every ring map from R that sends I to zero factors through it in exactly one way.
-
-**Problem.** Let J and K be ideals of R with J contained in K. Then first quotienting by J and then by the image of K gives a ring isomorphic to R/K.
-
-**How the definition helps.** Maps out of (R/J)/(K/J) and maps out of R/K both correspond to ring maps from R that send K to zero (our own). Two objects with the same mapping property are isomorphic, by uniqueness of the factorizations (our own).
-
-**Paper or page:** [Third Isomorphism Theorem/Rings](https://proofwiki.org/wiki/Third_Isomorphism_Theorem/Rings). It says: “(2): (R / J) / (K / J) ≅ R / K”
-
-**Sources:** none listed.
-
-### Units generate the whole ring and avoid every maximal ideal
-
-**Remember:** A unit is an element with a multiple equal to 1, and a maximal ideal is a proper ideal contained in no larger proper ideal.
-
-*True by definition.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A unit is an element whose multiples include 1, so it generates the whole ring. A maximal ideal is a proper ideal contained in no larger proper ideal.
-
-**Problem.** In a commutative ring with 1, an element is a unit exactly when it belongs to no maximal ideal.
-
-**How the definition helps.** A unit lies in no proper ideal, since its multiples include 1 (our own). A nonunit generates a proper ideal, which lies in a maximal ideal by Krull's theorem (our own).
-
-**Paper or page:** [Element of Unital Commutative Algebra Invertible iff not Contained in Maximal Ideal](https://proofwiki.org/wiki/Element_of_Unital_Commutative_Algebra_Invertible_iff_not_Contained_in_Maximal_Ideal). It says: “there does not exist a maximal ideal M with a ∈ M.”
-
-**Sources:** none listed.
-
-### With a unity, every maximal ideal of a commutative ring is prime
-
-**Remember:** A unity of a commutative ring R is an element 1 satisfying 1x = x for every x ∈ R.
-
-*Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A unity of a commutative ring R is an element 1 with 1x = x for every x in R.
-
-**Problem.** In a commutative ring with unity, every maximal ideal is a prime ideal.
-
-**How the definition helps.** With a unity, a maximal ideal M and an element a outside M give M + Ra = R, so 1 = m + ra (our own). Here m lies in M and r in R. If ab ∈ M, multiplying by b gives b = mb + rab ∈ M (our own). Without a unity, 4ℤ is maximal in 2ℤ since it has index 2, yet 2·2 lies in 4ℤ and 2 does not (our own).
-
-**Paper or page:** [Maximal Ideal of Commutative and Unitary Ring is Prime Ideal](https://proofwiki.org/wiki/Maximal_Ideal_of_Commutative_and_Unitary_Ring_is_Prime_Ideal). It says: “Let R be a commutative ring with unity. Let M be a maximal ideal of R. Then M is a prime ideal of R.”
-
-**Sources:**
-
-- [ProofWiki, Maximal Ideal of Commutative and Unitary Ring is Prime Ideal](https://proofwiki.org/wiki/Maximal_Ideal_of_Commutative_and_Unitary_Ring_is_Prime_Ideal)
-
-### Comparing sizes only makes equivalent valuations differ by an isomorphism of value groups
-
-**Remember:** A valuation \|·\|: A → Γ ∪ {0} with totally ordered abelian Γ and 0 &lt; Γ obeys \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1, \|0\| = 0; two are equivalent when \|a\| ≥ \|b\| iff \|a\|′ ≥ \|b\|′.
-
-*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** A valuation on a ring A is a map \|·\| from A to Γ ∪ {0} with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0. Here Γ is a totally ordered abelian group and 0 lies below Γ. Two valuations \|·\| and \|·\|′ on A, with groups Γ and Γ′, are equivalent when \|a\| ≥ \|b\| holds if and only if \|a\|′ ≥ \|b\|′ holds, for all a and b in A.
-
-**Problem.** Let \|·\| and \|·\|′ be equivalent valuations on A. Replace Γ and Γ′ by the subgroups that the nonzero values generate. Then exactly one order-preserving isomorphism φ from Γ to Γ′ satisfies \|a\|′ = φ(\|a\|) for all a with \|a\| ≠ 0. So the equivalence classes of valuations on A form a set, although the possible groups Γ do not.
-
-**How the definition helps.** The definition keeps only the relation \|a\| ≥ \|b\| between elements of A, and no group. So a class is a subset of A × A, and the classes form a set (our own remark). The isomorphism is forced: it sends \|a\|/\|b\| to \|a\|′/\|b\|′. This is well defined and keeps the order, because \|a\|/\|b\| ≤ \|c\|/\|d\| means \|ad\| ≤ \|bc\|, and this holds for both valuations or for neither (our own step). The case b = 0 shows that the two valuations vanish on the same elements. The work is only this check. The other definition, by an isomorphism of groups, must first cut the groups down to the values that occur.
-
-**Wikipedia:** [Valuation (algebra)](https://en.wikipedia.org/wiki/Valuation_%28algebra%29). It says: “equivalent if there is an order-preserving group isomorphism φ : Γ<sub>1</sub> → Γ<sub>2</sub> such that v<sub>2</sub>(a) = φ(v<sub>1</sub>(a)) for all a in K<sup>×</sup>”
-
-**Paper or page:** [Definition 2.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Two continuous valuations \|·\|, \|·\|′ valued in Γ resp. Γ′ are equivalent when it is the case that \|a\| ≥ \|b\| if and only if \|a\|′ ≥ \|b\|′.”
-
-**Sources:**
-
-- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
-
-### Rank at most 1 means the value group is Archimedean, so the valuation is real-valued
-
-**Remember:** A valuation's rank counts the proper convex subgroups of its value group Γ, generated by nonzero values, where convex means containing every element between any two of its own.
-
-*Makes the theorem clean to state or prove.* MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#11380. MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let Γ be the value group of a valuation: the totally ordered abelian group that its nonzero values generate, written as multiplication. A subgroup H of Γ is convex if each element of Γ that lies between two elements of H is in H. The rank of the valuation is the number of convex subgroups of Γ other than Γ itself. So rank 0 means that every nonzero value is 1, and rank 1 means that Γ ≠ 1 and the only convex subgroups are 1 and Γ.
 
@@ -405,207 +380,29 @@
 
 - [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
 
-### Preserving one makes field maps into nonzero rings injective
+### Zero-divisor graphs keep diameter at most 3 and girth at most 4
 
-**Remember:** A unital ring map preserves addition and multiplication and sends 1 to 1.
+**Remember:** Joining nonzero zero divisors whenever xy = 0 yields a connected graph of diameter ≤ 3 and girth ≤ 4.
 
-*Rules out counterexamples.* MSC 13B10 (Morphisms of commutative rings). arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#12066. MSC 13A70 (General commutative ring theory and combinatorics (zero-divisor graphs, annihilating-ideal graphs, etc.)), 05C25. arXiv math.AC, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** A unital ring map is a map between rings that preserves addition and multiplication and sends 1 to 1.
+**Definition.** The zero-divisor graph Γ(R) of a commutative ring R has the nonzero zero divisors of R as its vertices, with an undirected edge between distinct vertices x and y whenever xy = 0.
 
-**Problem.** Every unital ring map from a field into a nonzero ring is injective.
+**Problem.** For any commutative ring R that is not an integral domain, the zero-divisor graph Γ(R) is nonempty, connected, has diameter at most 3, and (if it contains a cycle) has girth at most 4 (Anderson–Livingston).
 
-**How the definition helps.** Each nonzero field element a has an inverse, so f(a)f(a⁻¹) = 1 ≠ 0 forces f(a) ≠ 0 (our own). So only zero maps to zero, and the map is injective (our own). Without the rule, the zero map from ℚ to ℚ is a counterexample (our own).
+**How the definition helps.** Any two zero divisors x, y with xy ≠ 0 have witnesses a, b ≠ 0 killing them; if ab = 0 then x − a − b − y has length 3, and if ab ≠ 0 then x − ab − y has length 2 (our own). The harder work goes into classifying which finite graphs arise as zero-divisor graphs of rings and linking graph invariants to ideal structure (our own).
 
-**Paper or page:** [Ring Homomorphism from Field is Monomorphism or Zero Homomorphism](https://proofwiki.org/wiki/Ring_Homomorphism_from_Field_is_Monomorphism_or_Zero_Homomorphism). It says: “φ is a monomorphism (that is, φ is injective)”
-
-**Sources:** none listed.
-
-### Sending 1 to 1 makes preimages of prime ideals prime
-
-**Remember:** A ring homomorphism preserves addition and multiplication and sends 1 to 1.
-
-*Rules out counterexamples.* MSC 13B10 (Morphisms of commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A ring homomorphism is a map between rings that keeps addition and multiplication and also sends 1 to 1.
-
-**Problem.** For a ring homomorphism f between commutative rings, the preimage of every prime ideal is a prime ideal. So every ring map gives a map between the sets of prime ideals, in the opposite direction.
-
-**How the definition helps.** Since f(1) = 1, the preimage of a prime ideal misses 1, so it is proper, and the product condition pulls back directly. Without f(1) = 1, the zero map from R to a nonzero ring pulls every prime ideal back to all of R, which is not prime (our own).
-
-**Wikipedia:** [Ring homomorphism](https://en.wikipedia.org/wiki/Ring_homomorphism). It says: “If R and S are commutative and P is a prime ideal of S then f⁻¹(P) is a prime ideal of R.”
-
-**Sources:** none listed.
-
-### The finite-module definition of integrality makes integral extensions compose
-
-**Remember:** An element of B is integral over a subring A when it lies in a subring that is a finitely generated A-module.
-
-*True by definition. Confidence: medium.* MSC 13B21 (Integral dependence in commutative rings; going up, going down). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** An element of a commutative ring B is integral over a subring A if it lies in a subring that is a finitely generated A-module. Equivalently, it is a root of a monic polynomial over A (our own). The ring B is integral over A when every element of B is.
-
-**Problem.** If B is integral over A and C is integral over B, then C is integral over A.
-
-**How the definition helps.** Each x in C satisfies a monic equation with finitely many coefficients in B, and these lie in a subring D of B finitely generated over A (our own). The monic equation makes D\[x\] finitely generated over D, and multiplying generators makes it finitely generated over A (our own).
-
-**Paper or page:** [Algebra, Lemma 10.36.6.](https://stacks.math.columbia.edu/tag/00GN). It says: “Suppose that R → S and S → T are integral ring maps. Then R → T is integral.”
-
-**Sources:** none listed.
-
-### The finite-module definition of integrality makes integral elements a subring
-
-**Remember:** An element x of B is integral over a subring A when x lies in a subring finitely generated as an A-module.
-
-*True by definition.* MSC 13B22 (Integral closure of commutative rings and ideals), 13B21. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** Let A be a subring of a commutative ring B. An element x of B is integral over A if x lies in a subring of B that is finitely generated as an A-module. Equivalently, x is a root of a monic polynomial over A, one with leading coefficient 1.
-
-**Problem.** The elements of a commutative ring B that are integral over a subring A form a subring of B.
-
-**How the definition helps.** If x lies in such a subring C and y in such a subring D, the subring CD, spanned by products of their generators, is also finitely generated. It contains x + y, x − y and xy, so these are integral. The work moves to the equivalence of the two definitions, by the determinant trick (our own).
-
-**Wikipedia:** [Integral element](https://en.wikipedia.org/wiki/Integral_element). It says: “there exists a subring C of B containing A\[b\] and which is a finitely generated A-module”
-
-**Sources:** none listed.
-
-### Giving the zero polynomial degree −∞ makes the degree rules always hold
-
-**Remember:** The zero polynomial has degree −∞, below every integer, with −∞ + a = −∞ for every a.
-
-*Makes the theorem clean to state or prove.* MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** Give the zero polynomial degree −∞, below every integer, with −∞ + a = −∞ for every a, including a = −∞. Nonzero polynomials keep their usual degree, the largest exponent with a nonzero coefficient.
-
-**Problem.** Over an integral domain, all polynomials f and g satisfy deg(fg) = deg f + deg g. They also satisfy deg(f + g) ≤ max(deg f, deg g).
-
-**How the definition helps.** If f or g is zero, both sides of the product formula are −∞ (our own). Otherwise the leading coefficients have nonzero product in a domain, and a sum creates no higher term, with −∞ covering a sum that cancels completely (our own).
-
-**Wikipedia:** [Degree of a polynomial](https://en.wikipedia.org/wiki/Degree_of_a_polynomial). It says: “The 0 polynomial is declared to have degree −∞ so that exceptions are not needed for various reasonable results.”
+**Wikipedia:** [Zero-divisor graph](https://en.wikipedia.org/wiki/Zero-divisor_graph). It says: “The graph of all zero divisors is non-empty for every ring that is not an integral domain. It remains connected, has diameter at most three, and (if it contains a cycle) has girth at most four.”
 
 **Sources:**
 
-- [S. Axler, Linear Algebra Done Right, Springer (1997), p. 64](https://doi.org/10.1007/b97662)
+- D. F. Anderson &amp; P. S. Livingston, The zero-divisor graph of a commutative ring, J. Algebra 217 (1999)
 
-### Primitive polynomials make Gauss's lemma true
+### Universal localization makes rings of fractions canonical and composable
 
-**Remember:** An integer polynomial is primitive when the greatest common divisor of its coefficients is 1.
+**Remember:** A → S⁻¹A universally inverts S, making successive localizations combine and domains embed in fraction fields.
 
-*Rules out counterexamples.* MSC 13B25 (Polynomials over commutative rings), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An integer polynomial is primitive if the greatest common divisor of its coefficients is 1. Equivalently, no prime divides all its coefficients.
-
-**Problem.** The product of two primitive polynomials is primitive. A primitive polynomial is irreducible over ℤ if and only if it is irreducible over ℚ.
-
-**How the definition helps.** Modulo any prime p, two primitive polynomials are nonzero over the field ℤ/pℤ, so their product is nonzero too (our own). Clearing denominators in a rational factorization and taking primitive parts then gives an integer factorization (our own). Without primitivity, 2x + 2 = 2(x + 1) is reducible over ℤ but irreducible over ℚ (our own).
-
-**Wikipedia:** [Gauss's lemma (polynomials)](https://en.wikipedia.org/wiki/Gauss%27s_lemma_%28polynomials%29). It says: “A non-constant polynomial in Z\[X\] is irreducible in Z\[X\] if and only if it is both irreducible in Q\[X\] and primitive in Z\[X\].”
-
-**Sources:** none listed.
-
-### A correction factor makes localization work with zero divisors
-
-**Remember:** For S ⊆ R with 1 ∈ S closed under products, localization S⁻¹R has fractions r/s with r₁/s₁ = r₂/s₂ when some t ∈ S kills s₁r₂ − s₂r₁.
-
-*Rules out counterexamples.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** Let S be a subset of a commutative ring R that contains 1 and is closed under products. The localization S⁻¹R consists of fractions r/s with r in R and s in S. Two fractions r₁/s₁ and r₂/s₂ are equal when some t in S has t(s₁r₂ − s₂r₁) = 0.
-
-**Problem.** With this rule, S⁻¹R is a ring in which every element of S is invertible. Every ring map from R that sends S to units factors through it in exactly one way.
-
-**How the definition helps.** The factor t makes a/1 = 0 whenever some s in S kills a, as it must once s is invertible, and it makes equality transitive (our own). Modulo 6 with S = {1, 2, 4}, plain cross multiplication relates 3/1 to 0/2 and 0/2 to 0/1, but not 3/1 to 0/1 (our own). A map f inverting S must send r/s to f(r)f(s)⁻¹, which respects equality because f(t) is invertible (our own).
-
-**Wikipedia:** [Localization (commutative algebra)](https://en.wikipedia.org/wiki/Localization_%28commutative_algebra%29). It says: “The reason for the t is to handle cases such as the above a/1 = 0/1, where s₁r₂ − s₂r₁ is nonzero even though the fractions should be regarded as equal.”
-
-**Sources:** none listed.
-
-### Defining ℚ as a localization of ℤ embeds it in characteristic-zero fields
-
-**Remember:** The rationals ℚ are the localization of ℤ at all nonzero integers: fractions a/b with a, b ∈ ℤ and b ≠ 0.
-
-*True by definition. Confidence: medium.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** Define ℚ as the localization of ℤ at the nonzero integers: the ring of fractions a/b of integers with b ≠ 0.
-
-**Problem.** Every field of characteristic zero has exactly one ring homomorphism from ℚ that sends 1 to 1, and it is injective. Characteristic zero means that n · 1 ≠ 0 for every positive integer n.
-
-**How the definition helps.** A unital ring map from ℤ that sends every nonzero integer to a unit extends to this localization in exactly one way. In a field of characteristic zero, the unique unital map from ℤ sends each nonzero n to n·1, which is nonzero and hence a unit (our own). So it extends uniquely to ℚ, and the extension is injective since its kernel is a proper ideal of the field ℚ (our own).
-
-**nLab:** [rational number](https://ncatlab.org/nlab/show/rational+number). It says: “is the field of fractions of the commutative ring of integers, ℤ”
-
-**Sources:** none listed.
-
-### Inverting every nonzero element makes fraction fields the smallest extensions
-
-**Remember:** A fraction field of a domain D is a field containing D whose elements are all quotients a/b with a, b ∈ D and b ≠ 0.
-
-*True by definition.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** A fraction field of a domain D is a field that contains D. Every element of it is a quotient a/b of elements of D with b ≠ 0.
-
-**Problem.** Every embedding of an integral domain into a field extends uniquely to an embedding of its fraction field.
-
-**How the definition helps.** An embedding h sends each nonzero b to a unit, so the only possible extension sends a/b to h(a)/h(b) (our own). This respects equality by cross multiplication and preserves fraction arithmetic (our own). It is injective because it preserves 1 and its source is a field (our own).
-
-**nLab:** [localization of a ring](https://ncatlab.org/nlab/show/localization+of+a+ring), [field of fractions](https://ncatlab.org/nlab/show/field+of+fractions). It says: “every field K ⊃ D contains the subfield isomorphic to Q(D)”
-
-**Sources:** none listed.
-
-### Inverting outside a prime ideal leaves just one maximal ideal
-
-**Remember:** The localization of a unital commutative ring R at a prime ideal P is the ring of fractions a/s with a ∈ R and s ∉ P.
-
-*Makes the theorem clean to state or prove.* MSC 13B30 (Rings of fractions and localization for commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** The localization of a commutative ring R with 1 at a prime ideal P is the ring of fractions a/s with a in R and s outside P.
-
-**Problem.** The localization of a commutative ring at a prime ideal has exactly one maximal ideal. It consists of the fractions whose numerator lies in that prime ideal.
-
-**How the definition helps.** Products of denominators stay outside P because P is prime, so the fractions form a ring (our own). A fraction a/s with a outside P has inverse s/a (our own). The fractions with numerator in P form a proper ideal, the kernel of the map to the fraction field of R/P (our own). This ideal contains every nonunit, so it is the only maximal ideal (our own).
-
-**nLab:** [localization of a commutative ring](https://ncatlab.org/nlab/show/localization+of+a+commutative+ring), [prime ideal](https://ncatlab.org/nlab/show/prime+ideal). It says: “an ideal in a commutative ring is (classically) prime iff its complement is multiplicatively closed”
-
-**Sources:** none listed.
-
-### The field of fractions puts ℚ in every characteristic-zero field
-
-**Remember:** A fraction field of a domain D is a field K containing D such that any embedding D → F into a field extends uniquely to a unital map K → F.
-
-*True by definition.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** A fraction field of an integral domain D is a field K containing D with the following property. Every embedding of D into any field F extends uniquely to a unital field map K → F.
-
-**Problem.** If a field F has characteristic zero, meaning no positive integer multiple of 1 is zero, then F contains exactly one copy of ℚ.
-
-**How the definition helps.** Characteristic zero makes the unique unital map ℤ → F injective (our own). The fraction field property of ℚ then gives a unique unital map ℚ → F. Its kernel is proper and hence zero, so its image is the unique copy of ℚ (our own).
-
-**nLab:** [field of fractions](https://ncatlab.org/nlab/show/field+of+fractions). It says: “The field of fractions Q(D) is unique minimal field in which the integral domain D is embedded in the sense that every field K ⊃ D contains the subfield isomorphic to Q(D)”
-
-**Wikipedia:** [Field of fractions](https://en.wikipedia.org/wiki/Field_of_fractions). It says: “if h: R → F is an injective ring homomorphism from R into a field F, then there exists a unique ring homomorphism g: Frac(R) → F that extends h.”
-
-**Sources:** none listed.
-
-### The fraction definition of localized modules makes localization exact
-
-**Remember:** For 1 ∈ S ⊆ R closed under products, the localized module S⁻¹M has fractions m/s with m/s = m′/s′ when some t ∈ S kills s′m − sm′.
-
-*True by definition. Confidence: medium.* MSC 13B30 (Rings of fractions and localization for commutative rings), 13C11. arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** Let M be a module over a commutative ring R, and let S ⊆ R contain 1 and be closed under products. The localized module S⁻¹M consists of fractions m/s with m in M and s in S. Two fractions m/s and m′/s′ are equal when some t in S kills s′m − sm′.
-
-**Problem.** Let u: L → M and v: M → N form an exact sequence of R-modules. Then the localized sequence S⁻¹L → S⁻¹M → S⁻¹N is exact.
-
-**How the definition helps.** If m/s maps to zero in S⁻¹N, some t in S kills v(m), so tm lies in the kernel of v and equals u(l) for some l (our own). Then m/s is the image of l/(ts) (our own). The localized composite vanishes because vu = 0 (our own).
-
-**Paper or page:** [Algebra, Proposition 10.9.12.](https://stacks.math.columbia.edu/tag/00CS). It says: “Let L → M → N be an exact sequence of R-modules. Then S⁻¹L → S⁻¹M → S⁻¹N is also exact.”
-
-**Sources:** none listed.
-
-### The universal property of localization makes successive localizations combine
-
-**Remember:** A localization A → S⁻¹A sends S to units, and every ring map sending S to units factors uniquely through it.
-
-*True by definition. Confidence: medium.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#83. MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let S be a subset of a commutative ring A that contains 1 and is closed under products. A localization is a ring map A → S⁻¹A sending S to units, through which every ring map inverting S factors uniquely.
 
@@ -617,75 +414,177 @@
 
 **Sources:** none listed.
 
-### Annihilator ideals classify cyclic modules
+### Inverting outside a prime ideal leaves a single maximal ideal
 
-**Remember:** A cyclic R-module consists of multiples rx of one generator x, and its annihilator is the ideal of scalars r with rx = 0.
+**Remember:** Localizing R at S = R ∖ P makes every element outside P a unit, leaving P·R<sub>P</sub> the unique maximal ideal.
 
-*Makes the theorem clean to state or prove.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#484. MSC 13B30 (Rings of fractions and localization for commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A cyclic module over a commutative ring R consists of the multiples rx of one generator x. Its annihilator is the ideal of scalars r with rx = 0.
+**Definition.** The localization of a commutative ring R with 1 at a prime ideal P is the ring of fractions a/s with a in R and s outside P.
 
-**Problem.** A cyclic module over a commutative ring R is isomorphic to R modulo its annihilator ideal. Two cyclic R-modules are isomorphic exactly when their annihilator ideals agree.
+**Problem.** The localization of a commutative ring at a prime ideal has exactly one maximal ideal. It consists of the fractions whose numerator lies in that prime ideal.
 
-**How the definition helps.** Sending r to rx maps R onto the module with kernel the annihilator, so the first isomorphism theorem gives the quotient (our own). A scalar that kills x also kills every multiple of x, because R is commutative (our own). So isomorphic modules have equal annihilators, and equal annihilators give equal quotients (our own).
+**How the definition helps.** Products of denominators stay outside P because P is prime, so the fractions form a ring (our own). A fraction a/s with a outside P has inverse s/a (our own). The fractions with numerator in P form a proper ideal, the kernel of the map to the fraction field of R/P (our own). This ideal contains every nonunit, so it is the only maximal ideal (our own).
 
-**Wikipedia:** [Cyclic module](https://en.wikipedia.org/wiki/Cyclic_module). It says: “is a module over a ring that is generated by one element.”
-
-**Sources:** none listed.
-
-### Invariant factors count the least number of module generators
-
-**Remember:** Invariant factor decomposition writes a finitely generated PID module as a direct sum of nonzero cyclic modules R/(d) where each d divides the next.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Over a principal ideal domain R, the invariant factor decomposition writes a finitely generated module as a direct sum of nonzero cyclic modules R/(d). Each d divides the next, and d = 0 gives a free copy of R.
-
-**Problem.** For a finitely generated module over a principal ideal domain, the minimum number of generators equals the number of summands in its invariant factor decomposition.
-
-**How the definition helps.** Each d divides the next, so a prime p that divides the first d divides them all. Reducing modulo p turns each summand into one copy of R/(p), so at least one generator per summand is needed (our own). If the first d is 0, the module is free and the dimension over the fraction field gives the same bound (our own). One generator per summand attains the bound.
-
-**Paper or page:** [Theorem 4.1. (Structure theorem, invariant form)](https://venhance.github.io/napkin/Napkin.pdf). It says: “Let R be a PID and let M be any finitely generated R-module.”
+**nLab:** [localization of a commutative ring](https://ncatlab.org/nlab/show/localization+of+a+commutative+ring), [prime ideal](https://ncatlab.org/nlab/show/prime+ideal). It says: “an ideal in a commutative ring is (classically) prime iff its complement is multiplicatively closed”
 
 **Sources:** none listed.
 
-### Polynomial scalar action makes a surjective endomorphism invertible
+### The finite-module test makes integral elements form a subring
 
-**Remember:** The polynomial action of an R-module endomorphism f makes M an R\[x\]-module by letting each polynomial p act as p(f).
+**Remember:** Calling x integral over A when x lies in a finite A-module subring makes sums, products, and towers integral.
 
-*True by definition.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#649. MSC 13B22 (Integral closure of commutative rings and ideals), 13B21. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** Let f be an endomorphism of a module M over a commutative ring R. The polynomial action of f makes M a module over the polynomial ring R\[x\]: x acts as f, and a polynomial p acts as p(f).
+**Definition.** Let A be a subring of a commutative ring B. An element x of B is integral over A if x lies in a subring of B that is finitely generated as an A-module. Equivalently, x is a root of a monic polynomial over A, one with leading coefficient 1.
 
-**Problem.** A surjective endomorphism of a finitely generated module over a commutative ring is an isomorphism.
+**Problem.** The elements of a commutative ring B that are integral over a subring A form a subring of B.
 
-**How the definition helps.** Surjectivity of f says exactly that xM = M (our own). Since M is finitely generated, the determinant trick gives a polynomial q with 1 − xq(x) killing M (our own). So q(f)f and fq(f) both equal the identity, and f is invertible (our own).
+**How the definition helps.** If x lies in such a subring C and y in such a subring D, the subring CD, spanned by products of their generators, is also finitely generated. It contains x + y, x − y and xy, so these are integral. The work moves to the equivalence of the two definitions, by the determinant trick (our own).
 
-**Paper or page:** [Corollary 2.4. (Vasconcelos-Strooker Theorem)](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “is onto, then it is injective.”
-
-**Sources:** none listed.
-
-### Rank over the fraction field adds in exact sequences
-
-**Remember:** The rank of a finitely generated module over a domain is the dimension of the vector space formed by allowing nonzero scalar denominators.
-
-*True by definition.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** The rank of a finitely generated module over an integral domain is the dimension of the vector space made by allowing nonzero scalars as denominators.
-
-**Problem.** If A is a submodule of M and both are finitely generated over an integral domain, then rank(M) = rank(A) + rank(M/A).
-
-**How the definition helps.** Allowing denominators keeps exact sequences exact. So 0 → A → M → M/A → 0 becomes an exact sequence of vector spaces, and dimensions add along it (our own).
-
-**Paper or page:** [Proposition 10.9.12.](https://stacks.math.columbia.edu/tag/00CS). It says: “Then S⁻¹L → S⁻¹M → S⁻¹N is also exact.”
+**Wikipedia:** [Integral element](https://en.wikipedia.org/wiki/Integral_element). It says: “there exists a subring C of B containing A\[b\] and which is a finitely generated A-module”
 
 **Sources:** none listed.
 
-### The unit test for the Jacobson radical gives Nakayama’s lemma
+### Zariski's lemma forces affine field algebras to be finite extensions
 
-**Remember:** An element a lies in the Jacobson radical of a unital commutative ring R when 1 − ra is invertible for every r ∈ R.
+**Remember:** A field finitely generated as a k-algebra is finite over k, reducing the weak Nullstellensatz to maximal quotients.
 
-*Rules out counterexamples.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#1590. MSC 13B02 (Extension theory of commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** An algebra K over a field k is finitely generated (affine) if K = k\[a₁, …, aₙ\] for finitely many elements, and finite over k if K is finite-dimensional as a k-vector space.
+
+**Problem.** If a field K is finitely generated as an algebra over a field k, then K is a finite field extension of k (Zariski's lemma), which immediately implies Hilbert's weak Nullstellensatz over algebraically closed fields.
+
+**How the definition helps.** Modding k\[x₁, …, xₙ\] out by a maximal ideal 𝔪 gives a finitely generated field algebra; Zariski's lemma collapses it to k when k is algebraically closed, directly outputting a common zero of 𝔪. Proving the lemma itself shifts the work to Noether normalization or the Artin–Tate lemma (our own).
+
+**Wikipedia:** [Zariski's lemma](https://en.wikipedia.org/wiki/Zariski%27s_lemma). It says: “Zariski's lemma, proved by Oscar Zariski (1947), states that, if a field K is finitely generated as an associative algebra over another field k, then K is a finite field extension of k”
+
+**Sources:**
+
+- M. F. Atiyah &amp; I. G. Macdonald, Introduction to Commutative Algebra (1969), Ch. 5 &amp; 7
+
+### Fraction localization makes S⁻¹(−) an exact functor on modules
+
+**Remember:** Clearing a single denominator witness in S⁻¹M lifts exactness from M, making every localization flat.
+
+*True by definition. Confidence: medium.* Rank \#1969. MSC 13B30 (Rings of fractions and localization for commutative rings), 13C11. arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** Let M be a module over a commutative ring R, and let S ⊆ R contain 1 and be closed under products. The localized module S⁻¹M consists of fractions m/s with m in M and s in S. Two fractions m/s and m′/s′ are equal when some t in S kills s′m − sm′.
+
+**Problem.** Let u: L → M and v: M → N form an exact sequence of R-modules. Then the localized sequence S⁻¹L → S⁻¹M → S⁻¹N is exact.
+
+**How the definition helps.** If m/s maps to zero in S⁻¹N, some t in S kills v(m), so tm lies in the kernel of v and equals u(l) for some l (our own). Then m/s is the image of l/(ts) (our own). The localized composite vanishes because vu = 0 (our own).
+
+**Paper or page:** [Algebra, Proposition 10.9.12.](https://stacks.math.columbia.edu/tag/00CS). It says: “Let L → M → N be an exact sequence of R-modules. Then S⁻¹L → S⁻¹M → S⁻¹N is also exact.”
+
+**Sources:** none listed.
+
+### Finite-module integrality makes integral extensions compose
+
+**Remember:** Defining integrality via finitely generated subalgebras turns towers of integral extensions into products of bases.
+
+*True by definition. Confidence: medium.* Rank \#2702. MSC 13B21 (Integral dependence in commutative rings; going up, going down). arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+
+**Definition.** An element of a commutative ring B is integral over a subring A if it lies in a subring that is a finitely generated A-module. Equivalently, it is a root of a monic polynomial over A (our own). The ring B is integral over A when every element of B is.
+
+**Problem.** If B is integral over A and C is integral over B, then C is integral over A.
+
+**How the definition helps.** Each x in C satisfies a monic equation with finitely many coefficients in B, and these lie in a subring D of B finitely generated over A (our own). The monic equation makes D\[x\] finitely generated over D, and multiplying generators makes it finitely generated over A (our own).
+
+**Paper or page:** [Algebra, Lemma 10.36.6.](https://stacks.math.columbia.edu/tag/00GN). It says: “Suppose that R → S and S → T are integral ring maps. Then R → T is integral.”
+
+**Sources:** none listed.
+
+### Eisenstein's prime-divisibility test certifies polynomial irreducibility
+
+**Remember:** If prime p divides all lower coefficients, not the lead, and p² ∤ a₀, mod-p factoring rules out splits.
+
+*True by definition.* Rank \#3269. MSC 13B25 (Polynomials over commutative rings), 13F15. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A polynomial f(x) = aₙxⁿ + ⋯ + a₀ over a UFD R satisfies Eisenstein's criterion at a prime p if p ∤ aₙ, p \| aᵢ for all i &lt; n, and p² ∤ a₀.
+
+**Problem.** Every primitive polynomial over a UFD (in particular over ℤ) satisfying Eisenstein's criterion at some prime p is irreducible over R and over its fraction field.
+
+**How the definition helps.** Reducing modulo p collapses f(x) to aₙxⁿ, so any nontrivial factorization over R must have both constant terms divisible by p, contradicting p² ∤ a₀; Gauss's lemma then lifts irreducibility to the fraction field (our own). Applying the test to polynomials like cyclotomic Φ<sub>p</sub>(x) requires finding a clever substitution x ↦ x + 1 first (our own).
+
+**Wikipedia:** [Eisenstein's criterion](https://en.wikipedia.org/wiki/Eisenstein%27s_criterion). It says: “Eisenstein's criterion gives a sufficient condition for a polynomial with integer coefficients to be irreducible over the rational numbers”
+
+**Sources:**
+
+- D. S. Dummit &amp; R. M. Foote, Abstract Algebra (2004), Ch. 9.4
+
+### Sending 1 to 1 makes preimages of prime ideals prime
+
+**Remember:** Unital ring maps pull proper ideals back to proper ideals, keeping prime preimages prime.
+
+*Rules out counterexamples.* Rank \#4076. MSC 13B10 (Morphisms of commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A ring homomorphism is a map between rings that keeps addition and multiplication and also sends 1 to 1.
+
+**Problem.** For a ring homomorphism f between commutative rings, the preimage of every prime ideal is a prime ideal. So every ring map gives a map between the sets of prime ideals, in the opposite direction.
+
+**How the definition helps.** Since f(1) = 1, the preimage of a prime ideal misses 1, so it is proper, and the product condition pulls back directly. Without f(1) = 1, the zero map from R to a nonzero ring pulls every prime ideal back to all of R, which is not prime (our own).
+
+**Wikipedia:** [Ring homomorphism](https://en.wikipedia.org/wiki/Ring_homomorphism). It says: “If R and S are commutative and P is a prime ideal of S then f⁻¹(P) is a prime ideal of R.”
+
+**Sources:** none listed.
+
+### Primitive polynomials make Gauss's lemma hold over UFDs
+
+**Remember:** A polynomial is primitive when its coefficient gcd is 1; products stay primitive, so R\[x\] is a UFD.
+
+*Rules out counterexamples.* Rank \#4107. MSC 13B25 (Polynomials over commutative rings), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** An integer polynomial is primitive if the greatest common divisor of its coefficients is 1. Equivalently, no prime divides all its coefficients.
+
+**Problem.** The product of two primitive polynomials is primitive. A primitive polynomial is irreducible over ℤ if and only if it is irreducible over ℚ.
+
+**How the definition helps.** Modulo any prime p, two primitive polynomials are nonzero over the field ℤ/pℤ, so their product is nonzero too (our own). Clearing denominators in a rational factorization and taking primitive parts then gives an integer factorization (our own). Without primitivity, 2x + 2 = 2(x + 1) is reducible over ℤ but irreducible over ℚ (our own).
+
+**Wikipedia:** [Gauss's lemma (polynomials)](https://en.wikipedia.org/wiki/Gauss%27s_lemma_%28polynomials%29). It says: “A non-constant polynomial in Z\[X\] is irreducible in Z\[X\] if and only if it is both irreducible in Q\[X\] and primitive in Z\[X\].”
+
+**Sources:** none listed.
+
+### A witness factor makes localization well-defined with zero divisors
+
+**Remember:** Equating r₁/s₁ = r₂/s₂ when some t ∈ S kills s₁r₂ − s₂r₁ makes fraction equality transitive with zero divisors.
+
+*Rules out counterexamples.* Rank \#4144. MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** Let S be a subset of a commutative ring R that contains 1 and is closed under products. The localization S⁻¹R consists of fractions r/s with r in R and s in S. Two fractions r₁/s₁ and r₂/s₂ are equal when some t in S has t(s₁r₂ − s₂r₁) = 0.
+
+**Problem.** With this rule, S⁻¹R is a ring in which every element of S is invertible. Every ring map from R that sends S to units factors through it in exactly one way.
+
+**How the definition helps.** The factor t makes a/1 = 0 whenever some s in S kills a, as it must once s is invertible, and it makes equality transitive (our own). Modulo 6 with S = {1, 2, 4}, plain cross multiplication relates 3/1 to 0/2 and 0/2 to 0/1, but not 3/1 to 0/1 (our own). A map f inverting S must send r/s to f(r)f(s)⁻¹, which respects equality because f(t) is invertible (our own).
+
+**Wikipedia:** [Localization (commutative algebra)](https://en.wikipedia.org/wiki/Localization_%28commutative_algebra%29). It says: “The reason for the t is to handle cases such as the above a/1 = 0/1, where s₁r₂ − s₂r₁ is nonzero even though the fractions should be regarded as equal.”
+
+**Sources:** none listed.
+
+### Total rings of fractions invert every non-zero-divisor injectively
+
+**Remember:** Inverting all non-zero-divisors builds the largest localization into which a ring embeds injectively.
+
+*Rules out counterexamples.* Rank \#8387. MSC 13B30 (Rings of fractions and localization for commutative rings), 16P50, 16U20. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** The total ring of fractions Q(R) of a commutative ring R is the localization S⁻¹R where S is the set of all non-zero-divisors (regular elements) of R.
+
+**Problem.** The canonical map R → Q(R) is injective, and Q(R) is the largest localization of R into which R embeds, generalizing the field of fractions to arbitrary commutative rings.
+
+**How the definition helps.** Because an element r dies in S⁻¹R iff some s ∈ S satisfies sr = 0, taking S to be all non-zero-divisors gives trivial kernel automatically, while inverting any zero divisor would kill its annihilator (our own). Unlike fields of fractions of domains, Q(R) need not be a field—for reduced Noetherian rings it is a finite product of fields (our own).
+
+**Wikipedia:** [Total ring of fractions](https://en.wikipedia.org/wiki/Total_ring_of_fractions). It says: “The construction embeds R in a larger ring, giving every non-zero-divisor of R an inverse in the larger ring. If the homomorphism from R to the new ring is to be injective, no further elements can be given an inverse.”
+
+**Sources:**
+
+- H. Matsumura, Commutative Ring Theory (1986), Ch. 2
+
+### The unit test for the Jacobson radical yields Nakayama's lemma
+
+**Remember:** Elements a in J(R) make 1 − ra a unit for all r, letting a minimal generator drop out whenever JM = M.
+
+*Rules out counterexamples.* Rank \#167. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** In a commutative ring R with identity, the Jacobson radical holds exactly the elements a for which 1 − ra is invertible for every r ∈ R.
 
@@ -699,11 +598,77 @@
 
 - [Gorô Azumaya, On maximally central algebras, Nagoya Mathematical Journal 2 (1951), Theorem 1.](https://doi.org/10.1017/S0027763000010114)
 
-### Over a nonzero commutative ring, finite free modules have one rank
+### Invariant factors classify finitely generated modules over a PID
 
-**Remember:** A ring R has invariant basis number when an R-module isomorphism Rⁿ ≅ Rᵐ forces n = m.
+**Remember:** Writing a finite PID module as ⊕ R/(dᵢ) with d₁ \| d₂ \| … makes isomorphism and generator counts visible.
 
-*Rules out counterexamples.* MSC 13C10 (Projective and free modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#855. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** Over a principal ideal domain R, the invariant factor decomposition writes a finitely generated module as a direct sum of nonzero cyclic modules R/(d). Each d divides the next, and d = 0 gives a free copy of R.
+
+**Problem.** For a finitely generated module over a principal ideal domain, the minimum number of generators equals the number of summands in its invariant factor decomposition.
+
+**How the definition helps.** Each d divides the next, so a prime p that divides the first d divides them all. Reducing modulo p turns each summand into one copy of R/(p), so at least one generator per summand is needed (our own). If the first d is 0, the module is free and the dimension over the fraction field gives the same bound (our own). One generator per summand attains the bound.
+
+**Paper or page:** [Theorem 4.1. (Structure theorem, invariant form)](https://venhance.github.io/napkin/Napkin.pdf). It says: “Let R be a PID and let M be any finitely generated R-module.”
+
+**Sources:** none listed.
+
+### Monomial ideals reduce ideal operations to exponent lattice combinatorics
+
+**Remember:** Ideals generated by monomials turn ideal membership, sums, intersections, and colons into exponent lattice ops.
+
+*True by definition.* Rank \#4179. MSC 13C70 (Theory of modules and ideals in commutative rings described by combinatorial properties), 13F55. arXiv math.AC, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A monomial ideal in a polynomial ring k\[x₁, …, xₙ\] is an ideal generated by monomials x<sup>a</sup> = x₁<sup>a₁</sup>⋯xₙ<sup>aₙ</sup>; equivalently, it contains a polynomial iff it contains every monomial term of that polynomial.
+
+**Problem.** Every monomial ideal in k\[x₁, …, xₙ\] is finitely generated (Dickson's lemma), and its intersection, colon ideal, and radical are computed termwise on monomial generators via lcm and coordinate floors.
+
+**How the definition helps.** Checking membership term-by-term means every monomial ideal corresponds to an upper-order ideal in ℕⁿ, so algebraic ideal operations become elementary arithmetic on exponent vectors (our own). Dickson's lemma then proves finite generation by induction on n, anchoring Hilbert's basis theorem and Gröbner basis leading ideals (our own).
+
+**Wikipedia:** [Monomial ideal](https://en.wikipedia.org/wiki/Monomial_ideal). It says: “In abstract algebra, a monomial ideal is an ideal generated by monomials in a multivariate polynomial ring over a field.”
+
+**Sources:**
+
+- J. Herzog &amp; T. Hibi, Monomial Ideals (2011), Ch. 1
+
+### Annihilator ideals classify all cyclic modules up to isomorphism
+
+**Remember:** Sending r ↦ rx maps R onto a cyclic module Rx with kernel Ann(x), identifying Rx with R/Ann(x).
+
+*Makes the theorem clean to state or prove.* Rank \#5883. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A cyclic module over a commutative ring R consists of the multiples rx of one generator x. Its annihilator is the ideal of scalars r with rx = 0.
+
+**Problem.** A cyclic module over a commutative ring R is isomorphic to R modulo its annihilator ideal. Two cyclic R-modules are isomorphic exactly when their annihilator ideals agree.
+
+**How the definition helps.** Sending r to rx maps R onto the module with kernel the annihilator, so the first isomorphism theorem gives the quotient (our own). A scalar that kills x also kills every multiple of x, because R is commutative (our own). So isomorphic modules have equal annihilators, and equal annihilators give equal quotients (our own).
+
+**Wikipedia:** [Cyclic module](https://en.wikipedia.org/wiki/Cyclic_module). It says: “is a module over a ring that is generated by one element.”
+
+**Sources:** none listed.
+
+### Polynomial scalar action makes surjective finite-module endomorphisms bijective
+
+**Remember:** Letting x act as f turns M into a finite R\[x\]-module with xM = M, so Nakayama yields an inverse.
+
+*True by definition.* Rank \#6664. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** Let f be an endomorphism of a module M over a commutative ring R. The polynomial action of f makes M a module over the polynomial ring R\[x\]: x acts as f, and a polynomial p acts as p(f).
+
+**Problem.** A surjective endomorphism of a finitely generated module over a commutative ring is an isomorphism.
+
+**How the definition helps.** Surjectivity of f says exactly that xM = M (our own). Since M is finitely generated, the determinant trick gives a polynomial q with 1 − xq(x) killing M (our own). So q(f)f and fq(f) both equal the identity, and f is invertible (our own).
+
+**Paper or page:** [Corollary 2.4. (Vasconcelos-Strooker Theorem)](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “is onto, then it is injective.”
+
+**Sources:** none listed.
+
+### Quotienting by a maximal ideal gives finite free modules a unique rank
+
+**Remember:** Reducing Rⁿ ≅ Rᵐ modulo a maximal ideal gives a vector-space isomorphism kⁿ ≅ kᵐ, forcing n = m.
+
+*Rules out counterexamples.* Rank \#9893. MSC 13C10 (Projective and free modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A ring R has invariant basis number if, for all nonnegative integers n,m, an R-module isomorphism Rⁿ ≅ Rᵐ implies n = m.
 
@@ -720,59 +685,11 @@
 - [The Stacks Project Authors, The Stacks Project, Tag 0FJ7 (Algebra, Lemma 10.15.8)](https://stacks.math.columbia.edu/tag/0FJ7)
 - [The Stacks Project Authors, The Stacks Project, Tag 01C9 (Modules, Lemma 17.14.4)](https://stacks.math.columbia.edu/tag/01C9)
 
-### Saturation makes submodules split over a principal ideal domain
+### Stabilizing ascending chains defines Noetherian rings and modules
 
-**Remember:** A submodule N ⊆ M over a domain is saturated when rm ∈ N for nonzero r forces m ∈ N, equivalently M/N is torsion-free.
+**Remember:** Every ascending chain of ideals stabilizes iff all ideals are finitely generated, passing to extensions and R\[x\].
 
-*Rules out counterexamples.* MSC 13C10 (Projective and free modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
-
-**Definition.** A submodule N of a module M over a domain is saturated if rm ∈ N with r ≠ 0 forces m ∈ N. Equivalently, M/N is torsion-free: no nonzero element of M/N is killed by a nonzero scalar.
-
-**Problem.** Every saturated submodule N of a finitely generated module M over a principal ideal domain is a direct summand, that is, M = N ⊕ C for some submodule C.
-
-**How the definition helps.** A finitely generated torsion-free module over a principal ideal domain is free, so M/N is free. Lifting a basis of M/N gives a complement C (our own). For 2ℤ inside ℤ the quotient ℤ/2ℤ has torsion, and ℤ has no element of order two to complement 2ℤ.
-
-**Wikipedia:** [Free module](https://en.wikipedia.org/wiki/Free_module). It says: “For a finitely generated module over a PID (such as Z), the properties free, projective, flat, and torsion-free are equivalent.”
-
-**Sources:** none listed.
-
-### Finite presentations count generators and relations separately
-
-**Remember:** A finite presentation writes a module as a finite-rank free module modulo a finitely generated submodule of relations.
-
-*True by definition.* MSC 13E05 (Commutative Noetherian rings and modules). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A finite presentation of a module writes it as a free module of finite rank modulo a finitely generated submodule of relations. So the module has finitely many generators and finitely many relations among them.
-
-**Problem.** Every finitely generated module over a commutative Noetherian ring has a finite presentation.
-
-**How the definition helps.** Mapping a free module onto M by the given generators makes the kernel the module of relations (our own). Over a Noetherian ring this kernel, a submodule of a finitely generated module, is finitely generated.
-
-**Paper or page:** [Lemma 10.51.1.](https://stacks.math.columbia.edu/tag/00IK). It says: “Any finite R-module is of finite presentation.”
-
-**Sources:** none listed.
-
-### Maximal counterexamples give Noetherian induction
-
-**Remember:** A module is Noetherian when every nonempty family of submodules has a maximal member.
-
-*True by definition. Confidence: medium.* MSC 13E05 (Commutative Noetherian rings and modules). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A module is Noetherian if every nonempty family of submodules has a maximal member, one that no other member strictly contains. Equivalently, every increasing chain of submodules eventually stops.
-
-**Problem.** Suppose a property passes to each submodule whenever all strictly larger submodules have it. Then every submodule of a Noetherian module has the property.
-
-**How the definition helps.** If the property fails, the family of failing submodules has a maximal member N (our own). Every submodule strictly larger than N has the property, so the induction step gives it to N, a contradiction (our own).
-
-**Paper or page:** [Proposition 2.16. (Noetherian Induction Principle)](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “Suppose the inductive step: if all ideals in F strictly larger than I ∈ F satisfy P, then I satisfies P.”
-
-**Sources:** none listed.
-
-### Stabilizing chains makes Noetherian modules closed under extensions
-
-**Remember:** A module is Noetherian when every increasing chain of its submodules eventually stops growing.
-
-*True by definition.* MSC 13E05 (Commutative Noetherian rings and modules). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#22. MSC 13E05 (Commutative Noetherian rings and modules), 16P40. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A module is Noetherian if every increasing chain of submodules eventually stops growing.
 
@@ -784,11 +701,81 @@
 
 **Sources:** none listed.
 
-### Factoring ideals instead of numbers makes factorization unique
+### Hilbert's basis theorem passes Noetherianity from R to R\[x\]
 
-**Remember:** A Dedekind domain is an integral domain where ideals are finitely generated, nonzero primes are maximal, and monic-root fractions lie in it.
+**Remember:** Finite generation of all ideals in R lifts to R\[x\] by killing leading coefficients and inducting on degree.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 11R27. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#173. MSC 13E05 (Commutative Noetherian rings and modules), 13B25, 16S36. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A commutative ring R is Noetherian if every ideal of R is finitely generated (equivalently, every ascending chain of ideals stabilizes).
+
+**Problem.** If R is a Noetherian commutative ring, then the polynomial ring R\[x\]—and by induction every finitely generated R-algebra—is Noetherian (Hilbert's basis theorem).
+
+**How the definition helps.** Collecting the leading coefficients of polynomials in an ideal I ⊆ R\[x\] forms an ideal in R that is finitely generated by hypothesis; subtracting matching-degree combinations drops degree inductively until finite generation follows (our own). This immediately proves every affine algebraic set is cut out by finitely many polynomial equations (our own).
+
+**Wikipedia:** [Hilbert's basis theorem](https://en.wikipedia.org/wiki/Hilbert%27s_basis_theorem). It says: “every polynomial ring over a Noetherian ring is also Noetherian. ... In particular, the basis theorem implies that every algebraic set is the intersection of a finite number of hypersurfaces.”
+
+**Sources:**
+
+- M. F. Atiyah &amp; I. G. Macdonald, Introduction to Commutative Algebra (1969), Ch. 7
+
+### Descending chain conditions split commutative Artinian rings into local factors
+
+**Remember:** Stopping descending ideal chains makes domains fields, primes maximal, and R a product of local factors.
+
+*True by definition.* Rank \#1133. MSC 13E10 (Commutative Artinian rings and modules, finite-dimensional algebras), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A commutative ring R is Artinian if every descending chain of ideals I₁ ⊇ I₂ ⊇ ⋯ stabilizes (equivalently, every nonempty set of ideals has a minimal element).
+
+**Problem.** Every Artinian integral domain is a field, every prime ideal of an Artinian ring is maximal, and every commutative Artinian ring is uniquely a finite direct product of Artinian local rings.
+
+**How the definition helps.** In an Artinian domain, the descending chain (a) ⊇ (a²) ⊇ ⋯ stabilizes so aⁿ = aⁿ⁺¹b, cancelling to ab = 1 immediately; hence every prime quotient R/𝔭 is a field and Chinese remainder splits R across its finitely many maximal ideals (our own). Showing the nilradical is nilpotent uses DCC on powers of the Jacobson radical (our own).
+
+**Wikipedia:** [Artinian ring](https://en.wikipedia.org/wiki/Artinian_ring). It says: “an Artinian ring (sometimes Artin ring) is a ring that satisfies the descending chain condition on (one-sided) ideals; that is, there is no infinite descending sequence of ideals.”
+
+**Sources:**
+
+- M. F. Atiyah &amp; I. G. Macdonald, Introduction to Commutative Algebra (1969), Ch. 8
+
+### Composition-series length generalizes vector-space dimension to Artinian modules
+
+**Remember:** Composition-series length ℓ(M) is finite iff M is Noetherian and Artinian, and additive on exact sequences.
+
+*True by definition.* Rank \#2733. MSC 13E10 (Commutative Artinian rings and modules, finite-dimensional algebras), 13C05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** The length ℓ(M) of an R-module M is the length of a composition series 0 = M₀ ⊂ M₁ ⊂ ⋯ ⊂ M<sub>n</sub> = M with simple quotients M<sub>i</sub>/M<sub>i−1</sub> (or ∞ if none exists).
+
+**Problem.** A module has finite length if and only if it is both Noetherian and Artinian; by Jordan–Hölder, ℓ(M) is independent of the chosen series and additive on every short exact sequence 0 → A → B → C → 0.
+
+**How the definition helps.** Decomposing a module into simple atoms makes length behave just like vector-space dimension, turning intersection multiplicities and Hilbert–Samuel functions into exact integer counts (our own). Establishing uniqueness of the length across different series carries the work via the Jordan–Hölder–Schreier refinement theorem (our own).
+
+**Wikipedia:** [Length of a module](https://en.wikipedia.org/wiki/Length_of_a_module). It says: “the length of a module over a ring R is a generalization of the dimension of a vector space which measures its size. ... It is defined to be the length of the longest chain of submodules.”
+
+**Sources:**
+
+- M. F. Atiyah &amp; I. G. Macdonald, Introduction to Commutative Algebra (1969), Ch. 6
+
+### Maximal counterexamples power Noetherian induction on submodules
+
+**Remember:** Every nonempty set of submodules having a maximal element turns failure into a maximal counterexample.
+
+*True by definition. Confidence: medium.* Rank \#4949. MSC 13E05 (Commutative Noetherian rings and modules). arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** A module is Noetherian if every nonempty family of submodules has a maximal member, one that no other member strictly contains. Equivalently, every increasing chain of submodules eventually stops.
+
+**Problem.** Suppose a property passes to each submodule whenever all strictly larger submodules have it. Then every submodule of a Noetherian module has the property.
+
+**How the definition helps.** If the property fails, the family of failing submodules has a maximal member N (our own). Every submodule strictly larger than N has the property, so the induction step gives it to N, a contradiction (our own).
+
+**Paper or page:** [Proposition 2.16. (Noetherian Induction Principle)](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “Suppose the inductive step: if all ideals in F strictly larger than I ∈ F satisfy P, then I satisfies P.”
+
+**Sources:** none listed.
+
+### Dedekind domains make factorization of ideals into primes unique
+
+**Remember:** Noetherian, integrally closed, dimension-1 domains factor every nonzero ideal uniquely into prime ideals.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#243. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 11R27. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Dedekind domain is an integral domain with three properties. Every ideal is finitely generated, and every nonzero prime ideal is maximal. Every element of the fraction field that is a root of a monic polynomial over the domain lies in the domain.
 
@@ -802,11 +789,61 @@
 
 - [Serge Lang, Algebraic number theory, Graduate Texts in Mathematics 110, Springer (1970, 1994)](https://doi.org/10.1007/978-1-4612-0853-2)
 
-### Division with a smaller remainder makes every ideal principal
+### Factoring up to units makes prime factorization unique in a UFD
 
-**Remember:** A Euclidean domain is an integral domain with a size function f on nonzero elements allowing division a = bq + r with r = 0 or f(r) &lt; f(b).
+**Remember:** A UFD factors every nonzero nonunit into irreducibles uniquely up to order and unit multiples.
 
-*Makes the theorem clean to state or prove.* MSC 13F07 (Euclidean rings and generalizations), 13F10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#493. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A unique factorization domain is an integral domain in which every nonzero nonunit is a product of irreducibles in exactly one way. An irreducible is a nonzero nonunit that is not a product of two nonunits. Two factorizations count as the same if reordering and multiplying factors by units, the invertible elements, turns one into the other.
+
+**Problem.** The ring ℤ of integers is a unique factorization domain (our own).
+
+**How the definition helps.** The rule counts 6 = 2·3 = (−3)·(−2) as one factorization, so the units 1 and −1 do not spoil uniqueness (our own). Euclid’s lemma then gives uniqueness: a prime that divides a product divides a factor, so two factorizations match prime by prime (our own). Existence follows by induction on the absolute value (our own).
+
+**Wikipedia:** [Irreducible element](https://en.wikipedia.org/wiki/Irreducible_element), [Unique factorization domain](https://en.wikipedia.org/wiki/Unique_factorization_domain). It says: “If the irreducible factors of every non-zero non-unit element are uniquely defined, up to the multiplication by a unit, then the integral domain is called a unique factorization domain”
+
+**Sources:** none listed.
+
+### Principal ideals turn irreducible elements into primes
+
+**Remember:** In a PID, an irreducible element generates a maximal ideal, making it prime and proving unique factorization.
+
+*True by definition.* Rank \#2000. MSC 13F10 (Principal ideal rings), 13F15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+
+**Definition.** A nonzero nonunit p of an integral domain is irreducible if p = ab forces a or b to be a unit. Equivalently, (p), the set of multiples of p, is maximal among proper principal ideals (our own).
+
+**Problem.** Every irreducible element of a principal ideal domain is prime. That is, if it divides a product, it divides at least one factor.
+
+**How the definition helps.** In a principal ideal domain every ideal is principal, so (p) is a maximal ideal and hence prime (our own). Membership in (p) means divisibility by p, so p divides a factor of any product it divides (our own).
+
+**Paper or page:** [Principal Ideal of Principal Ideal Domain is of Irreducible Element iff Maximal/Forward Implication](https://proofwiki.org/wiki/Principal_Ideal_of_Principal_Ideal_Domain_is_of_Irreducible_Element_iff_Maximal/Forward_Implication). It says: “Then (p) is a maximal ideal of D.”
+
+**Sources:** none listed.
+
+### Polynomial content passes unique factorization from R to R\[x\]
+
+**Remember:** Factoring out the coefficient gcd splits polynomial primes into base primes and primitive irreducibles.
+
+*Makes the theorem clean to state or prove.* Rank \#2026. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13F20. arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** The content of a nonzero polynomial over a unique factorization domain is a greatest common divisor of its coefficients. The polynomial is its content times a primitive polynomial, one whose coefficients have no common nonunit factor.
+
+**Problem.** Every nonzero polynomial over a unique factorization domain factors into its content and primitive irreducible polynomials. This gives unique factorization in the polynomial ring, up to order and invertible factors.
+
+**How the definition helps.** Content splits each polynomial into a constant part, which factors uniquely in the base ring (our own). Gauss’s lemma, that products of primitive polynomials are primitive, matches factorization of the primitive part with unique factorization over the fraction field (our own).
+
+**Wikipedia:** [Irreducible polynomial](https://en.wikipedia.org/wiki/Irreducible_polynomial). It says: “a non-zero constant and a finite number of non-constant irreducible primitive polynomials.”
+
+**Paper or page:** [Polynomials in Integers is Unique Factorization Domain](https://proofwiki.org/wiki/Polynomials_in_Integers_is_Unique_Factorization_Domain). It says: “Then ℤ\[X\] is a unique factorization domain.”
+
+**Sources:** none listed.
+
+### Division with smaller remainder makes every Euclidean domain a PID
+
+**Remember:** Minimizing the Euclidean size in a nonzero ideal forces every other element to leave remainder zero.
+
+*Makes the theorem clean to state or prove.* Rank \#2766. MSC 13F07 (Euclidean rings and generalizations), 13F10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Euclidean domain is an integral domain with a size function f from its nonzero elements to the nonnegative integers. Division by any nonzero b leaves a smaller remainder. That is, for every a there are q,r with a = bq + r and either r = 0 or f(r) &lt; f(b).
 
@@ -820,61 +857,11 @@
 
 - [T. Motzkin, The Euclidean algorithm, Bulletin of the American Mathematical Society 55 (1949) 1142–1146](https://doi.org/10.1090/S0002-9904-1949-09344-8)
 
-### Squared complex distance makes Gaussian division Euclidean
+### Lowest-terms fractions prove every UFD is integrally closed
 
-**Remember:** The norm of a Gaussian integer a + bi is a² + b², its squared distance from 0 in the complex plane.
+**Remember:** Clearing denominators in a monic equation forces any prime factor of the denominator to divide the numerator.
 
-*Makes the theorem clean to state or prove.* MSC 13F07 (Euclidean rings and generalizations), 11R04. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The norm of a Gaussian integer a + bi, with a and b integers, is a² + b². It is the squared distance from a + bi to 0 in the complex plane.
-
-**Problem.** The Gaussian integers admit division with remainder for the norm. For every Gaussian integer α and every nonzero β, some Gaussian integer q makes the norm of α − βq smaller than the norm of β.
-
-**How the definition helps.** Rounding both coordinates of the complex number α/β gives a Gaussian integer q with \|α/β − q\|² ≤ 1/2 (our own). Since the norm is multiplicative, the remainder α − βq has norm at most half that of β (our own).
-
-**Paper or page:** [Gaussian Integers form Euclidean Domain](https://proofwiki.org/wiki/Gaussian_Integers_form_Euclidean_Domain). It says: “Then ν is a Euclidean valuation on ℤ\[i\].”
-
-**Sources:** none listed.
-
-### Principal ideal domains are exactly the domains with a Dedekind–Hasse norm
-
-**Remember:** A Dedekind–Hasse norm v maps a domain R to nonnegative integers, zero only at 0, with 0 &lt; v(pa − bq) &lt; v(b) when nonzero b does not divide a.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13F10 (Principal ideal rings), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A Dedekind–Hasse norm on a domain R is a function v from R to the nonnegative integers that is zero exactly at 0. If a nonzero b does not divide a, then 0 &lt; v(pa − bq) &lt; v(b) for some p, q in R.
-
-**Problem.** An integral domain is a principal ideal domain exactly when it has a Dedekind–Hasse norm.
-
-**How the definition helps.** In a nonzero ideal, take a nonzero element b of least norm. It divides every member a, or else some pa − bq would be a nonzero member of smaller norm, so b generates the ideal. Conversely, in a principal ideal domain set v(0) = 0 and v(x) = 2ᵏ when x has k prime factors with multiplicity (our own). If b does not divide a, a generator of (a, b) is a proper divisor of b, so its norm is smaller (our own).
-
-**nLab:** [Dedekind-Hasse norm](https://ncatlab.org/nlab/show/Dedekind-Hasse+norm). It says: “a pid is like an Euclidean domain but with a weaker notion of Euclidean division.”
-
-**Sources:**
-
-- [John Greene, Principal ideal domains are almost Euclidean, American Mathematical Monthly 104 (1997) 154–156](https://doi.org/10.1080/00029890.1997.11990615)
-
-### Principal ideals turn irreducible elements into primes
-
-**Remember:** A nonzero nonunit p in a domain is irreducible when p = ab forces a or b to be a unit, equivalently (p) is maximal among proper principal ideals.
-
-*True by definition.* MSC 13F10 (Principal ideal rings), 13F15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A nonzero nonunit p of an integral domain is irreducible if p = ab forces a or b to be a unit. Equivalently, (p), the set of multiples of p, is maximal among proper principal ideals (our own).
-
-**Problem.** Every irreducible element of a principal ideal domain is prime. That is, if it divides a product, it divides at least one factor.
-
-**How the definition helps.** In a principal ideal domain every ideal is principal, so (p) is a maximal ideal and hence prime (our own). Membership in (p) means divisibility by p, so p divides a factor of any product it divides (our own).
-
-**Paper or page:** [Principal Ideal of Principal Ideal Domain is of Irreducible Element iff Maximal/Forward Implication](https://proofwiki.org/wiki/Principal_Ideal_of_Principal_Ideal_Domain_is_of_Irreducible_Element_iff_Maximal/Forward_Implication). It says: “Then (p) is a maximal ideal of D.”
-
-**Sources:** none listed.
-
-### A reduced fraction in a unique factorization domain cannot hide integrality
-
-**Remember:** An element is integral over R when it is a root of a monic polynomial over R, and a/b is in lowest terms when no prime divides both a and b.
-
-*True by definition.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13B22. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#5919. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13B22. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An element of the fraction field of a domain R is integral over R if it is a root of a monic polynomial over R. A fraction a/b is in lowest terms if no prime element divides both a and b.
 
@@ -886,11 +873,11 @@
 
 **Sources:** none listed.
 
-### Ascending chain conditions guarantee that factorizations into irreducibles exist
+### ACC on principal ideals guarantees atomic factorizations into irreducibles
 
-**Remember:** A domain has the ascending chain condition on principal ideals when every chain (a₁) ⊆ (a₂) ⊆ … becomes constant.
+**Remember:** Stopping strictly ascending principal ideal chains forces every nonzero nonunit to factor into irreducibles.
 
-*Rules out counterexamples.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13E05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#6695. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13E05, 16U30. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A domain satisfies the ascending chain condition on principal ideals if every increasing chain (a₁) ⊆ (a₂) ⊆ … of principal ideals becomes constant.
 
@@ -905,150 +892,83 @@
 - [E. Noether, Idealtheorie in Ringbereichen, Mathematische Annalen 83 (1921) 24–66](https://doi.org/10.1007/BF01464225)
 - [A. Grams, Atomic rings and the ascending chain condition for principal ideals, Mathematical Proceedings of the Cambridge Philosophical Society 75 (1974) 321–329](https://doi.org/10.1017/S0305004100048532)
 
-### Content separates the two kinds of prime factors in polynomials
+### Integer-valued polynomials have a free ℤ-basis of binomial polynomials
 
-**Remember:** The content of a nonzero polynomial over a UFD is a gcd of its coefficients, factoring out a primitive polynomial with no common nonunit factor.
+**Remember:** Rational polynomials integer-valued on ℤ form Int(ℤ), freely spanned over ℤ by binomial C(x, k).
 
-*Makes the theorem clean to state or prove.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13F20. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#7543. MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials), 11C08. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
-**Definition.** The content of a nonzero polynomial over a unique factorization domain is a greatest common divisor of its coefficients. The polynomial is its content times a primitive polynomial, one whose coefficients have no common nonunit factor.
+**Definition.** The ring of integer-valued polynomials Int(ℤ) consists of all polynomials f ∈ ℚ\[x\] such that f(n) ∈ ℤ for every integer n ∈ ℤ.
 
-**Problem.** Every nonzero polynomial over a unique factorization domain factors into its content and primitive irreducible polynomials. This gives unique factorization in the polynomial ring, up to order and invertible factors.
+**Problem.** As a ℤ-module, Int(ℤ) is free with basis the binomial polynomials C(x, k) = x(x − 1)⋯(x − k + 1)/k! for k ≥ 0 (Pólya), and Int(ℤ) is a non-Noetherian Prüfer domain of Krull dimension 2.
 
-**How the definition helps.** Content splits each polynomial into a constant part, which factors uniquely in the base ring (our own). Gauss’s lemma, that products of primitive polynomials are primitive, matches factorization of the primitive part with unique factorization over the fraction field (our own).
+**How the definition helps.** The forward difference operator Δf(x) = f(x + 1) − f(x) maps Int(ℤ) into itself and shifts C(x, k) to C(x, k − 1), so discrete Taylor expansion reads off the unique integer coefficients in the binomial basis immediately (our own). This simultaneously solves fixed-divisor problems and builds a rich non-Noetherian Prüfer ring (our own).
 
-**Wikipedia:** [Irreducible polynomial](https://en.wikipedia.org/wiki/Irreducible_polynomial). It says: “a non-zero constant and a finite number of non-constant irreducible primitive polynomials.”
-
-**Paper or page:** [Polynomials in Integers is Unique Factorization Domain](https://proofwiki.org/wiki/Polynomials_in_Integers_is_Unique_Factorization_Domain). It says: “Then ℤ\[X\] is a unique factorization domain.”
-
-**Sources:** none listed.
-
-### Counting factorizations up to units makes them unique
-
-**Remember:** A unique factorization domain is a domain where every nonzero nonunit factors into irreducibles uniquely up to order and unit multiples.
-
-*Makes the theorem clean to state or prove.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** A unique factorization domain is an integral domain in which every nonzero nonunit is a product of irreducibles in exactly one way. An irreducible is a nonzero nonunit that is not a product of two nonunits. Two factorizations count as the same if reordering and multiplying factors by units, the invertible elements, turns one into the other.
-
-**Problem.** The ring ℤ of integers is a unique factorization domain (our own).
-
-**How the definition helps.** The rule counts 6 = 2·3 = (−3)·(−2) as one factorization, so the units 1 and −1 do not spoil uniqueness (our own). Euclid’s lemma then gives uniqueness: a prime that divides a product divides a factor, so two factorizations match prime by prime (our own). Existence follows by induction on the absolute value (our own).
-
-**Wikipedia:** [Irreducible element](https://en.wikipedia.org/wiki/Irreducible_element), [Unique factorization domain](https://en.wikipedia.org/wiki/Unique_factorization_domain). It says: “If the irreducible factors of every non-zero non-unit element are uniquely defined, up to the multiplication by a unit, then the integral domain is called a unique factorization domain”
-
-**Sources:** none listed.
-
-### Prime exponents give greatest common divisors and least common multiples
-
-**Remember:** In a UFD, after picking one prime per unit-multiple class, the exponent of p in a ≠ 0 is how many times p appears in a's factorization.
-
-*True by definition.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** In a unique factorization domain, fix one prime from each class of primes that differ by a unit factor. The exponent of a fixed prime p in a nonzero element a is the number of times p occurs in the factorization of a.
-
-**Problem.** Two nonzero elements of a unique factorization domain have a greatest common divisor and a least common multiple. At each prime, the first has the smaller of the two exponents and the second has the larger.
-
-**How the definition helps.** An element a divides b exactly when every exponent of a is at most the matching exponent of b (our own). So the smaller exponents give a common divisor that every common divisor divides (our own). The larger exponents give a common multiple that divides every common multiple (our own).
-
-**nLab:** [unique factorization domain](https://ncatlab.org/nlab/show/unique+factorization+domain). It says: “freely generated by irreducible principal ideals.”
-
-**Paper or page:** [UFD is GCD Domain](https://proofwiki.org/wiki/UFD_is_GCD_Domain). It says: “Then A is a GCD domain.”
-
-**Sources:** none listed.
-
-### Prime factorizations are unique because primes divide individual factors
-
-**Remember:** A prime element of a domain is a nonzero nonunit p that divides a factor whenever it divides a product.
-
-*True by definition.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A prime element of a domain is a nonzero nonunit p that divides a factor whenever it divides a product.
-
-**Problem.** A domain has unique factorization into irreducibles, apart from order and unit factors, exactly when every nonzero nonunit factors into primes. In particular, every principal ideal domain has unique factorization.
-
-**How the definition helps.** A prime in one factorization divides some prime in the other, so the two differ by a unit and cancel; repeating matches all factors (our own). Conversely, uniqueness makes every irreducible p prime, by comparing factorizations of ab = pc (our own). In a principal ideal domain irreducibles are prime and chains of ideals stabilize, so factorizations into primes exist (our own).
-
-**Paper or page:** [Lemma 10.120.13.](https://stacks.math.columbia.edu/tag/034V), [Euclid's Lemma for Unique Factorization Domain](https://proofwiki.org/wiki/Euclid's_Lemma_for_Unique_Factorization_Domain). It says: “A principal ideal domain is a unique factorization domain.”
-
-**Sources:** none listed.
-
-### Formal polynomial rings have evaluation maps by their universal property
-
-**Remember:** A formal polynomial over R in Xⱼ is a finite sum of coefficients times monomials, compared by coefficients and multiplied by adding exponents.
-
-*True by definition. Confidence: medium.* MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
-
-**Definition.** A formal polynomial over a commutative ring R in variables Xⱼ is a finite sum of coefficients in R times monomials in the Xⱼ. Two such sums are equal only when all their coefficients agree, and monomials multiply by adding exponents. Polynomials add termwise, and multiplication distributes over sums.
-
-**Problem.** Let R and S be commutative rings with 1, let ψ be a ring map from R to S, and choose elements sⱼ of S. There is a unique ring homomorphism from the ring of formal polynomials over R to S that extends ψ and sends each Xⱼ to sⱼ.
-
-**How the definition helps.** A ring map extending ψ with Xⱼ ↦ sⱼ must send rX₁<sup>a₁⋯</sup> to ψ(r)s₁<sup>a₁⋯</sup>, so it is unique (our own). Because a formal polynomial determines its coefficients and S is commutative, this rule is well defined and respects sums and products (our own).
-
-**Paper or page:** [Universal Property of Polynomial Ring/Free Monoid on Set](https://proofwiki.org/wiki/Universal_Property_of_Polynomial_Ring/Free_Monoid_on_Set). It says: “Then there exists a unique evaluation homomorphism φ: R\[{Xⱼ: j ∈ J}\] → S at (sⱼ) extending ψ.”
+**Wikipedia:** [Integer-valued polynomial](https://en.wikipedia.org/wiki/Integer-valued_polynomial). It says: “Inside the polynomial ring ℚ\[t\] of polynomials with rational number coefficients, the subring of integer-valued polynomials is a free abelian group with basis the polynomials ... i.e., the binomial coefficients.”
 
 **Sources:**
 
-- [ProofWiki, Universal Property of Polynomial Ring/Free Monoid on Set](https://proofwiki.org/wiki/Universal_Property_of_Polynomial_Ring/Free_Monoid_on_Set)
+- P.-J. Cahen &amp; J.-L. Chabert, Integer-Valued Polynomials (1997), Ch. I
 
-### Over an integral domain, the only invertible polynomials are invertible constants
+### GCD domains turn pairwise greatest common divisors into a non-Noetherian UFD test
 
-**Remember:** An integral domain is a commutative ring with 1 ≠ 0 where no two nonzero elements multiply to zero.
+**Remember:** Existence of a minimal principal ideal above (a, b) makes irreducibles prime, so GCD + ACCP equals UFD.
 
-*Rules out counterexamples. Confidence: medium.* MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials), 13G05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#8421. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
-**Definition.** An integral domain is a commutative ring with 1 ≠ 0 in which a product of nonzero elements is nonzero.
+**Definition.** A GCD domain is an integral domain in which every pair of elements a, b has a greatest common divisor—equivalently, a smallest principal ideal containing both a and b.
 
-**Problem.** Over an integral domain D, the units of the polynomial ring D\[X\] are exactly the units of D.
+**Problem.** In any GCD domain every irreducible element is prime, and an integral domain is a UFD if and only if it is a GCD domain satisfying ACC on principal ideals.
 
-**How the definition helps.** Over an integral domain the leading coefficients of two nonzero polynomials have a nonzero product, so degrees add (our own). If fg = 1, the degrees add to 0, so f and g are constants that are inverse in D (our own). Conversely, units of D stay units in D\[X\] (our own). Without the domain condition this fails: modulo 4, (1 + 2X)² = 1 (our own).
+**How the definition helps.** Having a gcd immediately yields Euclid's lemma (if gcd(p, a) = 1 and p \| ab then p \| gcd(pb, ab) = b), separating uniqueness of factorization cleanly from the existence of factorizations (ACCP) (our own). Examples like the ring of entire functions show GCD domains strictly generalize UFDs (our own).
 
-**Paper or page:** [Units of Ring of Polynomial Forms over Integral Domain](https://proofwiki.org/wiki/Units_of_Ring_of_Polynomial_Forms_over_Integral_Domain), [Units of Ring of Polynomial Forms over Commutative Ring](https://proofwiki.org/wiki/Units_of_Ring_of_Polynomial_Forms_over_Commutative_Ring). It says: “Then the group of units of D\[X\] is precisely the group of elements of D\[X\] of degree zero that are units of D.”
-
-**Sources:**
-
-- [ProofWiki, Units of Ring of Polynomial Forms over Integral Domain](https://proofwiki.org/wiki/Units_of_Ring_of_Polynomial_Forms_over_Integral_Domain)
-- [ProofWiki, Units of Ring of Polynomial Forms over Commutative Ring](https://proofwiki.org/wiki/Units_of_Ring_of_Polynomial_Forms_over_Commutative_Ring)
-
-### Polynomials as coefficient lists, not functions, keep distinct polynomials distinct
-
-**Remember:** A polynomial over D is a list of coefficients with finitely many nonzero, not the function it defines.
-
-*Rules out counterexamples.* MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A polynomial over D is its list of coefficients, with only finitely many nonzero, not the function it defines on D. Different lists are different polynomials even when their functions agree.
-
-**Problem.** Over a finite integral domain D, the ring D\[X\] of polynomials is not isomorphic to the ring of functions on D that polynomials define.
-
-**How the definition helps.** Over a finite D there are only finitely many functions D → D, but the distinct monomials 1, X, X², … make D\[X\] infinite (our own). An infinite ring is not isomorphic to a finite one (our own). For example, Xᵖ and X give the same function on the field of p elements (our own).
-
-**Paper or page:** [Ring of Polynomial Forms is not necessarily Isomorphic to Ring of Polynomial Functions](https://proofwiki.org/wiki/Ring_of_Polynomial_Forms_is_not_necessarily_Isomorphic_to_Ring_of_Polynomial_Functions). It says: “Then it is not necessarily the case that D\[X\] is isomorphic with P(D).”
+**Wikipedia:** [GCD domain](https://en.wikipedia.org/wiki/GCD_domain). It says: “an integral domain is a UFD if and only if it is a GCD domain satisfying the ascending chain condition on principal ideals (and in particular if it is Noetherian).”
 
 **Sources:**
 
-- [ProofWiki, Ring of Polynomial Forms is not necessarily Isomorphic to Ring of Polynomial Functions](https://proofwiki.org/wiki/Ring_of_Polynomial_Forms_is_not_necessarily_Isomorphic_to_Ring_of_Polynomial_Functions)
+- I. Kaplansky, Commutative Rings (1970), Ch. 1
 
-### Setting x equal to a makes the polynomial factor theorem immediate
+### A Dedekind–Hasse norm characterizes PIDs without Euclidean division
 
-**Remember:** The quotient ring R\[x\]/(x − a) identifies polynomials differing by a multiple of x − a, setting x = a.
+**Remember:** Shrinking a non-multiple via 0 &lt; v(pa − bq) &lt; v(b) makes minimal-norm ideal elements generate every ideal.
 
-*True by definition.* MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8460. MSC 13F10 (Principal ideal rings), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
-**Definition.** For an element a of a commutative ring R, the quotient ring R\[x\]/(x − a) is R\[x\] with x set equal to a. Two polynomials are equal in it when their difference is a multiple of x − a.
+**Definition.** A Dedekind–Hasse norm on a domain R is a function v from R to the nonnegative integers that is zero exactly at 0. If a nonzero b does not divide a, then 0 &lt; v(pa − bq) &lt; v(b) for some p, q in R.
 
-**Problem.** Over a commutative ring with 1, a polynomial vanishes at a exactly when it is a multiple of x − a.
+**Problem.** An integral domain is a principal ideal domain exactly when it has a Dedekind–Hasse norm.
 
-**How the definition helps.** In the quotient ring x equals a, so each polynomial f equals the constant f(a), and distinct constants stay distinct (our own). So f(a) = 0 exactly when f is zero in the quotient ring, which means that f is a multiple of x − a (our own).
+**How the definition helps.** In a nonzero ideal, take a nonzero element b of least norm. It divides every member a, or else some pa − bq would be a nonzero member of smaller norm, so b generates the ideal. Conversely, in a principal ideal domain set v(0) = 0 and v(x) = 2ᵏ when x has k prime factors with multiplicity (our own). If b does not divide a, a generator of (a, b) is a proper divisor of b, so its norm is smaller (our own).
 
-**Paper or page:** [Polynomial Factor Theorem](https://proofwiki.org/wiki/Polynomial_Factor_Theorem). It says: “ξ ∈ K: P(ξ) = 0 ⇔ P(x) = (x − ξ) Q(x)”
+**nLab:** [Dedekind-Hasse norm](https://ncatlab.org/nlab/show/Dedekind-Hasse+norm). It says: “a pid is like an Euclidean domain but with a weaker notion of Euclidean division.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Dual numbers define the formal derivative of power series
+- [John Greene, Principal ideal domains are almost Euclidean, American Mathematical Monthly 104 (1997) 154–156](https://doi.org/10.1080/00029890.1997.11990615)
 
-**Remember:** The formal derivative p′(X) of a power series p is the coefficient of ε in p(X + ε) when ε² = 0.
+### Universal side divisors separate Euclidean domains from non-Euclidean PIDs
 
-*True by definition. Confidence: medium.* MSC 13F25 (Formal power series rings), 13N15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+**Remember:** A minimal-norm nonunit gives a universal side divisor, proving PIDs like ℤ\[(1+√−19)/2\] are non-Euclidean.
+
+*Rules out counterexamples.* Rank \#9924. MSC 13F07 (Euclidean rings and generalizations), 13F10. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** A universal side divisor in an integral domain R is a nonzero nonunit a such that every x ∈ R not divisible by a satisfies x = ay + u for some y ∈ R and unit u ∈ R×.
+
+**Problem.** Every Euclidean domain that is not a field possesses a universal side divisor, proving that the PID ℤ\[(1 + √−19)/2\] is not a Euclidean domain for any Euclidean function whatsoever (Motzkin).
+
+**How the definition helps.** Choosing a nonzero nonunit a of smallest Euclidean value forces every nonzero remainder modulo a to have even smaller value—hence be a unit—yielding a pure ring-theoretic test independent of any specific norm (our own). Checking that ℤ\[(1 + √−19)/2\] has only units ±1 and no small-norm divisor then finishes the non-Euclidean proof in a few lines (our own).
+
+**Wikipedia:** [Euclidean domain](https://en.wikipedia.org/wiki/Euclidean_domain). It says: “If a Euclidean domain is not a field then it has a non-unit element a called a universal side divisor with the following property: any element x not divisible by a can be written as x = ay + u for some unit u and some element y.”
+
+**Sources:**
+
+- T. Motzkin, The Euclidean algorithm, Bull. AMS 55 (1949)
+
+### Dual numbers define formal derivatives purely algebraically
+
+**Remember:** Adjoining ε with ε² = 0 reads off the formal derivative f′(X) as the ε-coefficient of f(X + ε).
+
+*True by definition. Confidence: medium.* Rank \#11732. MSC 13F25 (Formal power series rings), 13N15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The formal derivative p′ of a power series p over a commutative ring R is defined by p(X + ε) = p(X) + p′(X)ε. Here ε is a new element with ε² = 0, as in the dual numbers R\[ε\].
 
@@ -1060,43 +980,65 @@
 
 **Sources:** none listed.
 
-### The valuation definition makes nonzero ideals of discrete valuation rings uniformizer powers
+### Closing against monic fraction-field roots makes UFDs integrally closed
 
-**Remember:** A discrete valuation v maps nonzero field elements onto ℤ with v(xy) = v(x) + v(y) and v(x + y) ≥ min(v(x), v(y)), and its ring is {0} ∪ {x : v(x) ≥ 0}.
+**Remember:** An integrally closed domain holds every monic fraction-field root over it, a test every UFD passes immediately.
 
-*True by definition. Confidence: medium.* MSC 13F30 (Valuation rings), 12J10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#2051. MSC 13G05 (Integral domains), 13B22. arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
-**Definition.** A discrete valuation on a field is a map v from the nonzero elements onto ℤ. It satisfies v(xy) = v(x) + v(y) and v(x + y) ≥ min(v(x), v(y)). Its discrete valuation ring is 0 together with the elements x with v(x) ≥ 0.
+**Definition.** An integral domain A is integrally closed if every element x in its field of fractions Frac(A) that satisfies a monic polynomial xⁿ + a<sub>n−1</sub>x<sup>n−1</sup> + ⋯ + a<sub>0</sub> = 0 with coefficients a<sub>i</sub> ∈ A already lies in A.
 
-**Problem.** In a discrete valuation ring, every nonzero ideal is generated by a power of a uniformizer, an element of value one.
+**Problem.** Every unique factorization domain (and every GCD domain or valuation ring) is integrally closed in its field of fractions.
 
-**How the definition helps.** A nonzero x divides y in the ring exactly when v(y) ≥ v(x), because then y/x has value at least 0 (our own). A nonzero ideal contains an element a of least value n, since its values are nonnegative integers (our own). For a uniformizer t, a and tⁿ divide each other, and a divides every member, so the ideal is (tⁿ) (our own).
+**How the definition helps.** Write x = r/s in lowest terms in a UFD and clear denominators to get rⁿ = −s(a<sub>n−1</sub>r<sup>n−1</sup> + ⋯ + a<sub>0</sub> s<sup>n−1</sup>) (our own). Any prime factor of s must divide rⁿ and hence r, contradicting coprimality, so s is a unit and x ∈ A (our own). The hard work in general is proving integral closure commutes with localization (our own).
 
-**Paper or page:** [Proposition 4.13.](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “is of the form (tⁿ) for some unique n ≥ 0.”
+**Wikipedia:** [Integrally closed domain](https://en.wikipedia.org/wiki/Integrally_closed_domain). It says: “In commutative algebra, an integrally closed domain A is an integral domain whose integral closure in its field of fractions is A itself. Spelled out, this means that if x is an element of the field of fractions of A that is a root of a monic polynomial with coefficients in A, then x is itself an element of A.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Integral domains leave out the zero ring, as primes leave out 1
+- Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969)
 
-**Remember:** An integral domain is a nonzero commutative ring with 1 where nonzero products are nonzero, and a prime ideal P is proper with ab ∈ P forcing a ∈ P or b ∈ P.
+### Pairwise gcds make irreducibles prime and separate UFD axioms
 
-*Rules out counterexamples.* MSC 13G05 (Integral domains), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+**Remember:** Requiring every pair of elements to have a greatest common divisor makes irreducibles prime without needing Noetherianity.
 
-**Definition.** An integral domain is a nonzero commutative ring with identity in which products of nonzero elements are nonzero. A prime ideal P is proper and satisfies ab ∈ P only if a ∈ P or b ∈ P, for all ring elements a,b.
+*True by definition.* Rank \#8496. MSC 13G05 (Integral domains), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
-**Problem.** For an ideal P of a commutative ring R with identity, R/P is an integral domain exactly when P is prime. For each positive integer n, ℤ/nℤ is an integral domain exactly when n is prime.
+**Definition.** A GCD domain is an integral domain R in which every two elements a, b have a greatest common divisor — equivalently, a smallest principal ideal containing both a and b.
 
-**How the definition helps.** A product vanishes in R/P exactly when ab ∈ P, so primality is the no-zero-divisor rule in R/P, and properness makes R/P nonzero (our own). For ℤ/nℤ, Euclid’s lemma makes (n) prime exactly when n is prime, and ℤ/1ℤ is excluded as the zero ring (our own).
+**Problem.** In a GCD domain, every irreducible element is prime, and an integral domain is a UFD if and only if it is a GCD domain satisfying the ascending chain condition on principal ideals.
 
-**Wikipedia:** [Zero ring](https://en.wikipedia.org/wiki/Zero_ring), [Prime ideal](https://en.wikipedia.org/wiki/Prime_ideal). It says: “Second, this way, for a positive integer n, the ring Z/nZ is a domain if and only if n is prime, but 1 is not prime.”
+**How the definition helps.** If p is irreducible and divides ab with p not dividing a, then gcd(p, a) = 1, so gcd(pb, ab) = b·gcd(p, a) = b; since p divides both pb and ab, p divides b (our own). Thus Euclid's lemma drops out without prime factorization, while ACCP separately supplies existence of factorizations (our own).
 
-**Sources:** none listed.
+**Wikipedia:** [GCD domain](https://en.wikipedia.org/wiki/GCD_domain). It says: “In mathematics, a GCD domain is an integral domain R with the property that any two elements have a greatest common divisor (GCD); i.e., there is a minimum principal ideal containing the ideal generated by two given elements. A GCD domain generalizes a unique factorization domain (UFD) to a non-Noetherian setting in the following sense: an integral domain is a UFD if and only if it is a GCD domain satisfying the ascending chain condition on principal ideals (and in particular if it is Noetherian).”
+
+**Sources:**
+
+- Kaplansky, Commutative Rings (1970)
+
+### Stabilizing ascending principal ideal chains forces irreducible factorization
+
+**Remember:** Stopping strictly ascending chains of principal ideals halts splitting, forcing every nonzero nonunit to factor into atoms.
+
+*True by definition.* Rank \#10476. MSC 13G05 (Integral domains), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** An integral domain satisfies the ascending chain condition on principal ideals (ACCP) if every ascending chain of principal ideals (a<sub>1</sub>) ⊆ (a<sub>2</sub>) ⊆ (a<sub>3</sub>) ⊆ ⋯ eventually stabilizes.
+
+**Problem.** Every integral domain satisfying ACCP is an atomic domain: every nonzero nonunit factors as a finite product of irreducible elements.
+
+**How the definition helps.** If some nonzero nonunit x failed to factor into irreducibles, it would split as x = yz with one factor, say y, also non-factorizable and properly dividing x, giving (x) ⊊ (y) (our own). Iterating produces an infinite strictly ascending chain of principal ideals, contradicting ACCP (our own). Notice ACCP is strictly weaker than Noetherianity yet stronger than atomicity (our own).
+
+**Wikipedia:** [Ascending chain condition on principal ideals](https://en.wikipedia.org/wiki/Ascending_chain_condition_on_principal_ideals). It says: “The ascending chain condition on principal ideals (abbreviated to ACCP) is satisfied if there is no infinite strictly ascending chain of principal ideals of the given type (left/right/two-sided) in the ring, or said another way, every ascending chain is eventually constant. Noetherian rings (e.g. principal ideal domains) are typical examples, but some important non-Noetherian rings also satisfy (ACCP), notably unique factorization domains”
+
+**Sources:**
+
+- Cohn, Bezout rings and their subrings (1968)
 
 ### Into an integral domain, every nonzero ring map sends 1 to 1
 
-**Remember:** An integral domain is a commutative ring with 1 ≠ 0 in which ab = 0 forces a = 0 or b = 0.
+**Remember:** In an integral domain, e = φ(1) satisfies e(e − 1) = 0, forcing e = 1 for every nonzero ring homomorphism.
 
-*Rules out counterexamples.* MSC 13G05 (Integral domains), 13B10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#12639. MSC 13G05 (Integral domains), 13B10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral domain is a commutative ring with 1 ≠ 0 in which ab = 0 forces a = 0 or b = 0.
 
@@ -1110,97 +1052,190 @@
 
 - [ProofWiki, Ring Homomorphism from Ring with Unity to Integral Domain Preserves Unity](https://proofwiki.org/wiki/Ring_Homomorphism_from_Ring_with_Unity_to_Integral_Domain_Preserves_Unity)
 
-### No zero divisors force the characteristic of a domain to be prime
+### Excluding the zero ring makes local rings have one maximal ideal
 
-**Remember:** An integral domain has 1 ≠ 0 and ab = 0 forcing a = 0 or b = 0, and its characteristic is the least n &gt; 0 with n·1 = 0 or 0 if none exists.
+**Remember:** A local ring has exactly one maximal ideal (excluding 0 = 1), so non-units form an ideal.
 
-*Rules out counterexamples.* MSC 13G05 (Integral domains). arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#502. MSC 13H99 (Local rings and semilocal rings), 14A15. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
-**Definition.** An integral domain is a commutative ring with 1 ≠ 0 in which ab = 0 forces a = 0 or b = 0. Its characteristic is the least n &gt; 0 with n·1 = 0, or 0 if there is none.
+**Definition.** A local ring is a ring with exactly one maximal ideal. The zero ring, where 0 = 1, has no maximal ideal, so it is not local.
 
-**Problem.** Every integral domain, and so every field, has characteristic 0 or a prime number.
+**Problem.** A ring is local exactly when its spectrum has exactly one closed point. It is also local exactly when it is not the zero ring and, for each x, x or 1 − x is a unit.
 
-**How the definition helps.** If the characteristic were n = ab with 1 &lt; a, b &lt; n, then a·1 and b·1 are nonzero by minimality, yet their product is 0 (our own). Characteristic 1 would mean 1 = 0 (our own). In ℤ/6ℤ, 2·3 = 0 shows the failure (our own).
+**How the definition helps.** Closed points of the spectrum are the maximal ideals, and the zero ring has none, so it must be excluded from both tests (our own). With one maximal ideal, x and 1 − x cannot both lie in it, since their sum is 1 (our own). Two distinct maximal ideals sum to the whole ring, giving a nonunit x in one with 1 − x a nonunit in the other (our own).
 
-**Paper or page:** [Characteristic of Integral Domain is Zero or Prime](https://proofwiki.org/wiki/Characteristic_of_Integral_Domain_is_Zero_or_Prime), [Null Ring iff Characteristic is One](https://proofwiki.org/wiki/Null_Ring_iff_Characteristic_is_One), [Characteristic of Field is Zero or Prime](https://proofwiki.org/wiki/Characteristic_of_Field_is_Zero_or_Prime). It says: “Let D be an integral domain. Let Char D be the characteristic of D. Then Char D is either 0 or a prime number.”
-
-**Sources:**
-
-- [ProofWiki, Characteristic of Integral Domain is Zero or Prime](https://proofwiki.org/wiki/Characteristic_of_Integral_Domain_is_Zero_or_Prime)
-- [ProofWiki, Null Ring iff Characteristic is One](https://proofwiki.org/wiki/Null_Ring_iff_Characteristic_is_One)
-- [ProofWiki, Characteristic of Field is Zero or Prime](https://proofwiki.org/wiki/Characteristic_of_Field_is_Zero_or_Prime)
-
-### Counting surviving monomials gives the Hilbert function
-
-**Remember:** The standard monomials of an ideal I are the monomials divisible by no leading monomial of a nonzero polynomial in I.
-
-*Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 14A10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Fix a monomial order, so that each nonzero polynomial has a leading monomial, its greatest one. The standard monomials of an ideal I are the monomials not divisible by the leading monomial of any nonzero polynomial in I.
-
-**Problem.** Let I be a homogeneous ideal in a polynomial ring over a field. For any monomial order, the degree-d part of the quotient by I has dimension equal to the number of standard monomials of degree d.
-
-**How the definition helps.** No nonzero combination of standard monomials lies in I, because its leading monomial is standard (our own). Division by a Gröbner basis rewrites every polynomial modulo I as such a combination, so the standard monomials give a basis of the quotient (our own). For a homogeneous ideal the quotient splits by degree, and the standard monomials of degree d give a basis of the degree-d part (our own).
-
-**Wikipedia:** [Gröbner basis](https://en.wikipedia.org/wiki/Gr%C3%B6bner_basis). It says: “dᵢ is the number of monomials of degree i that are not multiple of any leading monomial in the Gröbner basis.”
-
-**Sources:** none listed.
-
-### Elimination orders let a Gröbner basis keep only the desired variables
-
-**Remember:** An elimination order ranks every monomial containing a removed variable above every monomial built solely from kept variables.
-
-*Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15. arXiv math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Split the variables into removed variables and kept variables. An elimination order is a monomial order that ranks every monomial containing a removed variable above every monomial in the kept variables alone.
-
-**Problem.** Let G be a Gröbner basis over a field of an ideal I, for an elimination order. The members of G in the kept variables alone form a Gröbner basis of the polynomials in I that use only kept variables.
-
-**How the definition helps.** Every nonzero f in I that uses only kept variables has its leading monomial divisible by that of some g ∈ G (our own). So the leading monomial of g uses only kept variables. Every other monomial of g is smaller, so by the elimination order it uses only kept variables too (our own).
-
-**Wikipedia:** [Gröbner basis](https://en.wikipedia.org/wiki/Gr%C3%B6bner_basis). It says: “G ∩ K\[Y\] is a Gröbner basis of I ∩ K\[Y\]”
-
-**Sources:** none listed.
-
-### Leading monomial ideals explain why finite Gröbner bases exist
-
-**Remember:** A Gröbner basis of I is a list of polynomials in I whose leading monomials generate the leading monomial ideal of all nonzero members of I.
-
-*Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15. arXiv math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The leading monomial ideal of an ideal I of polynomials is generated by the leading monomials of all nonzero members of I. A Gröbner basis of I is a list of polynomials in I whose leading monomials generate the leading monomial ideal.
-
-**Problem.** Every ideal of polynomials over a field in finitely many variables has a finite Gröbner basis for any monomial order.
-
-**How the definition helps.** Hilbert’s basis theorem gives finitely many leading monomials of I that generate the leading monomial ideal (our own). One member of I with each of these leading monomials is then a finite Gröbner basis (our own).
-
-**Paper or page:** [Hilbert's Basis Theorem/Corollary](https://proofwiki.org/wiki/Hilbert's_Basis_Theorem/Corollary). It says: “Then A\[x₁, …, xₙ\] is also a Noetherian ring.”
-
-**Sources:** none listed.
-
-### Leading monomial ideals show why Buchberger’s algorithm stops
-
-**Remember:** The leading monomial ideal of a list of polynomials is the ideal generated by their leading monomials under a fixed monomial order.
-
-*Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** For a fixed monomial order, the leading monomial ideal of a list of polynomials is the ideal generated by the leading monomials of its members.
-
-**Problem.** Buchberger’s algorithm keeps adding to a list of polynomials the nonzero remainders that division by the list leaves. For polynomials in finitely many variables over a field, it stops after finitely many additions.
-
-**How the definition helps.** A nonzero remainder has a leading monomial that no leading monomial of the list divides, so each addition strictly enlarges the leading monomial ideal. Dickson’s lemma says that no strictly increasing chain of monomial ideals is infinite, so the additions stop (our own).
-
-**Wikipedia:** [Buchberger's algorithm](https://en.wikipedia.org/wiki/Buchberger%27s_algorithm). It says: “The algorithm terminates because it is consistently increasing the size of the monomial ideal generated by the leading terms of our set F”
+**Paper or page:** [Stacks Project, Algebra, Lemma 10.18.3](https://stacks.math.columbia.edu/tag/00E9). It says: “The following are equivalent: (1) R is a local ring, (2) Spec(R) has exactly one closed point, … (4) R is not the zero ring and for every x ∈ R either x or 1 − x is invertible”
 
 **Sources:**
 
-- [Bruno Buchberger, 1965 doctoral thesis, English translation in Journal of Symbolic Computation 41 (2006), pp. 475–511.](https://doi.org/10.1016/j.jsc.2005.09.007)
+- [The Stacks Project Authors, The Stacks Project, Tag 00E9 (Algebra, Lemma 10.18.3)](https://stacks.math.columbia.edu/tag/00E9)
 
-### Leading monomials make division remainders unique
+### Finitely many maximal ideals split R/J(R) into a finite product of fields
 
-**Remember:** A Gröbner basis of an ideal I over a field is a finite subset G ⊆ I whose leading monomials divide the leading monomial of every nonzero polynomial in I.
+**Remember:** Having finitely many maximal ideals lets the Chinese remainder theorem split R/J(R) into a finite product of fields.
 
-*True by definition.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15. arXiv math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#7577. MSC 13H99 (Local rings and semilocal rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A commutative ring R is semilocal if it has only finitely many maximal ideals 𝔪<sub>1</sub>, …, 𝔪<sub>r</sub> (equivalently, R/J(R) is semisimple, where J(R) is the Jacobson radical).
+
+**Problem.** For a commutative semilocal ring R with maximal ideals 𝔪<sub>1</sub>, …, 𝔪<sub>r</sub>, the quotient R/J(R) is isomorphic to the finite product of fields ∏ R/𝔪<sub>i</sub>, and every finitely generated projective module of constant local rank is free.
+
+**How the definition helps.** Distinct maximal ideals are pairwise comaximal, so having finitely many lets the Chinese remainder theorem directly give R/(⋂ 𝔪<sub>i</sub>) ≅ ∏ R/𝔪<sub>i</sub> (our own). Lifting a basis from this finite product of fields via Nakayama's lemma over J(R) trivializes constant-rank projective modules (our own).
+
+**Wikipedia:** [Semi-local ring](https://en.wikipedia.org/wiki/Semi-local_ring). It says: “In mathematics, a semi-local ring is a ring for which R/J(R) is a semisimple ring, where J(R) is the Jacobson radical of R. When R is a commutative ring, the converse implication is also true, and so the definition of semi-local for commutative rings is often taken to be "having finitely many maximal ideals".”
+
+**Sources:**
+
+- Matsumura, Commutative Ring Theory (1986)
+
+### Compatible residue sequences construct p-adic integers with exact quotients
+
+**Remember:** Defining ℤₚ as compatible sequences in ℤ/pᵏℤ makes ℤₚ/pⁿℤₚ ≅ ℤ/pⁿℤ and Hensel lifting immediate.
+
+*True by definition. Confidence: medium.* Rank \#1160. MSC 13J10 (Complete rings, completion), 11S99. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** For a prime p, a p-adic integer is a sequence of residues xₖ ∈ ℤ/pᵏℤ for k ≥ 1. Each xₖ₊₁ must reduce to xₖ modulo pᵏ, and ring operations act coordinatewise (our own).
+
+**Problem.** Write ℤₚ for the ring of p-adic integers. For each n ≥ 1, the quotient ℤₚ/pⁿℤₚ is the ring ℤ/pⁿℤ of integers modulo pⁿ.
+
+**How the definition helps.** Reduction modulo pⁿ reads the n-th term xₙ, and it is onto because any integer gives a compatible sequence (our own). If xₙ = 0, each xₙ₊ₖ is pⁿ times a well-defined residue modulo pᵏ, and these residues form a p-adic integer y with x = pⁿy (our own). So the kernel of reading xₙ is pⁿℤₚ (our own).
+
+**nLab:** [p-adic integer](https://ncatlab.org/nlab/show/p-adic+integer). It says: “More abstractly, it is the limit lim ℤ/(pⁿ), in the category of (unital) rings”
+
+**Sources:** none listed.
+
+### Excluding infinitesimals embeds every Archimedean ordered field uniquely into ℝ
+
+**Remember:** Requiring nx &gt; y for some n ∈ ℕ bans infinitesimals, embedding every Archimedean ordered field uniquely into ℝ.
+
+*Rules out counterexamples.* Rank \#4209. MSC 13J25 (Ordered rings), 12J15. arXiv math.AC, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** An ordered ring or field is Archimedean if for every two positive elements x, y &gt; 0 there exists a positive integer n such that nx &gt; y.
+
+**Problem.** Every Archimedean ordered field embeds as an ordered subfield of ℝ in a unique way (and ℝ is the unique Dedekind-complete ordered field up to unique isomorphism).
+
+**How the definition helps.** The Archimedean axiom makes the rational subfield ℚ dense in the order topology: between any a &lt; b there is a rational p/q (our own). Sending each element x to the Dedekind cut {r ∈ ℚ : r &lt; x} then defines a unique order-preserving field embedding into ℝ, excluding nonstandard fields like ℝ(t) (our own).
+
+**Wikipedia:** [Archimedean property](https://en.wikipedia.org/wiki/Archimedean_property). It says: “The property, as typically construed, states that given two positive numbers x and y, there is a positive integer n such that nx&gt;y. Roughly speaking, it is the property of having no infinitely large or infinitely small elements.”
+
+**Sources:**
+
+- Prestel, Lectures on Formally Real Fields (1984)
+
+### Continuous ring operations make ideal closures ideals and completions rings
+
+**Remember:** Requiring continuous addition and multiplication preserves identities under limits, so ideal closures remain ideals.
+
+*True by definition.* Rank \#4983. MSC 13J20 (Global topological rings), 13J10. arXiv math.AC, math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A topological ring is a ring R endowed with a topology making addition (x, y) ↦ x + y, negation x ↦ −x, and multiplication (x, y) ↦ xy continuous maps.
+
+**Problem.** In a topological ring, the closure of any ideal (or subring) is again an ideal (or subring), and the Cauchy completion of a ring with a linear ideal topology inherits a canonical topological ring structure.
+
+**How the definition helps.** By continuity, the image of Ī × Ī under addition and R × Ī under multiplication stays inside the closure of I + I ⊆ I and RI ⊆ I (our own). Likewise, continuous operations extend uniquely from a dense subring to its completion (our own).
+
+**Wikipedia:** [Topological ring](https://en.wikipedia.org/wiki/Topological_ring). It says: “In mathematics, a topological ring is a ring R that is also a topological space such that both the addition and the multiplication are continuous as maps R×R→R where R×R carries the product topology. This means R is an additive topological group and a multiplicative topological semigroup.”
+
+**Sources:**
+
+- Warner, Topological Rings (1993)
+
+### Descending chains split every finite commutative ring into local rings
+
+**Remember:** Descending chains on ideals hold in every finite commutative ring, splitting it uniquely into finite local rings.
+
+*True by definition.* Rank \#2077. MSC 13M05 (Structure of finite commutative rings), 13E10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A commutative ring is Artinian if it satisfies the descending chain condition on ideals: every descending chain I<sub>1</sub> ⊇ I<sub>2</sub> ⊇ ⋯ stabilizes. Every finite commutative ring is automatically Artinian.
+
+**Problem.** Every commutative Artinian ring — and in particular every finite commutative ring — is uniquely a finite direct product of Artinian local rings.
+
+**How the definition helps.** Descending chains force every prime ideal to be maximal, leave only finitely many maximal ideals 𝔪<sub>1</sub>, …, 𝔪<sub>r</sub>, and make their intersection nilpotent so (⋂ 𝔪<sub>i</sub>)ᵏ = 0 (our own). Since powers 𝔪<sub>i</sub>ᵏ are pairwise comaximal, the Chinese remainder theorem immediately splits R ≅ ∏ R/𝔪<sub>i</sub>ᵏ into finite local rings (our own).
+
+**Wikipedia:** [Artinian ring](https://en.wikipedia.org/wiki/Artinian_ring). It says: “In mathematics, specifically abstract algebra, an Artinian ring (sometimes Artin ring) is a ring that satisfies the descending chain condition on (one-sided) ideals; that is, there is no infinite descending sequence of ideals. Artinian rings are named after Emil Artin, who first discovered that the descending chain condition for ideals simultaneously generalizes finite rings and rings that are finite-dimensional vector spaces over fields.”
+
+**Sources:**
+
+- McDonald, Finite Rings with Identity (1974)
+
+### Primitive roots classify exactly when (ℤ/nℤ)× is cyclic
+
+**Remember:** A primitive root mod n generates (ℤ/nℤ)×, classifying cyclic unit groups of ℤ/nℤ as n = 1, 2, 4, pᵏ, 2pᵏ.
+
+*True by definition.* Rank \#6734. MSC 13M05 (Structure of finite commutative rings), 11A07. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** A primitive root modulo n is an element g ∈ (ℤ/nℤ)× whose powers generate the entire multiplicative group of units modulo n.
+
+**Problem.** Gauss's theorem: the unit group (ℤ/nℤ)× of the finite ring ℤ/nℤ is cyclic (admits a primitive root) if and only if n is 1, 2, 4, pᵏ, or 2pᵏ for an odd prime p.
+
+**How the definition helps.** The Chinese remainder theorem splits (ℤ/nℤ)× into prime-power factors (ℤ/pᵏℤ)×, and a product of even-order groups cannot be cyclic when two factors have even order (our own). For odd prime powers, lifting a generator of 𝔽<sub>p</sub>× via binomial expansion gives a generator modulo pᵏ, whereas 2ᵏ for k ≥ 3 has noncyclic 2-torsion (our own).
+
+**Wikipedia:** [Primitive root modulo n](https://en.wikipedia.org/wiki/Primitive_root_modulo_n). It says: “An equivalent characterization is that g is a primitive root modulo n if and only if g is a generator of the multiplicative group of integers modulo n. Specifically, a primitive root exists modulo n if and only if n is 4, pk or 2pk for some odd prime number p and some k ≥ 0.”
+
+**Sources:**
+
+- Ireland &amp; Rosen, A Classical Introduction to Modern Number Theory (1990)
+
+### Nilpotence of the maximal ideal splits a finite local ring into units and nilpotents
+
+**Remember:** Calling x nilpotent when xⁿ = 0 partitions every finite local ring cleanly into units and its nilpotent maximal ideal.
+
+*True by definition.* Rank \#9959. MSC 13M05 (Structure of finite commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** An element x of a ring R is nilpotent if xⁿ = 0 for some positive integer n. In a finite commutative local ring (R, 𝔪), the maximal ideal 𝔪 is nilpotent (𝔪ᵏ = 0 for some k).
+
+**Problem.** In a finite commutative local ring (R, 𝔪), every element is either a unit or nilpotent, the order \|R\| is a prime power pⁿ, and the group of units has order (\|R/𝔪\| − 1)\|𝔪\|.
+
+**How the definition helps.** By finiteness, the descending chain 𝔪 ⊇ 𝔪² ⊇ ⋯ stabilizes at 𝔪ᵏ = 𝔪ᵏ⁺¹, and Nakayama's lemma forces 𝔪ᵏ = 0 (our own). Thus every nonunit in 𝔪 is nilpotent, while every element outside 𝔪 is a unit, giving exact cardinality and prime-power characteristic at once (our own).
+
+**Wikipedia:** [Nilpotent](https://en.wikipedia.org/wiki/Nilpotent). It says: “In mathematics, an element x of a ring R is called nilpotent if there exists some positive integer n such that xn=0. The smallest such n is called the index of nilpotency or the degree of nilpotency of x.”
+
+**Sources:**
+
+- McDonald, Finite Rings with Identity (1974)
+
+### Permutation polynomials characterize polynomial bijections on finite rings
+
+**Remember:** A polynomial inducing a bijection x ↦ g(x) on a finite ring satisfies simple derivative and power-sum tests.
+
+*Makes the theorem clean to state or prove.* Rank \#13018. MSC 13M10 (Polynomials and finite commutative rings). arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+
+**Definition.** A permutation polynomial over a finite commutative ring R is a polynomial g ∈ R\[x\] such that the evaluation map x ↦ g(x) is a bijection from R to itself.
+
+**Problem.** Over 𝔽<sub>q</sub>, every permutation is realized by a unique polynomial of degree &lt; q (characterized by Hermite's criterion), and over ℤ/pⁿℤ (n ≥ 2) a polynomial is a permutation polynomial iff it permutes 𝔽<sub>p</sub> and has nonvanishing derivative mod p.
+
+**How the definition helps.** Focusing on the induced map rather than formal equality lets Hensel lifting reduce surjectivity and injectivity modulo pⁿ to the residue field 𝔽<sub>p</sub> plus the nonvanishing derivative condition g′(a) ≢ 0 mod p (our own). Over 𝔽<sub>q</sub>, Lagrange interpolation represents every function as a polynomial, linking finite permutations directly to polynomial algebra (our own).
+
+**Wikipedia:** [Permutation polynomial](https://en.wikipedia.org/wiki/Permutation_polynomial). It says: “a permutation polynomial (for a given ring) is a polynomial that acts as a permutation of the elements of the ring, i.e. the map x ↦ g(x) is a bijection.”
+
+**Sources:**
+
+- R. Lidl and H. Niederreiter, Finite Fields (1983)
+- W. Nöbauer, Über Permutationspolynome und Permutationsfunktionen für Primzahlpotenzen (1965)
+
+### Equipping a ring with derivations makes ker(∂) a subring of constants
+
+**Remember:** A differential ring pairs a ring with an additive Leibniz derivation ∂, automatically making ker(∂) a subring of constants.
+
+*True by definition.* Rank \#5955. MSC 13N15 (Derivations and commutative rings), 12H05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A differential ring (R, ∂) is a commutative ring equipped with an additive map ∂: R → R obeying the Leibniz rule ∂(ab) = ∂(a)b + a∂(b). Its constants are the elements c ∈ R with ∂(c) = 0.
+
+**Problem.** The constants of a differential ring form a subring (and a subfield if R is a differential field), and every derivation extends uniquely to any localization S⁻¹R by the quotient rule.
+
+**How the definition helps.** If ∂(a) = ∂(b) = 0, additivity and the Leibniz rule immediately give ∂(a − b) = 0 and ∂(ab) = 0, while ∂(1) = ∂(1·1) = 2∂(1) forces ∂(1) = 0 (our own). Applying the product rule to s · (a/s) = a forces ∂(a/s) = (s∂(a) − a∂(s))/s², fixing localization uniquely (our own).
+
+**Wikipedia:** [Differential algebra](https://en.wikipedia.org/wiki/Differential_algebra). It says: “More specifically, differential algebra refers to the theory introduced by Joseph Ritt in 1950, in which differential rings, differential fields, and differential algebras are rings, fields, and algebras equipped with finitely many derivations.”
+
+**Sources:**
+
+- Kaplansky, An Introduction to Differential Algebra (1957)
+
+### Gröbner bases generate the leading ideal, making division remainders unique
+
+**Remember:** When leading monomials of G generate the leading ideal of I, division by G leaves unique remainders.
+
+*True by definition.* Rank \#510. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15, 14Q20. arXiv math.AG, math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Fix a monomial order on polynomials over a field. A Gröbner basis of an ideal I is a finite subset G of I whose leading monomials control those of I. That is, the leading monomial of every nonzero member of I is divisible by the leading monomial of some member of G.
 
@@ -1214,29 +1249,29 @@
 
 - [Bruno Buchberger, 1965 doctoral thesis, English translation in Journal of Symbolic Computation 41 (2006), pp. 475–511.](https://doi.org/10.1016/j.jsc.2005.09.007)
 
-### Making reduced Gröbner bases monic gives every ideal one canonical basis
+### Hensel lifting raises coprime factorizations mod p to arbitrary prime powers
 
-**Remember:** A Gröbner basis over a field is reduced when every member has leading coefficient 1 and no member contains a monomial divisible by another's leading monomial.
+**Remember:** Coprime factors f ≡ gh (mod p) with sg + th ≡ 1 lift uniquely mod pᵏ, reducing integer factoring to modular factoring.
 
-*Rules out counterexamples.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3299. MSC 13P05 (Polynomials, factorization in commutative rings), 12D05. arXiv cs.SC, math.AC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** A Gröbner basis of an ideal, for a fixed monomial order over a field k, is reduced if it meets two conditions. Each member has leading coefficient 1. No monomial of any member is divisible by the leading monomial of another member.
+**Definition.** Hensel lifting starts from a factorization f ≡ g<sub>1</sub> h<sub>1</sub> (mod p) with Bézout cofactors s<sub>1</sub> g<sub>1</sub> + t<sub>1</sub> h<sub>1</sub> ≡ 1 (mod p) and iteratively updates (g<sub>k</sub>, h<sub>k</sub>) to satisfy f ≡ g<sub>k</sub> h<sub>k</sub> (mod pᵏ) (or quadratically mod p<sup>2ᵏ</sup>).
 
-**Problem.** For a fixed monomial ordering, each ideal of k\[x₁, …, xₙ\] has exactly one reduced Gröbner basis. So two ideals are equal exactly when they have the same reduced Gröbner basis.
+**Problem.** Every coprime factorization of a monic (or primitive) integer polynomial modulo a prime p lifts uniquely to a factorization modulo pᵏ for every k ≥ 1 (and in ℤ<sub>p</sub>\[x\]), powering the Berlekamp–Zassenhaus algorithm for factoring in ℤ\[x\].
 
-**How the definition helps.** The leading monomials of a reduced basis are the minimal generators of the leading monomial ideal, so they depend only on the ideal (our own). Each member is its leading monomial minus that monomial’s unique remainder, so it is fixed too (our own). Without leading coefficient 1, {x} and {2x} both qualify for (x) over ℚ (our own).
+**How the definition helps.** Bézout's identity s g + t h ≡ 1 solves the linearized correction equation g Δh + h Δg ≡ (f − gh)/pᵏ (mod p) uniquely at every step (our own). Once pᵏ exceeds twice the Mignotte coefficient bound, true integer factors are recovered directly from subsets of the lifted modular factors (our own).
 
-**Wikipedia:** [Gröbner basis](https://en.wikipedia.org/wiki/Gr%C3%B6bner_basis). It says: “All reduced Gröbner bases of an ideal (for a fixed monomial ordering) are equal. It follows that two ideals are equal if and only if they have the same reduced Gröbner basis.”
+**Wikipedia:** [Hensel's lemma](https://en.wikipedia.org/wiki/Hensel%27s_lemma). It says: “More generally, if a polynomial factors modulo p into two coprime polynomials, this factorization can be lifted to a factorization modulo any higher power of p (the case of roots corresponds to the case of degree 1 for one of the factors). By passing to the "limit" (in fact this is an inverse limit) when the power of p tends to infinity, it follows that a root or a factorization modulo p can be lifted to a root or a factorization over the p-adic integers.”
 
 **Sources:**
 
-- [B. Buchberger, Bruno Buchberger's PhD thesis 1965: An algorithm for finding the basis elements of the residue class ring of a zero dimensional polynomial ideal, Journal of Symbolic Computation (2006), English translation](https://doi.org/10.1016/j.jsc.2005.09.007)
+- von zur Gathen &amp; Gerhard, Modern Computer Algebra (2013)
 
-### Pairwise leading term cancellation gives Buchberger’s test
+### S-polynomials cancel pairwise leading terms to give Buchberger's test
 
-**Remember:** The S-polynomial of nonzero f and g is uf − vg, where the terms u and v scale both leading terms to the least common multiple of their leading monomials.
+**Remember:** Canceling pairwise leading terms via S-polynomials tests whether a basis is Gröbner in finitely many checks.
 
-*Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#4239. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The S-polynomial of two nonzero polynomials f and g is uf − vg. Here u and v are the terms, scalars times monomials, that turn both leading terms into the least common multiple of the two leading monomials.
 
@@ -1250,59 +1285,97 @@
 
 - [Bruno Buchberger, 1965 doctoral thesis, English translation in Journal of Symbolic Computation 41 (2006), pp. 475–511.](https://doi.org/10.1016/j.jsc.2005.09.007)
 
-### Well ordering keeps polynomial division from running forever
+### The Berlekamp subalgebra turns finite-field factoring into linear algebra
 
-**Remember:** A monomial order is a total order on monomials that respects multiplication and has no infinite strictly descending sequence.
+**Remember:** The kernel of g ↦ g<sup>q</sup> − g in 𝔽<sub>q</sub>\[x\]/(f) counts irreducible factors by dimension and splits f via gcd(f, g − c).
 
-*Rules out counterexamples.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#4272. MSC 13P05 (Polynomials, factorization in commutative rings), 11T06. arXiv cs.SC, math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
-**Definition.** A monomial order ranks products of powers of the variables. It is a total order that respects multiplication and has no infinite strictly descending sequence.
+**Definition.** For a square-free polynomial f ∈ 𝔽<sub>q</sub>\[x\] of degree n, the Berlekamp subalgebra of R = 𝔽<sub>q</sub>\[x\]/(f) consists of all g ∈ R satisfying g<sup>q</sup> ≡ g (mod f), i.e., the nullspace of 𝒬 − I where 𝒬 is the matrix of the Frobenius map g ↦ g<sup>q</sup>.
 
-**Problem.** Multivariate polynomial division over a field terminates for any finite list of nonzero divisors and any monomial order.
+**Problem.** The dimension of the Berlekamp subalgebra equals the number r of distinct irreducible factors of f over 𝔽<sub>q</sub>, and every nonconstant g in it splits f nontrivially via f = ∏<sub>c ∈ 𝔽<sub>q</sub></sub> gcd(f, g − c).
 
-**How the definition helps.** Each step removes the greatest remaining monomial and replaces it only with smaller ones (our own). Multiplication compatibility guarantees this when a divisor is used, and well ordering forbids an endless descent (our own). Ranking x above x² above x³ instead makes division of x by x − x² repeat forever (our own).
+**How the definition helps.** By the Chinese remainder theorem, R ≅ ∏ 𝔽<sub>q</sub>\[x\]/(f<sub>i</sub>) is a product of r finite fields, where solutions of z<sup>q</sup> = z are precisely the r-tuple of constants 𝔽<sub>q</sub>ʳ (our own). Gaussian elimination finds a basis of ker(𝒬 − I), and nonconstant basis vectors take different values in different factors, splitting f by gcds (our own).
 
-**Wikipedia:** [Monomial order](https://en.wikipedia.org/wiki/Monomial_order). It says: “monomial orders are often required to be well-orders, since this ensures the multivariate division procedure will terminate.”
+**Wikipedia:** [Berlekamp's algorithm](https://en.wikipedia.org/wiki/Berlekamp%27s_algorithm). It says: “These polynomials form a subalgebra of R (which can be considered as an n-dimensional vector space over 𝔽q), called the Berlekamp subalgebra. Consequently, a polynomial g(x)∈R is in the Berlekamp subalgebra if and only if g(𝒬−I)=0 (where I is the n×n identity matrix), i.e. if and only if it is in the null space of 𝒬−I.”
+
+**Sources:**
+
+- Berlekamp, Factoring polynomials over finite fields (1967)
+
+### Elimination orders let a Gröbner basis keep only the desired variables
+
+**Remember:** Ranking monomials with eliminated variables above kept-variable ones restricts a Gröbner basis to the elimination ideal.
+
+*Makes the theorem clean to state or prove.* Rank \#4309. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15. arXiv math.AG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+
+**Definition.** Split the variables into removed variables and kept variables. An elimination order is a monomial order that ranks every monomial containing a removed variable above every monomial in the kept variables alone.
+
+**Problem.** Let G be a Gröbner basis over a field of an ideal I, for an elimination order. The members of G in the kept variables alone form a Gröbner basis of the polynomials in I that use only kept variables.
+
+**How the definition helps.** Every nonzero f in I that uses only kept variables has its leading monomial divisible by that of some g ∈ G (our own). So the leading monomial of g uses only kept variables. Every other monomial of g is smaller, so by the elimination order it uses only kept variables too (our own).
+
+**Wikipedia:** [Gröbner basis](https://en.wikipedia.org/wiki/Gr%C3%B6bner_basis). It says: “G ∩ K\[Y\] is a Gröbner basis of I ∩ K\[Y\]”
 
 **Sources:** none listed.
 
-### Evaluating the derivative at the roots gives the discriminant
+### Taking gcd(f, f') strips repeated factors to reduce factoring to square-free parts
 
-**Remember:** For monic complex f with roots r₁, …, rₙ, the discriminant multiplies (rᵢ − rⱼ)² over i &lt; j and the resultant with g multiplies g(rᵢ).
+**Remember:** A polynomial is square-free iff gcd(f, f') = 1, letting Euclidean gcds separate repeated factors without factoring.
 
-*True by definition.* MSC 13P15 (Solving polynomial systems; resultants), 12D05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#5021. MSC 13P05 (Polynomials, factorization in commutative rings), 12D05, 26C05. arXiv cs.SC, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
-**Definition.** For a monic complex polynomial f with roots r₁, …, rₙ listed with repetition, the discriminant is the product of (rᵢ − rⱼ)² over pairs i &lt; j. The resultant of f and g is the product of the values g(rᵢ).
+**Definition.** A univariate polynomial f over a field is square-free if it has no repeated roots in an algebraic closure. Its square-free decomposition writes f = ∏<sub>k=1</sub>ⁿ a<sub>k</sub>ᵏ with pairwise coprime square-free factors a<sub>k</sub>.
 
-**Problem.** Let f be monic of degree n ≥ 2 over the complex numbers. Its discriminant equals the resultant of f and f′ times (−1) raised to n(n − 1)/2.
+**Problem.** In characteristic 0 (and over finite fields using p-th roots), f is square-free if and only if gcd(f, f') = 1, and repeated gcd computations with formal derivatives compute the full square-free decomposition in polynomial time without factoring.
 
-**How the definition helps.** By the product rule, f′(rᵢ) is the product of rᵢ − rⱼ over all j ≠ i. So the product of all f′(rᵢ) uses each pair in both orders, giving the discriminant times one sign −1 for each of the n(n − 1)/2 pairs (our own).
+**How the definition helps.** By the product rule, if pᵏ divides f then p<sup>k−1</sup> divides f', so dividing f by gcd(f, f') drops every multiplicity by 1 (our own). Iterating this gcd step isolates each multiplicity layer a<sub>k</sub> purely via Euclidean arithmetic before any irreducible factoring begins (our own).
 
-**Wikipedia:** [Resultant](https://en.wikipedia.org/wiki/Resultant). It says: “a₀⁻¹ (−1)⁽ⁿ⁽ⁿ⁻¹⁾⁄²⁾ resₓ(f(x), f′(x))”
+**Wikipedia:** [Square-free polynomial](https://en.wikipedia.org/wiki/Square-free_polynomial). It says: “The product rule implies that, if p2 divides f, then p divides the formal derivative f ′ of f. The converse is also true and hence, f is square-free if and only if 1 is a greatest common divisor of the polynomial and its derivative. A square-free decomposition or square-free factorization of a polynomial is a factorization into powers of square-free polynomials”
 
-**Sources:** none listed.
+**Sources:**
 
-### Homogeneous resultants commute with substitutions that lower ordinary degrees
+- von zur Gathen &amp; Gerhard, Modern Computer Algebra (2013)
 
-**Remember:** The homogeneous resultant of degree-d and degree-e binary forms is the Sylvester determinant of their fixed-length d + 1 and e + 1 shifted-row coefficient lists.
+### Making reduced Gröbner bases monic gives every ideal one canonical basis
 
-*Rules out counterexamples.* MSC 13P15 (Solving polynomial systems; resultants). arXiv math.AC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+**Remember:** Requiring monic leading terms and inter-reduced tails gives each ideal one unique reduced Gröbner basis per order.
 
-**Definition.** The homogeneous resultant of two forms in x and y of degrees d and e is the Sylvester determinant of their coefficient lists. The lists keep lengths d + 1 and e + 1 even when leading coefficients are zero. The Sylvester determinant is the determinant of the matrix whose rows are shifted copies of the two lists.
+*Rules out counterexamples.* Rank \#5054. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
-**Problem.** Apply a substitution to the coefficients of two forms. The homogeneous resultant of the new forms is the substituted homogeneous resultant, even when leading coefficients become zero.
+**Definition.** A Gröbner basis of an ideal, for a fixed monomial order over a field k, is reduced if it meets two conditions. Each member has leading coefficient 1. No monomial of any member is divisible by the leading monomial of another member.
 
-**How the definition helps.** Fixed lengths keep every coefficient in its matrix position, and determinants commute with substitution. In our own example, tx + y and tx + 2y have resultant t, which is 0 at t = 0. Rebuilding from the substituted constants y and 2y would give the empty determinant, 1.
+**Problem.** For a fixed monomial ordering, each ideal of k\[x₁, …, xₙ\] has exactly one reduced Gröbner basis. So two ideals are equal exactly when they have the same reduced Gröbner basis.
 
-**Wikipedia:** [Resultant](https://en.wikipedia.org/wiki/Resultant). It says: “Res(φ(P), φ(Q)) = φ(Res(P,Q)).”
+**How the definition helps.** The leading monomials of a reduced basis are the minimal generators of the leading monomial ideal, so they depend only on the ideal (our own). Each member is its leading monomial minus that monomial’s unique remainder, so it is fixed too (our own). Without leading coefficient 1, {x} and {2x} both qualify for (x) over ℚ (our own).
+
+**Wikipedia:** [Gröbner basis](https://en.wikipedia.org/wiki/Gr%C3%B6bner_basis). It says: “All reduced Gröbner bases of an ideal (for a fixed monomial ordering) are equal. It follows that two ideals are equal if and only if they have the same reduced Gröbner basis.”
+
+**Sources:**
+
+- [B. Buchberger, Bruno Buchberger's PhD thesis 1965: An algorithm for finding the basis elements of the residue class ring of a zero dimensional polynomial ideal, Journal of Symbolic Computation (2006), English translation](https://doi.org/10.1016/j.jsc.2005.09.007)
+
+### Standard monomials form a quotient basis and give the Hilbert function
+
+**Remember:** Monomials outside the leading ideal of I give a vector-space basis of k\[x\]/I, directly counting its Hilbert function.
+
+*Makes the theorem clean to state or prove.* Rank \#5087. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 14A10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** Fix a monomial order, so that each nonzero polynomial has a leading monomial, its greatest one. The standard monomials of an ideal I are the monomials not divisible by the leading monomial of any nonzero polynomial in I.
+
+**Problem.** Let I be a homogeneous ideal in a polynomial ring over a field. For any monomial order, the degree-d part of the quotient by I has dimension equal to the number of standard monomials of degree d.
+
+**How the definition helps.** No nonzero combination of standard monomials lies in I, because its leading monomial is standard (our own). Division by a Gröbner basis rewrites every polynomial modulo I as such a combination, so the standard monomials give a basis of the quotient (our own). For a homogeneous ideal the quotient splits by degree, and the standard monomials of degree d give a basis of the degree-d part (our own).
+
+**Wikipedia:** [Gröbner basis](https://en.wikipedia.org/wiki/Gr%C3%B6bner_basis). It says: “dᵢ is the number of monomials of degree i that are not multiple of any leading monomial in the Gröbner basis.”
 
 **Sources:** none listed.
 
 ### Root differences make resultants detect common roots and multiply
 
-**Remember:** The resultant of polynomials A and B of degrees d, e and leading coefficients a, b is aᵉbᵈ times the product of all root differences λ − μ with multiplicity.
+**Remember:** Defining res(A, B) as aᵉbᵈ ∏(λ − μ) makes vanishing test common roots and res(A, BC) = res(A, B)res(A, C) immediate.
 
-*True by definition.* MSC 13P15 (Solving polynomial systems; resultants), 12E05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#6000. MSC 13P15 (Solving polynomial systems; resultants), 12E05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let A and B be polynomials over a field, of positive degrees d and e, with leading coefficients a and b. Their resultant is aᵉbᵈ times the product of all differences λ − μ, for λ a root of A and μ a root of B. The roots are listed with multiplicity in a field where both polynomials split.
 
@@ -1314,43 +1387,11 @@
 
 **Sources:** none listed.
 
-### The discriminant of a product separates within-factor and cross-factor differences
-
-**Remember:** For monic polynomials with roots listed by multiplicity, the discriminant multiplies squared within-list root differences and the resultant multiplies cross-list differences.
-
-*True by definition.* MSC 13P15 (Solving polynomial systems; resultants), 12D05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** For monic polynomials with roots listed with repetition, the discriminant is the product of squared differences over pairs of roots from one list. The resultant is the product of differences over pairs with one root from each list.
-
-**Problem.** For two such polynomials A and B, the discriminant of AB equals their two discriminants multiplied by the square of their resultant.
-
-**How the definition helps.** The roots of AB are those of A together with those of B. Each pair lies inside A, inside B, or across, giving disc A, disc B and the square of the resultant (our own).
-
-**Wikipedia:** [Discriminant](https://en.wikipedia.org/wiki/Discriminant). It says: “discₓ(R) = discₓ(P) Resₓ(P,Q)² discₓ(Q)”
-
-**Sources:** none listed.
-
-### The Sylvester determinant gives the degree in each coefficient list
-
-**Remember:** For polynomials A and B of degrees d and e, the Sylvester matrix places e shifted coefficient columns of A beside d of B, and the resultant is its determinant.
-
-*True by definition.* MSC 13P15 (Solving polynomial systems; resultants). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** Let A and B be polynomials of positive degrees d and e. Their Sylvester matrix has e columns holding shifted copies of the coefficients of A, and d columns holding shifted copies of those of B. The resultant is its determinant.
-
-**Problem.** Every nonzero term of the resultant uses exactly e coefficients of A and d coefficients of B, counting repetitions.
-
-**How the definition helps.** Each term of a determinant takes one entry from each column. So each term uses e coefficients of A and d coefficients of B.
-
-**Wikipedia:** [Resultant](https://en.wikipedia.org/wiki/Resultant). It says: “having e columns of aᵢ and d columns of bⱼ.”
-
-**Sources:** none listed.
-
 ### The Sylvester determinant puts the resultant in the polynomial ideal
 
-**Remember:** For polynomials A and B of degrees d and e, the Sylvester matrix represents (U, V) ↦ AU + BV on degrees below e and d, and the resultant is its determinant.
+**Remember:** Viewing the Sylvester matrix as (U, V) ↦ AU + BV lets the adjugate write res(A, B) = AU + BV inside the ideal (A, B).
 
-*True by definition.* MSC 13P15 (Solving polynomial systems; resultants). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6765. MSC 13P15 (Solving polynomial systems; resultants). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A and B be polynomials of positive degrees d and e over a commutative ring with identity. Their Sylvester matrix is the matrix of the map (U, V) ↦ AU + BV in the monomial bases. Here U has degree below e and V has degree below d, and the resultant is the determinant.
 
@@ -1362,61 +1403,27 @@
 
 **Sources:** none listed.
 
-### Defining symmetric algebras as free commutative algebras makes sums become tensor products
+### The resultant with the derivative gives the discriminant detecting multiple roots
 
-**Remember:** The symmetric algebra Sym(M) of an R-module M is the free commutative R-algebra on M, where every R-linear map M → A extends uniquely to Sym(M) → A.
+**Remember:** Up to sign and leading power, the discriminant equals Res(f, f′), vanishing iff f has a repeated root.
 
-*True by definition. Confidence: medium.* MSC 13A02 (Graded rings), 15A69. arXiv math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8533. MSC 13P15 (Solving polynomial systems; resultants), 12D05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** For a module M over a commutative ring R, the symmetric algebra Sym(M) is the free commutative R-algebra on M. That is, every R-linear map from M to a commutative R-algebra A extends uniquely to an algebra map Sym(M) → A.
+**Definition.** For a monic complex polynomial f with roots r₁, …, rₙ listed with repetition, the discriminant is the product of (rᵢ − rⱼ)² over pairs i &lt; j. The resultant of f and g is the product of the values g(rᵢ).
 
-**Problem.** For modules M and N, Sym(M ⊕ N) is isomorphic to Sym(M) ⊗ Sym(N).
+**Problem.** Let f be monic of degree n ≥ 2 over the complex numbers. Its discriminant equals the resultant of f and f′ times (−1) raised to n(n − 1)/2.
 
-**How the definition helps.** Algebra maps out of Sym(M ⊕ N) are linear maps from M ⊕ N, which are pairs of linear maps from M and N (our own). Algebra maps out of Sym(M) ⊗ Sym(N) into a commutative algebra are pairs of algebra maps, hence the same pairs (our own). Two objects with the same mapping property are isomorphic (our own).
+**How the definition helps.** By the product rule, f′(rᵢ) is the product of rᵢ − rⱼ over all j ≠ i. So the product of all f′(rᵢ) uses each pair in both orders, giving the discriminant times one sign −1 for each of the n(n − 1)/2 pairs (our own).
 
-**nLab:** [symmetric algebra](https://ncatlab.org/nlab/show/symmetric+algebra). It says: “The symmetric algebra S V of a vector space is the free commutative algebra over V.”
-
-**Sources:** none listed.
-
-### Closed sets taken as images of spectra make the constructible topology compact by a tensor product
-
-**Remember:** The constructible topology on Spec(A) takes all images of Spec(B) → Spec(A) as closed sets, and on a spectral space is generated by quasi-compact opens and their complements.
-
-*True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 54A10, 06E15. arXiv math.AC, math.GN. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The constructible topology on the prime spectrum Spec(A) of a commutative ring A is the topology whose closed sets are the images of the maps Spec(B) → Spec(A), for all A-algebras B. It is finer than the Zariski topology. On a general spectral space, such as an adic spectrum, it is the topology generated by the quasi-compact open sets and their complements (our own wording of the general case).
-
-**Problem.** With the constructible topology, Spec(A) is compact, Hausdorff and totally disconnected. By Hochster's theorem every spectral space is homeomorphic to some Spec(A), so the same holds for every spectral space with its constructible topology.
-
-**How the definition helps.** With closed sets given as images, each property becomes a fact about rings (our own argument). The other definition, by quasi-compact open sets and their complements, needs a separate compactness argument; on Spec(A) the two definitions agree, which is a standard fact that the quote does not state. The image of Spec(B ⊗<sub>A</sub> C) is the intersection of the images of Spec(B) and Spec(C), and the same holds for a tensor product of infinitely many algebras. If a family of closed sets has empty intersection, the tensor product of the algebras is the zero ring. It is a direct limit of the finite tensor products, so 1 = 0 already holds in one of them. Then finitely many of the closed sets have empty intersection, which is compactness. For f in A, the set where f vanishes and its complement are the images of Spec(A/f) and Spec(A\[1/f\]). Both are closed, and such pairs separate any two primes. The work went into the fact about images, which is a check on the fibre over each prime.
-
-**Wikipedia:** [Constructible topology](https://en.wikipedia.org/wiki/Constructible_topology). It says: “With respect to this topology, Spec(A) is a compact, Hausdorff, and totally disconnected topological space (i.e., a Stone space).”
-
-**Sources:**
-
-- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/S0002-9947-1969-0251026-X)
-
-### Fractional ideals make the ideals of a Dedekind domain a group
-
-**Remember:** A fractional ideal of a domain R is an R-submodule I of its fraction field with rI ⊆ R for some nonzero r ∈ R, and it is invertible when IJ = R for another.
-
-*Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A fractional ideal of a domain R is an R-submodule I of the fraction field with a common denominator. That is, rI ⊆ R for some nonzero r in R. It is invertible if IJ = R for some fractional ideal J.
-
-**Problem.** A domain is Dedekind, meaning every nonzero proper ideal is a product of prime ideals, exactly when every nonzero fractional ideal is invertible. These nonzero fractional ideals then form a group whose quotient by the nonzero principal fractional ideals is the class group.
-
-**How the definition helps.** Inverses of ideals need denominators, and fractional ideals allow them: the inverse of I is the set of fractions x with xI ⊆ R (our own). Once every nonzero fractional ideal is invertible, the group follows, since multiplication is associative and commutative with identity R (our own). The equivalence with Dedekind domains is a standard theorem, which this definition makes statable.
-
-**Wikipedia:** [Fractional ideal](https://en.wikipedia.org/wiki/Fractional_ideal), [Ideal class group](https://en.wikipedia.org/wiki/Ideal_class_group). It says: “An integral domain is a Dedekind domain if and only if every non-zero fractional ideal is invertible.”
+**Wikipedia:** [Resultant](https://en.wikipedia.org/wiki/Resultant). It says: “a₀⁻¹ (−1)⁽ⁿ⁽ⁿ⁻¹⁾⁄²⁾ resₓ(f(x), f′(x))”
 
 **Sources:** none listed.
 
 ### Irredundant primary decompositions have uniquely determined primes
 
-**Remember:** A primary ideal Q is proper with xy ∈ Q and x ∉ Q forcing yⁿ ∈ Q, and a finite intersection of primary ideals is irredundant when minimal with distinct radicals.
+**Remember:** A primary ideal Q forces xy ∈ Q, x ∉ Q ⇒ yⁿ ∈ Q; irredundant intersections fix their prime radicals uniquely.
 
-*Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#1307. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A primary ideal Q is a proper ideal in which xy ∈ Q and x ∉ Q force yⁿ ∈ Q for some n &gt; 0. A primary decomposition, a finite intersection of primary ideals, is irredundant if no component can be deleted and the component radicals are distinct.
 
@@ -1431,11 +1438,82 @@
 - [E. Lasker, Zur Theorie der Moduln und Ideale, Mathematische Annalen 60 (1905) 20–116](https://doi.org/10.1007/BF01447495)
 - [E. Noether, Idealtheorie in Ringbereichen, Mathematische Annalen 83 (1921) 24–66](https://doi.org/10.1007/BF01464225)
 
-### Jacobson rings state the Nullstellensatz for all finitely generated algebras
+### Fractional ideals turn Dedekind domain ideals into an abelian group
 
-**Remember:** A Jacobson ring is a commutative ring in which every prime ideal is an intersection of maximal ideals.
+**Remember:** Allowing a single denominator turns nonzero ideals into invertible fractional ideals forming a group.
 
-*Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13B10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#2259. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13F05, 13G05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A fractional ideal of a domain R is an R-submodule I of the fraction field with a common denominator. That is, rI ⊆ R for some nonzero r in R. It is invertible if IJ = R for some fractional ideal J.
+
+**Problem.** A domain is Dedekind, meaning every nonzero proper ideal is a product of prime ideals, exactly when every nonzero fractional ideal is invertible. These nonzero fractional ideals then form a group whose quotient by the nonzero principal fractional ideals is the class group.
+
+**How the definition helps.** Inverses of ideals need denominators, and fractional ideals allow them: the inverse of I is the set of fractions x with xI ⊆ R (our own). Once every nonzero fractional ideal is invertible, the group follows, since multiplication is associative and commutative with identity R (our own). The equivalence with Dedekind domains is a standard theorem, which this definition makes statable.
+
+**Wikipedia:** [Fractional ideal](https://en.wikipedia.org/wiki/Fractional_ideal), [Ideal class group](https://en.wikipedia.org/wiki/Ideal_class_group). It says: “An integral domain is a Dedekind domain if and only if every non-zero fractional ideal is invertible.”
+
+**Sources:** none listed.
+
+### Associated graded rings linearize local filtrations into graded cones
+
+**Remember:** Summing successive quotients gr<sub>I</sub>(R) = ⊕ Iⁿ/Iⁿ⁺¹ turns filtered local ideals into homogeneous graded rings.
+
+*Makes the theorem clean to state or prove.* Rank \#2959. MSC 13A30 (Associated graded rings of ideals (Rees ring, form ring), analytic spread and related topics), 13A02. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The associated graded ring of a commutative ring R with respect to a proper ideal I is the graded ring gr<sub>I</sub>(R) = ⊕<sub>n ≥ 0</sub> Iⁿ/Iⁿ⁺¹, with multiplication induced from products in R. For an R-module M, gr<sub>I</sub>(M) = ⊕<sub>n ≥ 0</sub> IⁿM/Iⁿ⁺¹M is a graded module over gr<sub>I</sub>(R).
+
+**Problem.** A Noetherian local ring (R, 𝔪) is regular if and only if its associated graded ring gr\_𝔪(R) is a polynomial ring over the residue field R/𝔪, and Hilbert–Samuel multiplicity equals the degree of gr\_𝔪(R).
+
+**How the definition helps.** Passing to successive quotients Iⁿ/Iⁿ⁺¹ discards higher-order terms so leading forms multiply purely homogeneously, turning local geometry into projective tangent cones (our own). Lifting properties like regularity, Cohen–Macaulayness, or integral-domain behavior from gr<sub>I</sub>(R) back to R requires separatedness (⋂ Iⁿ = 0) and Nakayama's lemma (our own).
+
+**Wikipedia:** [Associated graded ring](https://en.wikipedia.org/wiki/Associated_graded_ring). It says: “In mathematics, the associated graded ring of a ring R with respect to a proper ideal I is the graded ring: grIR=⨁n=0∞In/In+1.”
+
+**Sources:**
+
+- M. F. Atiyah &amp; I. G. Macdonald, Introduction to Commutative Algebra (1969), Ch. 10
+
+### Pseudoreflection groups make invariant rings polynomial algebras
+
+**Remember:** Pseudoreflections (finite-order maps fixing a hyperplane) characterize finite groups with polynomial invariants.
+
+*Rules out counterexamples.* Rank \#2998. MSC 13A50 (Actions of groups on commutative rings; invariant theory), 20F55. arXiv math.AC, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** A pseudoreflection on a finite-dimensional complex vector space V is a linear transformation of finite order whose fixed-point subspace has codimension 1. A finite subgroup G ⊆ GL(V) acts on the polynomial ring S = Sym(V\*), with invariant subring S<sup>G</sup>.
+
+**Problem.** For a finite group G acting linearly on a complex vector space V (or in the non-modular case where \|G\| is invertible), the invariant ring S<sup>G</sup> is a polynomial ring if and only if G is generated by pseudoreflections (Chevalley–Shephard–Todd theorem).
+
+**How the definition helps.** Each pseudoreflection contributes a single linear factor dividing g(f) − f, forcing the ideal generated by positive-degree invariants to act cleanly on homogeneous generators so S is free over S<sup>G</sup> (our own). Non-reflection groups such as {±I} on ℂ² produce singular quotient rings like ℂ\[x², xy, y²\] that cannot be polynomial (our own).
+
+**Wikipedia:** [Chevalley–Shephard–Todd theorem](https://en.wikipedia.org/wiki/Chevalley%E2%80%93Shephard%E2%80%93Todd_theorem). It says: “the Chevalley–Shephard–Todd theorem in invariant theory of finite groups states that the ring of invariants of a finite group acting on a complex vector space is a polynomial ring if and only if the group is generated by pseudoreflections.”
+
+**Sources:**
+
+- C. Chevalley, Invariants of finite groups generated by reflections, Amer. J. Math. 77 (1955)
+
+### The Rees algebra turns the Artin–Rees lemma into Hilbert's basis theorem
+
+**Remember:** Packing powers Iⁿ into R\[It\] = ⊕ Iⁿtⁿ makes R\[It\] Noetherian, turning Artin–Rees into finite generation.
+
+*Makes the theorem clean to state or prove.* Rank \#3531. MSC 13A30 (Associated graded rings of ideals (Rees ring, form ring), analytic spread and related topics), 13E05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** The Rees algebra of an ideal I in a commutative ring R is the graded subring R\[It\] = ⊕<sub>n ≥ 0</sub> Iⁿtⁿ ⊆ R\[t\]. For an R-module M, the Rees module is ⊕<sub>n ≥ 0</sub> IⁿMtⁿ.
+
+**Problem.** If R is Noetherian and N ⊆ M are finitely generated R-modules, then there exists k such that IⁿM ∩ N = I<sup>n−k</sup>(IᵏM ∩ N) for all n ≥ k (Artin–Rees lemma), implying Krull's intersection theorem and exactness of I-adic completion.
+
+**How the definition helps.** Because I is finitely generated, R\[It\] is a finitely generated R-algebra and hence Noetherian by Hilbert's basis theorem (our own). The submodule ⊕ (IⁿM ∩ N)tⁿ of the finite Rees module ⊕ IⁿMtⁿ is therefore finitely generated in degrees ≤ k, which translates degree by degree into the Artin–Rees formula (our own).
+
+**Wikipedia:** [Rees algebra](https://en.wikipedia.org/wiki/Rees_algebra). It says: “the Rees algebra or Rees ring of an ideal I in a commutative ring R is defined to be R\[It\] = ⨁<sub>n=0</sub><sup>∞</sup> Iⁿtⁿ ⊆ R\[t\]. Assume R is Noetherian; then R\[It\] is also Noetherian.”
+
+**Sources:**
+
+- D. Rees, Two classical theorems of ideal theory (1956)
+- M. F. Atiyah and I. G. Macdonald, Introduction to Commutative Algebra (1969)
+
+### Jacobson rings extend the Nullstellensatz to all affine algebras
+
+**Remember:** Requiring every prime to intersect maximal ideals passes to affine algebras and lifts maximal preimages.
+
+*Makes the theorem clean to state or prove.* Rank \#5292. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13B10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A commutative ring is a Jacobson ring (or Hilbert ring) if every prime ideal is an intersection of maximal ideals.
 
@@ -1450,59 +1528,62 @@
 - [O. Goldman, Hilbert rings and the Hilbert Nullstellensatz, Mathematische Zeitschrift 54 (1951) 136–140](https://doi.org/10.1007/BF01179855)
 - [W. Krull, Jacobsonsche Ringe, Hilbertscher Nullstellensatz, Dimensionstheorie, Mathematische Zeitschrift 54 (1951) 354–387](https://doi.org/10.1007/BF01238035)
 
-### Ordering radicals of finitely generated ideals makes the formal Nullstellensatz true by definition
+### A Reynolds operator makes invariant rings of reductive groups finitely generated
 
-**Remember:** The Zariski frame Rad(R) orders radical ideals by inclusion with joins as radicals of sums, and its compact elements D(g₁) ∨ … ∨ D(gₙ) = √(g₁, …, gₙ) form Joyal's Zariski lattice.
+**Remember:** An invariant projection obeying R(R(φ)ψ) = R(φ)R(ψ) pulls ideal generation back from A to A<sup>G</sup> (Hilbert finiteness).
 
-*True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 06D50, 14A05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6209. MSC 13A50 (Actions of groups on commutative rings; invariant theory). arXiv math.AC, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** For a commutative ring R, the Zariski frame is the set Rad(R) of radical ideals of R (the ideals I with f ∈ I whenever fⁿ ∈ I), ordered by inclusion. The meet of two radical ideals is their intersection, and the join of a family is the radical of their sum. An element is compact if, whenever it lies below a join, it lies below the join of finitely many terms; here these are the radicals √(g₁, …, gₙ) of finitely generated ideals. They form Joyal's Zariski lattice, where one writes D(g) for √(g), so that D(g₁) ∨ … ∨ D(gₙ) = √(g₁, …, gₙ).
+**Definition.** For a group G acting on a commutative algebra A, a Reynolds operator is a G-equivariant linear projection R: A → A<sup>G</sup> onto the invariant subring satisfying R(1) = 1 and the A<sup>G-module</sup> rule R(f·g) = f·R(g) for all f ∈ A<sup>G</sup> and g ∈ A.
 
-**Problem.** (Formal Nullstellensatz) D(f) ≤ D(g₁) ∨ … ∨ D(gₙ) holds exactly when f<sup>m</sup> lies in the ideal (g₁, …, gₙ) for some m ≥ 1. A prime filter F of the Zariski lattice (closed upward and under meets, containing ⊤ but not ⊥, and containing a or b whenever it contains a ∨ b) gives a prime ideal p = {f : D(f) ∉ F} of R. So the space of points of the Zariski frame is Spec(R), with D(f) as the open set {p : f ∉ p}.
+**Problem.** If a group G acts rationally on a finitely generated graded algebra A with a Reynolds operator (for instance any finite group in coprime characteristic or reductive group in char 0), then the invariant ring A<sup>G</sup> is finitely generated (Hilbert's finiteness theorem).
 
-**How the definition helps.** The inequality is an inclusion of radical ideals, and f ∈ √(g₁, …, gₙ) means that a power of f lies in (g₁, …, gₙ). So the Nullstellensatz holds by definition, and it uses no prime ideal (our own). The rules D(fg) = D(f) ∧ D(g) and D(f + g) ≤ D(f) ∨ D(g) follow in the same way (our own). With these rules, p = {f : D(f) ∉ F} is an ideal because F is prime and closed upward, and p is prime because F is closed under meets (our own). The classical route takes the primes as points first and proves that D(f) ⊆ ∪D(gᵢ) forces a power of f into (g₁, …, gₙ); that proof needs primes. Here the work moves to matching this frame with the open sets of Spec(R), which needs every radical ideal to be the intersection of the primes that contain it (Zorn's lemma).
+**How the definition helps.** By Hilbert's basis theorem, the ideal I = A·(A<sup>G</sup>)\_+ generated in A by positive-degree invariants is generated by finitely many homogeneous invariants f₁, …, f<sub>m</sub> (our own). Applying the Reynolds operator to any relation g = ∑ hᵢfᵢ pulls coefficients into A<sup>G</sup> via g = R(g) = ∑ R(hᵢ)fᵢ, so f₁, …, f<sub>m</sub> generate A<sup>G</sup> as an algebra (our own).
 
-**Wikipedia:** [Ideal (order theory)](https://en.wikipedia.org/wiki/Ideal_%28order_theory%29). It says: “Given a commutative ring A, one can associate to it the distributive lattice L(A) so that L(A) and A have the same prime and maximal spectra.”
+**Wikipedia:** [Reynolds operator](https://en.wikipedia.org/wiki/Reynolds_operator). It says: “In invariant theory a Reynolds operator R is usually a linear operator satisfying R(R(ϕ)ψ) = R(ϕ)R(ψ) for all ϕ, ψ and R(1) = 1”
 
-**Sources:** none listed.
+**Sources:**
 
-### The Jacobson radical lifts generators
+- D. Hilbert, Über die Theorie der algebraischen Formen (1890)
+- B. Sturmfels, Algorithms in Invariant Theory (1993)
 
-**Remember:** The Jacobson radical of a commutative ring is the intersection of all its maximal ideals.
+### Symmetric algebras as free commutative algebras turn sums into tensor products
 
-*Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+**Remember:** Sym(M) universally receives linear maps from M into commutative algebras, forcing Sym(M ⊕ N) ≅ Sym(M) ⊗ Sym(N).
 
-**Definition.** The Jacobson radical of a commutative ring is the intersection of its maximal ideals.
+*True by definition. Confidence: medium.* Rank \#7796. MSC 13A02 (Graded rings), 15A69. arXiv math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
-**Problem.** Let M be a finitely generated module over a commutative ring. If an ideal I lies in the Jacobson radical, any lifts of generators of M/IM generate M.
+**Definition.** For a module M over a commutative ring R, the symmetric algebra Sym(M) is the free commutative R-algebra on M. That is, every R-linear map from M to a commutative R-algebra A extends uniquely to an algebra map Sym(M) → A.
 
-**How the definition helps.** For a in the Jacobson radical, 1 + a lies in no maximal ideal, so it is invertible (our own). Let Q be M modulo the span of the lifts; generation modulo I gives IQ = Q (our own). The determinant trick gives an element of 1 + I killing the finitely generated Q, and it is invertible, so Q = 0 (our own). Over ℤ, the class of 3 generates ℤ/2ℤ, yet 3 does not generate ℤ (our own).
+**Problem.** For modules M and N, Sym(M ⊕ N) is isomorphic to Sym(M) ⊗ Sym(N).
 
-**Paper or page:** [Algebra, Lemma 10.20.1.](https://stacks.math.columbia.edu/tag/00DV). It says: “If IM = M, M is finite, and I ⊂ rad(R), then M = 0.”
+**How the definition helps.** Algebra maps out of Sym(M ⊕ N) are linear maps from M ⊕ N, which are pairs of linear maps from M and N (our own). Algebra maps out of Sym(M) ⊗ Sym(N) into a commutative algebra are pairs of algebra maps, hence the same pairs (our own). Two objects with the same mapping property are isomorphic (our own).
 
-**Sources:** none listed.
-
-### The square-zero ring R ⊕ M gives Lasker–Noether for modules from ideals
-
-**Remember:** The square-zero extension R ⊕ M multiplies via (r, m)(s, n) = (rs, rn + sm), and a proper submodule N of M is primary when every r ∈ R acts injectively or nilpotently on M/N.
-
-*True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** For a module M over a commutative ring R, the square-zero extension R ⊕ M is the ring with product (r, m)(s, n) = (rs, rn + sm). So the product of two elements of M is zero. A proper submodule N of M is primary if each r in R acts on M/N either injectively or nilpotently.
-
-**Problem.** Let R be a Noetherian ring and M a finitely generated R-module. Then every proper submodule of M is a finite intersection of primary submodules.
-
-**How the definition helps.** The ideals of R ⊕ M inside 0 ⊕ M are exactly the submodules of M, and R ⊕ M is Noetherian because it is finite over R (our own). So the Lasker–Noether theorem for ideals writes a proper submodule N as a finite intersection of primary ideals Q (our own). Intersect each Q with M, and drop each Q that contains M. If rm ∈ Q with m ∉ Q, then a power of r lies in Q and kills M/(Q ∩ M), so Q ∩ M is primary (our own).
-
-**Wikipedia:** [Algebra over a field](https://en.wikipedia.org/wiki/Algebra_over_a_field). It says: “Similarly, unital zero algebras allow to deduce straightforwardly the Lasker–Noether theorem for modules”
+**nLab:** [symmetric algebra](https://ncatlab.org/nlab/show/symmetric+algebra). It says: “The symmetric algebra S V of a vector space is the free commutative algebra over V.”
 
 **Sources:** none listed.
 
-### A valuation on a ring is a prime ideal plus a valuation ring of its residue field
+### Chevalley restriction identifies matrix invariants with symmetric functions
 
-**Remember:** A valuation on a ring A maps A into Γ ∪ {0} for a totally ordered abelian group Γ with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1, and \|0\| = 0.
+**Remember:** Conjugation on diagonal matrices acts via the Weyl group Sₙ, making invariant polynomials symmetric.
 
-*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 12J20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7832. MSC 13A50 (Actions of groups on commutative rings; invariant theory), 20G05, 20G20. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** Let T be a maximal torus of a group G and N the group of elements g with gTg<sup>−1</sup> = T. The Weyl group is the quotient N/T. For GL<sub>n</sub> with T the diagonal matrices, N consists of the matrices with exactly one nonzero entry in each row and each column. So N/T is the group S<sub>n</sub> of permutations of the n coordinate directions, and it acts on a diagonal matrix by reordering its entries.
+
+**Problem.** Restriction to the diagonal matrices is an isomorphism from the polynomial functions on n × n complex matrices that are invariant under conjugation to the symmetric polynomials in n variables. This is the Chevalley restriction theorem for GL<sub>n</sub>.
+
+**How the definition helps.** The Weyl group names the exact symmetry that remains on the diagonal. Conjugation by a permutation matrix reorders the diagonal entries, so the restriction of an invariant polynomial is symmetric (our own). Restriction is injective because the diagonalizable matrices are dense and each is conjugate to a diagonal matrix (our own). It is surjective because the coefficients of the characteristic polynomial restrict to the elementary symmetric polynomials, which generate all symmetric polynomials (our own). This is why a set of Satake parameters has no order (our own).
+
+**Wikipedia:** [Chevalley restriction theorem](https://en.wikipedia.org/wiki/Chevalley_restriction_theorem). It says: “the Weyl group can be identified with the symmetric group acting on diagonal matrices by permutations”
+
+**Sources:** none listed.
+
+### Ring valuations are prime ideals paired with residue valuation rings
+
+**Remember:** Allowing \|a\| = 0 on a prime 𝔭 makes a valuation on A equivalent to 𝔭 plus a valuation ring of Frac(A/𝔭).
+
+*True by definition.* Rank \#12158. MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 12J20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A valuation on a commutative ring A is a map \|·\| from A to Γ ∪ {0}. Here Γ is a totally ordered abelian group, written as multiplication, and 0 is an added element below every element of Γ. The map must satisfy \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0.
 
@@ -1518,204 +1599,66 @@
 
 - [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
 
-### Continuity removes the trivial valuation, so Spa ℤ<sub>p</sub> has two points and not three
+### Noether normalization makes every affine algebra finite over a polynomial ring
 
-**Remember:** A valuation \|·\| on a topological ring A is continuous when {a ∈ A : \|a\| &lt; γ} is open for every value γ ≠ 0 attained by \|·\|.
+**Remember:** Choosing algebraically independent y₁,…,y<sub>d</sub> making A finite over k\[y₁,…,y<sub>d</sub>\] transfers dimension and Nullstellensatz.
 
-*Rules out counterexamples.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22, 13J10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#760. MSC 13B02 (Extension theory of commutative rings), 13B21. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
-**Definition.** A valuation on a topological ring A is a map \|·\| from A to Γ ∪ {0}, where Γ is a totally ordered abelian group and 0 lies below Γ, with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0. It is continuous if, for each γ in Γ that is a value of \|·\|, the set of a in A with \|a\| &lt; γ is open in A.
+**Definition.** A Noether normalization of a finitely generated commutative k-algebra A is a polynomial subalgebra S = k\[y₁, …, y<sub>d</sub>\] ⊆ A such that A is finitely generated as an S-module (hence integral over S).
 
-**Problem.** Give the ring ℤ<sub>p</sub> of p-adic integers its p-adic topology. Its adic spectrum Spa ℤ<sub>p</sub>, the set of continuous valuations that are at most 1 on ℤ<sub>p</sub> up to equivalence, has exactly two points. The generic point is the p-adic absolute value. The special point sends pℤ<sub>p</sub> to 0 and every other element to 1. Without the continuity condition there is a third point: the valuation that sends every nonzero element to 1.
+**Problem.** Every finitely generated commutative algebra A over a field k admits a Noether normalization S = k\[y₁, …, y<sub>d</sub>\], with d = dim A; consequently, every field finitely generated as a k-algebra is finite over k (Zariski's lemma) and Hilbert's Nullstellensatz follows.
 
-**How the definition helps.** The condition is there to rule out valuations that ignore the topology. The bad case is the valuation with value 1 on every nonzero element. For it the set {a : \|a\| &lt; 1} is {0}, which is not open in the p-adic topology. For the two other valuations the sets {a : \|a\| &lt; γ} are ideals p<sup>n</sup> ℤ<sub>p</sub>, which are open. There is no fourth valuation: a valuation is a prime ideal, here (0) or (p), with a valuation ring of the residue field, and the only valuation rings of ℚ<sub>p</sub> that contain ℤ<sub>p</sub> are ℤ<sub>p</sub> and ℚ<sub>p</sub> (the count of three is our own). The work went into the choice of the condition.
+**How the definition helps.** Changing variables to make a relation monic forces integral dependence on fewer variables, reducing A to a finite module over a polynomial ring S (our own). Going-up and incomparability then transfer Krull dimension and maximality directly from S to A, turning Zariski's lemma into the 0-dimensional case d = 0 (our own).
 
-**Paper or page:** [Section 4.2](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Definition 2.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The adic spectrum Spa ℤ<sub>p</sub> consists of two points, a special point and a generic point.”
-
-**Sources:**
-
-- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
-
-### Convex subgroups form a chain, so the generizations of an analytic point are totally ordered
-
-**Remember:** A subgroup H of a totally ordered abelian group Γ is convex when elements between members of H stay in H, and quotienting by H gives the coarsening a ↦ \|a\|H of a valuation.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 14G22. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let Γ be a totally ordered abelian group, such as the value group of a valuation. A subgroup H of Γ is convex if each element of Γ that lies between two elements of H is in H. Then the quotient group Γ/H is totally ordered again, and the quotient map keeps the relation ≤. For a valuation \|·\| with values in Γ, the map a ↦ \|a\|H is a valuation with values in Γ/H that vanishes on the same elements. It is the coarsening of \|·\| by H.
-
-**Problem.** Let x be an analytic point of an adic spectrum Spa(A, A<sup>+</sup>): a continuous valuation on A, at most 1 on A<sup>+</sup>, whose set of zeros is not open in A. The generizations of x are the points whose closure contains x. They form a totally ordered chain, and its length is the rank of x. They are the coarsenings of x by the convex subgroups other than the whole value group.
-
-**How the definition helps.** Convex subgroups let one state Huber's result as a count. The generizations of x match the convex subgroups other than Γ, so their number is the rank. The chain comes from convexity in two lines. Let H and H′ be convex, and take h &lt; 1 in H but not in H′. Each h′ &lt; 1 in H′ lies above h, since otherwise h would lie between h′ and 1 and so in H′. So H′ ⊂ H (our own step). The coarsening is a valuation because the quotient map keeps products and the relation ≤ (our own). The whole group is left out because the coarsening by it is 1 off the support, and this valuation is not continuous at an analytic point (our own). The work went into Huber's proposition that an analytic point has no other generizations. The text states it with valuation rings of the residue field that contain the ring of x. The translation into convex subgroups is our own.
-
-**Wikipedia:** [Valuation ring](https://en.wikipedia.org/wiki/Valuation_ring). It says: “The set of isolated subgroups is totally ordered by inclusion.”
-
-**Paper or page:** [Proposition 4.2.5](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “the set of generalizations of x forms a totally ordered chain of length given by the rank of the valuation x”
+**Wikipedia:** [Noether normalization lemma](https://en.wikipedia.org/wiki/Noether_normalization_lemma). It says: “for any field k, and any finitely generated commutative k-algebra A, there exist elements y₁, y₂, …, y<sub>d</sub> in A that are algebraically independent over k and such that A is a finitely generated module over the polynomial ring S = k\[y₁, y₂, …, y<sub>d</sub>\].”
 
 **Sources:**
 
-- [R. Huber, Étale Cohomology of Rigid Analytic Varieties and Adic Spaces, Aspects of Mathematics E30, Vieweg, 1996](https://doi.org/10.1007/978-3-663-09991-8)
+- E. Noether, Der Endlichkeitssatz der Invarianten endlicher linearer Gruppen der Charakteristik p (1926)
+- D. Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry (1995)
 
-### On a discrete ring every valuation counts, so Spa(ℤ, ℤ) is Spec ℤ plus one p-adic point per prime
+### Cohen's structure theorem writes complete local rings as power series quotients
 
-**Remember:** The adic spectrum Spa(A, A⁺) holds equivalence classes of continuous valuations on A with \|a\| ≤ 1 on A⁺, with open sets generated by {x : \|f(x)\| ≤ \|g(x)\| ≠ 0}.
+**Remember:** A coefficient field or Cohen ring inside a complete Noetherian local ring realizes it as a power series quotient.
 
-*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22, 13F30. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#1341. MSC 13B35 (Completion of commutative rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** For a topological ring A and a suitable subring A<sup>+</sup>, the adic spectrum Spa(A, A<sup>+</sup>) is the set of equivalence classes of continuous valuations on A with \|a\| ≤ 1 for all a in A<sup>+</sup>. Its open sets are generated by the sets {x : \|f(x)\| ≤ \|g(x)\| ≠ 0}. When a ring R has the discrete topology, every valuation on R is continuous. So Spa(R, R) is the set of all valuations on R that are at most 1 everywhere, up to equivalence.
+**Definition.** A coefficient ring of a complete Noetherian local ring (R, 𝔪, k) is a subring mapping onto k—a field when char(R) = char(k), or a complete DVR with maximal ideal p when mixed characteristic.
 
-**Problem.** The points of Spa(ℤ, ℤ) are these. One point η sends each nonzero integer to 1. For each prime p, a point s<sub>p</sub> sends the multiples of p to 0 and all other integers to 1. For each prime p, a point η<sub>p</sub> is the p-adic absolute value. The point s<sub>p</sub> is closed, the closure of η<sub>p</sub> is {η<sub>p</sub>, s<sub>p</sub>}, and the closure of η is the whole space.
+**Problem.** Every complete Noetherian local ring is a quotient of a formal power series ring over a field or complete DVR; every equicharacteristic complete regular local ring is isomorphic to k\[\[x₁, …, x<sub>d</sub>\]\] (Cohen structure theorem).
 
-**How the definition helps.** The prime spectrum Spec ℤ records only where a valuation vanishes. The adic spectrum also records a valuation ring of the residue field, and on a discrete ring no continuity condition cuts the list down. So a valuation is a prime ideal, where it vanishes, and a valuation ring of the residue field there. At the prime (p) the residue field 𝔽<sub>p</sub> is finite, so only the valuation with values 0 and 1 exists. At the prime (0) the valuation ring is a subring of ℚ that contains x or 1/x for each x ≠ 0. So it is ℚ or the ring ℤ<sub>(p)</sub> of fractions with denominator prime to p (our own steps). The closures follow from the generating open sets. If g is prime to p then \|g\| = 1 at η<sub>p</sub>, so each generating set that contains s<sub>p</sub> contains η<sub>p</sub> (our own). The work went into the list of valuation rings of ℚ.
+**How the definition helps.** Once a coefficient ring C exists inside complete R, sending indeterminates x₁, …, xₙ to generators of 𝔪 maps C\[\[x₁, …, xₙ\]\] continuously onto R by completeness, giving immediate power-series coordinates (our own). The hard work is constructing the coefficient ring via Hensel's lemma and separability in characteristic p (our own).
 
-**Paper or page:** [Example 2.3.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Let R be a discrete ring. Then Spa(R, R) is the set of valuations on R bounded by 1.”
-
-**Sources:**
-
-- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
-
-### The support map to the prime spectrum is continuous because nonvanishing sets are open by design
-
-**Remember:** The support of a valuation \|·\| on A is {a ∈ A : \|a\| = 0}, giving each point of Spa(A, A⁺) a support where open sets are generated by {\|f(x)\| ≤ \|g(x)\| ≠ 0}.
-
-*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The support of a valuation \|·\| on a ring A is the set of a in A with \|a\| = 0. It is also called the kernel. Equivalent valuations have the same support. So each point x of the adic spectrum Spa(A, A<sup>+</sup>) has a support; this space is the set of continuous valuations on A that are at most 1 on the subring A<sup>+</sup>, and its open sets are generated by the sets {x : \|f(x)\| ≤ \|g(x)\| ≠ 0} for f, g in A.
-
-**Problem.** The support of a valuation is a prime ideal. The map from Spa(A, A<sup>+</sup>) to the prime spectrum Spec A (the set of prime ideals of A with the Zariski topology) that sends a point to its support is continuous. For a ring R with the discrete topology, this map has a continuous right inverse Spec R → Spa(R, R). It sends a prime 𝔭 to the valuation that is 0 on 𝔭 and 1 elsewhere.
-
-**How the definition helps.** The preimage of the basic open set {𝔭 : g ∉ 𝔭} of Spec A is {x : \|g(x)\| ≠ 0}. This is the generating open set with f = 0, so the support map is continuous by the choice of topology (our own step for a general A; the text states it for a discrete ring). For the right inverse, the preimage of {\|f(x)\| ≤ \|g(x)\| ≠ 0} is again {𝔭 : g ∉ 𝔭}, because the valuation of 𝔭 takes only the values 0 and 1 (our own). The work went into the choice of the generating sets. The text says that their shape is dictated by the wish that both {\|f(x)\| ≠ 0} and {\|f(x)\| ≤ 1} be open.
-
-**Paper or page:** [Example 2.3.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “There is also a map Spa(R, R) → Spec R, which sends a valuation to its kernel. The composition of these two maps is the identity on Spec R. Both maps are continuous.”
+**Wikipedia:** [Cohen structure theorem](https://en.wikipedia.org/wiki/Cohen_structure_theorem). It says: “Any complete regular equicharacteristic Noetherian local ring is a ring of formal power series over a field. ... Any complete Noetherian local ring is the image of a complete regular Noetherian local ring.”
 
 **Sources:**
 
-- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- I. S. Cohen, On the structure and ideal theory of complete local rings, Trans. AMS 59 (1946)
 
-### The Zariski–Riemann space is the adic spectrum of a discrete field, so it is quasi-compact
+### Integral extensions lift prime chains up, and normal bases lift them down
 
-**Remember:** The Zariski–Riemann space Zar(K, A) is the subrings of K containing A and f or f⁻¹ for nonzero f, with basic opens containing finite subsets.
+**Remember:** Integral equations lift prime chains upward (going-up) and, over normal domains, downward (going-down).
 
-*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 14G22. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#1754. MSC 13B21 (Integral dependence in commutative rings; going up, going down), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** Let K be a field and A a subring of K. A valuation ring of K is a subring R that contains f or f<sup>−1</sup> for each nonzero f in K. The Zariski–Riemann space Zar(K, A) is the set of valuation rings of K that contain A. A basis of its open sets is given by the sets of valuation rings that contain a given finite subset of K.
+**Definition.** An integral extension A ⊆ B has the going-up property if any inclusion 𝔭₁ ⊆ 𝔭₂ in A and prime 𝔮₁ lying over 𝔭₁ extend to 𝔮₁ ⊆ 𝔮₂ over 𝔭₂; going-down extends chains downward from 𝔮₂.
 
-**Problem.** Give K the discrete topology. Then Zar(K, A) is homeomorphic to the adic spectrum Spa(K, A), the space of valuations on K that are at most 1 on A, taken up to equivalence. So Zar(K, A) is quasi-compact, which is a theorem of Zariski, and it is a spectral space.
+**Problem.** Every integral extension A ⊆ B satisfies lying over, incomparability, and going-up, so dim(A) = dim(B); if A and B are domains and A is integrally closed, going-down also holds (Cohen–Seidenberg theorems).
 
-**How the definition helps.** A valuation on a field K is the same, up to equivalence, as its valuation ring R = {f : \|f\| ≤ 1}, and the condition \|a\| ≤ 1 on A means A ⊂ R. A valuation on a field vanishes only at 0. So the generating open set {\|f\| ≤ \|g\| ≠ 0} of the adic spectrum, with g ≠ 0, is the set of R that contain f/g, and finite intersections of these sets give the basis above (our own step). The homeomorphism is then a matter of matching definitions. The work went into Huber's theorem that every adic spectrum is spectral and so quasi-compact. Here it takes the place of Zariski's direct proof. To apply it, replace A by its integral closure in K, which every valuation ring that contains A also contains (our own remark).
+**How the definition helps.** Localizing and quotienting reduce lying over and going-up directly to Nakayama's lemma on integral quotients, forcing Krull dimension to be invariant under integral extensions (our own). Going-down needs the stronger normality hypothesis on A so coefficients of minimal polynomials stay in A and avoid spurious branches (our own).
 
-**Wikipedia:** [Zariski–Riemann space](https://en.wikipedia.org/wiki/Zariski%E2%80%93Riemann_space). It says: “The space S is quasi-compact.”
-
-**Paper or page:** [Example 2.3.8](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The adic spectrum reduces to the Zariski-Riemann space in case A = K is a discrete field.”
+**Wikipedia:** [Going up and going down](https://en.wikipedia.org/wiki/Going_up_and_going_down). It says: “The phrase going up refers to the case when a chain can be extended by "upward inclusion", while going down refers to the case when a chain can be extended by "downward inclusion". The major results are the Cohen–Seidenberg theorems”
 
 **Sources:**
 
-- [O. Zariski, The compactness of the Riemann manifold of an abstract field of algebraic functions, Bull. Amer. Math. Soc. 50 (1944)](https://doi.org/10.1090/S0002-9904-1944-08206-2)
-- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- I. S. Cohen &amp; A. Seidenberg, Prime ideals and integral dependence, Bull. AMS 52 (1946)
 
-### The Weyl group of GL<sub>n</sub> says that invariant polynomials are symmetric in the eigenvalues
+### Inverse-limit I-adic completion automatically lifts units from R/I
 
-**Remember:** The Weyl group is N/T where N = {g : gTg⁻¹ = T} for a maximal torus T, which for GL<sub>n</sub> is S<sub>n</sub> permuting diagonal matrix entries.
+**Remember:** I-adic completion packs compatible residues in R/Iⁿ; modulo nilpotent I/Iⁿ, units lift uniquely at every level.
 
-*Makes the theorem clean to state or prove.* MSC 13A50 (Actions of groups on commutative rings; invariant theory), 20G05, 20G20. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** Let T be a maximal torus of a group G and N the group of elements g with gTg<sup>−1</sup> = T. The Weyl group is the quotient N/T. For GL<sub>n</sub> with T the diagonal matrices, N consists of the matrices with exactly one nonzero entry in each row and each column. So N/T is the group S<sub>n</sub> of permutations of the n coordinate directions, and it acts on a diagonal matrix by reordering its entries.
-
-**Problem.** Restriction to the diagonal matrices is an isomorphism from the polynomial functions on n × n complex matrices that are invariant under conjugation to the symmetric polynomials in n variables. This is the Chevalley restriction theorem for GL<sub>n</sub>.
-
-**How the definition helps.** The Weyl group names the exact symmetry that remains on the diagonal. Conjugation by a permutation matrix reorders the diagonal entries, so the restriction of an invariant polynomial is symmetric (our own). Restriction is injective because the diagonalizable matrices are dense and each is conjugate to a diagonal matrix (our own). It is surjective because the coefficients of the characteristic polynomial restrict to the elementary symmetric polynomials, which generate all symmetric polynomials (our own). This is why a set of Satake parameters has no order (our own).
-
-**Wikipedia:** [Chevalley restriction theorem](https://en.wikipedia.org/wiki/Chevalley_restriction_theorem). It says: “the Weyl group can be identified with the symmetric group acting on diagonal matrices by permutations”
-
-**Sources:** none listed.
-
-### Finite algebra generation forces finite field extensions
-
-**Remember:** A field extension L/k is finitely generated as a k-algebra if finitely many elements of L generate all of L by polynomials over k.
-
-*Makes the theorem clean to state or prove.* MSC 13B02 (Extension theory of commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A field extension L/k is finitely generated as a k-algebra if some finite list in L expresses every element as a polynomial over k.
-
-**Problem.** A field extension finitely generated as an algebra has finite dimension as a vector space over the base field.
-
-**How the definition helps.** The definition forbids division, but a field must contain the inverse of every nonzero polynomial in a generator (our own). For example, finitely many rational functions in ℚ(t) have finitely many irreducible denominators, so their algebra misses some 1/(t − a) (our own). Zariski’s lemma makes this argument work for several generators: all of them are algebraic over k, so L has finite dimension (our own).
-
-**Paper or page:** [ProofWiki, Zariski's Lemma](https://proofwiki.org/wiki/Zariski's_Lemma). It says: “Let L / k be a field extension. Let L be finitely generated as an algebra over k. Then L / k is a finite field extension.”
-
-**Sources:** none listed.
-
-### Defining normal rings by their local rings makes normality local
-
-**Remember:** A commutative ring is normal if its localization at every prime ideal is an integrally closed domain.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13B22 (Integral closure of commutative rings and ideals), 13B30, 14A15. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A commutative ring is normal if its localization at every prime ideal is an integrally closed domain. A domain is integrally closed if it contains every element of its fraction field that is a root of a monic polynomial over it.
-
-**Problem.** Let R be a ring with no nonzero nilpotent elements and with finitely many minimal primes. Then R is normal exactly when it is a finite product of normal domains.
-
-**How the definition helps.** Since each local ring is a domain, no maximal ideal contains two minimal primes, so the finitely many minimal primes are pairwise comaximal (our own). Their intersection is zero because R has no nonzero nilpotent elements, and the Chinese remainder theorem splits R into domains (our own). Each of these domains is normal because normality is checked locally (our own). Conversely, each localization of a finite product of normal domains is a localization of one factor (our own).
-
-**Paper or page:** [Stacks Project, Algebra, Lemma 10.37.16](https://stacks.math.columbia.edu/tag/030C). It says: “Assume R is reduced and has finitely many minimal primes. Then the following are equivalent: (1) R is a normal ring, … and (3) R is a finite product of normal domains.”
-
-**Sources:**
-
-- [The Stacks Project Authors, The Stacks Project, Tag 030C (Algebra, Lemma 10.37.16)](https://stacks.math.columbia.edu/tag/030C)
-
-### Integral closure keeps monic factors
-
-**Remember:** An integrally closed domain already contains every fraction in its fraction field solving a monic polynomial over the domain.
-
-*Rules out counterexamples.* MSC 13B22 (Integral closure of commutative rings and ideals), 13B25. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A domain A is integrally closed if it contains every element of its fraction field that is a root of a monic polynomial over A. Monic means that the leading coefficient is 1.
-
-**Problem.** If a monic polynomial over an integrally closed domain factors into monic polynomials over its fraction field, both factors have coefficients in the domain.
-
-**How the definition helps.** The coefficients of each monic factor are sums of products of roots of the original polynomial. Those roots are integral over A, meaning roots of a monic polynomial over A, and integral elements form a ring. So the coefficients are integral over A and lie in the fraction field, and A contains them because it is integrally closed. Over ℚ\[t²,t³\], the factors x ± t of x² − t² have coefficients outside the ring (our own).
-
-**Paper or page:** [Finite local principal ideal rings](https://arxiv.org/abs/2301.07664v7). It says: “If f ∈ A\[X\] factorizes as f = gh in B\[X\] with g and h monic, then g and h are in A\[X\].”
-
-**Sources:** none listed.
-
-### The Rees algebra definition shows an ideal's integral closure is an ideal
-
-**Remember:** An element r ∈ R lies in the integral closure of I when r·t satisfies a monic polynomial over the Rees algebra R\[It\].
-
-*True by definition.* MSC 13B22 (Integral closure of commutative rings and ideals), 13A30. arXiv math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The Rees algebra R\[It\] of an ideal I of R is the subring of R\[t\] generated by R and all a·t with a in I. The integral closure of I is the set of r in R for which r·t is integral over R\[It\]. Integral over a ring means being a root of a monic polynomial over it.
-
-**Problem.** The integral closure of an ideal is an ideal.
-
-**How the definition helps.** Elements of R\[t\] integral over R\[It\] form a ring containing R, so its degree-one part is closed under subtraction and under multiplication by R (our own). Hence the r with r·t integral form an ideal (our own). The graded integral-closure criterion matches this with the usual equations whose coefficients lie in powers of I (our own).
-
-**Wikipedia:** [Integral closure of an ideal](https://en.wikipedia.org/wiki/Integral_closure_of_an_ideal). It says: “In particular, Ī is an ideal”
-
-**Sources:** none listed.
-
-### The inverse-limit completion of R\[x\] at x is the power series ring
-
-**Remember:** The I-adic completion of R is all compatible residue sequences aₙ ∈ R/Iⁿ with aₙ₊₁ reducing to aₙ and componentwise operations.
-
-*True by definition. Confidence: medium.* MSC 13B35 (Completion of commutative rings), 13F25. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** The I-adic completion of R is the ring of compatible systems of residues: one aₙ in R/Iⁿ for each n ≥ 1, with aₙ₊₁ reducing to aₙ (our own). Operations act on each residue separately (our own).
-
-**Problem.** The completion of R\[x\] at the ideal (x) is the ring R\[\[x\]\] of formal power series over R.
-
-**How the definition helps.** Modulo xⁿ a polynomial is its truncation below degree n, so a compatible system fixes each coefficient once and for all (our own). Conversely, the truncations of a power series form a compatible system (our own). Both operations agree modulo every xⁿ, so this bijection is a ring isomorphism (our own).
-
-**nLab:** [completion of a ring](https://ncatlab.org/nlab/show/completion+of+a+ring). It says: “then the formal completion of R\[x\] at the ideal (x) generated by the free generator x is the ring of formal power series”
-
-**Sources:** none listed.
-
-### The inverse-limit definition of completion lets units lift from R/I
-
-**Remember:** The I-adic completion of R consists of compatible residue sequences aₙ ∈ R/Iⁿ with aₙ₊₁ reducing to aₙ under levelwise operations.
-
-*True by definition. Confidence: medium.* MSC 13B35 (Completion of commutative rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#5333. MSC 13B35 (Completion of commutative rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The I-adic completion of R is the ring of compatible systems of residues: one aₙ in R/Iⁿ for each n ≥ 1, with aₙ₊₁ reducing to aₙ (our own). Operations act on each residue separately (our own).
 
@@ -1727,45 +1670,48 @@
 
 **Sources:** none listed.
 
-### Defining henselization by a universal property makes it extend local maps
+### Serre's R₁ and S₂ conditions characterize normal Noetherian rings locally
 
-**Remember:** The henselization of a local ring R is a local map R → Rʰ to a henselian local ring factoring every such local map uniquely.
+**Remember:** A Noetherian ring is normal iff every height-1 local ring is regular (R₁) and depth ≥ min(2, ht 𝔭) (S₂).
 
-*True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13J15. arXiv math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#5371. MSC 13B22 (Integral closure of commutative rings and ideals), 13C15. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A local map of local rings is a ring map that sends the maximal ideal into the maximal ideal. The henselization of a local ring R is a local map R → Rʰ to a henselian local ring, one in which Hensel's lemma holds. It is universal: every local map from R to a henselian local ring factors uniquely through Rʰ (our own).
+**Definition.** For a commutative Noetherian ring A, condition R<sub>k</sub> requires A\_𝔭 to be regular for every prime 𝔭 of height ≤ k, and condition S<sub>k</sub> requires depth(A\_𝔭) ≥ min(k, ht 𝔭) for every prime 𝔭.
 
-**Problem.** Every local map R → S of local rings induces a unique local map Rʰ → Sʰ of henselizations that is compatible with it.
+**Problem.** A commutative Noetherian ring is reduced iff it satisfies R₀ and S₁, and it is normal (every localization is an integrally closed domain) iff it satisfies R₁ and S₂ (Serre's criterion).
 
-**How the definition helps.** The composite R → S → Sʰ is a local map to a henselian local ring. So it factors uniquely through Rʰ, and that factor is the map Rʰ → Sʰ (our own). The work is in showing that the usual direct-limit construction has this property.
+**How the definition helps.** R₁ makes every codimension-1 localization a DVR (so integrals stay in A\_𝔭), while S₂ prevents embedded primes in principal ideals, forcing A = ⋂<sub>ht 𝔭 = 1</sub> A\_𝔭 (our own). Together they reduce global integral closure to checking regularity in codimension 1 and depth 2 at higher codimension (our own).
 
-**Paper or page:** [Lemma 10.155.6.](https://stacks.math.columbia.edu/tag/04GS). It says: “There exists a unique local ring map Rʰ → Sʰ fitting into the commutative diagram”
+**Wikipedia:** [Serre's criterion for normality](https://en.wikipedia.org/wiki/Serre%27s_criterion_for_normality). It says: “A is a reduced ring ⇔ R₀, S₁ hold. A is a normal ring ⇔ R₁, S₂ hold.”
 
 **Sources:**
 
-- [Masayoshi Nagata, On the Theory of Henselian Rings, Nagoya Mathematical Journal 5 (1953), 45–57.](https://doi.org/10.1017/S0027763000015439)
+- J.-P. Serre, Algèbre locale, multiplicités (1965)
+- H. Matsumura, Commutative Ring Theory (1986)
 
-### The universal property of henselization makes it commute with quotients
+### Infinitesimal lifting defines formally smooth maps without Jacobians
 
-**Remember:** The henselization of a local ring R is a local map R → Rʰ to a henselian local ring factoring every such local map uniquely.
+**Remember:** Lifting maps across nilpotent quotients C → C/N defines formal smoothness without coordinates or Jacobians.
 
-*True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13J15. arXiv math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#5406. MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 14B25. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** A local map of local rings is a ring map that sends the maximal ideal into the maximal ideal. The henselization of a local ring R is a local map R → Rʰ to a henselian local ring, one in which Hensel's lemma holds. It is universal: every local map from R to a henselian local ring factors uniquely through Rʰ (our own).
+**Definition.** A ring homomorphism A → B is formally smooth if for every A-algebra C and nilpotent ideal N ⊆ C, every A-algebra homomorphism B → C/N lifts to an A-algebra homomorphism B → C.
 
-**Problem.** Let I be an ideal inside the maximal ideal of a local ring R. Then Rʰ/IRʰ is the henselization of R/I.
+**Problem.** Formally smooth ring maps are closed under composition and arbitrary base change, and for finitely presented algebras formal smoothness is equivalent to the Jacobian smoothness criterion.
 
-**How the definition helps.** Rʰ/IRʰ has the universal property of the henselization of R/I, so the two agree (our own). A local map from Rʰ/IRʰ to a henselian local ring is a local map from Rʰ that kills I. By the universal property of Rʰ, that is a local map from R that kills I, which is a local map from R/I (our own). Rʰ/IRʰ is henselian because quotients of henselian local rings are henselian (our own).
+**How the definition helps.** Composition and base change follow in two lines by chasing the lifting square, without ever choosing generators or computing partial derivatives (our own). Connecting this categorical lifting criterion back to local regularity and the Jacobian matrix carries the main algebraic work via Kähler differentials (our own).
 
-**Paper or page:** [Lemma 10.156.2.](https://stacks.math.columbia.edu/tag/05WQ). It says: “Then Rʰ/IRʰ is the henselization of R/I.”
+**Wikipedia:** [Formally smooth map](https://en.wikipedia.org/wiki/Formally_smooth_map). It says: “Given a commutative A-algebra, C, and a nilpotent ideal N⊆C, any A-algebra homomorphism B→C/N may be lifted to an A-algebra map B→C. ... For finitely presented morphisms, formal smoothness is equivalent to usual notion of smoothness.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Unique infinitesimal lifts make every localization formally étale
+- A. Grothendieck, Éléments de géométrie algébrique IV (1964)
 
-**Remember:** An R-algebra A is formally étale if every R-algebra map A → B/I lifts uniquely to A → B whenever I is a nilpotent ideal of B.
+### Unique infinitesimal lifts define formally étale algebras and cover localizations
 
-*True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13B30. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+**Remember:** An algebra is formally étale when maps lift uniquely modulo nilpotent ideals, which holds for every localization.
+
+*True by definition.* Rank \#7867. MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13B30. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An R-algebra A is formally étale if its maps lift uniquely across nilpotent thickenings. In detail, let I be a nilpotent ideal of an R-algebra B. Then each R-algebra map A → B/I lifts to exactly one R-algebra map A → B (our own).
 
@@ -1780,116 +1726,64 @@
 - [The Stacks Project, Lemma 10.150.5, Tag 04EG](https://stacks.math.columbia.edu/tag/04EG)
 - [The Stacks Project, Lemma 10.150.3, Tag 00UR](https://stacks.math.columbia.edu/tag/00UR)
 
-### Unique lifts make formally étale algebras survive directed colimits
+### The Rees algebra turns an ideal's integral closure into an ideal
 
-**Remember:** An R-algebra A is formally étale if every R-algebra map A → B/I lifts uniquely to A → B whenever I is a nilpotent ideal of B.
+**Remember:** Testing r·t for integrality over R\[It\] puts all integral-closure elements into a subring, hence an ideal.
 
-*True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 14B25. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9364. MSC 13B22 (Integral closure of commutative rings and ideals), 13A30. arXiv math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
-**Definition.** An R-algebra A is formally étale if its maps lift uniquely across nilpotent thickenings. In detail, let I be a nilpotent ideal of an R-algebra B. Then each R-algebra map A → B/I lifts to exactly one R-algebra map A → B (our own).
+**Definition.** The Rees algebra R\[It\] of an ideal I of R is the subring of R\[t\] generated by R and all a·t with a in I. The integral closure of I is the set of r in R for which r·t is integral over R\[It\]. Integral over a ring means being a root of a monic polynomial over it.
 
-**Problem.** The colimit of a directed system of formally étale R-algebras is formally étale over R.
+**Problem.** The integral closure of an ideal is an ideal.
 
-**How the definition helps.** A map from the colimit restricts to compatible maps from all stages (our own). Each restriction lifts uniquely, so the lifts agree along every transition map (our own). The colimit combines them into the unique lift (our own).
+**How the definition helps.** Elements of R\[t\] integral over R\[It\] form a ring containing R, so its degree-one part is closed under subtraction and under multiplication by R (our own). Hence the r with r·t integral form an ideal (our own). The graded integral-closure criterion matches this with the usual equations whose coefficients lie in powers of I (our own).
 
-**Paper or page:** [Algebra, Lemma 10.150.4](https://stacks.math.columbia.edu/tag/031N). It says: “If each R → Sᵢ is formally étale, then S = \\(\\operatorname{colim}<sub>i\\in I</sub> S<sub>i</sub>\\) is formally étale over R”
-
-**Sources:**
-
-- [The Stacks Project, Lemma 10.150.4, Tag 031N](https://stacks.math.columbia.edu/tag/031N)
-- [The Stacks Project, Lemma 10.150.3, Tag 00UR](https://stacks.math.columbia.edu/tag/00UR)
-
-### Weakly associated primes detect nonzero modules over every ring
-
-**Remember:** A prime ideal is weakly associated to a module M if it is minimal among primes containing the annihilator of some element of M.
-
-*True by definition.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings), 13A15. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** For an element m of a module M over a commutative ring R, Ann(m) is the ideal of all r with rm = 0 (our own). A prime ideal of R is weakly associated to M if it is minimal among the primes that contain Ann(m), for some m in M.
-
-**Problem.** Over every commutative ring, a module is zero exactly when it has no weakly associated primes. The ring elements that kill some nonzero element of the module form the union of those primes (our own).
-
-**How the definition helps.** A nonzero element has a proper annihilator, which lies in some minimal prime, while zero has annihilator R (our own). If r kills a nonzero m, then r lies in Ann(m) and so in every prime over it (our own). Conversely, an element of a minimal prime over Ann(m) is a zero divisor on R/Ann(m), which embeds in M by sending 1 to m (our own).
-
-**Paper or page:** [Stacks Project, Algebra, Lemma 10.66.5](https://stacks.math.columbia.edu/tag/0588), [Stacks Project, Algebra, Lemma 10.66.7](https://stacks.math.columbia.edu/tag/05C3), [Stacks Project, Algebra, Lemma 10.66.9](https://stacks.math.columbia.edu/tag/058A). It says: “Let R be a ring. Let M be an R-module. Then M = (0) ⇔ WeakAss(M) = ∅”
-
-**Sources:**
-
-- [The Stacks Project Authors, The Stacks Project, Tag 0588 (Algebra, Lemma 10.66.5)](https://stacks.math.columbia.edu/tag/0588)
-- [The Stacks Project Authors, The Stacks Project, Tag 05C3 (Algebra, Lemma 10.66.7)](https://stacks.math.columbia.edu/tag/05C3)
-- [The Stacks Project Authors, The Stacks Project, Tag 058A (Algebra, Lemma 10.66.9)](https://stacks.math.columbia.edu/tag/058A)
-
-### Duals defined by evaluation and coevaluation survive any change of scalars
-
-**Remember:** A dual of an R-module P is a module Q with e: Q ⊗ P → R and c: R → P ⊗ Q whose zigzags (1 ⊗ e)(c ⊗ 1) and (e ⊗ 1)(1 ⊗ c) are identities.
-
-*True by definition.* MSC 13C10 (Projective and free modules and ideals in commutative rings), 18M05. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** A dual of an R-module P is a module Q with maps e ∶ Q ⊗ P → R and c ∶ R → P ⊗ Q whose two zigzag composites are identities (our own). That is, (1 ⊗ e)(c ⊗ 1) is the identity of P and (e ⊗ 1)(1 ⊗ c) is the identity of Q (our own).
-
-**Problem.** Let P be a finitely generated projective module over a commutative ring R, and let R → S be a ring map. Then S ⊗ Hom(P, R) is isomorphic to Hom(S ⊗ P, S).
-
-**How the definition helps.** Extension of scalars preserves tensor products, so it carries e, c and both identities over, and S ⊗ Hom(P, R) is a dual of S ⊗ P (our own). Duals are unique up to isomorphism, which gives the stated isomorphism (our own). A module has a dual exactly when it is finitely generated and projective, and then Hom(P, R) is a dual of P.
-
-**nLab:** [dualizable module](https://ncatlab.org/nlab/show/dualizable+module). It says: “An R-module is dualizable if and only if it is a finitely generated projective module.”
+**Wikipedia:** [Integral closure of an ideal](https://en.wikipedia.org/wiki/Integral_closure_of_an_ideal). It says: “In particular, Ī is an ideal”
 
 **Sources:** none listed.
 
-### Baer's test for injectivity makes divisible modules injective over principal ideal domains
+### The conductor ideal pinpoints where a ring fails to be integrally closed
 
-**Remember:** An R-module is injective if maps from submodules extend, which Baer's test reduces to ideals of R, and divisible if nonzero scalars act surjectively.
+**Remember:** The largest shared ideal 𝔣 = (R : R̃) inside a ring and its normalization isolates non-normal primes exactly.
 
-*True by definition.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13F10. arXiv math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#9401. MSC 13B22 (Integral closure of commutative rings and ideals), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
-**Definition.** A module Q over a ring R is injective if every map into Q from a submodule of a module extends to the whole module. Baer's test says that it is enough to extend every map from an ideal of R to all of R. A module is divisible if multiplication by each nonzero scalar is onto.
+**Definition.** For an extension of commutative rings R ⊆ S (typically S = R̃, the integral closure of R), the conductor ideal is 𝔣 = {r ∈ R : rS ⊆ R}, the largest ideal of S contained in R.
 
-**Problem.** Every divisible module over a principal ideal domain is injective.
+**Problem.** A prime ideal 𝔭 of an order R inside its Dedekind normalization R̃ avoids the conductor 𝔣 if and only if R\_𝔭 = R̃\_𝔭 is integrally closed, so ideals coprime to 𝔣 factor uniquely into prime ideals.
 
-**How the definition helps.** Over a principal ideal domain every ideal is (a), so a map f from (a) extends once aq = f(a) for some q in Q (our own). Divisibility gives such a q, and sending 1 to q gives the extension (our own). The work is in Baer's test, which is proved with Zorn's lemma.
+**How the definition helps.** Inverting any element of 𝔣 forces R<sub>f</sub> = S<sub>f</sub>, so the conductor cuts out the exact closed locus where R differs from its normalization and reduces unique factorization away from 𝔣 to the Dedekind ring R̃ (our own). Computing 𝔣 explicitly for non-maximal orders or singular curves shifts the work to discriminant and dualizing-module calculations (our own).
 
-**nLab:** [Baer's criterion](https://ncatlab.org/nlab/show/Baer%27s+criterion). It says: “any morphism g : I → Q in C can be extended to all of R along the inclusion I ↪︎ R.”
-
-**Sources:** none listed.
-
-### Baer's test makes direct sums of injective modules injective over Noetherian rings
-
-**Remember:** An R-module is injective if maps into it from submodules extend to the whole module, which by Baer's test suffices to check on ideals of R.
-
-*True by definition.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
-
-**Definition.** A module Q over a ring R is injective if every map into Q from a submodule of a module extends to the whole module. Baer's test says that it is enough to extend every map from an ideal of R to all of R.
-
-**Problem.** Over a commutative Noetherian ring, one whose ideals are all finitely generated, any direct sum of injective modules is injective.
-
-**How the definition helps.** A map from an ideal into the direct sum lands in a finite subsum, because the ideal has finitely many generators (our own). Injectivity extends each of those finitely many coordinate maps to R (our own). The extensions combine into one map to the direct sum, so Baer's test gives injectivity (our own).
-
-**nLab:** [injective module](https://ncatlab.org/nlab/show/injective+module). It says: “Since R is Noetherian, I is finitely generated as an R-module”
-
-**Sources:** none listed.
-
-### Duality into the injective hull of the residue field preserves length
-
-**Remember:** The Matlis dual Hom<sub>R</sub>(M, E) dualizes into an injective hull E of κ, an injective module containing κ whose nonzero submodules all meet κ nontrivially.
-
-*True by definition.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13D45. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
-
-**Definition.** Let R be an Artinian local ring with residue field κ. An injective hull E of κ is an injective module containing κ in which every nonzero submodule contains a nonzero element of κ (our own). The Matlis dual of a module M is D(M) = Hom<sub>R</sub>(M, E).
-
-**Problem.** For every finitely generated module M over an Artinian local ring, the Matlis dual D(M) has the same length as M. The functor D gives an exact duality, with D∘D naturally isomorphic to the identity (our own).
-
-**How the definition helps.** Injectivity of E makes D exact (our own). Every nonzero submodule of E contains a nonzero element of κ, so κ is the only simple submodule of E, and D(κ) ≅ κ (our own). Exactness then carries a composition series of M to one of D(M) of the same length (our own). Evaluation M → D(D(M)) is an isomorphism on κ, and induction along the series gives it for every M (our own).
-
-**Paper or page:** [Dualizing, Lemma 47.6.1.](https://stacks.math.columbia.edu/tag/08YX), [Dualizing, Lemma 47.6.3.](https://stacks.math.columbia.edu/tag/08YZ). It says: “For every finite R-module M we have length<sub>R</sub>(M) = length<sub>R</sub>(Hom<sub>R</sub>(M, E)) In particular, the injective hull E of κ is a finite R-module.”
+**Wikipedia:** [Conductor (ring theory)](https://en.wikipedia.org/wiki/Conductor_%28ring_theory%29). It says: “Most often, the larger ring is a domain integrally closed in its field of fractions, and then the conductor measures the failure of the smaller ring to be integrally closed.”
 
 **Sources:**
 
-- [E. Matlis, Injective modules over Noetherian rings, Pacific Journal of Mathematics 8 (1958) 511–528](https://doi.org/10.2140/pjm.1958.8.511)
+- J. Neukirch, Algebraic Number Theory (1999), Ch. I.12
 
-### Faithful flatness lets exactness be checked after a change of ring
+### Prime chain lengths give rings an intrinsic Krull dimension
 
-**Remember:** An R-module S is faithfully flat when tensoring with S preserves exact sequences and leaves N ⊗ S ≠ 0 for every nonzero module N.
+**Remember:** Krull dimension is the supremum of lengths n of prime chains 𝔭₀ ⊊ … ⊊ 𝔭ₙ, matching algebraic variety dimension.
 
-*True by definition. Confidence: medium.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13B40. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#141. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** The Krull dimension of a commutative ring R is the supremum of lengths n of strictly increasing chains of prime ideals 𝔭₀ ⊊ 𝔭₁ ⊊ … ⊊ 𝔭ₙ in R. The height of a prime 𝔭 is the Krull dimension of R\_𝔭.
+
+**Problem.** In a commutative Noetherian ring, every minimal prime over an ideal generated by r elements has height at most r (Krull's height theorem), and dim k\[x₁, …, xₙ\] = n.
+
+**How the definition helps.** Measuring dimension purely through chains of prime ideals avoids coordinates or fields and stays invariant under ring isomorphism (our own). Together with Noetherianity and Artinian quotients, prime-chain heights drop by at most one per equation, yielding Krull's principal ideal and height theorems (our own).
+
+**Wikipedia:** [Krull dimension](https://en.wikipedia.org/wiki/Krull_dimension). It says: “the Krull dimension of a commutative ring R, named after Wolfgang Krull, is the supremum of the lengths of all chains of prime ideals.”
+
+**Sources:**
+
+- W. Krull, Primidealketten in allgemeinen Ringbereichen (1928)
+- H. Matsumura, Commutative Ring Theory (1986)
+
+### Faithful flatness detects exactness and vanishing after ring extension
+
+**Remember:** Faithfully flat S preserves exactness and kills no nonzero module under ⊗<sub>R</sub> S, so exactness descends.
+
+*True by definition. Confidence: medium.* Rank \#394. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13B40. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An R-module S is faithfully flat if tensoring with S preserves exact sequences and kills no nonzero module, so N ⊗ S ≠ 0 whenever N ≠ 0 (our own).
 
@@ -1903,133 +1797,82 @@
 
 - [J.-P. Serre, Géométrie algébrique et géométrie analytique, Annales de l'Institut Fourier 6 (1956) 1–42](https://doi.org/10.5802/aif.59)
 
-### Lazard's criterion makes torsion-free modules over principal ideal domains flat
+### Krull's height theorem bounds minimal-prime height by generator count
 
-**Remember:** A module is flat if tensoring with it preserves exactness, which by Lazard's criterion means it is a filtered colimit of finitely generated free modules.
+**Remember:** Each extra generator increases codimension by at most 1, so minimal primes over n generators have height at most n.
 
-*True by definition. Confidence: medium.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#404. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A module is flat if tensoring with it keeps exact sequences exact. By Lazard's criterion, an R-module is flat exactly when it is a filtered colimit, such as a directed union, of finitely generated free R-modules.
+**Definition.** The height ht(𝔭) of a prime ideal 𝔭 is the supremum of lengths of strictly ascending prime chains ending at 𝔭; a prime 𝔭 is minimal over an ideal I if no strictly smaller prime contains I.
 
-**Problem.** Every torsion-free module over a principal ideal domain is flat.
+**Problem.** In a commutative Noetherian ring, every minimal prime over a proper ideal generated by n elements has height at most n, and conversely every prime of height n is minimal over some n-generated ideal (Krull's height theorem).
 
-**How the definition helps.** A torsion-free module is the directed union of its finitely generated submodules, and over a principal ideal domain each of these is free by the structure theorem (our own). Lazard's criterion then gives flatness (our own).
+**How the definition helps.** Inducting on n from the principal ideal case (n = 1) turns geometric codimension counting into a pure generator bound and proves Noetherian local rings have finite Krull dimension (our own). The core proof for n = 1 uses symbolic powers and Artinian quotients modulo x to force descending chains of primes to terminate (our own).
 
-**nLab:** [Lazard's criterion](https://ncatlab.org/nlab/show/Lazard%27s+criterion). It says: “An left R-module is a flat module precisely if it is a filtered colimit of finitely generated free modules.”
-
-**Sources:** none listed.
-
-### Requiring a complete local ring makes Matlis duality an anti-equivalence
-
-**Remember:** A Noetherian local ring R is complete if it equals the inverse limit of R/𝔪ⁿ, and Matlis duality uses D(M) = Hom<sub>R</sub>(M, E) into an injective hull E of R/𝔪.
-
-*Rules out counterexamples.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13J10, 13D45. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** A Noetherian local ring R with maximal ideal 𝔪 is complete if R equals its 𝔪-adic completion, the inverse limit of the rings R/𝔪ⁿ. The Matlis dual of a module M is D(M) = Hom<sub>R</sub>(M, E), with E an injective hull of R/𝔪 (our own).
-
-**Problem.** Over a complete Noetherian local ring, D gives an anti-equivalence between Artinian and Noetherian R-modules. On each category D∘D is naturally isomorphic to the identity (our own).
-
-**How the definition helps.** D(D(R)) is End<sub>R</sub>(E), which is the completion of R, so evaluation R → D(D(R)) is invertible exactly when R is complete (our own). For k\[x\] localized at (x), evaluation is the proper inclusion into k\[\[x\]\] (our own). Matlis duality extends this from R to all Artinian and Noetherian modules.
-
-**Wikipedia:** [Matlis duality](https://en.wikipedia.org/wiki/Matlis_duality). It says: “Then Matlis duality states that the duality functor D<sub>R</sub> gives an anti-equivalence between the categories of Artinian and Noetherian R-modules.”
-
-**Paper or page:** [Dualizing, Lemma 47.7.5.](https://stacks.math.columbia.edu/tag/08Z6), [Dualizing, Proposition 47.7.8.](https://stacks.math.columbia.edu/tag/08Z9). It says: “Let E be an injective hull of κ over R. Then Hom<sub>R</sub>(E, E) is canonically isomorphic to the completion of R.”
+**Wikipedia:** [Krull's principal ideal theorem](https://en.wikipedia.org/wiki/Krull%27s_principal_ideal_theorem). It says: “if R is a Noetherian ring and I is a proper ideal generated by n elements of R, then each minimal prime over I has height at most n. The converse is also true: if a prime ideal has height n, then it is a minimal prime ideal over an ideal generated by n elements.”
 
 **Sources:**
 
-- [E. Matlis, Injective modules over Noetherian rings, Pacific Journal of Mathematics 8 (1958) 511–528](https://doi.org/10.2140/pjm.1958.8.511)
+- M. F. Atiyah &amp; I. G. Macdonald, Introduction to Commutative Algebra (1969), Ch. 11
 
-### The maximal-ideal test for faithful flatness makes flat local maps faithfully flat
+### Associated primes list every zero divisor on a Noetherian module
 
-**Remember:** A module M is flat if tensoring preserves exactness, and a flat R-module M is faithfully flat when M/𝔪M ≠ 0 for every maximal ideal 𝔪 of R.
+**Remember:** Associated primes are prime annihilators of module elements; over Noetherian rings their union is all zero divisors.
 
-*True by definition.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13B40, 13H99. arXiv math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#1365. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings), 13A15. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
-**Definition.** An R-module M is flat if tensoring with M keeps exact sequences exact. A flat R-module M is faithfully flat if M/𝔪M ≠ 0 for every maximal ideal 𝔪 of R (our own).
+**Definition.** A prime ideal 𝔭 of a commutative ring R is an associated prime of an R-module M if 𝔭 = Ann(m) for some nonzero element m ∈ M (equivalently, R/𝔭 embeds in M).
 
-**Problem.** Let R → S be a flat map of local rings that is local, meaning that it sends the maximal ideal of R into that of S. Then S is a faithfully flat R-module.
+**Problem.** Over a Noetherian ring, every nonzero finitely generated module has finitely many associated primes, their union is the exact set of zero divisors on M, and they equal the radicals of any irredundant primary decomposition.
 
-**How the definition helps.** A local ring R has only one maximal ideal 𝔪. A local map sends 𝔪 into the maximal ideal of S, so 𝔪S is a proper ideal and S/𝔪S ≠ 0 (our own). So the definition of faithful flatness holds for S (our own).
+**How the definition helps.** Maximal element annihilators among nonzero elements are automatically prime, so every zero divisor lies in an associated prime (our own). Filtering M by quotients R/𝔭ᵢ makes finiteness of Ass(M) and the uniqueness of primary-decomposition radicals immediate (our own).
 
-**Paper or page:** [Algebra, Lemma 10.39.17.](https://stacks.math.columbia.edu/tag/00HR), [Algebra, Lemma 10.39.15.](https://stacks.math.columbia.edu/tag/00HP). It says: “A flat local ring homomorphism of local rings is faithfully flat.”
+**Wikipedia:** [Associated prime](https://en.wikipedia.org/wiki/Associated_prime). It says: “if an ideal J is decomposed as a finite intersection of primary ideals, the radicals of these primary ideals are prime ideals, and this set of prime ideals coincides with Ass<sub>R</sub>(R/J).”
 
-**Sources:** none listed.
+**Sources:**
 
-### Defining torsion with non-zero-divisors gives torsion-free modules over every ring
+- N. Bourbaki, Commutative Algebra, Chapter IV (1961)
+- H. Matsumura, Commutative Ring Theory (1986)
 
-**Remember:** A module element is torsion when killed by a non-zero-divisor, and a module is torsion-free when 0 is its only torsion element.
+### Baer's ideal test makes direct sums of injectives injective over Noetherian rings
 
-*Rules out counterexamples.* MSC 13C12 (Torsion modules and ideals in commutative rings), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+**Remember:** Testing injectivity only on ideals lets a map from a finite-gen ideal land in a finite subsum of injectives.
 
-**Definition.** An element m of a module is torsion if rm = 0 for some ring element r that is not a zero divisor. The module is torsion-free if 0 is its only torsion element.
+*True by definition.* Rank \#1383. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
-**Problem.** Over every commutative ring, free modules are torsion-free. So are flat modules, the modules M for which tensoring with M keeps exact sequences exact.
+**Definition.** A module Q over a ring R is injective if every map into Q from a submodule of a module extends to the whole module. Baer's test says that it is enough to extend every map from an ideal of R to all of R.
 
-**How the definition helps.** Multiplication by a non-zero-divisor r is injective on R, and tensoring with a flat M keeps it injective on M, so r kills only zero (our own). Free modules are flat (our own). If any nonzero scalar were allowed, a zero divisor would already make R itself fail (our own).
+**Problem.** Over a commutative Noetherian ring, one whose ideals are all finitely generated, any direct sum of injective modules is injective.
 
-**Wikipedia:** [Torsion-free module](https://en.wikipedia.org/wiki/Torsion-free_module). It says: “this does not work well over more general rings, for if the ring contains zero-divisors then the only module satisfying this condition is the zero module.”
+**How the definition helps.** A map from an ideal into the direct sum lands in a finite subsum, because the ideal has finitely many generators (our own). Injectivity extends each of those finitely many coordinate maps to R (our own). The extensions combine into one map to the direct sum, so Baer's test gives injectivity (our own).
 
-**Sources:** none listed.
-
-### Auslander–Buchsbaum turns Cohen–Macaulayness into freeness over a regular subring
-
-**Remember:** A Noetherian local ring is Cohen–Macaulay when its Krull dimension equals its depth, a longest sequence in the maximal ideal of non-zero-divisors modulo prior terms.
-
-*True by definition.* MSC 13C14 (Cohen-Macaulay modules), 13D05, 13H05. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
-
-**Definition.** A Noetherian local ring is Cohen–Macaulay when its depth, the length of a maximal regular sequence in its maximal ideal (our own), equals its Krull dimension. A sequence is regular if each element is a non-zero-divisor modulo the earlier ones.
-
-**Problem.** Let R be a local ring that is finitely generated as a module over a regular local subring A. Then R is Cohen–Macaulay if and only if R is a free A-module (Hironaka's criterion, also called miracle flatness).
-
-**How the definition helps.** The Auslander–Buchsbaum formula gives pd<sub>A</sub>(R) = depth A − depth R, where pd is projective dimension (our own). Since depth A = dim A = dim R, this is 0 exactly when depth R = dim R, that is, when R is Cohen–Macaulay (our own). Finiteness over A makes depth and dimension the same over either ring, and regularity of A makes pd<sub>A</sub>(R) finite (our own). A finite module of projective dimension zero over a local ring is free (our own).
-
-**Wikipedia:** [Cohen–Macaulay ring](https://en.wikipedia.org/wiki/Cohen%E2%80%93Macaulay_ring). It says: “Then R is Cohen–Macaulay if and only if it is flat as an A-module; it is also equivalent to say that R is free as an A-module.”
-
-**Paper or page:** [Homological Local, Proposition 4.19](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “Let φ: S′ → S be a local map of local noetherian rings such that S is a finitely generated S′-module. Then, for any finitely generated S-module M, depthS M = depthS′ M.”
+**nLab:** [injective module](https://ncatlab.org/nlab/show/injective+module). It says: “Since R is Noetherian, I is finitely generated as an R-module”
 
 **Sources:** none listed.
 
-### Cohen–Macaulay modules exclude embedded primes
+### Quillen–Suslin proves every finite projective module over k\[x₁,…,xₙ\] is free
 
-**Remember:** A finitely generated module over a Noetherian ring is Cohen–Macaulay if at every prime with nonzero localization, local regular-sequence depth equals dimension.
+**Remember:** Quillen patching reduces projective k\[x₁,…,xₙ\]-modules to local rings over monic steps, proving they are free.
 
-*Rules out counterexamples.* MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1785. MSC 13C10 (Projective and free modules and ideals in commutative rings), 13B25, 19A15. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A finitely generated module M over a Noetherian ring is Cohen–Macaulay if depth equals dimension for its localization at each prime of its support. The support is the set of primes where the localization is nonzero. Depth is the length of a longest sequence in the maximal ideal whose elements act injectively modulo the earlier ones.
+**Definition.** A module P over a ring R is projective if it is a direct summand of a free R-module; over k\[x₁, …, xₙ\] these correspond geometrically to algebraic vector bundles on affine space 𝔸ⁿ.
 
-**Problem.** Let M be a finitely generated Cohen–Macaulay module over a Noetherian local ring. Every associated prime of M, that is, every prime that is the annihilator of an element, is minimal in the support of M.
+**Problem.** Every finitely generated projective module over a polynomial ring k\[x₁, …, xₙ\] over a field (or PID) is free (Quillen–Suslin theorem, resolving Serre's conjecture).
 
-**How the definition helps.** An associated prime P kills a nonzero element, so no element of P acts injectively, and the localization at P has depth zero (our own). The definition then forces dimension zero there, which means that P is minimal in the support (our own). The ring k\[x,y\]/(x²,xy) at (x,y) fails: x has annihilator (x,y), which lies above the minimal prime (x) (our own). The localization theorem for Cohen–Macaulay modules shows that the test at every prime agrees with the test at the maximal ideal (our own).
+**How the definition helps.** Quillen's patching lemma reduces proving P is extended from R to checking localizations at maximal ideals of R, so induction on the number of variables collapses to inverting monic polynomials (our own). Over non-polynomial rings such as non-PID Dedekind domains, non-principal ideals provide non-free rank-1 projectives (our own).
 
-**Paper or page:** [Algebra, Lemma 10.103.7.](https://stacks.math.columbia.edu/tag/0BUS). It says: “In particular, M has no embedded associated primes.”
+**Wikipedia:** [Quillen–Suslin theorem](https://en.wikipedia.org/wiki/Quillen%E2%80%93Suslin_theorem). It says: “The theorem states that every finitely generated projective module over a polynomial ring is free.”
 
-**Sources:** none listed.
+**Sources:**
 
-### Regular quotients preserve Cohen–Macaulayness
-
-**Remember:** A nonzero finitely generated module over a Noetherian local ring is Cohen–Macaulay if maximal regular-sequence depth equals its support's Krull dimension.
-
-*True by definition.* MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
-
-**Definition.** A nonzero finitely generated module over a Noetherian local ring is Cohen–Macaulay if its depth equals its dimension. Depth is the length of a longest sequence in the maximal ideal whose elements act injectively modulo the earlier ones. Dimension is the Krull dimension of the support.
-
-**Problem.** Let M be a nonzero finitely generated module over a Noetherian local ring. If x belongs to the maximal ideal and acts injectively on M, then M is Cohen–Macaulay exactly when M/xM is (our own).
-
-**How the definition helps.** Passing from M to M/xM lowers both depth and dimension by one, so the equality holds for M exactly when it holds for M/xM (our own). Depth drops by one because x can be the first element of a longest such sequence (our own). Dimension drops by one because x lies in no minimal prime of the support (our own).
-
-**nLab:** [Cohen-Macaulay module](https://ncatlab.org/nlab/show/Cohen-Macaulay+module). It says: “its depth is equal to its Krull dimension”
-
-**Wikipedia:** [Cohen–Macaulay ring](https://en.wikipedia.org/wiki/Cohen%E2%80%93Macaulay_ring). It says: “R is Cohen–Macaulay if and only if R/(u) is Cohen–Macaulay.”
-
-**Paper or page:** [Algebra, Lemma 10.103.5.](https://stacks.math.columbia.edu/tag/0C6G). It says: “Then M is Cohen-Macaulay if and only if M/xM is Cohen-Macaulay.”
-
-**Sources:** none listed.
+- T. Y. Lam, Serre's Problem on Projective Modules (2006)
 
 ### Defining depth by Ext makes all maximal regular sequences equally long
 
-**Remember:** For a finitely generated module M over a Noetherian ring R and ideal I with IM ≠ M, the depth of M in I is the least i with Extⁱ(R/I, M) ≠ 0.
+**Remember:** Depth is the least i with Extⁱ(R/I, M) ≠ 0; each regular element shifts it by 1, making maximal lengths equal.
 
-*True by definition.* MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#2298. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let M be a finitely generated module over a Noetherian ring R, and I an ideal with IM ≠ M. The depth of M in I is the first degree i with Extⁱ(R/I, M) ≠ 0 (our own). A sequence in I is M-regular if each element acts injectively on M modulo the earlier ones.
 
@@ -2045,43 +1888,223 @@
 
 - [D. Rees, The grade of an ideal or module, Mathematical Proceedings of the Cambridge Philosophical Society 53 (1957), 28–42.](https://doi.org/10.1017/s0305004100031960)
 
-### The Ext definition of depth makes depth bounds follow from exact sequences
+### The ideal class group measures the exact failure of unique factorization
 
-**Remember:** The depth of a nonzero finitely generated module M over a Noetherian local ring with residue field k is the least degree i where Extⁱ(k, M) ≠ 0.
+**Remember:** Quotienting fractional ideals by principal ideals gives Cl(R), which is trivial iff a Dedekind domain is a UFD.
 
-*True by definition.* MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#3568. MSC 13C20 (Class groups), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
-**Definition.** The depth of a nonzero finitely generated module M over a Noetherian local ring with residue field k is the first degree i with Extⁱ(k, M) ≠ 0.
+**Definition.** For a Dedekind domain R with fraction field K, the ideal class group Cl(R) is the quotient J(R)/P(R) of the abelian group of nonzero fractional ideals (R-submodules I ⊆ K with rI ⊆ R for some r ≠ 0) by the subgroup of nonzero principal fractional ideals.
 
-**Problem.** Let 0 → N′ → N → N″ → 0 be a short exact sequence of nonzero finitely generated modules over a Noetherian local ring. Then depth(N) ≥ min{depth(N′), depth(N″)}.
+**Problem.** A Dedekind domain is a unique factorization domain (and a principal ideal domain) if and only if its ideal class group is trivial.
 
-**How the definition helps.** The long exact sequence Extⁱ(k, N′) → Extⁱ(k, N) → Extⁱ(k, N″) gives the bound at once (our own). Below both outer depths the outer groups vanish, so the middle one vanishes too (our own). The work is in Stacks Lemma 10.72.5, which matches this with the regular-sequence definition, where the bound needs a separate induction (our own).
+**How the definition helps.** Because nonzero ideals of a Dedekind domain factor uniquely into primes and invert in K, J(R) is the free abelian group on nonzero prime ideals (our own). Modding out principal ideals kills exactly those ideals generated by a single element, so Cl(R) = 1 iff every ideal is principal, which for a Dedekind domain is equivalent to being a UFD (our own).
 
-**Paper or page:** [Algebra, Lemma 10.72.6.](https://stacks.math.columbia.edu/tag/00LX), [Algebra, Lemma 10.72.5.](https://stacks.math.columbia.edu/tag/00LW). It says: “depth(N) ≥ min{depth(N′), depth(N″)}”
+**Wikipedia:** [Ideal class group](https://en.wikipedia.org/wiki/Ideal_class_group). It says: “the class group of a Dedekind domain is trivial if and only if the ring is a unique factorization domain.”
+
+**Sources:**
+
+- R. Dedekind, Über die Theorie der ganzen algebraischen Zahlen (1871)
+- J. Neukirch, Algebraic Number Theory (1999)
+
+### Auslander–Buchsbaum makes Cohen–Macaulay rings free over regular subrings
+
+**Remember:** Since pd + depth = depth R, a finite Cohen–Macaulay module over a regular subring has pd = 0, hence is free.
+
+*True by definition.* Rank \#3602. MSC 13C14 (Cohen-Macaulay modules), 13D05, 13H05. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A Noetherian local ring is Cohen–Macaulay when its depth, the length of a maximal regular sequence in its maximal ideal (our own), equals its Krull dimension. A sequence is regular if each element is a non-zero-divisor modulo the earlier ones.
+
+**Problem.** Let R be a local ring that is finitely generated as a module over a regular local subring A. Then R is Cohen–Macaulay if and only if R is a free A-module (Hironaka's criterion, also called miracle flatness).
+
+**How the definition helps.** The Auslander–Buchsbaum formula gives pd<sub>A</sub>(R) = depth A − depth R, where pd is projective dimension (our own). Since depth A = dim A = dim R, this is 0 exactly when depth R = dim R, that is, when R is Cohen–Macaulay (our own). Finiteness over A makes depth and dimension the same over either ring, and regularity of A makes pd<sub>A</sub>(R) finite (our own). A finite module of projective dimension zero over a local ring is free (our own).
+
+**Wikipedia:** [Cohen–Macaulay ring](https://en.wikipedia.org/wiki/Cohen%E2%80%93Macaulay_ring). It says: “Then R is Cohen–Macaulay if and only if it is flat as an A-module; it is also equivalent to say that R is free as an A-module.”
+
+**Paper or page:** [Homological Local, Proposition 4.19](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “Let φ: S′ → S be a local map of local noetherian rings such that S is a finitely generated S′-module. Then, for any finitely generated S-module M, depthS M = depthS′ M.”
 
 **Sources:** none listed.
 
-### Fitting ideals commute with base change
+### Module support cuts out a closed Zariski locus for finite modules
 
-**Remember:** For a module with n generators and a relation matrix, the k-th Fitting ideal Fitₖ is generated by its (n − k)-minors, zero if none exist and R for k ≥ n.
+**Remember:** Primes with M\_𝔭 ≠ 0 form Supp(M) = V(Ann(M)), closed for finite modules and additive on exact sequences.
 
-*True by definition.* MSC 13C40 (Linkage, complete intersections and determinantal ideals). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#3637. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings), 13B30. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** Present a finitely generated module over a ring R by n generators and a matrix whose columns generate all relations among them. The k-th Fitting ideal Fitₖ is generated by the minors of order n − k of this matrix. It is zero if there are no such minors, and Fitₖ = R for k ≥ n (our own).
+**Definition.** The support Supp(M) of an R-module M is the set of prime ideals 𝔭 of R for which the localization M\_𝔭 is nonzero.
 
-**Problem.** Let M be a finitely generated R-module and R → R′ a ring map. Then Fitₖ of M ⊗ R′ is the ideal of R′ generated by the image of Fitₖ of M.
+**Problem.** For every finitely generated R-module M, Supp(M) equals the Zariski-closed set V(Ann(M)), M = 0 iff Supp(M) is empty, and Supp(M) = Supp(N) ∪ Supp(M/N) for any short exact sequence.
 
-**How the definition helps.** Tensoring a presentation with R′ presents the new module by the image matrix, and ring maps preserve determinants (our own). So the new minors are the images of the old ones (our own). The work is in showing that the ideal does not depend on the presentation (our own).
+**How the definition helps.** Because localization is exact and finite generators allow clearing finitely many annihilators into a single element of Ann(M), nonvanishing at 𝔭 becomes equivalent to Ann(M) ⊆ 𝔭 (our own). Without finite generation, Supp(M) need not be closed, as shown by ⊕<sub>p</sub> ℤ/pℤ over ℤ (our own).
 
-**Paper or page:** [More Algebra, Lemma 15.8.4.](https://stacks.math.columbia.edu/tag/07ZA). It says: “If $R \\to R'$ is a ring map, then $\\text{Fit}<sub>k</sub>(M \\otimes<sub>R</sub> R')$ is the ideal of $R'$ generated by the image of $\\text{Fit}<sub>k</sub>(M)$.”
+**Wikipedia:** [Support of a module](https://en.wikipedia.org/wiki/Support_of_a_module). It says: “the support of a module M over a commutative ring R is the set of all prime ideals 𝔭 of R such that M𝔭≠0 (that is, the localization of M at 𝔭 is not equal to zero).”
+
+**Sources:**
+
+- M. F. Atiyah &amp; I. G. Macdonald, Introduction to Commutative Algebra (1969), Ch. 3
+
+### The Picard group classifies invertible modules under tensor product
+
+**Remember:** Rank-1 projective modules form an abelian group Pic(R) under ⊗<sub>R</sub> generalizing the ideal class group.
+
+*True by definition.* Rank \#3672. MSC 13C20 (Class groups), 13C10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** An R-module L is invertible (locally free of rank 1) if L ⊗<sub>R</sub> M ≅ R for some R-module M. The Picard group Pic(R) is the abelian group of isomorphism classes of invertible R-modules under tensor product over R.
+
+**Problem.** For a Dedekind domain, Pic(R) coincides with the ideal class group; globally on a ringed space X, Pic(X) ≅ H¹(X, 𝒪<sub>X</sub>\*) classifies line bundles.
+
+**How the definition helps.** Using invertible modules with tensor product extends the ideal class group functorially to arbitrary commutative rings—even rings with zero divisors—with inverses given simply by Hom<sub>R</sub>(L, R) (our own). Computing Pic(R) or comparing it to Pic(R\[t\]) shifts the work to seminormality, Mayer–Vietoris patching, and divisor class groups (our own).
+
+**Wikipedia:** [Picard group](https://en.wikipedia.org/wiki/Picard_group). It says: “the Picard group of a ringed space X, denoted by Pic(X), is the group of isomorphism classes of invertible sheaves (or line bundles) on X, with the group operation being tensor product.”
+
+**Sources:**
+
+- D. Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry (1995), Ch. 11
+
+### Systems of parameters cut Noetherian local rings down to Artinian quotients
+
+**Remember:** Exactly d = dim(R) elements cutting an 𝔪-primary ideal realize Krull dimension via Artinian quotients.
+
+*True by definition.* Rank \#4524. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13H99. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** In a Noetherian local ring (R, 𝔪) of Krull dimension d, a system of parameters is a sequence x₁, …, x<sub>d</sub> ∈ 𝔪 such that (x₁, …, x<sub>d</sub>) is 𝔪-primary (equivalently, R/(x₁, …, x<sub>d</sub>) is Artinian).
+
+**Problem.** Every d-dimensional Noetherian local ring admits a system of parameters of length d, and no fewer than d elements can generate an 𝔪-primary ideal.
+
+**How the definition helps.** Krull's height theorem forbids fewer than d generators for an 𝔪-primary ideal, while prime avoidance inductively picks x₁, …, x<sub>d</sub> dropping the dimension by 1 at each step until dim = 0 (Artinian) (our own). Systems of parameters then serve as local coordinates testing regularity and Cohen–Macaulayness (our own).
+
+**Wikipedia:** [System of parameters](https://en.wikipedia.org/wiki/System_of_parameters). It says: “Every local Noetherian ring admits a system of parameters. It is not possible for fewer than d elements to generate an ideal whose radical is m because then the dimension of R would be less than d.”
+
+**Sources:**
+
+- H. Matsumura, Commutative Ring Theory (1986), Ch. 5
+
+### Lazard's criterion makes flat modules filtered colimits of finite free ones
+
+**Remember:** Flat modules are exactly filtered colimits of finite free modules, making torsion-free PID modules flat.
+
+*True by definition. Confidence: medium.* Rank \#5437. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A module is flat if tensoring with it keeps exact sequences exact. By Lazard's criterion, an R-module is flat exactly when it is a filtered colimit, such as a directed union, of finitely generated free R-modules.
+
+**Problem.** Every torsion-free module over a principal ideal domain is flat.
+
+**How the definition helps.** A torsion-free module is the directed union of its finitely generated submodules, and over a principal ideal domain each of these is free by the structure theorem (our own). Lazard's criterion then gives flatness (our own).
+
+**nLab:** [Lazard's criterion](https://ncatlab.org/nlab/show/Lazard%27s+criterion). It says: “An left R-module is a flat module precisely if it is a filtered colimit of finitely generated free modules.”
 
 **Sources:** none listed.
 
-### Fitting ideals make 'locally free of rank r' a representable condition
+### Baer's ideal test makes every divisible module over a PID injective
 
-**Remember:** Given n generators and a relation-column matrix for a module, its k-th Fitting ideal Fitₖ is generated by the (n − k)-minors, zero for k &lt; 0 and R for k ≥ n.
+**Remember:** Because every ideal of a PID is principal (a), extending maps from (a) reduces to dividing by a.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13C40 (Linkage, complete intersections and determinantal ideals), 14F06. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5476. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13F10. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** A module Q over a ring R is injective if every map into Q from a submodule of a module extends to the whole module. Baer's test says that it is enough to extend every map from an ideal of R to all of R. A module is divisible if multiplication by each nonzero scalar is onto.
+
+**Problem.** Every divisible module over a principal ideal domain is injective.
+
+**How the definition helps.** Over a principal ideal domain every ideal is (a), so a map f from (a) extends once aq = f(a) for some q in Q (our own). Divisibility gives such a q, and sending 1 to q gives the extension (our own). The work is in Baer's test, which is proved with Zorn's lemma.
+
+**nLab:** [Baer's criterion](https://ncatlab.org/nlab/show/Baer%27s+criterion). It says: “any morphism g : I → Q in C can be extended to all of R along the inclusion I ↪︎ R.”
+
+**Sources:** none listed.
+
+### Cohen–Macaulay modules exclude embedded associated primes
+
+**Remember:** Equating local depth and dimension forces every associated prime to be minimal, ruling out embedded primes.
+
+*Rules out counterexamples.* Rank \#5512. MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A finitely generated module M over a Noetherian ring is Cohen–Macaulay if depth equals dimension for its localization at each prime of its support. The support is the set of primes where the localization is nonzero. Depth is the length of a longest sequence in the maximal ideal whose elements act injectively modulo the earlier ones.
+
+**Problem.** Let M be a finitely generated Cohen–Macaulay module over a Noetherian local ring. Every associated prime of M, that is, every prime that is the annihilator of an element, is minimal in the support of M.
+
+**How the definition helps.** An associated prime P kills a nonzero element, so no element of P acts injectively, and the localization at P has depth zero (our own). The definition then forces dimension zero there, which means that P is minimal in the support (our own). The ring k\[x,y\]/(x²,xy) at (x,y) fails: x has annihilator (x,y), which lies above the minimal prime (x) (our own). The localization theorem for Cohen–Macaulay modules shows that the test at every prime agrees with the test at the maximal ideal (our own).
+
+**Paper or page:** [Algebra, Lemma 10.103.7.](https://stacks.math.columbia.edu/tag/0BUS). It says: “In particular, M has no embedded associated primes.”
+
+**Sources:** none listed.
+
+### Completeness makes Matlis duality an anti-equivalence of modules
+
+**Remember:** Over a complete local ring, Hom<sub>R</sub>(−, E(R/𝔪)) swaps Noetherian and Artinian modules with double dual R̂ = R.
+
+*Rules out counterexamples.* Rank \#6985. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13J10, 13D45. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A Noetherian local ring R with maximal ideal 𝔪 is complete if R equals its 𝔪-adic completion, the inverse limit of the rings R/𝔪ⁿ. The Matlis dual of a module M is D(M) = Hom<sub>R</sub>(M, E), with E an injective hull of R/𝔪 (our own).
+
+**Problem.** Over a complete Noetherian local ring, D gives an anti-equivalence between Artinian and Noetherian R-modules. On each category D∘D is naturally isomorphic to the identity (our own).
+
+**How the definition helps.** D(D(R)) is End<sub>R</sub>(E), which is the completion of R, so evaluation R → D(D(R)) is invertible exactly when R is complete (our own). For k\[x\] localized at (x), evaluation is the proper inclusion into k\[\[x\]\] (our own). Matlis duality extends this from R to all Artinian and Noetherian modules.
+
+**Wikipedia:** [Matlis duality](https://en.wikipedia.org/wiki/Matlis_duality). It says: “Then Matlis duality states that the duality functor D<sub>R</sub> gives an anti-equivalence between the categories of Artinian and Noetherian R-modules.”
+
+**Paper or page:** [Dualizing, Lemma 47.7.5.](https://stacks.math.columbia.edu/tag/08Z6), [Dualizing, Proposition 47.7.8.](https://stacks.math.columbia.edu/tag/08Z9). It says: “Let E be an injective hull of κ over R. Then Hom<sub>R</sub>(E, E) is canonically isomorphic to the completion of R.”
+
+**Sources:**
+
+- [E. Matlis, Injective modules over Noetherian rings, Pacific Journal of Mathematics 8 (1958) 511–528](https://doi.org/10.2140/pjm.1958.8.511)
+
+### Catenary rings make saturated prime chain lengths additive
+
+**Remember:** Equal lengths of saturated prime chains between 𝔭 ⊂ 𝔮 make codimension additive across quotients.
+
+*Rules out counterexamples.* Rank \#7024. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13F40. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A commutative ring R is catenary if for every pair of prime ideals 𝔭 ⊆ 𝔮, all maximal strictly increasing chains of prime ideals from 𝔭 to 𝔮 have the same finite length. R is universally catenary if every finitely generated R-algebra is catenary.
+
+**Problem.** Every Cohen–Macaulay ring (hence every regular, complete intersection, or Gorenstein ring) is universally catenary, so dim(R/𝔭) + ht(𝔭) = dim(R) holds in local domains of this class.
+
+**How the definition helps.** Equal lengths of saturated chains immediately guarantee that concatenating chains from 0 to 𝔭 and from 𝔭 to 𝔮 adds heights without unexpected jumps, excluding Nagata's non-catenary local domains (our own). Proving a ring is universally catenary requires Ratliff's characterization via equidimensionality of completions (our own).
+
+**Wikipedia:** [Catenary ring](https://en.wikipedia.org/wiki/Catenary_ring). It says: “a commutative ring R is catenary if for any pair of prime ideals p, q, any two strictly increasing chains p = p0 ⊂ p1 ⊂ ... ⊂ pn = q of prime ideals are contained in maximal strictly increasing chains from p to q of the same (finite) length.”
+
+**Sources:**
+
+- H. Matsumura, Commutative Ring Theory (1986), Ch. 11
+
+### Complete intersection rings quotient regular rings by regular sequences
+
+**Remember:** Cutting a regular local ring by a regular sequence minimizes relations and forces Gorensteinness.
+
+*Makes the theorem clean to state or prove.* Rank \#7899. MSC 13C40 (Linkage, complete intersections and determinantal ideals), 13H10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A Noetherian local ring is a complete intersection ring if its completion is isomorphic to a regular local ring modulo an ideal generated by a regular sequence.
+
+**Problem.** Every regular local ring is a complete intersection ring, every complete intersection ring is Gorenstein (hence Cohen–Macaulay), and intrinsically emb dim(R) = dim(R) + dim H₁(K(R)).
+
+**How the definition helps.** Modding out a regular local ring by one nonzerodivisor at a time preserves finite self-injective dimension, so induction immediately proves every complete intersection is Gorenstein (our own). The Koszul first-homology characterization removes the choice of ambient regular ring (our own).
+
+**Wikipedia:** [Complete intersection ring](https://en.wikipedia.org/wiki/Complete_intersection_ring). It says: “A local complete intersection ring is a Noetherian local ring whose completion is the quotient of a regular local ring by an ideal generated by a regular sequence.”
+
+**Sources:**
+
+- W. Bruns and J. Herzog, Cohen–Macaulay Rings (1993)
+- J. Tate, Homology of Noetherian rings and local rings (1957)
+
+### Regular-element torsion defines torsion-free modules over any ring
+
+**Remember:** Calling m torsion only when a non-zero-divisor kills it keeps free and flat modules torsion-free over all rings.
+
+*Rules out counterexamples.* Rank \#7943. MSC 13C12 (Torsion modules and ideals in commutative rings), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+
+**Definition.** An element m of a module is torsion if rm = 0 for some ring element r that is not a zero divisor. The module is torsion-free if 0 is its only torsion element.
+
+**Problem.** Over every commutative ring, free modules are torsion-free. So are flat modules, the modules M for which tensoring with M keeps exact sequences exact.
+
+**How the definition helps.** Multiplication by a non-zero-divisor r is injective on R, and tensoring with a flat M keeps it injective on M, so r kills only zero (our own). Free modules are flat (our own). If any nonzero scalar were allowed, a zero divisor would already make R itself fail (our own).
+
+**Wikipedia:** [Torsion-free module](https://en.wikipedia.org/wiki/Torsion-free_module). It says: “this does not work well over more general rings, for if the ring contains zero-divisors then the only module satisfying this condition is the zero module.”
+
+**Sources:** none listed.
+
+### Fitting ideals cut out the exact locus where a module is locally free of rank r
+
+**Remember:** Minors of order n − k of a presentation matrix give Fitₖ(M), characterizing locally free rank r by Fitᵣ = R, Fitᵣ₋₁ = 0.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11511. MSC 13C40 (Linkage, complete intersections and determinantal ideals), 14F06. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Present a finitely generated module over a ring R by n generators and a matrix whose columns generate all relations among them. Its k-th Fitting ideal Fitₖ is generated by the minors of order n − k of this matrix. It is zero for k &lt; 0, and Fitₖ = R for k ≥ n (our own).
 
@@ -2095,151 +2118,47 @@
 
 - [The Stacks Project Authors, The Stacks Project, Tag 05P8 (Divisors, Lemma 31.9.6)](https://stacks.math.columbia.edu/tag/05P8)
 
-### Comparing modules up to projective summands makes syzygies well defined
+### Auslander–Buchsbaum links projective dimension and depth for finite modules
 
-**Remember:** Two modules are stably isomorphic if adding projective summands makes them isomorphic, and each syzygy of M is the kernel of a projective surjection onto the prior one.
+**Remember:** Finiteness of projective dimension pins down pd<sub>R</sub>(M) + depth(M) = depth(R), bounding syzygy lengths by ring depth.
 
-*True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D05, 16D40. arXiv math.AC, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#773. MSC 13D05 (Homological dimension and commutative rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
-**Definition.** Two modules are stably isomorphic if adding a projective summand to each makes them isomorphic. Starting with M as the zeroth syzygy, take each next syzygy as the kernel of a projective surjection onto the preceding one (our own).
+**Definition.** Over a Noetherian local ring (R, 𝔪), the projective dimension pd<sub>R</sub>(M) is the shortest length of a projective resolution of M, and depth(M) is the length of a maximal M-regular sequence in 𝔪.
 
-**Problem.** A module M has projective dimension at most n if and only if, in some projective resolution of M, the n-th syzygy is projective. Then the n-th syzygy is projective in every projective resolution of M.
+**Problem.** For any nonzero finitely generated module M of finite projective dimension over a Noetherian local ring R, pd<sub>R</sub>(M) + depth(M) = depth(R) (Auslander–Buchsbaum formula).
 
-**How the definition helps.** Schanuel's lemma, applied n times, shows that any two n-th syzygies of M are stably isomorphic (our own). Direct sums and summands of projectives are projective, so one n-th syzygy is projective exactly when all are (our own). A projective n-th syzygy ends a resolution at degree n, and a resolution of length n gives one (our own).
+**How the definition helps.** Inducting on pd<sub>R</sub>(M) via a minimal free resolution shifts depth by 1 at each syzygy once depth(M) &lt; depth(R), locking the sum to depth(R) (our own). The base case pd<sub>R</sub>(M) = 1 needs the depth lemma on a minimal presentation matrix with entries in 𝔪 (our own).
 
-**Wikipedia:** [Schanuel's lemma](https://en.wikipedia.org/wiki/Schanuel%27s_lemma). It says: “If 0→K→P→M→0 and 0→K′→P′→M→0 are short exact sequences of R-modules and P and P′ are projective, then K⊕P′ is isomorphic to K′⊕P.”
-
-**Paper or page:** [Homological Local, Proposition 4.3](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “We have pd(M) ≤ n if any projective resolution ⋯ → P₁ → P₀ → M → 0 breaks off at the nth stage: that is, the kernel of Pₙ₋₁ → Pₙ₋₂ is projective.”
-
-**Sources:** none listed.
-
-### Defining Koszul complexes as tensor products makes them iterated cones
-
-**Remember:** The Koszul complex of f₁, …, fᵣ in R is the tensor product over R of the r two-term complexes R → R given by multiplication by fᵢ from degree 1 to degree 0.
-
-*True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 18G35. arXiv math.KT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
-
-**Definition.** The Koszul complex of elements f₁, …, fᵣ of a commutative ring R is a tensor product over R of r two-term complexes. The i-th one is R → R, multiplication by fᵢ from degree one to degree zero (our own).
-
-**Problem.** The Koszul complex on f₁, …, fᵣ is the mapping cone of multiplication by fᵣ on the Koszul complex on f₁, …, fᵣ₋₁.
-
-**How the definition helps.** Tensoring any complex with the two-term complex of f gives the cone of multiplication by f, so the claim follows at once (our own). The work is in matching this with the exterior-algebra definition, signs included (our own).
-
-**Paper or page:** [Stacks Project, More Algebra, Lemma 15.28.8](https://stacks.math.columbia.edu/tag/0629). It says: “is isomorphic to the cone of the map of complexes”
-
-**Sources:** none listed.
-
-### Fine multigrading turns Betti numbers of face rings into simplicial homology
-
-**Remember:** The face ring k\[Δ\] mods out nonface squarefree monomials from k\[x₁,…,xₙ\] with xⱼ in degree eⱼ, and β(i, b) is the degree-b dimension of Torᵢ(k\[Δ\], k).
-
-*Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13F55, 05E45. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The face ring k\[Δ\] of a simplicial complex Δ on n vertices is k\[x₁,…,xₙ\] modulo the squarefree monomials of nonfaces. Grade it finely, with xⱼ in its own degree eⱼ, and let β(i,b) be the dimension of Torᵢ(k\[Δ\], k) in degree b (our own).
-
-**Problem.** The fine Betti numbers β(i,b) of a face ring vanish unless b is squarefree, that is, a vertex subset W. Then β(i,W) is the dimension of the reduced homology, in degree \|W\| − i − 1, of Δ restricted to W, the faces inside W (Hochster's formula).
-
-**How the definition helps.** Fine grading splits the Koszul complex that computes Tor into one piece for each degree (our own). In squarefree degree W that piece is the simplicial cochain complex of Δ restricted to W, shifted so that degree i gives reduced cohomology, of the same dimension as homology, in degree \|W\| − i − 1 (our own). In other degrees a repeated variable pairs terms off, so the piece is exact (our own).
-
-**Wikipedia:** [Stanley–Reisner ring](https://en.wikipedia.org/wiki/Stanley%E2%80%93Reisner_ring). It says: “The face ring k\[Δ\] is a multigraded algebra over k all of whose components with respect to the fine grading have dimension at most 1. Consequently, its homology can be studied by combinatorial and geometric methods.”
-
-**Paper or page:** [Betti Cones of Stanley-Reisner Ideals](https://arxiv.org/abs/2401.05962v1). It says: “For any integers 0≤i≤n and d, we have β<sub>i,d</sub>(I\_Δ) = ∑<sub>U∈(V choose d)</sub> dim\_𝕂 H̃<sub>d−i−2</sub>(Δ<sub>U</sub>) where (V choose d) denotes the subsets of V of size d.”
-
-**Sources:** none listed.
-
-### Graded free resolutions make Hilbert series a polynomial over (1 − t)ⁿ
-
-**Remember:** Over S = k\[x₁,…,xₙ\] with variables of degree 1, the Hilbert series of a finitely generated graded S-module M is ∑ dimₖ(M<sub>d</sub>) tᵈ for its degree-d parts M<sub>d</sub>.
-
-*Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D40. arXiv math.AC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
-
-**Definition.** Let S = k\[x₁,…,xₙ\] with k a field and each variable of degree one. The Hilbert series of a finitely generated graded S-module M is ∑ dimₖ(M<sub>d</sub>) tᵈ, where M<sub>d</sub> is the degree-d part (our own).
-
-**Problem.** The Hilbert series of a finitely generated graded S-module generated in degrees ≥ 0 equals K(t)/(1 − t)ⁿ for a polynomial K(t) with integer coefficients. Hence the dimension of its degree-d part agrees with a polynomial in d for all large d (Hilbert's theorem).
-
-**How the definition helps.** The Hilbert series is additive on exact sequences, and the shifted free module S(−j) has series tʲ/(1 − t)ⁿ (our own). The syzygy theorem gives a finite graded free resolution of M by sums of such modules (our own). Additivity turns it into K(t)/(1 − t)ⁿ with K(t) = ∑ (−1)ⁱ βᵢⱼ tʲ, where βᵢⱼ counts degree-j generators in step i (our own). Expanding 1/(1 − t)ⁿ then shows that the coefficients agree with a polynomial in d for large d (our own).
-
-**Wikipedia:** [Hilbert series and Hilbert polynomial](https://en.wikipedia.org/wiki/Hilbert_series_and_Hilbert_polynomial). It says: “Every graded module M over a graded regular ring R has a graded free resolution because of the Hilbert syzygy theorem”
-
-**Paper or page:** [Algebra, Proposition 10.58.7](https://stacks.math.columbia.edu/tag/00K1). It says: “If S₊ is generated by elements of degree 1, then this function is a numerical polynomial.”
-
-**Sources:** none listed.
-
-### Koszul differentials defined as derivations give exact complexes for nonzero functionals
-
-**Remember:** The Koszul differential of a linear functional φ on V is the degree −1 derivation on the exterior algebra extending φ via d(a ∧ b) = d(a) ∧ b + (−1)ᵏ a ∧ d(b) for deg(a) = k.
-
-*True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 15A75. arXiv math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** The Koszul differential of a linear functional φ on V is the degree −1 derivation of the exterior algebra that equals φ on V. Being a derivation means d(a ∧ b) = d(a) ∧ b + (−1)ᵏ a ∧ d(b) for a of degree k (our own).
-
-**Problem.** Let φ be a nonzero linear functional on a vector space V over a field. Then the exterior algebra of V with the Koszul differential d has zero homology: every x with d(x) = 0 equals d(y) for some y.
-
-**How the definition helps.** The product rule gives a one-line contracting identity (our own). Choose v with φ(v) = 1; then d(v ∧ x) = x − v ∧ d(x), so d(x) = 0 gives x = d(v ∧ x) (our own).
-
-**nLab:** [Koszul complex](https://ncatlab.org/nlab/show/Koszul+complex). It says: “The differential can be obtained from the faces of the obvious Koszul semi-simplicial R-module”
-
-**Sources:** none listed.
-
-### Koszul resolutions make Ext of a regular quotient an exterior algebra
-
-**Remember:** An ideal I of R is Koszul-regular if locally a finite sequence generates I whose Koszul complex resolves R/I, with normal module N = Hom(I/I², R/I).
-
-*True by definition. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D07. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
-
-**Definition.** An ideal I of R is Koszul-regular if, locally, it is generated by a finite sequence whose Koszul complex resolves R/I. Its normal module is N = Hom(I/I², R/I) (our own).
-
-**Problem.** If I is Koszul-regular, then the Yoneda product, which splices extensions, makes Extⁱ(R/I, R/I) isomorphic to the i-th exterior power of N for every i. Likewise Torᵢ(R/I, R/I) is the i-th exterior power of I/I².
-
-**How the definition helps.** Locally the Koszul resolution computes both groups, and its differentials have entries in I, so they vanish after tensoring with R/I or taking Hom into R/I (our own). The remaining terms are exterior powers of I/I² for Tor and of its dual N for Ext (our own). Yoneda products of degree-one classes match wedge products, and these identifications agree on overlaps (our own).
-
-**Paper or page:** [Duality, Lemma 48.15.4](https://stacks.math.columbia.edu/tag/0BQY). It says: “If ℐ is Koszul-regular (Divisors, Definition) then composition on RHom\_𝒪Y(𝒪X, 𝒪X) defines isomorphisms ∧ⁱ(Ext¹\_𝒪Y(𝒪X, 𝒪X)) → Extⁱ\_𝒪Y(𝒪X, 𝒪X)”
-
-**Sources:** none listed.
-
-### Koszul-regular sequences do not depend on order, unlike regular sequences
-
-**Remember:** A sequence generating a proper ideal is regular if each element acts injectively modulo earlier ones, and Koszul-regular if its Koszul complex has zero positive homology.
-
-*Rules out counterexamples. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C40. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
-
-**Definition.** A sequence is regular if it generates a proper ideal and each element acts injectively modulo the earlier ones. It is Koszul-regular if its Koszul complex has zero homology in positive degrees (our own).
-
-**Problem.** Koszul-regularity of a sequence does not depend on its order, but regularity can. On a locally Noetherian scheme, regular and Koszul-regular ideal sheaves are the same.
-
-**How the definition helps.** Permuting the elements permutes the Koszul basis, so the complex changes only up to isomorphism (our own). In k\[x,y,z\], the sequence x, y(1−x), z(1−x) is regular, but y(1−x), z(1−x), x is not, since modulo y(1−x) the nonzero class of y kills z(1−x) (our own). The Stacks Project theorem on locally Noetherian schemes identifies the two kinds of ideal sheaves.
-
-**Paper or page:** [Stacks Project, Divisors, Lemma 31.20.8](https://stacks.math.columbia.edu/tag/063I), [Stacks Project, Divisors, Lemma 31.20.1](https://stacks.math.columbia.edu/tag/063C), [Stacks Project, Cotangent, Lemma 92.14.2](https://stacks.math.columbia.edu/tag/08SJ). It says: “In particular, on a locally Noetherian scheme the notions of regular, Koszul-regular, H₁-regular, or quasi-regular ideal sheaf all agree.”
+**Wikipedia:** [Auslander–Buchsbaum formula](https://en.wikipedia.org/wiki/Auslander%E2%80%93Buchsbaum_formula). It says: “the Auslander–Buchsbaum formula, introduced by Auslander and Buchsbaum (1957, theorem 3.7), states that if R is a commutative Noetherian local ring and M is a non-zero finitely generated R-module of finite projective dimension, then: pdR(M)+depth(M)=depth(R).”
 
 **Sources:**
 
-- [The Stacks Project Authors, The Stacks Project, Tag 063I (Divisors, Lemma 31.20.8)](https://stacks.math.columbia.edu/tag/063I)
-- [The Stacks Project Authors, The Stacks Project, Tag 063C (Divisors, Lemma 31.20.1)](https://stacks.math.columbia.edu/tag/063C)
-- [The Stacks Project Authors, The Stacks Project, Tag 08SJ (Cotangent, Lemma 92.14.2)](https://stacks.math.columbia.edu/tag/08SJ)
+- M. Auslander &amp; D. A. Buchsbaum, Homological dimension in local rings, Trans. AMS 85 (1957)
 
-### Measuring depth by Koszul homology makes it ignore finite ring extensions
+### Deriving tensor products gives Tor, detecting flatness homologically
 
-**Remember:** Over a Noetherian local ring, the Koszul depth of maximal-ideal elements x₁,…,xₙ on a nonzero finite module M is n minus the largest i with Hᵢ(K ⊗ M) ≠ 0 for their Koszul complex K.
+**Remember:** Resolving M before tensoring defines Tor<sub>i</sub>(M, N), whose vanishing at i = 1 detects flatness homologically.
 
-*True by definition. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1408. MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
-**Definition.** Let M be a nonzero finitely generated module over a Noetherian local ring, and x₁, …, xₙ elements of the maximal ideal. Their Koszul depth on M is n minus the largest i with Hᵢ(K ⊗ M) ≠ 0, where K is the Koszul complex of the xⱼ (our own).
+**Definition.** The Tor functors Tor<sub>i</sub><sup>R</sup>(M, N) are the left derived functors of the tensor product − ⊗R N, computed as the homology of P• ⊗R N for any projective resolution P• → M.
 
-**Problem.** Let R → S be a local map of Noetherian local rings. Every nonzero S-module M that is finitely generated over both rings has the same depth over R as over S (our own).
+**Problem.** An R-module N is flat if and only if Tor<sub>1</sub><sup>R</sup>(R/I, N) = 0 for every (finitely generated) ideal I ⊆ R, and Tor is balanced—computing the same groups whether resolving M or N.
 
-**How the definition helps.** Koszul depth depends only on the radical of the ideal generated by the xⱼ and the annihilator of M (our own). When that radical is the maximal ideal, the Koszul depth is the depth of M. Generators of the maximal ideal 𝔪 of R have the same Koszul homology on M over R as over S (our own). Over S their radical, taken with the annihilator of M, is the maximal ideal 𝔫, because M/𝔪M has finite length, so both depths agree (our own).
+**How the definition helps.** Keeping the higher homology lost by right-exact tensoring turns every short exact sequence into a long exact sequence in Tor, so vanishing of Tor₁ restores left-exactness immediately (our own). Proving Tor is independent of the chosen resolution and symmetric in M and N shifts the work to comparison theorems and double complexes (our own).
 
-**Wikipedia:** [Koszul complex](https://en.wikipedia.org/wiki/Koszul_complex). It says: “then every maximal M-regular sequence in I has length n - m (in particular, they all have the same length).”
+**Wikipedia:** [Tor functor](https://en.wikipedia.org/wiki/Tor_functor). It says: “the Tor functors are the derived functors of the tensor product of modules over a ring. ... The name comes from a relation between the first Tor group Tor1 and the torsion subgroup of an abelian group.”
 
-**Paper or page:** [Homological Local, Proposition 2.10](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “Let (R, 𝔪) → (S, 𝔫) be a morphism of noetherian local rings. Suppose M is a finitely generated S-module, which is also finitely generated as an R-module. Then depthR M = depthS M.”
+**Sources:**
 
-**Sources:** none listed.
+- C. A. Weibel, An Introduction to Homological Algebra (1994), Ch. 3.1
 
-### Measuring projective dimension by Tor with the field proves Hilbert's syzygy theorem
+### Measuring projective dimension by Tor with k proves Hilbert's syzygy theorem
 
-**Remember:** Over S = k\[x₁,…,xₙ\] for a field k, the projective dimension of a nonzero finite graded module M is the largest i with Torᵢ(M, k) ≠ 0, or ∞, with k = S/(x₁,…,xₙ).
+**Remember:** Because pd(M) is the top i with Torᵢ(M, k) ≠ 0 and Koszul resolves k in n steps, every k\[x₁,…,xₙ\]-module has pd ≤ n.
 
-*True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1810. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let S = k\[x₁,…,xₙ\] with k a field, and view k as the module S/(x₁,…,xₙ). The projective dimension of a nonzero finitely generated graded S-module M is the largest i with Torᵢ(M, k) ≠ 0, or infinity (our own).
 
@@ -2253,157 +2172,11 @@
 
 **Sources:** none listed.
 
-### Mumford's shifted vanishing condition makes regularity pass to all higher twists
+### Finite self-injective dimension defines Gorenstein rings and covers regular rings
 
-**Remember:** A coherent sheaf F on ℙⁿ over a field is m-regular when Hⁱ(ℙⁿ, F(m − i)) = 0 for all i &gt; 0.
+**Remember:** Calling a Noetherian local ring Gorenstein when id<sub>R</sub>(R) &lt; ∞ makes every regular ring Gorenstein via Serre.
 
-*Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 14F06. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A coherent sheaf F on projective space ℙⁿ over a field is m-regular when its i-th cohomology vanishes i twists below m. That is, Hⁱ(ℙⁿ, F(m − i)) = 0 for every i &gt; 0.
-
-**Problem.** If F is m-regular, then F is d-regular for every d ≥ m. Moreover, for d ≥ m the sheaf F(d) is generated by its global sections and Hⁱ(ℙⁿ, F(d)) = 0 for all i ≥ 1 (Castelnuovo–Mumford).
-
-**How the definition helps.** With these shifts, restriction to a hyperplane H avoiding the associated points of F keeps m-regularity, by the sequence 0 → F(−1) → F → F<sub>H</sub> → 0 (our own). Induction on n then gives (m+1)-regularity and surjective multiplication by linear forms in degrees ≥ m, after extending the field if needed (our own). High twists are globally generated, and those surjections carry global generation down to F(d) for d ≥ m (our own).
-
-**Wikipedia:** [Castelnuovo–Mumford regularity](https://en.wikipedia.org/wiki/Castelnuovo%E2%80%93Mumford_regularity). It says: “If a coherent sheaf is r-regular then F(r) is generated by its global sections.”
-
-**Paper or page:** [J. Alper, Stacks and Moduli, Chapter 2.3 Regularity, Proposition 2.3](https://sites.math.washington.edu//~jarod/moduli.pdf), [J. Alper, Stacks and Moduli, Chapter 2.3 Regularity, Lemma 2.2](https://sites.math.washington.edu//~jarod/moduli.pdf). It says: “For d ≥ m, F(d) is globally generated and Hⁱ(ℙⁿ, F(d)) = 0 for i ≥ 1.”
-
-**Sources:**
-
-- [D. Mumford, Lectures on Curves on an Algebraic Surface, Annals of Mathematics Studies 59, Princeton University Press, 1966.](https://doi.org/10.1515/9781400882069)
-
-### Ranks and ideals of minors make exactness of free complexes checkable
-
-**Remember:** For a map φ of finite free modules over a nonzero commutative ring, rank φ is its top nonzero minor size, with empty minor 1, and I(φ) is the ideal generated by minors of that size.
-
-*Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
-
-**Definition.** Let φ be a map of finite free modules over a nonzero commutative ring. Its rank is the largest size of a nonzero minor of its matrix, where the empty minor counts as 1. I(φ) is the ideal generated by the minors of that size (our own).
-
-**Problem.** Let 0 → Fₑ → … → F₀ be a complex of finite free modules over a Noetherian local ring R, with maps φᵢ from Fᵢ. It is exact except at F₀ exactly when, for each i, rank φᵢ + rank φᵢ₊₁ = rank Fᵢ and I(φᵢ) is R or contains a regular sequence of length i (Buchsbaum–Eisenbud).
-
-**How the definition helps.** Rank and I(φ) turn exactness into a depth condition on ideals of minors. The case of one map is McCoy's theorem. It says that φ is injective exactly when its rank is the rank of its source and I(φ) has zero annihilator. The general case localizes at the primes that contain some I(φᵢ), and then uses the depth lemma for exact sequences (our own).
-
-**Paper or page:** [Algebra, Proposition 10.102.9](https://stacks.math.columbia.edu/tag/00N1), [More Algebra, Lemma 15.15.6](https://stacks.math.columbia.edu/tag/00MX). It says: “I(φᵢ) = R, or I(φᵢ) contains a regular sequence of length i.”
-
-**Sources:**
-
-- [D. A. Buchsbaum and D. Eisenbud, What makes a complex exact?, Journal of Algebra 25 (1973), 259–268.](https://doi.org/10.1016/0021-8693(73)90044-6)
-
-### Defining the cotangent complex by resolutions makes it Ω for polynomial algebras
-
-**Remember:** For an A-algebra B, the cotangent complex L(B/A) is the chain complex of Ω(Pₙ/A) ⊗ B for a cofibrant simplicial polynomial A-algebra resolution P → B.
-
-*True by definition.* MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 18G31. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** The cotangent complex L(B/A) of an A-algebra B is the Kähler differentials of a resolution. Choose a cofibrant simplicial resolution P → B by polynomial A-algebras, and take the chain complex of the simplicial B-module Ω(Pₙ/A) ⊗ B (our own).
-
-**Problem.** If B is a polynomial algebra over A, then L(B/A) is quasi-isomorphic to the Kähler differentials Ω(B/A) placed in degree zero.
-
-**How the definition helps.** When B is already polynomial, the constant simplicial algebra B is such a resolution, so the definition gives Ω(B/A) in degree zero. The work is in the theorem that all resolutions give the same answer, which uses the homotopy theory of simplicial algebras.
-
-**Wikipedia:** [Cotangent complex](https://en.wikipedia.org/wiki/Cotangent_complex). It says: “We can take the resolution of Spec(A\[x1,…,xn\]) to be the identity map, and then it is clear that the cotangent complex is the same as the Kähler differentials.”
-
-**Paper or page:** [Cotangent, tag 08QH](https://stacks.math.columbia.edu/tag/08QH), [Cotangent, tag 08PS](https://stacks.math.columbia.edu/tag/08PS). It says: “If B is a polynomial algebra over the ring A, then L<sub>B</sub>/A is quasi-isomorphic to Ω<sub>B</sub>/A\[0\].”
-
-**Sources:**
-
-- [Luc Illusie, Complexe Cotangent et Déformations I, Lecture Notes in Mathematics 239, Springer (1971)](https://doi.org/10.1007/BFb0059052)
-- [Daniel Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer (1967)](https://doi.org/10.1007/BFb0097438)
-
-### Deriving Kähler differentials extends the Jacobi–Zariski sequence to a triangle
-
-**Remember:** For an A-algebra B, the cotangent complex L(B/A) is the chain complex of Ω(P/A) ⊗<sub>P</sub> B for a cofibrant simplicial polynomial A-algebra resolution P → B.
-
-*Makes the theorem clean to state or prove.* MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 18G31. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** The cotangent complex L(B/A) of an A-algebra B is the Kähler differentials of a resolution. Choose a cofibrant simplicial resolution P → B by polynomial A-algebras, and take the chain complex of Ω(P/A) ⊗<sub>P</sub> B (our own).
-
-**Problem.** For ring maps A → B → C, there is a distinguished triangle X → L(C/A) → L(C/B) → X\[1\] with X = L(B/A) ⊗ᴸ<sub>B</sub> C (our own). Its homology sequence ends with Ω(B/A) ⊗<sub>B</sub> C → Ω(C/A) → Ω(C/B) → 0 (our own).
-
-**How the definition helps.** For polynomial algebras the sequence of Kähler differentials is split exact, so compatible resolutions give a degreewise split sequence and hence a triangle (our own). Degree-zero homology is the ordinary differentials, and negative homology vanishes (our own). So the long exact sequence of the triangle ends with the classical sequence (our own).
-
-**Wikipedia:** [Cotangent complex](https://en.wikipedia.org/wiki/Cotangent_complex). It says: “This sequence is exact on the left if the morphism f is smooth.”
-
-**Paper or page:** [Cotangent, tag 08QX](https://stacks.math.columbia.edu/tag/08QX). It says: “Let A → B → C be ring maps. There is a canonical distinguished triangle L<sub>B</sub>/A ⊗ᴸ<sub>B</sub> C → L<sub>C</sub>/A → L<sub>C</sub>/B → L<sub>B</sub>/A ⊗ᴸ<sub>B</sub> C\[1\] in D(C).”
-
-**Sources:**
-
-- [Luc Illusie, Complexe Cotangent et Déformations I, Lecture Notes in Mathematics 239, Springer (1971)](https://doi.org/10.1007/BFb0059052)
-- [Daniel Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer (1967)](https://doi.org/10.1007/BFb0097438)
-
-### Minimal resolutions reveal projective dimension
-
-**Remember:** A free resolution over a Noetherian local ring is minimal when all differential entries lie in the maximal ideal, or differentials vanish after tensoring with the residue field.
-
-*True by definition.* MSC 13D05 (Homological dimension and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
-
-**Definition.** A free resolution over a Noetherian local ring is minimal if all matrix entries of its differentials lie in the maximal ideal (our own). Equivalently, each differential becomes zero after tensoring with the residue field (our own).
-
-**Problem.** Let M be a nonzero finitely generated module over a Noetherian local ring with residue field k. Its projective dimension is the largest i with Torᵢ(M, k) ≠ 0, or infinity if there is no largest i.
-
-**How the definition helps.** Every finitely generated module has a minimal free resolution, built by choosing a minimal generating set at each step (our own). Its differentials vanish after tensoring with k, so the dimension of Torᵢ(M, k) is the rank of the i-th term (our own). Nonzero Tor forbids a shorter resolution, and vanishing above degree n makes the minimal resolution stop there (our own).
-
-**Paper or page:** [Homological Local, Corollary 4.7.](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “Then pd(M) is the largest integer n such that Torₙ(M, k) ≠ 0.”
-
-**Sources:** none listed.
-
-### Serre's definition of regular rings by global dimension shuts out Nagata's example
-
-**Remember:** A commutative Noetherian ring is regular in Serre's sense when one integer bounds every module's projective dimension, the least such bound being its global dimension.
-
-*Rules out counterexamples.* MSC 13D05 (Homological dimension and commutative rings), 13H05. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** In Serre's sense, a commutative Noetherian ring is regular if one integer n bounds the projective dimensions of all its modules. The least such n is the global dimension of the ring.
-
-**Problem.** A Noetherian ring has finite global dimension n exactly when all its localizations are regular and its Krull dimension is n. So Serre's regular rings are the regular rings of finite Krull dimension, and Nagata's ring is not one of them.
-
-**How the definition helps.** The uniform bound is what Nagata's ring lacks: its local rings are regular but of unbounded dimension, so its global dimension is infinite (our own). The work is in Serre's local theorem that a regular local ring of dimension d has global dimension d. So under the localization definition, finite global dimension also needs finite Krull dimension.
-
-**Wikipedia:** [Regular local ring](https://en.wikipedia.org/wiki/Regular_local_ring). It says: “Jean-Pierre Serre defined a regular ring as a commutative noetherian ring of finite global homological dimension. His definition is stronger than the definition above, which allows regular rings of infinite Krull dimension.”
-
-**Paper or page:** [Algebra, Lemma 10.110.8](https://stacks.math.columbia.edu/tag/00OE), [Algebra, Lemma 10.110.2](https://stacks.math.columbia.edu/tag/00O9). It says: “Let R be a Noetherian ring. The following are equivalent: R has finite global dimension n, R is a regular ring of dimension n,”
-
-**Sources:** none listed.
-
-### Serre's homological criterion makes regularity descend along flat local maps
-
-**Remember:** A Noetherian local ring R is regular when its maximal ideal 𝔪 is generated by dim R elements, or equivalently R/𝔪 has a finite free resolution.
-
-*True by definition.* MSC 13D05 (Homological dimension and commutative rings), 13H05. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** A Noetherian local ring R is regular when its maximal ideal 𝔪 is generated by dim R elements. Serre's criterion says this holds exactly when the residue field k = R/𝔪 has a finite free resolution.
-
-**Problem.** Let R → S be a flat local map of Noetherian local rings. If S is regular, then R is regular.
-
-**How the definition helps.** Flat base change turns a minimal free resolution of k over R into a minimal free resolution of S/𝔪S over S of the same length (our own). Since S is regular, S/𝔪S has finite projective dimension, so both resolutions are finite and R is regular (our own). The work is in Serre's criterion.
-
-**Paper or page:** [Homological Local, Proposition 5.2](https://math.uchicago.edu/~amathew/CRing.pdf), [Algebra, Proposition 10.110.5](https://stacks.math.columbia.edu/tag/00OC). It says: “Let (R, 𝔪) → (S, 𝔫) be a flat, local homomorphism of noetherian local rings. If S is regular, so is R.”
-
-**Sources:** none listed.
-
-### Testing projective dimension by Tor with the residue field bounds every module
-
-**Remember:** For a nonzero finitely generated module M over a Noetherian local ring with residue field k, pd M is the largest i with Torᵢ(M, k) ≠ 0, or ∞.
-
-*True by definition.* MSC 13D05 (Homological dimension and commutative rings), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
-
-**Definition.** Let M be a nonzero finitely generated module over a Noetherian local ring with residue field k. Its projective dimension pd M is the largest i with Torᵢ(M, k) ≠ 0, or infinity if there is no largest i (our own).
-
-**Problem.** Every finitely generated module over a Noetherian local ring R has projective dimension at most pd k. Hence the global dimension of R, the supremum of the projective dimensions of its modules, equals pd k.
-
-**How the definition helps.** Tor can be computed by resolving k instead of M, so Torᵢ(M, k) = 0 for i &gt; pd k, and hence pd M ≤ pd k (our own). The work is in the Tor description, which uses Nakayama's lemma and minimal resolutions. Global dimension is detected on cyclic modules R/I, so it equals pd k.
-
-**Paper or page:** [Homological Local, Corollary 4.8](https://math.uchicago.edu/~amathew/CRing.pdf), [Algebra, Lemma 10.109.12](https://stacks.math.columbia.edu/tag/065T). It says: “Suppose there exists n such that Torₙ₊₁(k, k) = 0. Then every finitely generated R-module has a finite free resolution of length at most n.”
-
-**Sources:** none listed.
-
-### Defining Gorenstein by finite injective dimension makes regular rings Gorenstein
-
-**Remember:** A commutative Noetherian local ring R is Gorenstein when R has a finite injective resolution over itself, and globally when all its prime localizations do.
-
-*True by definition.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13H10, 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1843. MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13H10, 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A commutative Noetherian local ring R is Gorenstein if R, as a module over itself, has a finite injective resolution. A commutative Noetherian ring is Gorenstein if all its localizations at primes are (our own).
 
@@ -2419,189 +2192,11 @@
 
 - [H. Bass, On the ubiquity of Gorenstein rings, Mathematische Zeitschrift 82 (1963) 8–28](https://doi.org/10.1007/BF01112819)
 
-### Flat base change lets Ext be computed over the larger ring
+### Power-torsion as a union of annihilators makes local cohomology an Ext colimit
 
-**Remember:** A ring map R → R′ is flat when tensoring with R′ keeps exact sequences of R-modules exact.
+**Remember:** Writing Γ<sub>a</sub>(M) = colim Hom(R/aⁿ, M) makes its derived functors Hⁱ<sub>a</sub>(M) equal colim Extⁱ(R/aⁿ, M).
 
-*True by definition.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 18G15. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A ring map R → R′ is flat if tensoring with R′ keeps exact sequences of R-modules exact.
-
-**Problem.** Let R → R′ be flat, M an R-module and N′ an R′-module. Then Extⁱ over R′ of (M ⊗ R′, N′) is isomorphic to Extⁱ over R of (M, N′) for all i ≥ 0.
-
-**How the definition helps.** Flatness turns a free resolution of M into a free resolution of M ⊗ R′ (our own). The adjunction Hom<sub>R</sub>′(F ⊗ R′, N′) = Hom<sub>R</sub>(F, N′) identifies the two Hom complexes term by term, and taking cohomology gives the isomorphism (our own).
-
-**Paper or page:** [Algebra, Lemma 10.73.1.](https://stacks.math.columbia.edu/tag/087N). It says: “Given a flat ring map R → R′, an R-module M, and an R′-module N′ the natural map Extⁱ<sub>R</sub>′(M ⊗<sub>R</sub> R′, N′) → Extⁱ<sub>R</sub>(M, N′) is an isomorphism for i ≥ 0.”
-
-**Sources:** none listed.
-
-### Flatness of the ring map makes Tor commute with base change
-
-**Remember:** A ring map R → R′ is flat when tensoring with R′ keeps all exact sequences of R-modules exact.
-
-*Rules out counterexamples.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 18G15. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A ring map R → R′ is flat when tensoring with R′ keeps exact sequences of R-modules exact.
-
-**Problem.** Let R → R′ be a flat ring map and let M,N be R-modules. For every i ≥ 0, Torᵢᴿ(M,N) ⊗<sub>R</sub> R′ ≅ Torᵢᴿ′(M ⊗<sub>R</sub> R′,N ⊗<sub>R</sub> R′).
-
-**How the definition helps.** Flatness carries a free resolution of M to one of M ⊗ R′, and the tensor complex over R′ is the old tensor complex tensored with R′ (our own). Tensoring with a flat module commutes with taking homology, which gives the formula (our own). Without flatness the formula can fail: for ℤ → ℤ/2 and M = N = ℤ/2, Tor₁ is ℤ/2 on the left and zero on the right (our own).
-
-**Paper or page:** [Algebra, Lemma 10.76.1.](https://stacks.math.columbia.edu/tag/00M8). It says: “Given a flat ring map R → R′ and R-modules M, N the natural R-module map Torᵢᴿ(M, N) ⊗<sub>R</sub> R′ → Torᵢᴿ′(M ⊗<sub>R</sub> R′, N ⊗<sub>R</sub> R′) is an isomorphism for all i.”
-
-**Sources:** none listed.
-
-### Perfect complexes are exactly the compact objects of the derived category
-
-**Remember:** An R-complex is perfect if quasi-isomorphic to a bounded complex of finite projectives, and compact in D(R) if maps out of it commute with arbitrary direct sums.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A complex of R-modules is perfect if it is quasi-isomorphic to a bounded complex of finite projective modules. An object K of the derived category D(R) is compact if maps out of K commute with arbitrary direct sums.
-
-**Problem.** For any ring R, a complex is perfect exactly when it is a compact object of D(R).
-
-**How the definition helps.** Maps from shifts of R compute cohomology, so R is a compact generator of D(R) (our own). The compact generator theorem makes the compact objects the smallest subcategory containing R and closed under shifts, cones and direct summands (our own). That subcategory consists of the perfect complexes (our own).
-
-**Paper or page:** [Stacks Project, More Algebra, Proposition 15.79.3](https://stacks.math.columbia.edu/tag/07LT). It says: “Let R be a ring. For an object K of D(R) the following are equivalent (1) K is perfect, and (2) K is a compact object of D(R).”
-
-**Sources:**
-
-- [The Stacks Project Authors, The Stacks Project, Tag 07LT (More Algebra, Proposition 15.79.3)](https://stacks.math.columbia.edu/tag/07LT)
-- [A. Neeman, The Grothendieck duality theorem via Bousfield's techniques and Brown representability, J. Amer. Math. Soc. 9 (1996) 205–236](https://doi.org/10.1090/s0894-0347-96-00174-9)
-
-### Pseudo-coherence equals finite cohomology over Noetherian rings and works beyond them
-
-**Remember:** A pseudo-coherent R-complex is one quasi-isomorphic to a bounded-above complex of finite free R-modules.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D09 (Derived categories and commutative rings), 13D02, 13E15. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** An R-complex is pseudo-coherent if it is quasi-isomorphic to a bounded-above complex of finite free R-modules.
-
-**Problem.** Over a Noetherian ring R, a complex is pseudo-coherent exactly when its cohomology modules are finitely generated and vanish in all high degrees.
-
-**How the definition helps.** Over a Noetherian ring, kernels and quotients of finite modules are finite, so such a complex has finite cohomology (our own). Conversely, start at the top nonzero cohomology, map in finitely many free generators that hit it, and pass to the cone, whose cohomology is still finite (our own). Repeating downward builds the resolution (our own).
-
-**Paper or page:** [Stacks Project, More Algebra, Lemma 15.65.17](https://stacks.math.columbia.edu/tag/066E). It says: “Let R be a Noetherian ring. Then … (2) A complex of R-modules K is pseudo-coherent if and only if K ∈ D⁻(R) and Hⁱ(K) is a finite R-module for all i.”
-
-**Sources:**
-
-- [The Stacks Project Authors, The Stacks Project, Tag 066E (More Algebra, Lemma 15.65.17)](https://stacks.math.columbia.edu/tag/066E)
-
-### Depth two keeps punctures connected
-
-**Remember:** For a Noetherian local ring R with maximal ideal 𝔪, depth is the least i with Hⁱ\_𝔪(R) ≠ 0 from deriving 𝔪-power torsion, and the punctured spectrum omits 𝔪.
-
-*Rules out counterexamples.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The depth of a Noetherian local ring R with maximal ideal 𝔪 is the least i with Hⁱ\_𝔪(R) ≠ 0 (our own). Here Hⁱ\_𝔪 is local cohomology, the derived functors of taking the elements killed by a power of 𝔪 (our own). The punctured spectrum of R is its spectrum without the closed point 𝔪.
-
-**Problem.** The punctured spectrum of a Noetherian local ring of depth at least two is connected.
-
-**How the definition helps.** Depth at least two says that R is exactly the ring of functions on its punctured spectrum (our own). A disconnection of the punctured spectrum gives a function equal to 1 on one part and 0 on the other (our own). It is an idempotent of R, but a local ring has only the idempotents 0 and 1 (our own). In depth one, k\[\[x,y\]\]/(xy) loses its closed point and splits into the two axes (our own).
-
-**Paper or page:** [Local Cohomology, Lemma 51.3.1.](https://stacks.math.columbia.edu/tag/0BLR). It says: “Let $A$ be a Noetherian local ring of depth $\\geq 2$. Then the punctured spectra of $A$, $A<sup>h$</sup>, and $A<sup>sh</sup>$ are connected.”
-
-**Sources:** none listed.
-
-### Gorenstein rings dualize themselves, so local duality uses Ext into R
-
-**Remember:** Noetherian local R is Gorenstein if R has finite injective dimension over itself; dualizing D has finite injective dimension, R ≅ RHom(D, D), and bounded finitely generated cohomology.
-
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings), 13H10, 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** A Noetherian local ring R is Gorenstein if R has finite injective dimension as a module over itself. A dualizing complex is a complex D with finitely generated cohomology in finitely many degrees, finite injective dimension, and R ≅ RHom(D, D) (our own).
-
-**Problem.** Let R be a Gorenstein local ring of dimension n, with E an injective hull of its residue field (the smallest injective module containing it). For every finitely generated module M, the local cohomology Hⁱₘ(M) is the Matlis dual Hom(Extⁿ⁻ⁱ(M, R), E).
-
-**How the definition helps.** The ring R always has the first and the last property of a dualizing complex, so Gorenstein makes R itself a dualizing complex (our own). Then R\[n\] is the normalized dualizing complex, and local duality with it gives the formula. All the work is in local duality. Without this, one would first build a canonical module and then show that it is R (our own remark).
-
-**Wikipedia:** [Gorenstein ring](https://en.wikipedia.org/wiki/Gorenstein_ring). It says: “Then, for any finitely generated R-module M and integer i, the local cohomology group Hⁱ<sub>m</sub>(M) is dual to Extⁿ⁻ⁱ<sub>R</sub>(M,R)”
-
-**Paper or page:** [Dualizing, Lemma 47.21.4.](https://stacks.math.columbia.edu/tag/0DW9). It says: “If A is Gorenstein, then A has a dualizing complex if and only if A\[0\] is a dualizing complex.”
-
-**Sources:**
-
-- [H. Bass, On the ubiquity of Gorenstein rings, Mathematische Zeitschrift 82 (1963) 8–28](https://doi.org/10.1007/BF01112819)
-- [R. Hartshorne, Local Cohomology (a seminar given by A. Grothendieck), Lecture Notes in Mathematics 41, Springer, 1967](https://doi.org/10.1007/BFb0073971)
-
-### Local cohomology ignores ideal thickening
-
-**Remember:** Local cohomology at an ideal I derives the functor of sections supported on V(I), meaning they vanish outside the primes containing I.
-
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Local cohomology at an ideal I derives the functor of sections supported on V(I), the closed set of primes containing I. A section is supported on V(I) when it vanishes outside V(I), so only the set V(I) enters, not the ideal itself (our own).
-
-**Problem.** Over a Noetherian ring, two ideals with the same radical give naturally isomorphic local cohomology functors.
-
-**How the definition helps.** Ideals with the same radical lie in the same primes, so they have the same V(I) and the same support functor (our own). Over a Noetherian ring, a comparison theorem identifies these groups with the derived functors of I-power torsion (our own).
-
-**Wikipedia:** [Local cohomology](https://en.wikipedia.org/wiki/Local_cohomology). It says: “Since the local cohomology with respect to I may be computed using any such ideal,”
-
-**Paper or page:** [Local Cohomology, Lemma 51.2.1.](https://stacks.math.columbia.edu/tag/0A6T). It says: “there is a functorial isomorphism $$ R\\Gamma<sub>Z</sub>(K) = R\\Gamma<sub>Z</sub>(X, \\widetilde{K}) $$”
-
-**Sources:** none listed.
-
-### Local cohomology makes Cohen–Macaulay mean cohomology in one degree
-
-**Remember:** A nonzero finite M over a Noetherian local ring is Cohen–Macaulay when dim M = depth M, the longest 𝔪-sequence of nonzerodivisors mod earlier terms, and Hⁱ\_𝔪 derives 𝔪-power torsion.
-
-*Makes the theorem clean to state or prove.* MSC 13D45 (Local cohomology and commutative rings), 13C14. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** A nonzero finite module M over a Noetherian local ring is Cohen–Macaulay when its depth equals its dimension. The depth is the greatest length of a sequence in the maximal ideal 𝔪 whose terms are nonzerodivisors on M modulo the earlier terms. Local cohomology Hⁱ\_𝔪(M) is the i-th right derived functor of the functor of elements killed by a power of 𝔪.
-
-**Problem.** Hⁱ\_𝔪(M) is zero below the depth and above the dimension of M, and nonzero at both ends. So M is Cohen–Macaulay exactly when Hⁱ\_𝔪(M) is nonzero for only one i.
-
-**How the definition helps.** When the two ends are equal, the nonzero range is a single degree. The lower end follows from writing Hⁱ\_𝔪 as a colimit of Ext modules, which detect depth. The upper end is Grothendieck's vanishing and nonvanishing theorem, where the real work lies.
-
-**Wikipedia:** [Local cohomology](https://en.wikipedia.org/wiki/Local_cohomology). It says: “These two bounds together yield a characterisation of Cohen–Macaulay modules over local rings: they are precisely those modules where Hⁿ<sub>m</sub>(M) vanishes for all but one n.”
-
-**Paper or page:** [Dualizing, Lemma 47.11.1.](https://stacks.math.columbia.edu/tag/0AVZ), [Local Cohomology, Lemma 51.4.7.](https://stacks.math.columbia.edu/tag/0DXC), [Local Cohomology, Lemma 51.4.9.](https://stacks.math.columbia.edu/tag/0DXE). It says: “the smallest integer i such that H<sup>i</sup><sub>I</sub>(M) is nonzero.”
-
-**Sources:**
-
-- [R. Hartshorne, Local Cohomology (a seminar given by A. Grothendieck), Lecture Notes in Mathematics 41, Springer, 1967](https://doi.org/10.1007/BFb0073971)
-
-### Local cohomology measures extension failure
-
-**Remember:** For an A-module M on X = Spec A and U = X ∖ Z, local cohomology Hⁱ<sub>Z</sub>(M) is the cohomology of the fibre, the mapping cone shifted by −1, of RΓ(X, M̃) → RΓ(U, M̃).
-
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** Let M be an A-module with sheaf M̃ on X = Spec A, and let U be the complement of a closed set Z. Local cohomology Hⁱ<sub>Z</sub>(M) is the cohomology of the fibre of the restriction map RΓ(X,M̃) → RΓ(U,M̃) of derived sections. The fibre is the mapping cone shifted by −1 (our own).
-
-**Problem.** Let Z be the set of primes containing a finitely generated ideal of A, and U its complement. Restriction from M to the sections of M̃ on U has kernel H⁰<sub>Z</sub>(M) and cokernel H¹<sub>Z</sub>(M).
-
-**How the definition helps.** The fibre gives an exact sequence 0 → H⁰<sub>Z</sub>(M) → M → H⁰(U,M̃) → H¹<sub>Z</sub>(M) → H¹(X,M̃) (our own). The last term is zero because X is affine, so the sequence stops there (our own).
-
-**Paper or page:** [Local Cohomology, Lemma 51.2.2.](https://stacks.math.columbia.edu/tag/0DWR). It says: “given $M$ there is an exact sequence $$ 0 \\to H<sup>0</sup><sub>Z</sub>(M) \\to M \\to H<sup>0</sup>(U, \\mathcal{F}) \\to H<sup>1</sup><sub>Z</sub>(M) \\to 0 $$”
-
-**Sources:** none listed.
-
-### Regularity defined by local cohomology never rises when finite-length torsion is removed
-
-**Remember:** For a finite graded module M over a polynomial ring with degree-1 variables over a field, reg(M) is the max of end(Hⁱ\_𝔪(M)) + i, with end the top nonzero degree and end(0) = −∞.
-
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings), 13D02. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let M be a finite graded module over a polynomial ring over a field, with each variable of degree 1. The Castelnuovo–Mumford regularity reg(M) is the largest value of end(Hⁱ\_𝔪(M)) + i, where Hⁱ\_𝔪 is local cohomology at the ideal 𝔪 of the variables. Here end(N) is the top degree where N is nonzero, and end(0) = −∞.
-
-**Problem.** For every such M, the regularity of M/H⁰\_𝔪(M) is at most the regularity of M.
-
-**How the definition helps.** Removing the finite-length part H⁰\_𝔪(M) kills degree-zero local cohomology and leaves the higher ones unchanged, so the largest value can only drop (our own step). The other definition, by free resolutions, does not show this, since the resolution changes completely. The work went into the Eisenbud–Goto theorem that the two definitions agree.
-
-**Wikipedia:** [Local cohomology](https://en.wikipedia.org/wiki/Local_cohomology), [Castelnuovo–Mumford regularity](https://en.wikipedia.org/wiki/Castelnuovo%E2%80%93Mumford_regularity). It says: “For example, the Castelnuovo–Mumford regularity can be formulated using local cohomology as reg(M) = sup{end(H<sup>i</sup><sub>m</sub>(M))+i \| 0 ≤ i ≤ dim(M)}”
-
-**Sources:**
-
-- [D. Eisenbud and S. Goto, Linear free resolutions and minimal multiplicity, Journal of Algebra 88 (1984)](https://doi.org/10.1016/0021-8693(84)90092-9)
-
-### Torsion as a union of annihilators makes local cohomology an Ext colimit
-
-**Remember:** For an ideal a of a ring A, the torsion functor Γₐ takes elements killed by a power of a, or the union of Hom(A/aⁿ, M), and local cohomology Hⁱₐ is its i-th right derived functor.
-
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#1867. MSC 13D45 (Local cohomology and commutative rings), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an ideal a of a ring A, the torsion functor Γₐ sends a module M to its elements killed by some power of a. This submodule is the union of the submodules Hom(A/aⁿ, M) (our own). Local cohomology Hⁱₐ is the i-th right derived functor of Γₐ.
 
@@ -2618,11 +2213,157 @@
 - [R. Hartshorne, Local Cohomology (a seminar given by A. Grothendieck), Lecture Notes in Mathematics 41, Springer, 1967](https://doi.org/10.1007/BFb0073971)
 - [A. Grothendieck, SGA 2, Cohomologie locale des faisceaux cohérents et théorèmes de Lefschetz locaux et globaux, Documents Mathématiques 4, SMF, 2005](https://arxiv.org/abs/math/0511279)
 
-### Čech length bounds local cohomology
+### Koszul complexes as tensor products of two-term complexes act as iterated cones
 
-**Remember:** For generators f₁,…,fᵣ of an ideal, the augmented Čech complex of M puts in degree 0 ≤ j ≤ r sums of M localized at products of j distinct fᵢ, with alternating localization maps.
+**Remember:** Tensoring the two-term complexes R → R (× fᵢ) builds K(f₁,…,fᵣ) as iterated cones with exact homology sequences.
 
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#2330. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 18G35. arXiv math.KT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** The Koszul complex of elements f₁, …, fᵣ of a commutative ring R is a tensor product over R of r two-term complexes. The i-th one is R → R, multiplication by fᵢ from degree one to degree zero (our own).
+
+**Problem.** The Koszul complex on f₁, …, fᵣ is the mapping cone of multiplication by fᵣ on the Koszul complex on f₁, …, fᵣ₋₁.
+
+**How the definition helps.** Tensoring any complex with the two-term complex of f gives the cone of multiplication by f, so the claim follows at once (our own). The work is in matching this with the exterior-algebra definition, signs included (our own).
+
+**Paper or page:** [Stacks Project, More Algebra, Lemma 15.28.8](https://stacks.math.columbia.edu/tag/0629). It says: “is isomorphic to the cone of the map of complexes”
+
+**Sources:** none listed.
+
+### Perfect complexes are exactly the compact objects of the derived category
+
+**Remember:** Bounded complexes of finite projectives are exactly the objects of D(R) whose Hom commutes with all direct sums.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2358. MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A complex of R-modules is perfect if it is quasi-isomorphic to a bounded complex of finite projective modules. An object K of the derived category D(R) is compact if maps out of K commute with arbitrary direct sums.
+
+**Problem.** For any ring R, a complex is perfect exactly when it is a compact object of D(R).
+
+**How the definition helps.** Maps from shifts of R compute cohomology, so R is a compact generator of D(R) (our own). The compact generator theorem makes the compact objects the smallest subcategory containing R and closed under shifts, cones and direct summands (our own). That subcategory consists of the perfect complexes (our own).
+
+**Paper or page:** [Stacks Project, More Algebra, Proposition 15.79.3](https://stacks.math.columbia.edu/tag/07LT). It says: “Let R be a ring. For an object K of D(R) the following are equivalent (1) K is perfect, and (2) K is a compact object of D(R).”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 07LT (More Algebra, Proposition 15.79.3)](https://stacks.math.columbia.edu/tag/07LT)
+- [A. Neeman, The Grothendieck duality theorem via Bousfield's techniques and Brown representability, J. Amer. Math. Soc. 9 (1996) 205–236](https://doi.org/10.1090/s0894-0347-96-00174-9)
+
+### Hilbert–Samuel polynomials turn 𝔪-primary colengths into dimension and multiplicity
+
+**Remember:** Colengths ℓ(M/IⁿM) become polynomial for large n, with degree dim(M) and leading term giving multiplicity.
+
+*Makes the theorem clean to state or prove.* Rank \#2397. MSC 13D40 (Hilbert-Samuel and Hilbert-Kunz functions; Poincaré series), 13C15, 32S10. arXiv math.AC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+
+**Definition.** For a finitely generated module M over a Noetherian local ring (R, 𝔪) and an 𝔪-primary ideal I, the Hilbert–Samuel function is χ<sub>M</sub><sup>I</sup>(n) = ℓ(M/IⁿM), the length of the Artinian quotient M/IⁿM.
+
+**Problem.** For all sufficiently large n, χ<sub>M</sub><sup>I</sup>(n) agrees with a polynomial of degree d = dim(M), and d! times its leading coefficient is an integer—the Hilbert–Samuel multiplicity e(I, M).
+
+**How the definition helps.** Passing to the associated graded module gr<sub>I</sub>(M) expresses χ<sub>M</sub><sup>I</sup>(n) as partial sums of a graded Hilbert function, whose generating series is rational over (1 − t)<sup>r</sup>, forcing polynomial growth for large n (our own). Proving that the polynomial degree matches the topological Krull dimension d requires Krull's height theorem and systems of parameters (our own).
+
+**Wikipedia:** [Hilbert–Samuel function](https://en.wikipedia.org/wiki/Hilbert%E2%80%93Samuel_function). It says: “It is related to the Hilbert function of the associated graded module grI(M) by the identity χMI(n)=∑i=0nH(grI(M),i). For sufficiently large n, it coincides with a polynomial function of degree equal to dim⁡(grI(M)), often called the Hilbert-Samuel polynomial”
+
+**Sources:**
+
+- M. F. Atiyah &amp; I. G. Macdonald, Introduction to Commutative Algebra (1969), Ch. 11
+
+### Hochschild–Kostant–Rosenberg equates smooth Hochschild homology with forms
+
+**Remember:** Deriving A ⊗<sub>A⊗A</sub> A gives Hochschild homology HH<sub>n</sub>(A/k), which equals Kähler n-forms Ωⁿ<sub>A/k</sub> for smooth algebras.
+
+*Makes the theorem clean to state or prove.* Rank \#2426. MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13N05. arXiv math.AC, math.KT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+
+**Definition.** The Hochschild homology of a commutative k-algebra A is HH<sub>n</sub>(A/k) = Tor<sub>n</sub><sup>A ⊗<sub>k</sub> A</sup>(A, A) (when A is flat over k), computed by the bar complex with differential from alternating multiplications.
+
+**Problem.** For every smooth commutative algebra A over a field (or ring) k, the antisymmetrization map gives an isomorphism Ωⁿ<sub>A/k</sub> ≅ HH<sub>n</sub>(A/k) for all n ≥ 0 (Hochschild–Kostant–Rosenberg theorem).
+
+**How the definition helps.** Viewing HH\_\*(A/k) as Tor<sup>A ⊗ A</sup>(A, A) lets Zariski localization reduce smoothness to polynomial rings, where the Koszul resolution of the diagonal immediately computes an exterior algebra on Ω¹<sub>A/k</sub> (our own). Passing to singular or non-flat characteristic-p rings breaks naive HKR and motivates derived and topological Hochschild homology (our own).
+
+**Wikipedia:** [Hochschild homology](https://en.wikipedia.org/wiki/Hochschild_homology). It says: “In the smooth case, i.e. for a smooth algebra A, the Hochschild-Kostant-Rosenberg theorem states there is an isomorphism ΩA/kn≅HHn(A/k) for every n≥0.”
+
+**Sources:**
+
+- G. Hochschild, B. Kostant &amp; A. Rosenberg, Differential forms on regular affine algebras, Trans. AMS 102 (1962)
+
+### Deriving Kähler differentials extends Jacobi–Zariski to a triangle
+
+**Remember:** Applying Ω(−/A) to a simplicial polynomial resolution of B defines L(B/A) and makes transitivity exact in all degrees.
+
+*Makes the theorem clean to state or prove.* Rank \#3035. MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 18G31. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+
+**Definition.** The cotangent complex L(B/A) of an A-algebra B is the Kähler differentials of a resolution. Choose a cofibrant simplicial resolution P → B by polynomial A-algebras, and take the chain complex of Ω(P/A) ⊗<sub>P</sub> B (our own).
+
+**Problem.** For ring maps A → B → C, there is a distinguished triangle X → L(C/A) → L(C/B) → X\[1\] with X = L(B/A) ⊗ᴸ<sub>B</sub> C (our own). Its homology sequence ends with Ω(B/A) ⊗<sub>B</sub> C → Ω(C/A) → Ω(C/B) → 0 (our own).
+
+**How the definition helps.** For polynomial algebras the sequence of Kähler differentials is split exact, so compatible resolutions give a degreewise split sequence and hence a triangle (our own). Degree-zero homology is the ordinary differentials, and negative homology vanishes (our own). So the long exact sequence of the triangle ends with the classical sequence (our own).
+
+**Wikipedia:** [Cotangent complex](https://en.wikipedia.org/wiki/Cotangent_complex). It says: “This sequence is exact on the left if the morphism f is smooth.”
+
+**Paper or page:** [Cotangent, tag 08QX](https://stacks.math.columbia.edu/tag/08QX). It says: “Let A → B → C be ring maps. There is a canonical distinguished triangle L<sub>B</sub>/A ⊗ᴸ<sub>B</sub> C → L<sub>C</sub>/A → L<sub>C</sub>/B → L<sub>B</sub>/A ⊗ᴸ<sub>B</sub> C\[1\] in D(C).”
+
+**Sources:**
+
+- [Luc Illusie, Complexe Cotangent et Déformations I, Lecture Notes in Mathematics 239, Springer (1971)](https://doi.org/10.1007/BFb0059052)
+- [Daniel Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer (1967)](https://doi.org/10.1007/BFb0097438)
+
+### Local cohomology makes Cohen–Macaulay mean nonvanishing in one degree
+
+**Remember:** Since Hⁱ\_𝔪(M) vanishes below depth and above dim and is nonzero at both, Cohen–Macaulay means one nonzero degree.
+
+*Makes the theorem clean to state or prove.* Rank \#3707. MSC 13D45 (Local cohomology and commutative rings), 13C14. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+
+**Definition.** A nonzero finite module M over a Noetherian local ring is Cohen–Macaulay when its depth equals its dimension. The depth is the greatest length of a sequence in the maximal ideal 𝔪 whose terms are nonzerodivisors on M modulo the earlier terms. Local cohomology Hⁱ\_𝔪(M) is the i-th right derived functor of the functor of elements killed by a power of 𝔪.
+
+**Problem.** Hⁱ\_𝔪(M) is zero below the depth and above the dimension of M, and nonzero at both ends. So M is Cohen–Macaulay exactly when Hⁱ\_𝔪(M) is nonzero for only one i.
+
+**How the definition helps.** When the two ends are equal, the nonzero range is a single degree. The lower end follows from writing Hⁱ\_𝔪 as a colimit of Ext modules, which detect depth. The upper end is Grothendieck's vanishing and nonvanishing theorem, where the real work lies.
+
+**Wikipedia:** [Local cohomology](https://en.wikipedia.org/wiki/Local_cohomology). It says: “These two bounds together yield a characterisation of Cohen–Macaulay modules over local rings: they are precisely those modules where Hⁿ<sub>m</sub>(M) vanishes for all but one n.”
+
+**Paper or page:** [Dualizing, Lemma 47.11.1.](https://stacks.math.columbia.edu/tag/0AVZ), [Local Cohomology, Lemma 51.4.7.](https://stacks.math.columbia.edu/tag/0DXC), [Local Cohomology, Lemma 51.4.9.](https://stacks.math.columbia.edu/tag/0DXE). It says: “the smallest integer i such that H<sup>i</sup><sub>I</sub>(M) is nonzero.”
+
+**Sources:**
+
+- [R. Hartshorne, Local Cohomology (a seminar given by A. Grothendieck), Lecture Notes in Mathematics 41, Springer, 1967](https://doi.org/10.1007/BFb0073971)
+
+### Minimal free resolutions over local rings reveal projective dimension
+
+**Remember:** Requiring differential entries to lie in 𝔪 kills differentials mod 𝔪, making resolution length equal pd(M).
+
+*True by definition.* Rank \#5546. MSC 13D05 (Homological dimension and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A free resolution over a Noetherian local ring is minimal if all matrix entries of its differentials lie in the maximal ideal (our own). Equivalently, each differential becomes zero after tensoring with the residue field (our own).
+
+**Problem.** Let M be a nonzero finitely generated module over a Noetherian local ring with residue field k. Its projective dimension is the largest i with Torᵢ(M, k) ≠ 0, or infinity if there is no largest i.
+
+**How the definition helps.** Every finitely generated module has a minimal free resolution, built by choosing a minimal generating set at each step (our own). Its differentials vanish after tensoring with k, so the dimension of Torᵢ(M, k) is the rank of the i-th term (our own). Nonzero Tor forbids a shorter resolution, and vanishing above degree n makes the minimal resolution stop there (our own).
+
+**Paper or page:** [Homological Local, Corollary 4.7.](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “Then pd(M) is the largest integer n such that Torₙ(M, k) ≠ 0.”
+
+**Sources:** none listed.
+
+### Graded free resolutions make Hilbert series a polynomial over (1 − t)ⁿ
+
+**Remember:** Additivity of Hilbert series along a finite graded free resolution yields P(t)/(1 − t)ⁿ and the Hilbert polynomial.
+
+*Makes the theorem clean to state or prove.* Rank \#7057. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D40. arXiv math.AC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+
+**Definition.** Let S = k\[x₁,…,xₙ\] with k a field and each variable of degree one. The Hilbert series of a finitely generated graded S-module M is ∑ dimₖ(M<sub>d</sub>) tᵈ, where M<sub>d</sub> is the degree-d part (our own).
+
+**Problem.** The Hilbert series of a finitely generated graded S-module generated in degrees ≥ 0 equals K(t)/(1 − t)ⁿ for a polynomial K(t) with integer coefficients. Hence the dimension of its degree-d part agrees with a polynomial in d for all large d (Hilbert's theorem).
+
+**How the definition helps.** The Hilbert series is additive on exact sequences, and the shifted free module S(−j) has series tʲ/(1 − t)ⁿ (our own). The syzygy theorem gives a finite graded free resolution of M by sums of such modules (our own). Additivity turns it into K(t)/(1 − t)ⁿ with K(t) = ∑ (−1)ⁱ βᵢⱼ tʲ, where βᵢⱼ counts degree-j generators in step i (our own). Expanding 1/(1 − t)ⁿ then shows that the coefficients agree with a polynomial in d for large d (our own).
+
+**Wikipedia:** [Hilbert series and Hilbert polynomial](https://en.wikipedia.org/wiki/Hilbert_series_and_Hilbert_polynomial). It says: “Every graded module M over a graded regular ring R has a graded free resolution because of the Hilbert syzygy theorem”
+
+**Paper or page:** [Algebra, Proposition 10.58.7](https://stacks.math.columbia.edu/tag/00K1). It says: “If S₊ is generated by elements of degree 1, then this function is a numerical polynomial.”
+
+**Sources:** none listed.
+
+### Čech complexes compute local cohomology and bound its cohomological dimension
+
+**Remember:** Computing Hⁱ<sub>I</sub>(M) from the r-term Čech complex on I = (f₁,…,fᵣ) forces vanishing for all i &gt; r.
+
+*True by definition.* Rank \#7097. MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let f₁,…,fᵣ generate an ideal of a ring, and let M be a module. The augmented Čech complex of M has in degree j the sum of the localizations of M at the products of j distinct generators. It has terms only for 0 ≤ j ≤ r, and its differentials are alternating sums of localization maps (our own).
 
@@ -2634,27 +2375,119 @@
 
 **Sources:** none listed.
 
-### Coherent rings give finitely presented modules degreewise finite free resolutions
+### Bass numbers count indecomposable injectives in minimal injective resolutions
 
-**Remember:** A commutative ring is coherent when every map between finitely presented modules, each a finite free cokernel, has a finitely presented kernel.
+**Remember:** Dimensions μᵢ(𝔭, M) of Extⁱ(κ(𝔭), M\_𝔭) count copies of E(R/𝔭) in the i-th minimal injective term.
 
-*True by definition. Confidence: medium.* MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13D02. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#7977. MSC 13D05 (Homological dimension and commutative rings), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
-**Definition.** A commutative ring is coherent if every map between finitely presented modules, cokernels of maps between finite free modules, has a finitely presented kernel (our own).
+**Definition.** The i-th Bass number of a module M over a commutative Noetherian ring R at a prime 𝔭 is μᵢ(𝔭, M) = dim<sub>κ(𝔭)</sub> Extⁱ<sub>R\_𝔭</sub>(κ(𝔭), M\_𝔭), where κ(𝔭) is the residue field at 𝔭.
 
-**Problem.** Over a coherent ring, every finitely presented module has a free resolution with finite rank in each degree.
+**Problem.** In a minimal injective resolution of a finitely generated module M over a Noetherian ring, the i-th term is ⊕\_𝔭 E(R/𝔭)<sup>μᵢ(𝔭, M)</sup>, and a local ring R of dimension d is Gorenstein iff μᵢ(𝔪, R) = δ<sub>i,d</sub>.
 
-**How the definition helps.** Each kernel in the resolution is again finitely presented, so each step needs only a finite free module. Map a finite free module onto the module, then repeat with the finitely presented kernel (our own). The work moves to showing that this agrees with the usual definition by finitely generated ideals (our own).
+**How the definition helps.** Applying Hom(κ(𝔭), −) to a minimal injective resolution kills every differential because essentiality keeps maps out of κ(𝔭) inside the socle, turning Extⁱ directly into the multiplicity of E(R/𝔭) (our own). Showing μᵢ(𝔪, R) stays finite and characterizes Gorenstein rings shifts the work to Matlis decomposition and Ischebeck's lemma (our own).
 
-**nLab:** [coherent ring](https://ncatlab.org/nlab/show/coherent+ring). It says: “A ring is left coherent iff every finitely presented left module has a resolution by finitely presented projective left modules.”
+**Wikipedia:** [Bass number](https://en.wikipedia.org/wiki/Bass_number). It says: “The Bass numbers describe the minimal injective resolution of a finitely-generated module M over a Noetherian ring: for each prime ideal p there is a corresponding indecomposable injective module, and the number of times this occurs in the ith term of a minimal resolution of M is the Bass number μi(p,M).”
+
+**Sources:**
+
+- H. Bass, On the ubiquity of Gorenstein rings, Math. Z. 82 (1963)
+
+### Serre quotients localize module categories by hereditary torsion classes
+
+**Remember:** Quotienting Mod(R) by a hereditary torsion class 𝒯 gives an abelian localization with exact projection.
+
+*True by definition.* Rank \#10673. MSC 13D30 (Torsion theory for commutative rings), 13C60. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A hereditary torsion class 𝒯 in Mod(R) is a full subcategory closed under submodules, quotients, extensions, and arbitrary direct sums (equivalently, a localizing Serre subcategory). Its Serre quotient Mod(R)/𝒯 formally inverts maps with kernel and cokernel in 𝒯.
+
+**Problem.** There is a canonical exact localization functor Q: Mod(R) → Mod(R)/𝒯 with kernel 𝒯 and a universal property for all exact functors annihilating 𝒯 (Gabriel's localization).
+
+**How the definition helps.** Declaring all 𝒯-torsion modules to be zero turns morphisms with 𝒯-kernel and 𝒯-cokernel into isomorphisms while preserving abelianness and exactness by construction (our own). Representing the quotient explicitly via Gabriel filters of ideals and rings of quotients carries the concrete ring-theoretic work (our own).
+
+**Wikipedia:** [Quotient of an abelian category](https://en.wikipedia.org/wiki/Quotient_of_an_abelian_category). It says: “There is a canonical exact functor Q:𝒜→𝒜/ℬ whose kernel is ℬ, and 𝒜/ℬ is in a certain sense the most general abelian category with this property.”
+
+**Sources:**
+
+- B. Stenström, Rings of Quotients (1975), Ch. VI
+
+### Fine multigrading turns face-ring Betti numbers into simplicial homology
+
+**Remember:** Grading Stanley–Reisner ring k\[Δ\] by ℕⁿ lets Hochster's formula read Torᵢ(k\[Δ\], k) off reduced simplicial homology.
+
+*Makes the theorem clean to state or prove.* Rank \#11139. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13F55, 05E45. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+
+**Definition.** The face ring k\[Δ\] of a simplicial complex Δ on n vertices is k\[x₁,…,xₙ\] modulo the squarefree monomials of nonfaces. Grade it finely, with xⱼ in its own degree eⱼ, and let β(i,b) be the dimension of Torᵢ(k\[Δ\], k) in degree b (our own).
+
+**Problem.** The fine Betti numbers β(i,b) of a face ring vanish unless b is squarefree, that is, a vertex subset W. Then β(i,W) is the dimension of the reduced homology, in degree \|W\| − i − 1, of Δ restricted to W, the faces inside W (Hochster's formula).
+
+**How the definition helps.** Fine grading splits the Koszul complex that computes Tor into one piece for each degree (our own). In squarefree degree W that piece is the simplicial cochain complex of Δ restricted to W, shifted so that degree i gives reduced cohomology, of the same dimension as homology, in degree \|W\| − i − 1 (our own). In other degrees a repeated variable pairs terms off, so the piece is exact (our own).
+
+**Wikipedia:** [Stanley–Reisner ring](https://en.wikipedia.org/wiki/Stanley%E2%80%93Reisner_ring). It says: “The face ring k\[Δ\] is a multigraded algebra over k all of whose components with respect to the fine grading have dimension at most 1. Consequently, its homology can be studied by combinatorial and geometric methods.”
+
+**Paper or page:** [Betti Cones of Stanley-Reisner Ideals](https://arxiv.org/abs/2401.05962v1). It says: “For any integers 0≤i≤n and d, we have β<sub>i,d</sub>(I\_Δ) = ∑<sub>U∈(V choose d)</sub> dim\_𝕂 H̃<sub>d−i−2</sub>(Δ<sub>U</sub>) where (V choose d) denotes the subsets of V of size d.”
 
 **Sources:** none listed.
 
-### Finite presentation makes flat modules projective and locally free
+### Ranks and minor ideals make exactness of free complexes checkable
 
-**Remember:** An R-module is finitely presented when it is a cokernel of a map of finite free R-modules, and flat when tensoring with it preserves injections.
+**Remember:** Buchsbaum–Eisenbud tests exactness of a finite free complex purely by rank sums and depths of minor ideals.
 
-*Rules out counterexamples.* MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13C11, 13C10. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#11847. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** Let φ be a map of finite free modules over a nonzero commutative ring. Its rank is the largest size of a nonzero minor of its matrix, where the empty minor counts as 1. I(φ) is the ideal generated by the minors of that size (our own).
+
+**Problem.** Let 0 → Fₑ → … → F₀ be a complex of finite free modules over a Noetherian local ring R, with maps φᵢ from Fᵢ. It is exact except at F₀ exactly when, for each i, rank φᵢ + rank φᵢ₊₁ = rank Fᵢ and I(φᵢ) is R or contains a regular sequence of length i (Buchsbaum–Eisenbud).
+
+**How the definition helps.** Rank and I(φ) turn exactness into a depth condition on ideals of minors. The case of one map is McCoy's theorem. It says that φ is injective exactly when its rank is the rank of its source and I(φ) has zero annihilator. The general case localizes at the primes that contain some I(φᵢ), and then uses the depth lemma for exact sequences (our own).
+
+**Paper or page:** [Algebra, Proposition 10.102.9](https://stacks.math.columbia.edu/tag/00N1), [More Algebra, Lemma 15.15.6](https://stacks.math.columbia.edu/tag/00MX). It says: “I(φᵢ) = R, or I(φᵢ) contains a regular sequence of length i.”
+
+**Sources:**
+
+- [D. A. Buchsbaum and D. Eisenbud, What makes a complex exact?, Journal of Algebra 25 (1973), 259–268.](https://doi.org/10.1016/0021-8693(73)90044-6)
+
+### Akizuki–Hopkins–Levitzki makes Artinian rings Noetherian of dimension zero
+
+**Remember:** Nilpotence of the Jacobson radical gives field-module layers, making Artinian iff Noetherian of dim 0.
+
+*Makes the theorem clean to state or prove.* Rank \#2461. MSC 13E10 (Commutative Artinian rings and modules, finite-dimensional algebras), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A commutative ring R is Artinian if ideals satisfy DCC, Noetherian if ideals satisfy ACC, and of Krull dimension zero if every prime ideal of R is maximal.
+
+**Problem.** A commutative ring R is Artinian if and only if R is Noetherian and has Krull dimension zero; in particular, every Artinian ring is automatically Noetherian (Akizuki–Hopkins–Levitzki theorem).
+
+**How the definition helps.** Filtering R by powers of its nilpotent Jacobson radical J leaves successive quotients Jⁱ/Jⁱ⁺¹ that are modules over the finite product of fields R/J, where DCC and ACC both mean finite vector-space dimension (our own). The key asymmetry is that DCC forces J to be nilpotent and primes maximal, whereas ACC alone allows infinite descending chains like ℤ (our own).
+
+**Wikipedia:** [Hopkins–Levitzki theorem](https://en.wikipedia.org/wiki/Hopkins%E2%80%93Levitzki_theorem). It says: “the theorem states that if R is a semiprimary ring and M is an R-module, the three module conditions Noetherian, Artinian and "has a composition series" are equivalent. ... a right Artinian ring is also right Noetherian.”
+
+**Sources:**
+
+- Y. Akizuki, Teilerkettensatz und Vielfachenkettensatz, Proc. Phys.-Math. Soc. Japan 17 (1935)
+
+### Cohen's theorem makes finite generation of prime ideals suffice for Noetherianity
+
+**Remember:** A maximal non-finitely-generated ideal must be prime, so testing only prime ideals certifies a ring is Noetherian.
+
+*Makes the theorem clean to state or prove.* Rank \#4560. MSC 13E05 (Commutative Noetherian rings and modules), 13A15. arXiv math.AC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+
+**Definition.** A commutative ring R is Noetherian if every ideal of R is finitely generated; a prime ideal 𝔭 is proper with ab ∈ 𝔭 forcing a ∈ 𝔭 or b ∈ 𝔭.
+
+**Problem.** A commutative ring is Noetherian if and only if every prime ideal of R is finitely generated (Cohen's theorem).
+
+**How the definition helps.** By Zorn's lemma, if non-finitely-generated ideals exist there is a maximal one I; if ab ∈ I with a, b ∉ I then both I + (a) and (I : a) strictly contain I and are finitely generated, which forces I itself to be finitely generated—so I must be prime (our own). The proof shifts all work to a short colon-ideal splitting lemma (our own).
+
+**Wikipedia:** [Irvin Cohen](https://en.wikipedia.org/wiki/Irvin_Cohen). It says: “In 1950, he proved that a commutative ring whose prime ideals are all finitely generated is a Noetherian ring.”
+
+**Sources:**
+
+- I. S. Cohen, Commutative rings with restricted minimum condition, Duke Math. J. 17 (1950)
+
+### Finite presentation turns flat modules into locally free projectives
+
+**Remember:** A finitely presented flat module is projective and locally free, linking flatness to vector bundles.
+
+*Rules out counterexamples.* Rank \#5583. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13C11, 13C10. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An R-module is finitely presented if it is the cokernel of a map between finite free R-modules, and flat if tensoring with it preserves injections (our own).
 
@@ -2669,11 +2502,11 @@
 - [The Stacks Project Authors, The Stacks Project, Tag 058R (Algebra, Lemma 10.83.1)](https://stacks.math.columbia.edu/tag/058R)
 - [The Stacks Project Authors, The Stacks Project, Tag 00NX (Algebra, Lemma 10.78.2)](https://stacks.math.columbia.edu/tag/00NX)
 
-### Finitely presented modules are exactly those whose maps commute with filtered colimits
+### Finitely presented modules are exactly compact objects for filtered colimits
 
-**Remember:** An R-module is finitely presented when it is the cokernel of a map between two finite free R-modules.
+**Remember:** Finitely many generators and relations let Hom(N, −) commute with every filtered colimit of modules.
 
-*True by definition.* MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 18A30. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5624. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 18A30. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An R-module N is finitely presented if it is the cokernel of a map between two finite free R-modules. So a map out of N is fixed by finitely many generator images that satisfy finitely many relations.
 
@@ -2689,199 +2522,97 @@
 - [The Stacks Project Authors, The Stacks Project, Tag 00QO (Algebra, Lemma 10.127.3)](https://stacks.math.columbia.edu/tag/00QO)
 - [The CRing Project, Various, Proposition 3.3](https://math.uchicago.edu/~amathew/CRing.pdf)
 
-### Being Dedekind is a local property and survives integral closure
+### The Artin–Tate lemma descends finite algebra generation through finite extensions
 
-**Remember:** A Dedekind domain is a Noetherian integrally closed integral domain, containing all fraction roots of monic polynomials over it, where every nonzero prime is maximal.
+**Remember:** Collecting finitely many structure constants in B makes B a Noetherian subalgebra over which C is already finite.
 
-*Makes the theorem clean to state or prove.* MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13B22. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#5663. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13B02. arXiv math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** A Dedekind domain is a Noetherian integral domain in which every nonzero prime ideal is maximal. It must also be integrally closed: every fraction that is a root of a monic polynomial over the ring lies in the ring.
+**Definition.** For commutative algebras A ⊆ B ⊆ C, C is of finite type over A if C = A\[c₁, …, c<sub>m</sub>\] is a finitely generated A-algebra, and C is finite over B if C is a finitely generated B-module.
 
-**Problem.** The integral closure of a Dedekind domain in a finite extension of its fraction field is again a Dedekind domain. Also, a Noetherian domain is Dedekind exactly when all its localizations at maximal ideals are.
+**Problem.** If A is Noetherian, C is a finitely generated A-algebra, and C is a finite B-module for an intermediate ring A ⊆ B ⊆ C, then B is also a finitely generated A-algebra (Artin–Tate lemma).
 
-**How the definition helps.** Both conditions beyond Noetherian hold for a domain exactly when they hold for each localization at a maximal ideal, which gives the second statement (our own). An integral closure is integrally closed, and its nonzero primes are maximal because they lie over nonzero primes of the Dedekind domain (our own). That it is Noetherian is the Krull–Akizuki theorem, which does the real work. Principal ideal domains are not closed under this: ℤ is one, but its integral closure ℤ\[√−5\] in ℚ(√−5) is not (our own).
+**How the definition helps.** Adjoining to A the finitely many coefficients in B needed to express the algebra generators and products of module generators of C yields a Noetherian subalgebra B₀ ⊆ B over which C is finite, forcing its B₀-submodule B to be finitely generated too (our own). This one-paragraph trick yields sleek proofs of Zariski's lemma and Emmy Noether's finite-group invariant theorem (our own).
 
-**Wikipedia:** [Dedekind domain](https://en.wikipedia.org/wiki/Dedekind_domain). It says: “By the 20th century, algebraists and number theorists had come to realize that the condition of being a PID is rather delicate, whereas the condition of being a Dedekind domain is quite robust.”
-
-**Sources:** none listed.
-
-### Defining Prüfer domains by flatness makes tensor products of torsion-free modules torsion-free
-
-**Remember:** A Prüfer domain is an integral domain whose torsion-free modules, where nonzero scalars act injectively, are all flat, preserving injections under tensoring.
-
-*True by definition.* MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
-
-**Definition.** A module over an integral domain is torsion-free if multiplication by each nonzero scalar is injective, and flat if tensoring with it preserves injections. A Prüfer domain is an integral domain over which every torsion-free module is flat (our own).
-
-**Problem.** Over a Prüfer domain, the tensor product of two torsion-free modules is torsion-free.
-
-**How the definition helps.** Multiplication by a nonzero scalar a on M ⊗ N is M tensored with multiplication by a on N (our own). That map is injective because N is torsion-free, and tensoring with the flat module M keeps it injective (our own). The work moves to proving that this definition agrees with the usual one.
-
-**Wikipedia:** [Prüfer domain](https://en.wikipedia.org/wiki/Pr%C3%BCfer_domain). It says: “If M and N are torsion-free R-modules then their tensor product M ⊗ᵣ N is torsion-free.”
-
-**Sources:** none listed.
-
-### Fractional exponents give every branch of an algebraic curve a series
-
-**Remember:** A Puiseux series over a field k is a formal Laurent series in x¹⁄ⁿ for one positive integer n, so bounded-below exponents share denominator n.
-
-*Makes the theorem clean to state or prove.* MSC 13F25 (Formal power series rings), 32S05, 30B10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
-
-**Definition.** A Puiseux series over a field k is a formal Laurent series in x¹⁄ⁿ for one positive integer n. So its exponents are fractions with the common denominator n and are bounded below (our own).
-
-**Problem.** Over an algebraically closed field of characteristic zero, the Puiseux series form an algebraically closed field. Over ℂ, each branch y(x) near x = 0 of a curve P(x,y) = 0, with P a polynomial that involves y, is a convergent Puiseux series (our own).
-
-**How the definition helps.** Fractional exponents are needed already for y² = x, whose roots ±x¹⁄² have no series in integer powers (our own). The Newton–Puiseux theorem shows that in characteristic zero one denominator suffices for each branch, and its analytic form gives convergence over ℂ (our own).
-
-**Wikipedia:** [Puiseux series](https://en.wikipedia.org/wiki/Puiseux_series). It says: “Using modern terminology, Puiseux's theorem asserts that the set of Puiseux series over an algebraically closed field of characteristic 0 is itself an algebraically closed field, called the field of Puiseux series.”
-
-**Sources:** none listed.
-
-### Left-finite support makes Novikov series closed under multiplication
-
-**Remember:** Over a totally ordered abelian group G and commutative ring k, a Novikov series G → k has finite support below every g ∈ G, adding pointwise and multiplying by convolution.
-
-*Rules out counterexamples. Confidence: medium.* MSC 13F25 (Formal power series rings), 12J25, 16W60. arXiv math.AC, math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** Let G be a totally ordered abelian group and k a commutative ring. A Novikov series is a function G → k with left-finite support: below each element of G, only finitely many values are nonzero. Series add pointwise and multiply by convolution, (fg)(z) = ∑<sub>x+y=z</sub> f(x)g(y).
-
-**Problem.** The product of two Novikov series is a Novikov series: each coefficient is a finite sum, and the support of the product is left-finite.
-
-**How the definition helps.** Left-finiteness gives each nonzero support a least element, a for f and b for g (our own). Support elements x, y with x + y ≤ z satisfy x ≤ z − b and y ≤ z − a, so only finitely many pairs occur (our own). So each coefficient is a finite sum and the product is left-finite. Without the condition, the all-ones functions on ℤ give an infinite sum at zero (our own).
-
-**nLab:** [Novikov field](https://ncatlab.org/nlab/show/Novikov+field). It says: “Left-finiteness of the support of f and g implies that the above sum is finite.”
-
-**Sources:** none listed.
-
-### Allowing any ordered value group gives every valuation ring a valuation
-
-**Remember:** A valuation on K maps K× homomorphically to a totally ordered abelian group with v(x+y) ≥ min(v(x), v(y)), v(0) = ∞; a valuation ring is a subring with x or x⁻¹ for all x ∈ K×.
-
-*True by definition.* MSC 13F30 (Valuation rings), 12J20. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A valuation on a field K is a homomorphism v from the multiplicative group K× to any totally ordered abelian group. It must satisfy v(x+y) ≥ min(v(x),v(y)), with v(0) = ∞ (our own). A valuation ring D of K is a subring that contains x or x⁻¹ for every x ∈ K×.
-
-**Problem.** Every valuation ring D of K comes from a valuation on K, with D the set of elements of value at least 0.
-
-**How the definition helps.** Take the group K×/D×, with \[x\] ≥ \[y\] when x/y ∈ D; the inverse test makes this a total order (our own). The projection is a valuation whose elements of value at least 0 form D, after adding zero (our own). The sum rule holds because x/y ∈ D gives (x+y)/y = x/y + 1 ∈ D (our own).
-
-**Wikipedia:** [Valuation ring](https://en.wikipedia.org/wiki/Valuation_ring). It says: “take Γ to be the quotient K×/D× of the unit group of K by the unit group of D, and take ν to be the natural projection.”
+**Wikipedia:** [Artin–Tate lemma](https://en.wikipedia.org/wiki/Artin%E2%80%93Tate_lemma). It says: “Let A be a commutative Noetherian ring and B⊂C commutative algebras over A. If C is of finite type over A and if C is finite over B, then B is of finite type over A.”
 
 **Sources:**
 
-- [Wolfgang Krull, Allgemeine Bewertungstheorie, Journal für die reine und angewandte Mathematik 167 (1932)](https://doi.org/10.1515/crll.1932.167.160)
+- E. Artin &amp; J. Tate, A note on finite ring extensions, J. Math. Soc. Japan 3 (1951)
 
-### Discrete valuation rings need Noetherianity
+### Eakin–Nagata descends the Noetherian property along finite extensions
 
-**Remember:** A discrete valuation ring is a Noetherian local domain whose unique maximal ideal is generated by a single nonzero element.
+**Remember:** When B is a Noetherian ring finite as an A-module, descending chain tests force the subring A to be Noetherian too.
 
-*Rules out counterexamples.* MSC 13F30 (Valuation rings). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#8753. MSC 13E05 (Commutative Noetherian rings and modules), 13B02. arXiv math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
-**Definition.** A discrete valuation ring is a Noetherian local domain, one with a single maximal ideal and only finitely generated ideals, whose maximal ideal is generated by one nonzero element.
+**Definition.** A ring extension A ⊆ B is finite if B is finitely generated as an A-module.
 
-**Problem.** In a discrete valuation ring, each nonzero element is a unit times a power of a generator of the maximal ideal. This can fail in a local domain that is not Noetherian, even when its maximal ideal has one generator.
+**Problem.** If A ⊆ B is a finite extension of commutative rings and B is Noetherian, then A is also Noetherian (Eakin–Nagata theorem).
 
-**How the definition helps.** By Krull's intersection theorem, the powers of the maximal ideal of a Noetherian local domain intersect in zero. So each nonzero element has a largest power of the generator dividing it, and the remaining factor is a unit (our own). Without Noetherianity, value k((u))((t)) first by the t-exponent and then by the u-exponent of the leading coefficient (our own). Its valuation ring has maximal ideal (u), yet every power of u divides t (our own).
+**How the definition helps.** Using the injective-module or Noetherian-induction characterization of Noetherianity reduces the ring-descent question to a finite A-module B that is already Noetherian over itself (our own). Without module-finiteness the descent fails badly, as non-Noetherian subrings of polynomial rings show (our own).
 
-**nLab:** [valuation ring](https://ncatlab.org/nlab/show/valuation+ring). It says: “When the value group is isomorphic to ℤ, the ring O is called a discrete valuation ring.”
-
-**Paper or page:** [Algebra, Lemma 10.119.7.](https://stacks.math.columbia.edu/tag/00PD). It says: “The ring A is a Noetherian local domain with maximal ideal 𝔪 generated by a single nonzero element.”
-
-**Sources:** none listed.
-
-### The divisibility test makes quotients of valuation rings by primes valuation rings
-
-**Remember:** A valuation ring is a domain where of any two elements one divides the other, equivalently holding x or 1/x for every nonzero fraction x.
-
-*True by definition.* MSC 13F30 (Valuation rings), 12J20. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A valuation ring is a domain in which, of any two elements, one divides the other. Equivalently, x or 1/x lies in the ring for each nonzero fraction x.
-
-**Problem.** The quotient of a valuation ring by a prime ideal is a valuation ring.
-
-**How the definition helps.** The divisibility test is about pairs of elements, so it passes to any quotient that is a domain: lift two elements of A/𝔭, find that one divides the other in A, and reduce (our own). The quotient is a domain because 𝔭 is prime. With the value-based definition, one would first have to build a valuation for the quotient (our own).
-
-**Paper or page:** [Lemma 10.50.9.](https://stacks.math.columbia.edu/tag/088Y). It says: “For any prime ideal 𝔭 ⊂ A the quotient A/𝔭 is a valuation ring.”
-
-**Sources:** none listed.
-
-### The inverse test makes valuation ring ideals linearly ordered
-
-**Remember:** A valuation ring A of a field K is a subring containing x or x⁻¹ for every nonzero x ∈ K, so of any two nonzero elements of A one divides the other.
-
-*True by definition.* MSC 13F30 (Valuation rings), 13A18. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A valuation ring A of a field K is a subring containing x or x⁻¹ for every nonzero x in K. So of any two nonzero elements of A, one divides the other.
-
-**Problem.** In a valuation ring, any two ideals are comparable: one contains the other.
-
-**How the definition helps.** If a ∈ I is not in J and b ∈ J is nonzero, then a/b ∉ A, since otherwise a = (a/b)b ∈ J (our own). So the inverse test gives b/a ∈ A, hence b ∈ I and J ⊆ I (our own).
-
-**Wikipedia:** [Valuation ring](https://en.wikipedia.org/wiki/Valuation_ring). It says: “Another way to characterize the valuation rings of a field F is that valuation rings D of F have F as their field of fractions, and their ideals are totally ordered by inclusion”
-
-**Paper or page:** [More Algebra, Lemma 15.125.2](https://stacks.math.columbia.edu/tag/0ASN), [Algebra, Lemma 10.50.4](https://stacks.math.columbia.edu/tag/00IB), [Algebra, Lemma 10.50.5](https://stacks.math.columbia.edu/tag/052K). It says: “Let A be a valuation ring with maximal ideal 𝔪 and fraction field K. Let x ∈ K. Then either x ∈ A or x⁻¹ ∈ A or both.”
+**Wikipedia:** [Eakin–Nagata theorem](https://en.wikipedia.org/wiki/Eakin%E2%80%93Nagata_theorem). It says: “the Eakin–Nagata theorem states: given commutative rings A⊂B such that B is finitely generated as a module over A, if B is a Noetherian ring, then A is a Noetherian ring.”
 
 **Sources:**
 
-- [The Stacks Project, Lemma 10.50.4, Tag 00IB](https://stacks.math.columbia.edu/tag/00IB)
-- [The Stacks Project, Lemma 10.50.5, Tag 052K](https://stacks.math.columbia.edu/tag/052K)
-- [The Stacks Project, Lemma 15.125.2, Tag 0ASN](https://stacks.math.columbia.edu/tag/0ASN)
+- M. Nagata, A type of subrings of a Noetherian ring, J. Math. Kyoto Univ. 8 (1968)
 
-### The x-or-1/x test makes composite valuation rings valuation rings
+### Forster–Swan bounds global module generators from local generator counts
 
-**Remember:** A valuation ring is a subring holding x or x⁻¹ for nonzero x; its composite with a residue-field valuation ring keeps elements reducing into it.
+**Remember:** Maximizing local generator count μ(M\_𝔭) + dim(R/𝔭) over Supp(M) upper-bounds the global generators μ(M).
 
-*True by definition.* MSC 13F30 (Valuation rings), 12J20. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#8787. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13C15, 19A15. arXiv math.AC, math.KT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A valuation ring of a field is a subring that contains x or x⁻¹ for every nonzero element x of the field. Let A′ be a valuation ring with residue field K, its quotient by its maximal ideal, and let A be a valuation ring of K. Their composite C is the set of elements of A′ whose residue lies in A.
+**Definition.** For a finitely generated module M over a commutative Noetherian ring R, μ<sub>R</sub>(M) denotes the minimum number of generators of M, and μ(M\_𝔭) = dim<sub>κ(𝔭)</sub>(M\_𝔭/𝔭M\_𝔭) by Nakayama's lemma.
 
-**Problem.** The composite C is a valuation ring of the fraction field of A′.
+**Problem.** For any finitely generated module M over a commutative Noetherian ring R, μ<sub>R</sub>(M) ≤ max<sub>𝔭 ∈ Supp(M)</sub> (μ(M\_𝔭) + dim(R/𝔭)) (Forster–Swan theorem).
 
-**How the definition helps.** For nonzero x in the fraction field of A′, the test puts x or x⁻¹ in A′ (our own). If that element lies in the maximal ideal, its residue is 0 ∈ A, so it lies in C (our own). Otherwise x and x⁻¹ are both units of A′ with inverse nonzero residues, A contains one of them, and C contains its lift (our own).
+**How the definition helps.** Adding dim(R/𝔭) at each prime budgets exactly one extra global generator per Krull dimension to avoid bad prime loci via prime avoidance, turning local Nakayama counts into a sharp global bound (our own). In particular, every projective module of rank r over a d-dimensional ring needs at most r + d generators (our own).
 
-**Paper or page:** [Lemma 10.50.10.](https://stacks.math.columbia.edu/tag/088Z). It says: “Let A′ be a valuation ring with residue field K. Let A be a valuation ring with fraction field K.”
+**Wikipedia:** [Forster–Swan theorem](https://en.wikipedia.org/wiki/Forster%E2%80%93Swan_theorem). It says: “The Forster–Swan theorem is a result from commutative algebra that states an upper bound for the minimal number of generators of a finitely generated module M over a commutative Noetherian ring.”
 
-**Sources:** none listed.
+**Sources:**
 
-### The x-or-1/x test survives directed limits of valuation rings
+- R. G. Swan, The number of generators of a module, Math. Z. 102 (1967)
 
-**Remember:** A valuation ring is a domain in which, of any two elements, one divides the other.
+### Coherent rings give finitely presented modules finite free resolutions
 
-*True by definition.* MSC 13F30 (Valuation rings), 12J20. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+**Remember:** A ring is coherent when every finitely generated ideal is finitely presented, keeping relation kernels finite.
 
-**Definition.** A valuation ring is a domain in which, for any two elements, one divides the other.
+*True by definition. Confidence: medium.* Rank \#12178. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13D02. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
-**Problem.** The direct limit of a directed system of valuation rings, where any two stages map into a common later stage, is a valuation ring.
+**Definition.** A commutative ring is coherent if every map between finitely presented modules, cokernels of maps between finite free modules, has a finitely presented kernel (our own).
 
-**How the definition helps.** The divisibility test involves only two elements, and any two elements of the limit come from one stage, where one divides the other (our own). The limit is a domain, since a product that is zero in the limit is zero at some stage (our own). With the valuation definition, one would first have to build a value group for the limit (our own).
+**Problem.** Over a coherent ring, every finitely presented module has a free resolution with finite rank in each degree.
 
-**Paper or page:** [Lemma 10.50.6.](https://stacks.math.columbia.edu/tag/0AS4). It says: “Let I be a directed set. Let (Aᵢ, φᵢⱼ) be a system of valuation rings over I.”
+**How the definition helps.** Each kernel in the resolution is again finitely presented, so each step needs only a finite free module. Map a finite free module onto the module, then repeat with the finitely presented kernel (our own). The work moves to showing that this agrees with the usual definition by finitely generated ideals (our own).
 
-**Sources:** none listed.
-
-### Valuation rings restrict to subfields
-
-**Remember:** A valuation ring of a field is a subring containing x or x⁻¹ for every nonzero element x.
-
-*True by definition.* MSC 13F30 (Valuation rings). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A valuation ring of a field L is a subring containing x or x⁻¹ for each nonzero x in L.
-
-**Problem.** Let B be a valuation ring with fraction field L. For any subfield K of L, B ∩ K is a valuation ring with fraction field K.
-
-**How the definition helps.** If x lies in K, so does x⁻¹, so the test for B ∩ K inside K is the test for B (our own). It also writes each nonzero x ∈ K as x/1 or 1/x⁻¹ with terms in B ∩ K, so K is the fraction field (our own).
-
-**nLab:** [valuation ring](https://ncatlab.org/nlab/show/valuation+ring). It says: “for every nonzero element x in its field of fractions K, either x ∈ O or x⁻¹ ∈ O;”
-
-**Paper or page:** [Algebra, Lemma 10.50.7.](https://stacks.math.columbia.edu/tag/052L). It says: “Let L/K be an extension of fields. If B ⊂ L is a valuation ring, then A = K ∩ B is a valuation ring.”
+**nLab:** [coherent ring](https://ncatlab.org/nlab/show/coherent+ring). It says: “A ring is left coherent iff every finitely presented left module has a resolution by finitely presented projective left modules.”
 
 **Sources:** none listed.
 
-### Valuation rings, holding x or 1/x, capture integral closure
+### Discrete valuations make every nonzero ideal of a DVR a uniformizer power
 
-**Remember:** A valuation ring of a field is a subring holding x or 1/x for every nonzero element x.
+**Remember:** A ℤ-valued valuation v makes R = {v ≥ 0} a local PID whose every nonzero ideal is (πⁿ) for v(π) = 1.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13F30 (Valuation rings), 13B22. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition. Confidence: medium.* Rank \#2485. MSC 13F30 (Valuation rings), 12J10. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+
+**Definition.** A discrete valuation on a field is a map v from the nonzero elements onto ℤ. It satisfies v(xy) = v(x) + v(y) and v(x + y) ≥ min(v(x), v(y)). Its discrete valuation ring is 0 together with the elements x with v(x) ≥ 0.
+
+**Problem.** In a discrete valuation ring, every nonzero ideal is generated by a power of a uniformizer, an element of value one.
+
+**How the definition helps.** A nonzero x divides y in the ring exactly when v(y) ≥ v(x), because then y/x has value at least 0 (our own). A nonzero ideal contains an element a of least value n, since its values are nonnegative integers (our own). For a uniformizer t, a and tⁿ divide each other, and a divides every member, so the ideal is (tⁿ) (our own).
+
+**Paper or page:** [Proposition 4.13.](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “is of the form (tⁿ) for some unique n ≥ 0.”
+
+**Sources:** none listed.
+
+### Valuation rings linearly order ideals and intersect to integral closure
+
+**Remember:** A subring holding x or x⁻¹ for every nonzero x ∈ K has linearly ordered ideals and captures integral closure.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3733. MSC 13F30 (Valuation rings), 13B22. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A valuation ring of a field K is a subring D such that, for every nonzero x in K, x or 1/x lies in D.
 
@@ -2895,46 +2626,154 @@
 
 - [W. Krull, Beiträge zur Arithmetik kommutativer Integritätsbereiche VI, Mathematische Zeitschrift 45 (1939) 1–19](https://doi.org/10.1007/BF01580269)
 
-### Value bounds classify valuation ideals
+### Krull–Akizuki keeps one-dimensional reduced Noetherian overrings Noetherian
 
-**Remember:** A valuation on a field K is a homomorphism from K× to a totally ordered abelian group with v(x+y) ≥ min(v(x),v(y)); its ring holds 0 and v(x) ≥ 0.
+**Remember:** In dim 1, finite colength of nonzero ideals keeps every overring in a finite field extension Noetherian.
 
-*True by definition.* MSC 13F30 (Valuation rings). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#4593. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13B22, 13E05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** A valuation v on a field K is a homomorphism from the multiplicative group K× to a totally ordered abelian group, with v(x+y) ≥ min(v(x),v(y)). The valuation ring of v consists of zero and every element of nonnegative value (our own).
+**Definition.** An overring B of a one-dimensional reduced Noetherian ring A inside a finite extension L of its total ring of fractions is any intermediate subring A ⊆ B ⊆ L.
 
-**Problem.** The ideals of the valuation ring of v correspond one to one to the upward closed sets of nonnegative values of v. The empty set gives the zero ideal.
+**Problem.** For a one-dimensional reduced Noetherian ring A and finite extension L of its total ring of fractions, every reduced intermediate ring A ⊆ B ⊆ L is Noetherian of dimension ≤ 1, with B/I finite over A for every nonzero ideal I (Krull–Akizuki theorem). In particular, the integral closure of a Dedekind domain in any finite extension is Dedekind.
 
-**How the definition helps.** An ideal containing x contains every y with v(y) ≥ v(x), because then y/x has nonnegative value and x divides y (our own). So the ideal is the set of elements with values in an upward closed set, together with zero. Conversely, such a set of elements is closed under addition by v(x+y) ≥ min(v(x),v(y)) and under multiplication by ring elements (our own).
+**How the definition helps.** Because dim(A) = 1 forces A/aA to have finite length, bounding lengths of B/aB uniformly proves every nonzero ideal of B has finite colength and hence is finitely generated over A—even when B itself is not a finite A-module (our own). Higher dimensions lose this property, where Mori–Nagata replaces Noetherianity with Krull domains (our own).
 
-**Paper or page:** [Algebra, Lemma 10.50.17.](https://stacks.math.columbia.edu/tag/00IH). It says: “Ideals in A correspond 1 - 1 with ideals of Γ. This bijection is inclusion preserving, and maps prime ideals to prime ideals.”
-
-**Sources:** none listed.
-
-### A strict p-ring is determined by its residue ring, and its elements are series of Teichmüller representatives
-
-**Remember:** A strict p-ring is a commutative ring A equal to the inverse limit of A/pⁿA with p a nonzerodivisor and x ↦ xᵖ bijective on A/pA; \[x\] limits pⁿ-th powers of pⁿ-th-root lifts of x.
-
-*True by definition. Confidence: medium.* MSC 13F35 (Witt vectors and related rings), 11S15, 13J10. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
-
-**Definition.** Fix a prime p. A ring of characteristic p is perfect if x ↦ xᵖ is a bijection. A strict p-ring is a commutative ring A in which p is not a zero divisor, which is the inverse limit of the rings A/pⁿA, and whose residue ring A/pA is perfect; ℤₚ is the first example. The Teichmüller representative \[x\] of x in A/pA is the limit of aₙ<sup>pⁿ</sup>, where aₙ in A reduces to the pⁿth root of x.
-
-**Problem.** Let A be a strict p-ring with residue ring R. Each element of A is in exactly one way a sum ∑ \[xₖ\]pᵏ over k ≥ 0 with xₖ in R. If A′ is a strict p-ring with residue ring R′, each ring homomorphism R → R′ is the reduction of exactly one ring homomorphism A → A′. So R fixes A up to unique isomorphism: A is the ring W(R) of Witt vectors. For q = pᶠ, W(𝔽<sub>q</sub>) is ℤₚ with a root of unity of order q − 1 adjoined.
-
-**How the definition helps.** The definition serves one lemma: if a ≡ b modulo pᵏ with k ≥ 1, then aᵖ ≡ bᵖ modulo pᵏ⁺¹. So \[x\] exists, does not depend on the aₙ, and \[xy\] = \[x\]\[y\] (our own account). For the series, x₀ is the residue of a, and a − \[x₀\] = pa′ for one a′ only, since p is not a zero divisor; repeat with a′. A lift of φ: R → R′ sends \[x\] to \[φ(x)\], so the series fixes it. The work is the existence of W(R) and of the lift, through Witt's polynomials for the digits of a sum. Perfectness matters: ℤₚ\[√p\] is complete with residue field 𝔽ₚ but is not ℤₚ, and modulo p it is 𝔽ₚ\[t\]/(t²), which is not perfect (our own example).
-
-**Wikipedia:** [Witt vector](https://en.wikipedia.org/wiki/Witt_vector). It says: “This operation identifies the set of integers in ℤₚ(η) with infinite sequences of elements of ω(𝔽<sub>q</sub><sup>×</sup>) ∪ {0}.”
+**Wikipedia:** [Krull–Akizuki theorem](https://en.wikipedia.org/wiki/Krull%E2%80%93Akizuki_theorem). It says: “Let A be a one-dimensional reduced noetherian ring, K its total ring of fractions. Suppose L is a finite extension of K. If A⊂B⊂L and B is reduced, then B is a noetherian ring of dimension at most one. ... One important consequence of the theorem is that the integral closure of a Dedekind domain A in a finite extension of the field of fractions of A is again a Dedekind domain.”
 
 **Sources:**
 
-- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
-- [E. Witt, Zyklische Körper und Algebren der Charakteristik p vom Grad pⁿ. Struktur diskret bewerteter perfekter Körper mit vollkommenem Restklassenkörper der Charakteristik p, Journal für die reine und angewandte Mathematik 176 (1937) 126–140](https://doi.org/10.1515/crll.1937.176.126)
+- H. Matsumura, Commutative Ring Theory (1986), Theorem 11.7
 
-### Defining δ-rings by a p-derivation makes Frobenius lifts ring maps
+### Arbitrary ordered value groups give every valuation ring a valuation
 
-**Remember:** For a prime p, a δ-ring is a commutative ring with a map δ satisfying δ(0)=δ(1)=0, δ(x+y)=δ(x)+δ(y)+(xᵖ+yᵖ−(x+y)ᵖ)/p, and δ(xy)=xᵖδ(y)+yᵖδ(x)+pδ(x)δ(y).
+**Remember:** Ordering K×/R× by divisibility in R builds a totally ordered value group whose nonnegative part is R.
 
-*True by definition.* MSC 13F35 (Witt vectors and related rings), 14F30. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#7134. MSC 13F30 (Valuation rings), 12J20. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** A valuation on a field K is a homomorphism v from the multiplicative group K× to any totally ordered abelian group. It must satisfy v(x+y) ≥ min(v(x),v(y)), with v(0) = ∞ (our own). A valuation ring D of K is a subring that contains x or x⁻¹ for every x ∈ K×.
+
+**Problem.** Every valuation ring D of K comes from a valuation on K, with D the set of elements of value at least 0.
+
+**How the definition helps.** Take the group K×/D×, with \[x\] ≥ \[y\] when x/y ∈ D; the inverse test makes this a total order (our own). The projection is a valuation whose elements of value at least 0 form D, after adding zero (our own). The sum rule holds because x/y ∈ D gives (x+y)/y = x/y + 1 ∈ D (our own).
+
+**Wikipedia:** [Valuation ring](https://en.wikipedia.org/wiki/Valuation_ring). It says: “take Γ to be the quotient K×/D× of the unit group of K by the unit group of D, and take ν to be the natural projection.”
+
+**Sources:**
+
+- [Wolfgang Krull, Allgemeine Bewertungstheorie, Journal für die reine und angewandte Mathematik 167 (1932)](https://doi.org/10.1515/crll.1932.167.160)
+
+### Toric ideals of monomial differences link affine semigroups to toric geometry
+
+**Remember:** Kernels of monomial maps are generated by binomials x<sup>u</sup> − x<sup>v</sup> encoding lattice relations of toric rings.
+
+*True by definition.* Rank \#7174. MSC 13F65 (Commutative rings defined by binomial ideals, toric rings, etc.), 14M25. arXiv math.AC, math.AG, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** A toric ideal I<sub>A</sub> ⊆ k\[x₁, …, xₙ\] is the kernel of a k-algebra map k\[x₁, …, xₙ\] → k\[t₁<sup>±1</sup>, …, t<sub>d</sub><sup>±1</sup>\] sending each x<sub>i</sub> to a Laurent monomial t<sup>a<sub>i</sub></sup>; it is a prime ideal generated by differences of two monomials x<sup>u</sup> − x<sup>v</sup>.
+
+**Problem.** Every toric ideal is prime and generated by pure binomials x<sup>u</sup> − x<sup>v</sup> with Au = Av, its quotient is the affine semigroup ring k\[ℕA\], and if ℕA is saturated (normal) then k\[ℕA\] is Cohen–Macaulay (Hochster's theorem).
+
+**How the definition helps.** Because the torus grading splits any polynomial in the kernel into homogeneous pieces of equal lattice weight Au = Av, differences of two monomials generate I<sub>A</sub> immediately, turning toric geometry into integer-lattice linear algebra (our own). Proving Cohen–Macaulayness of normal affine semigroup rings shifts the work to Hochster's shellable-cone homology argument (our own).
+
+**Wikipedia:** [Toric ideal](https://en.wikipedia.org/wiki/Toric_ideal). It says: “In algebra, a toric ideal is an ideal generated by differences of two monomials. An affine or projective algebraic variety defined by a toric prime ideal or a homogeneous toric ideal is an affine or projective toric variety.”
+
+**Sources:**
+
+- B. Sturmfels, Gröbner Bases and Convex Polytopes (1996), Ch. 4
+
+### Zariski–Samuel splits commutative principal ideal rings into PIDs and local factors
+
+**Remember:** Allowing zero divisors in a principal ideal ring produces a finite product of PIDs and special local Artinian PIRs.
+
+*Makes the theorem clean to state or prove.* Rank \#8019. MSC 13F10 (Principal ideal rings), 13E10. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A commutative principal ideal ring (PIR) is a ring in which every ideal is generated by one element. A special principal ring is a local Artinian PIR, whose only ideals are powers of its maximal ideal (π).
+
+**Problem.** Every commutative principal ideal ring decomposes as a finite direct product of principal ideal domains and special principal rings (Zariski–Samuel theorem); equivalently, every factor is a quotient of a PID (Hungerford).
+
+**How the definition helps.** Prime ideals in a PIR are either minimal and zero-dimensional (giving local Artinian powers (π)<sup>k</sup>) or height-one domains (giving PIDs), and comaximality splits the ring via the Chinese remainder theorem (our own). This reduces module theory and ideal arithmetic over arbitrary PIRs directly to PIDs and truncated DVRs R/(π<sup>k</sup>) (our own).
+
+**Wikipedia:** [Principal ideal ring](https://en.wikipedia.org/wiki/Principal_ideal_ring). It says: “Zariski–Samuel theorem: Let R be a principal ring. Then R can be written as a direct product ∏i=1nRi, where each Ri is either a principal ideal domain or a special principal ring.”
+
+**Sources:**
+
+- O. Zariski &amp; P. Samuel, Commutative Algebra, Vol. I (1958), Ch. IV.15
+
+### Bézout domains make every finitely generated ideal principal without ACC
+
+**Remember:** Making every two-generator ideal (a, b) principal preserves Bézout's identity and gcds without ACC.
+
+*True by definition.* Rank \#8057. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13F10, 13G05. arXiv math.AC, math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A Bézout domain is an integral domain in which every finitely generated ideal is principal (equivalently, the sum of any two principal ideals is principal).
+
+**Problem.** Every Bézout domain is both a Prüfer domain and a GCD domain; a Bézout domain is a PID if and only if it is Noetherian (or a UFD), and examples include all entire holomorphic functions on ℂ and the ring of all algebraic integers.
+
+**How the definition helps.** Dropping the Noetherian axiom while keeping (a, b) = (d) preserves linear gcd combinations d = ax + by and makes every finitely generated torsion-free module free (our own). Proving that concrete analytic or number-theoretic rings like entire functions are Bézout requires Weierstrass factorization or Mittag-Leffler interpolation (our own).
+
+**Wikipedia:** [Bézout domain](https://en.wikipedia.org/wiki/B%C3%A9zout_domain). It says: “a Bézout domain is an integral domain in which the sum of two principal ideals is also a principal ideal. This means that Bézout's identity holds for every pair of elements, and that every finitely generated ideal is principal.”
+
+**Sources:**
+
+- I. Kaplansky, Commutative Rings (1970), Ch. 1–2
+
+### Ghost coordinates linearize Witt vector arithmetic over rational algebras
+
+**Remember:** Mapping sequences to ghost components wₙ = ∑<sub>d\|n</sub> d·a<sub>d</sub><sup>n/d</sup> turns Witt ring operations into entrywise arithmetic.
+
+*True by definition.* Rank \#8828. MSC 13F35 (Witt vectors and related rings). arXiv math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+
+**Definition.** The big Witt vectors of a commutative ℚ-algebra A are the sequences (a₁,a₂,…) in A. The ghost components of a sequence are wₙ = ∑<sub>d∣n</sub> d·a<sub>d</sub><sup>(n/d)</sup>. Sequences add and multiply so that their ghost components add and multiply entrywise (our own).
+
+**Problem.** The big Witt vectors of a commutative ℚ-algebra form a commutative ring.
+
+**How the definition helps.** Over ℚ the ghost map is a bijection onto all sequences, since one solves for each aₙ in turn by dividing by n (our own). So the Witt operations are the entrywise operations moved along a bijection, and the ring axioms hold. For general rings, the work moves to the integer polynomials and the identities between them (our own).
+
+**nLab:** [ring of Witt vectors](https://ncatlab.org/nlab/show/ring+of+Witt+vectors). It says: “the addition and multiplication is taken to component-wise addition and multiplication, so since this is the standard ring structure we know W(A) is a ring.”
+
+**Sources:** none listed.
+
+### Perfect p-complete δ-rings are equivalent to Witt vectors of perfect rings
+
+**Remember:** Invertible Frobenius lift plus p-completeness makes A ↦ A/p inverse to the Witt vector functor W.
+
+*Rules out counterexamples.* Rank \#8856. MSC 13F35 (Witt vectors and related rings), 13A35. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** Fix a prime p. A δ-ring is a commutative ring A with a map δ, under rules that make φ(x) = xᵖ + pδ(x) a ring endomorphism. It is perfect if this Frobenius lift φ is bijective, and p-adically complete if the canonical map A → limₙ A/pⁿA is bijective.
+
+**Problem.** The Witt vector functor W is an equivalence from perfect rings of characteristic p, where x ↦ xᵖ is bijective, to perfect p-adically complete δ-rings. Its inverse is A ↦ A/p.
+
+**How the definition helps.** Perfectness kills p-torsion, because φ kills p-torsion and is injective, and it makes Frobenius on A/p bijective (our own). A p-torsion-free, p-complete ring with perfect A/p is identified with W(A/p) by the strict p-ring theorem, compatibly with φ and hence δ (our own). Completeness is needed, since ℤ with φ = id is perfect but W(𝔽ₚ) = ℤₚ (our own).
+
+**Wikipedia:** [Witt vector](https://en.wikipedia.org/wiki/Witt_vector). It says: “Its image then consists of those δ-rings that are perfect (in the sense that the associated map φ is an isomorphism) and whose underlying ring is p-adically complete.”
+
+**Sources:**
+
+- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022) 1135–1275](https://doi.org/10.4007/annals.2022.196.3.5)
+
+### Krull domains extend unique prime factorization to higher dimensions
+
+**Remember:** Intersecting height-one DVRs of finite character uniquely records every nonzero element's prime divisors up to units.
+
+*Makes the theorem clean to state or prove.* Rank \#9433. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13A05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** An integral domain A is a Krull domain if A\_𝔭 is a discrete valuation ring for every height-one prime 𝔭, A equals the intersection of all such A\_𝔭 in its fraction field, and every nonzero element lies in only finitely many height-one primes.
+
+**Problem.** In any Krull domain, every nonzero element is determined up to units by its height-one valuations, yielding unique factorization of divisorial ideals and generalizing both UFDs and Noetherian normal domains.
+
+**How the definition helps.** The finite-character condition embeds K×/A× into the free abelian group on height-one primes via x ↦ (v\_𝔭(x)) (our own). Because A = ⋂ A\_𝔭, an element is a unit iff all height-one valuations vanish, so height-one valuations determine elements up to units and classify divisorial ideals (our own).
+
+**Wikipedia:** [Krull ring](https://en.wikipedia.org/wiki/Krull_ring). It says: “An element x ∈ A is uniquely determined, up to a unit of A, by the values v\_𝔭(x), 𝔭 ∈ P.”
+
+**Sources:**
+
+- W. Krull, Allgemeine Bewertungstheorie (1931)
+- R. M. Fossum, The Divisor Class Group of a Krull Domain (1973)
+
+### A δ-ring structure records a p-derivation lifting Frobenius to a ring map
+
+**Remember:** Axiomatizing δ(x) = (φ(x) − xᵖ)/p makes φ(x) = xᵖ + pδ(x) a canonical Frobenius lift even with p-torsion.
+
+*True by definition.* Rank \#9470. MSC 13F35 (Witt vectors and related rings), 14F30. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Fix a prime p. A δ-ring is a commutative ring A with a map δ: A → A such that δ(0)=δ(1)=0, δ(x+y)=δ(x)+δ(y)+(xᵖ+yᵖ−(x+y)ᵖ)/p and δ(xy)=xᵖδ(y)+yᵖδ(x)+pδ(x)δ(y) (our own). The quotient by p is taken in ℤ\[x,y\], where p divides xᵖ+yᵖ−(x+y)ᵖ (our own).
 
@@ -2950,82 +2789,99 @@
 
 - [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022) 1135–1275](https://doi.org/10.4007/annals.2022.196.3.5)
 
-### Ghost coordinates make big Witt vectors over rational algebras a ring
+### Flat torsion-free modules define Prüfer domains cleanly
 
-**Remember:** Big Witt vectors of a commutative ℚ-algebra A are sequences (a₁,a₂,…) whose ghost components wₙ = ∑<sub>d∣n</sub> d·a<sub>d</sub><sup>(n/d)</sup> add and multiply entrywise.
+**Remember:** Defining Prüfer domains by flatness of torsion-free modules makes their tensor products stay torsion-free.
 
-*True by definition.* MSC 13F35 (Witt vectors and related rings). arXiv math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9506. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
-**Definition.** The big Witt vectors of a commutative ℚ-algebra A are the sequences (a₁,a₂,…) in A. The ghost components of a sequence are wₙ = ∑<sub>d∣n</sub> d·a<sub>d</sub><sup>(n/d)</sup>. Sequences add and multiply so that their ghost components add and multiply entrywise (our own).
+**Definition.** A module over an integral domain is torsion-free if multiplication by each nonzero scalar is injective, and flat if tensoring with it preserves injections. A Prüfer domain is an integral domain over which every torsion-free module is flat (our own).
 
-**Problem.** The big Witt vectors of a commutative ℚ-algebra form a commutative ring.
+**Problem.** Over a Prüfer domain, the tensor product of two torsion-free modules is torsion-free.
 
-**How the definition helps.** Over ℚ the ghost map is a bijection onto all sequences, since one solves for each aₙ in turn by dividing by n (our own). So the Witt operations are the entrywise operations moved along a bijection, and the ring axioms hold. For general rings, the work moves to the integer polynomials and the identities between them (our own).
+**How the definition helps.** Multiplication by a nonzero scalar a on M ⊗ N is M tensored with multiplication by a on N (our own). That map is injective because N is torsion-free, and tensoring with the flat module M keeps it injective (our own). The work moves to proving that this definition agrees with the usual one.
 
-**nLab:** [ring of Witt vectors](https://ncatlab.org/nlab/show/ring+of+Witt+vectors). It says: “the addition and multiplication is taken to component-wise addition and multiplication, so since this is the standard ring structure we know W(A) is a ring.”
-
-**Sources:** none listed.
-
-### Limits and colimits of δ-rings are computed on the underlying rings
-
-**Remember:** For a prime p, a δ-ring is a ring A with a ring map A → W₂(A) into length-two Witt vectors whose first component is the identity.
-
-*True by definition.* MSC 13F35 (Witt vectors and related rings), 18A30. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
-
-**Definition.** For a prime p, the ring W₂(A) of length-two Witt vectors of a ring A consists of pairs (a₀,a₁), with Witt operations that we omit. A δ-structure on A is a ring map s: A → W₂(A) whose first component is the identity (our own). A δ-ring is a ring with a δ-structure.
-
-**Problem.** The forgetful functor from δ-rings to commutative rings creates all limits and all colimits. For example, a product or a tensor product of δ-rings is a δ-ring in a unique compatible way.
-
-**How the definition helps.** W₂ commutes with limits, so the sections of the stages combine into a unique section of the limit (our own). For a colimit A, the maps Aᵢ → W₂(Aᵢ) → W₂(A) are compatible and induce a unique section of A (our own). The first-component condition and the universal property follow from uniqueness for the underlying rings (our own).
-
-**Wikipedia:** [Witt vector](https://en.wikipedia.org/wiki/Witt_vector). It says: “The functor U creates limits and colimits”
-
-**Paper or page:** [Derived δ-Rings and Relative Prismatic Cohomology](https://arxiv.org/abs/2303.17447). It says: “preserves small limits and colimits.”
-
-**Sources:**
-
-- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022) 1135–1275](https://doi.org/10.4007/annals.2022.196.3.5)
-- [A. Holeman, Derived δ-Rings and Relative Prismatic Cohomology, arXiv preprint 2303.17447 (2023)](https://arxiv.org/abs/2303.17447)
-
-### Perfect p-complete δ-rings are exactly Witt vectors of perfect rings
-
-**Remember:** For a prime p, a δ-ring is a commutative ring with Frobenius lift φ(x) = xᵖ + pδ(x) an endomorphism, perfect if φ is bijective, and p-adically complete if A → limₙ A/pⁿA is bijective.
-
-*Rules out counterexamples.* MSC 13F35 (Witt vectors and related rings), 13A35. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Fix a prime p. A δ-ring is a commutative ring A with a map δ, under rules that make φ(x) = xᵖ + pδ(x) a ring endomorphism. It is perfect if this Frobenius lift φ is bijective, and p-adically complete if the canonical map A → limₙ A/pⁿA is bijective.
-
-**Problem.** The Witt vector functor W is an equivalence from perfect rings of characteristic p, where x ↦ xᵖ is bijective, to perfect p-adically complete δ-rings. Its inverse is A ↦ A/p.
-
-**How the definition helps.** Perfectness kills p-torsion, because φ kills p-torsion and is injective, and it makes Frobenius on A/p bijective (our own). A p-torsion-free, p-complete ring with perfect A/p is identified with W(A/p) by the strict p-ring theorem, compatibly with φ and hence δ (our own). Completeness is needed, since ℤ with φ = id is perfect but W(𝔽ₚ) = ℤₚ (our own).
-
-**Wikipedia:** [Witt vector](https://en.wikipedia.org/wiki/Witt_vector). It says: “Its image then consists of those δ-rings that are perfect (in the sense that the associated map φ is an isomorphism) and whose underlying ring is p-adically complete.”
-
-**Sources:**
-
-- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022) 1135–1275](https://doi.org/10.4007/annals.2022.196.3.5)
-
-### Perfect residue fields give Witt reduction modulo p
-
-**Remember:** A characteristic-p field k is perfect when every element is a pth power, its Witt vectors W(k) are sequences (a₀,a₁,…) in k, and reduction sends each sequence to a₀.
-
-*Rules out counterexamples. Confidence: medium.* MSC 13F35 (Witt vectors and related rings), 11S85. arXiv math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A field k of characteristic p is perfect when every element is a pth power. The p-typical Witt vectors W(k) are the sequences (a₀,a₁,…) in k, with ring operations that we omit. Reduction W(k) → k reads off a₀.
-
-**Problem.** For a perfect field k of characteristic p, reduction identifies W(k)/pW(k) with k. The identification fails for the field 𝔽ₚ(t), which is not perfect.
-
-**How the definition helps.** In W(k), multiplication by p sends (a₀,a₁,…) to (0,a₀ᵖ,a₁ᵖ,…) (our own). The kernel of reduction is all vectors (0,b₁,b₂,…), so pW(k) is the whole kernel exactly when every element of k is a pth power (our own). For k = 𝔽ₚ(t), the vector (0,t,0,…) lies in the kernel but not in pW(k) (our own).
-
-**nLab:** [ring of Witt vectors](https://ncatlab.org/nlab/show/ring+of+Witt+vectors). It says: “the Verschiebung morphism coincides with the shift (a₀, a₁, …) ↦ (0, a₀, a₁, …)”
+**Wikipedia:** [Prüfer domain](https://en.wikipedia.org/wiki/Pr%C3%BCfer_domain). It says: “If M and N are torsion-free R-modules then their tensor product M ⊗ᵣ N is torsion-free.”
 
 **Sources:** none listed.
 
-### Witt vectors are the cofree δ-ring on a ring
+### Nagata rings guarantee finite integral closures across all quotient domains
 
-**Remember:** For a prime p, a δ-ring is a commutative ring A with a ring map into length-two Witt pairs W₂(A) whose first coordinate is the identity, and δ-ring maps commute with these.
+**Remember:** Finite integral closure for every quotient domain R/𝔭 in finite extensions survives all affine algebras.
 
-*Makes the theorem clean to state or prove.* MSC 13F35 (Witt vectors and related rings). arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#9542. MSC 13F40 (Excellent rings), 13B22. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** An integral domain A is Japanese (N-2) if its integral closure in every finite extension of its fraction field is a finite A-module. A Nagata ring (universally Japanese Noetherian ring) is a Noetherian ring R such that R/𝔭 is Japanese for every prime 𝔭.
+
+**Problem.** Every finitely generated algebra and every localization of a Nagata ring is again a Nagata ring (Nagata's theorem), guaranteeing finite normalization for all algebraic varieties and arithmetic schemes.
+
+**How the definition helps.** Building the finiteness demand across all prime quotients R/𝔭 rather than just R itself makes the class closed under quotients, localizations, and finite-type algebras (our own). Without this axiom, Akizuki and Nagata constructed one-dimensional Noetherian local domains whose normalizations are not finitely generated (our own).
+
+**Wikipedia:** [Nagata ring](https://en.wikipedia.org/wiki/Nagata_ring). It says: “is called a Nagata ring, named for Masayoshi Nagata, or a pseudo-geometric ring if it is Noetherian and universally Japanese (or, which turns out to be the same, if it is Noetherian and all of its quotients by a prime ideal are N-2 rings).”
+
+**Sources:**
+
+- H. Matsumura, Commutative Ring Theory (1986), Ch. 12
+
+### Regular formal fibers define G-rings, preventing completion pathologies
+
+**Remember:** Regular formal fibers R\_𝔭 → R̂\_𝔭 make completion preserve normality, reducedness, and Cohen–Macaulayness.
+
+*Rules out counterexamples.* Rank \#10145. MSC 13F40 (Excellent rings), 13B35. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A Noetherian ring R is a G-ring (Grothendieck ring) if for every prime ideal 𝔭, the completion map R\_𝔭 → R̂\_𝔭 is a regular homomorphism—flat with geometrically regular fibers over all primes of R\_𝔭.
+
+**Problem.** Every complete local ring, Dedekind domain of characteristic 0, and finite-type algebra over a G-ring is a G-ring, and every normal local G-ring is analytically normal (its completion remains a normal domain).
+
+**How the definition helps.** Because the formal fibers R̂\_𝔭 ⊗ κ(𝔮) are geometrically regular, local smoothness properties like Serre's R₁ and S₂ pass cleanly along R\_𝔭 → R̂\_𝔭 without introducing nilpotents or extra branches (our own). Proving that finite-type algebras preserve G-ringness is deep and underpins Grothendieck's theory of excellent rings (our own).
+
+**Wikipedia:** [G-ring](https://en.wikipedia.org/wiki/G-ring). It says: “a G-ring or Grothendieck ring is a Noetherian ring such that the map of any of its local rings to the completion is regular ... A ring that is both a G-ring and a J-2 ring is called a quasi-excellent ring, and if in addition it is universally catenary it is called an excellent ring.”
+
+**Sources:**
+
+- H. Matsumura, Commutative Ring Theory (1986), Ch. 12.32
+
+### Swan's x³ = y² root test defines seminormal rings where Pic(R) ≅ Pic(R\[t\])
+
+**Remember:** Requiring reduced R to solve s² = x, s³ = y whenever x³ = y² eliminates cusps and characterizes Pic(R) ≅ Pic(R\[t\]).
+
+*True by definition.* Rank \#10185. MSC 13F45 (Seminormal rings), 13C20, 14M05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** A commutative reduced ring R is seminormal if whenever x, y ∈ R satisfy x³ = y², there exists s ∈ R with s² = x and s³ = y (Swan's intrinsic characterization of Traverso's seminormality).
+
+**Problem.** For a reduced Noetherian ring R with finite normalization, the natural map Pic(R) → Pic(R\[t\]) is an isomorphism if and only if R is seminormal (Traverso–Swan theorem).
+
+**How the definition helps.** The single equation x³ = y² detects cuspidal singularities like k\[t², t³\]—where Pic(R\[u\]) picks up additive-group deformations—while permitting ordinary nodes like k\[x, y\]/(xy), making seminormality checkable without constructing the normalization (our own). Proving equivalence with Traverso's Picard-group invariance uses Mayer–Vietoris patching on conductor squares (our own).
+
+**Wikipedia:** [Seminormal ring](https://en.wikipedia.org/wiki/Seminormal_ring). It says: “a seminormal ring is a commutative reduced ring in which, whenever x, y satisfy x3=y2, there is s with s2=x and s3=y. This definition was given by Swan (1980) as a simplification of the original definition of Traverso (1970).”
+
+**Sources:**
+
+- R. G. Swan, On seminormality, J. Algebra 67 (1980)
+
+### Hodge algebras use straightening laws to build standard monomial bases
+
+**Remember:** Straightening incomparable poset products into smaller chains gives a standard monomial basis and CMness.
+
+*True by definition.* Rank \#10227. MSC 13F50 (Rings with straightening laws, Hodge algebras), 13C40. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+
+**Definition.** A Hodge algebra (or ring with straightening law) over a ring R is a commutative R-algebra generated by a finite poset H whose standard monomials (products along chains in H) form a free R-basis, with every incomparable product xy rewriting as a linear combination of strictly smaller standard monomials.
+
+**Problem.** Coordinate rings of Grassmannians, flag varieties, and determinantal varieties are Hodge algebras, and a Hodge algebra over a Cohen–Macaulay ring on a Cohen–Macaulay poset is Cohen–Macaulay (De Concini–Eisenbud–Procesi).
+
+**How the definition helps.** The straightening relation flatly deforms the algebra to the discrete Stanley–Reisner ring of the poset's order complex while keeping the exact same standard-monomial basis, transferring Hilbert functions and Cohen–Macaulayness directly from combinatorics (our own). Proving linear independence of standard monomials for Grassmannians relies on Plücker relations and Young tableaux (our own).
+
+**Wikipedia:** [Hodge algebra](https://en.wikipedia.org/wiki/Hodge_algebra). It says: “a Hodge algebra or algebra with straightening law is a commutative algebra that is a free module over some ring R, together with a given basis similar to the basis of standard monomials of the coordinate ring of a Grassmannian.”
+
+**Sources:**
+
+- C. De Concini, D. Eisenbud &amp; C. Procesi, Hodge Algebras, Astérisque 91 (1982)
+
+### Witt vectors form the cofree δ-ring on any commutative ring
+
+**Remember:** Defining δ-rings via sections A → W₂(A) makes W(R) right adjoint to forgetting the δ-structure.
+
+*Makes the theorem clean to state or prove.* Rank \#10265. MSC 13F35 (Witt vectors and related rings). arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a prime p, the length-two Witt vectors W₂(A) of a ring A are the pairs (a₀,a₁) in A, with Witt operations that we omit. A δ-ring is a commutative ring A with a ring map A → W₂(A) whose first coordinate is the identity (our own). A δ-ring map is a ring map that commutes with these maps.
 
@@ -3042,11 +2898,11 @@
 - [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022) 1135–1275](https://doi.org/10.4007/annals.2022.196.3.5)
 - [L. Monier, Graded loopspaces in mixed characteristics and de Rham-Witt algebra, PhD thesis, arXiv 2209.03483 (2022)](https://arxiv.org/abs/2209.03483)
 
-### Excellent rings shut out Nagata's badly behaved Noetherian rings
+### Excellent rings exclude Nagata's pathologies and keep regular loci open
 
-**Remember:** A Noetherian ring is excellent if it has geometrically regular formal fibers, open regular loci in finite-type algebras, and equal-length saturated chains between fixed primes.
+**Remember:** Universal catenarity, regular formal fibers, and open regular loci make normalization finite and well-behaved.
 
-*Rules out counterexamples.* MSC 13F40 (Excellent rings). arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#10709. MSC 13F40 (Excellent rings). arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Noetherian ring A is excellent when each local ring of A maps to its completion with geometrically regular fibers, a strong form of nonsingular. Also, in every finite type A-algebra, the primes with regular local ring must form an open set. Also, A must be universally catenary: in every finite type A-algebra, all saturated chains of primes between two fixed primes have the same length (our own).
 
@@ -3060,29 +2916,81 @@
 
 - [A. Grothendieck, Éléments de géométrie algébrique IV, seconde partie, Publications Mathématiques de l'IHÉS 24 (1965)](https://doi.org/10.1007/BF02684322)
 
-### Finite global dimension makes localizations of regular local rings regular
+### Mori domains enforce ACC on divisorial ideals, unifying Noetherian and Krull rings
 
-**Remember:** A Noetherian local ring is regular when it has finite global dimension, meaning every module has a projective resolution of length at most one fixed bound.
+**Remember:** ACC on divisorial ideals I = (I⁻¹)⁻¹ unifies Noetherian and Krull domains and ensures atomic factorings.
 
-*True by definition.* MSC 13H05 (Regular local rings), 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#11172. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations). arXiv math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
-**Definition.** A Noetherian local ring is regular if it has finite global dimension: every module has a projective resolution of length at most one fixed bound (our own).
+**Definition.** A fractional ideal I of a domain R is divisorial if I = (R : (R : I)). A Mori domain is an integral domain satisfying the ascending chain condition on integral divisorial ideals.
 
-**Problem.** The localization of a regular local ring at a prime ideal is a regular local ring.
+**Problem.** Every Noetherian domain and every Krull domain is a Mori domain, every Mori domain is atomic, and a domain is Krull if and only if it is Mori and completely integrally closed.
 
-**How the definition helps.** For a regular local ring R and a prime 𝔭, resolve an R\_𝔭-module as an R-module within the bound, then localize at 𝔭 (our own). This keeps the resolution projective and exact and leaves the module unchanged, so R\_𝔭 has finite global dimension. Serre's theorem does the real work: this definition agrees with the usual one, that the maximal ideal has as many generators as the Krull dimension.
+**How the definition helps.** Since every principal ideal is divisorial, ACC on divisorial ideals automatically implies ACC on principal ideals (hence atomicity) while remaining weak enough to include non-Noetherian Krull domains (our own). Unlike Noetherian rings, polynomial rings over Mori domains can fail to stay Mori (our own).
 
-**Wikipedia:** [Regular local ring](https://en.wikipedia.org/wiki/Regular_local_ring), [Global dimension](https://en.wikipedia.org/wiki/Global_dimension). It says: “It is easy to show that the property of having finite global dimension is preserved under localization, and consequently that localizations of regular local rings at prime ideals are again regular.”
+**Wikipedia:** [Mori domain](https://en.wikipedia.org/wiki/Mori_domain). It says: “a Mori domain, named after Yoshiro Mori by Querré (1971, 1976), is an integral domain satisfying the ascending chain condition on integral divisorial ideals. ... A commutative ring is a Krull domain if and only if it is a Mori domain and completely integrally closed.”
 
 **Sources:**
 
-- [M. Auslander and D. A. Buchsbaum, Homological dimension in local rings, Transactions of the American Mathematical Society 85 (1957) 390–405](https://doi.org/10.1090/S0002-9947-1957-0086822-7)
+- V. Barucci, Mori domains, in Non-Noetherian Commutative Ring Theory (2000)
 
-### Regular local rings make smoothness independent of the embedding
+### Half-factorial domains keep factorization lengths constant when uniqueness fails
 
-**Remember:** A Noetherian local ring is regular when its Krull dimension equals the minimum number of generators of its maximal ideal.
+**Remember:** Requiring equal irreducible-factor lengths defines half-factorial domains, matching class number ≤ 2.
 
-*True by definition.* MSC 13H05 (Regular local rings), 14B05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11538. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** An atomic integral domain R is a half-factorial domain (HFD) if whenever p₁⋯p<sub>m</sub> = q₁⋯q<sub>n</sub> are two factorizations of a nonzero nonunit into irreducible elements, their lengths agree (m = n).
+
+**Problem.** The ring of integers 𝒪<sub>K</sub> of an algebraic number field K is a half-factorial domain if and only if its ideal class group has order at most 2 (Carlitz's theorem).
+
+**How the definition helps.** Weakening uniqueness of factors to invariance of factorization length isolates the first algebraic obstruction beyond UFDs—in ℤ\[√−5\], 6 = 2·3 = (1 + √−5)(1 − √−5) still has length 2 because the class group has order 2 (our own). For class number ≥ 3, Davenport's constant builds elements whose irreducible factorizations have different lengths (our own).
+
+**Wikipedia:** [Atomic domain](https://en.wikipedia.org/wiki/Atomic_domain). It says: “the half-factorial domain condition (HFD: any two factorizations of any given x have the same length)”
+
+**Sources:**
+
+- L. Carlitz, A characterization of algebraic number fields with class number two, Proc. AMS 11 (1960)
+
+### Left-finite support makes Novikov series closed under convolution
+
+**Remember:** Allowing only finitely many support exponents below each g ∈ G keeps every convolution sum finite.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#11869. MSC 13F25 (Formal power series rings), 12J25, 16W60. arXiv math.AC, math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** Let G be a totally ordered abelian group and k a commutative ring. A Novikov series is a function G → k with left-finite support: below each element of G, only finitely many values are nonzero. Series add pointwise and multiply by convolution, (fg)(z) = ∑<sub>x+y=z</sub> f(x)g(y).
+
+**Problem.** The product of two Novikov series is a Novikov series: each coefficient is a finite sum, and the support of the product is left-finite.
+
+**How the definition helps.** Left-finiteness gives each nonzero support a least element, a for f and b for g (our own). Support elements x, y with x + y ≤ z satisfy x ≤ z − b and y ≤ z − a, so only finitely many pairs occur (our own). So each coefficient is a finite sum and the product is left-finite. Without the condition, the all-ones functions on ℤ give an infinite sum at zero (our own).
+
+**nLab:** [Novikov field](https://ncatlab.org/nlab/show/Novikov+field). It says: “Left-finiteness of the support of f and g implies that the above sum is finite.”
+
+**Sources:** none listed.
+
+### Invertible finitely generated ideals generalize Dedekind domains locally
+
+**Remember:** Requiring every nonzero finitely generated ideal to be invertible makes every prime localization a valuation ring.
+
+*True by definition.* Rank \#8093. MSC 13G05 (Integral domains), 13F05. arXiv math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+
+**Definition.** A Prüfer domain is an integral domain in which every nonzero finitely generated ideal I is invertible, meaning I · I⁻¹ = R where I⁻¹ = {x ∈ Frac(R) : xI ⊆ R}.
+
+**Problem.** An integral domain is a Prüfer domain if and only if its localization at every prime (or maximal) ideal is a valuation ring, and if and only if every torsion-free module is flat.
+
+**How the definition helps.** Invertibility of finitely generated ideals passes to every localization R\_𝔭, where an invertible finitely generated ideal is principal (our own). In a local domain, every 2-generated ideal being principal forces one generator to divide the other, so R\_𝔭 is a valuation ring (our own). The hard work is showing the local condition glues back to invertibility (our own).
+
+**Wikipedia:** [Prüfer domain](https://en.wikipedia.org/wiki/Pr%C3%BCfer_domain). It says: “Equivalently, a Prüfer domain may be defined as a commutative ring without zero divisors in which every non-zero finitely generated ideal is invertible. Every non-zero finitely generated ideal I of R is invertible: i.e. I ⋅ I−1 = R, where I−1={r∈q(R):rI⊆R} and q(R) is the field of fractions of R.”
+
+**Sources:**
+
+- Gilmer, Multiplicative Ideal Theory (1972)
+
+### Regular local rings make smoothness intrinsic via dim R = dim(𝔪/𝔪²)
+
+**Remember:** A Noetherian local ring is regular when dim R equals the minimum generators of 𝔪, defining smoothness without embeddings.
+
+*True by definition.* Rank \#292. MSC 13H05 (Regular local rings), 14B05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Noetherian local ring is regular if its Krull dimension equals the minimum number of generators of its maximal ideal.
 
@@ -3097,11 +3005,29 @@
 - [O. Zariski, The concept of a simple point of an abstract algebraic variety, Transactions of the American Mathematical Society 62 (1947) 1–52](https://doi.org/10.1090/s0002-9947-1947-0021694-1)
 - [W. Krull, Beiträge zur Arithmetik kommutativer Integritätsbereiche III, Mathematische Zeitschrift 42 (1937) 745–766](https://doi.org/10.1007/BF01160110)
 
-### Dimension drops detect regular sequences
+### Finite global dimension characterizes regular local rings and passes to localizations
 
-**Remember:** A d-dimensional Noetherian local ring is Cohen–Macaulay if every system of parameters, d maximal-ideal elements giving dimension 0, is regular, each nonzerodivisor mod prior ones.
+**Remember:** Serre's theorem equates regularity with finite global dimension, immediately passing regularity to every localization.
 
-*True by definition.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#412. MSC 13H05 (Regular local rings), 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+
+**Definition.** A Noetherian local ring is regular if it has finite global dimension: every module has a projective resolution of length at most one fixed bound (our own).
+
+**Problem.** The localization of a regular local ring at a prime ideal is a regular local ring.
+
+**How the definition helps.** For a regular local ring R and a prime 𝔭, resolve an R\_𝔭-module as an R-module within the bound, then localize at 𝔭 (our own). This keeps the resolution projective and exact and leaves the module unchanged, so R\_𝔭 has finite global dimension. Serre's theorem does the real work: this definition agrees with the usual one, that the maximal ideal has as many generators as the Krull dimension.
+
+**Wikipedia:** [Regular local ring](https://en.wikipedia.org/wiki/Regular_local_ring), [Global dimension](https://en.wikipedia.org/wiki/Global_dimension). It says: “It is easy to show that the property of having finite global dimension is preserved under localization, and consequently that localizations of regular local rings at prime ideals are again regular.”
+
+**Sources:**
+
+- [M. Auslander and D. A. Buchsbaum, Homological dimension in local rings, Transactions of the American Mathematical Society 85 (1957) 390–405](https://doi.org/10.1090/S0002-9947-1957-0086822-7)
+
+### Cohen–Macaulay local rings make every system of parameters a regular sequence
+
+**Remember:** Requiring depth R = dim R forces every dim-dropping parameter sequence to be regular, ensuring unmixedness.
+
+*True by definition.* Rank \#975. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a Noetherian local ring of dimension d, a system of parameters is d elements of the maximal ideal whose quotient has dimension zero. The ring is Cohen–Macaulay exactly when every system of parameters is a regular sequence, each element a nonzerodivisor modulo the earlier ones.
 
@@ -3113,31 +3039,101 @@
 
 **Sources:** none listed.
 
-### Finite injective dimension of a local ring forces it to be Cohen–Macaulay
+### Systems of parameters match minimal 𝔪-primary generator counts to Krull dimension
 
-**Remember:** A commutative Noetherian ring is Gorenstein if every prime localization has finite injective dimension over itself, admitting a finite injective resolution.
+**Remember:** A system of parameters is d = dim R elements with 𝔪-primary ideal, matching Krull dimension to minimal generator count.
 
-*True by definition.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#3075. MSC 13H05 (Regular local rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
-**Definition.** A commutative Noetherian local ring is Gorenstein if, as a module over itself, it has finite injective dimension: a finite resolution by injective modules. A Noetherian ring is Gorenstein if all its localizations at primes are Gorenstein (our own).
+**Definition.** In a Noetherian local ring (R, 𝔪) of Krull dimension d, a system of parameters is a sequence x<sub>1</sub>, …, x<sub>d</sub> in 𝔪 whose ideal (x<sub>1</sub>, …, x<sub>d</sub>) is 𝔪-primary, meaning its radical is 𝔪 (equivalently, R/(x<sub>1</sub>, …, x<sub>d</sub>) is Artinian).
 
-**Problem.** Every Gorenstein ring is Cohen–Macaulay: at each prime, the depth of the local ring equals its dimension.
+**Problem.** Every d-dimensional Noetherian local ring admits a system of parameters of length d, and no fewer than d elements can generate an 𝔪-primary ideal.
 
-**How the definition helps.** Take a nonzero finite module of finite injective dimension over a Noetherian local ring. Its dimension is at most its injective dimension, which equals the depth of the ring (our own). For the ring itself this says that the dimension is at most the depth, and the depth is never more than the dimension (our own). These facts are theorems of Bass and do the real work, and they apply at every prime (our own).
+**How the definition helps.** By Krull's height theorem, any ideal with fewer than d generators has height strictly less than d and therefore cannot have radical 𝔪 (our own). Conversely, prime avoidance inductively chooses each x<sub>i</sub> outside all minimal primes of (x<sub>1</sub>, …, x<sub>i−1</sub>), dropping dimension by 1 at each step until an Artinian quotient is reached (our own).
 
-**Wikipedia:** [Gorenstein ring](https://en.wikipedia.org/wiki/Gorenstein_ring). It says: “A Gorenstein ring is in particular Cohen–Macaulay.”
-
-**Paper or page:** [Dualizing, Lemma 47.21.2.](https://stacks.math.columbia.edu/tag/0DW8), [Dualizing, Lemma 47.20.3.](https://stacks.math.columbia.edu/tag/0DW5). It says: “A Gorenstein ring is Cohen-Macaulay.”
+**Wikipedia:** [System of parameters](https://en.wikipedia.org/wiki/System_of_parameters). It says: “In mathematics, a system of parameters for a local Noetherian ring of Krull dimension d with maximal ideal m is a set of elements x1, ..., xd that satisfies any of the following equivalent conditions: m is a minimal prime over (x1, ..., xd). The radical of (x1, ..., xd) is m. Every local Noetherian ring admits a system of parameters. It is not possible for fewer than d elements to generate an ideal whose radical is m because then the dimension of R would be less than d.”
 
 **Sources:**
 
-- [H. Bass, On the ubiquity of Gorenstein rings, Mathematische Zeitschrift 82 (1963) 8–28](https://doi.org/10.1007/BF01112819)
+- Matsumura, Commutative Ring Theory (1986)
 
-### Regular quotients preserve Gorensteinness
+### Serre's alternating Tor sum fixes intersection multiplicity where length overcounts
 
-**Remember:** A Noetherian local ring is Gorenstein if a maximal-ideal regular sequence leaves a dimension-zero quotient whose maximal-ideal annihilator, the socle, is one-dimensional.
+**Remember:** Over a regular local ring, χ(M, N) = ∑ (−1)ⁱ length Torᵢ(M, N) corrects naive length by higher Tor error terms.
 
-*True by definition.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3763. MSC 13H15 (Multiplicity theory and related topics), 13D07, 14C17. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+
+**Definition.** For finite modules M, N over a regular local ring A with M ⊗ N of finite length, Serre's multiplicity is χ(M,N) = ∑ᵢ (−1)ⁱ length<sub>A</sub> Torᵢᴬ(M,N). The sum is finite because Tor vanishes above dim A (our own).
+
+**Problem.** Serre's multiplicity is additive on short exact sequences. For Cohen–Macaulay quotients A/I and A/J whose dimensions add to dim A, with A/(I + J) of finite length, χ(A/I,A/J) is the length of A/(I + J).
+
+**How the definition helps.** Additivity follows from the long exact Tor sequence, since alternating lengths cancel (our own). For such Cohen–Macaulay quotients the Tor vanishing theorem for proper intersections kills every positive Tor, leaving A/(I+J) (our own). For the union of two coordinate planes against the diagonal plane in four-space, the plain length is three while χ is two (our own).
+
+**Wikipedia:** [Intersection number](https://en.wikipedia.org/wiki/Intersection_number), [Serre's multiplicity conjectures](https://en.wikipedia.org/wiki/Serre%27s_multiplicity_conjectures). It says: “When V and W can be moved into a transverse position, this homological formula produces the expected answer.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Algebra, Springer Monographs in Mathematics, Springer, 2000 (translation of Algèbre locale, multiplicités, 1965)](https://doi.org/10.1007/978-3-662-04203-8)
+
+### Canonical modules turn local duality and Gorensteinness into ω<sub>R</sub> ≅ R
+
+**Remember:** A canonical module ω<sub>R</sub> represents Matlis-dual top local cohomology, making a CM local ring Gorenstein iff ω<sub>R</sub> ≅ R.
+
+*True by definition.* Rank \#3799. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13D45, 13C13. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** Over a Cohen–Macaulay Noetherian local ring (R, 𝔪) of dimension d, a dualizing (or canonical) module ω<sub>R</sub> is a maximal Cohen–Macaulay module of finite injective dimension and type 1, equivalently satisfying Hom<sub>R</sub>(ω<sub>R</sub>, E(R/𝔪)) ≅ H\_𝔪ᵈ(R) after completion.
+
+**Problem.** A Noetherian local ring with a canonical module is Cohen–Macaulay, every complete Cohen–Macaulay local ring possesses a unique canonical module, and R is Gorenstein if and only if R itself is its canonical module.
+
+**How the definition helps.** Because the canonical module is defined by representing the Matlis dual of local cohomology, Grothendieck local duality becomes a formal consequence, and Gorensteinness collapses to self-duality ω<sub>R</sub> ≅ R (our own). The hard work is constructing ω<sub>R</sub> = Ext<sub>S</sub><sup>n−d</sup>(R, S) from a Cohen presentation S → R over a regular local ring S (our own).
+
+**Wikipedia:** [Dualizing module](https://en.wikipedia.org/wiki/Dualizing_module). It says: “In abstract algebra, a dualizing module, also called a canonical module, is a module over a commutative ring that is analogous to the canonical bundle of a smooth variety. It is used in Grothendieck local duality. Any ring with a dualizing module must be Cohen–Macaulay. In particular any complete local Cohen–Macaulay ring has a dualizing module. If R is a Gorenstein ring, then R considered as a module over itself is a dualizing module.”
+
+**Sources:**
+
+- Bruns &amp; Herzog, Cohen–Macaulay Rings (1993)
+
+### Requiring local rings to be Noetherian keeps Krull's intersection theorem
+
+**Remember:** A Noetherian local ring has finite ideal generation, making Artin–Rees and Nakayama force ⋂ 𝔪ⁿ = 0.
+
+*Rules out counterexamples. Confidence: medium.* Rank \#4631. MSC 13H99 (Local rings and semilocal rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+
+**Definition.** A Noetherian local ring is a commutative ring with exactly one maximal ideal in which every ideal is finitely generated. In the historical convention, this was simply called a local ring.
+
+**Problem.** Krull's intersection theorem: in a Noetherian local ring with maximal ideal 𝔪, the intersection of all powers 𝔪ⁿ is 0. So the powers of 𝔪 separate the elements of the ring, and the ring embeds in its completion.
+
+**How the definition helps.** Let N be the intersection of the powers 𝔪ⁿ. The Artin–Rees lemma gives N = 𝔪N, and N is finitely generated, so Nakayama's lemma gives N = 0 (our own). Without Noetherianity this fails for the ring of germs of smooth real functions at 0 (our own). The germ of exp(−1/x²) is nonzero yet divisible by every xⁿ, so it lies in every power of the maximal ideal (our own).
+
+**Wikipedia:** [Local ring](https://en.wikipedia.org/wiki/Local_ring). It says: “Before about 1960 many authors required that a local ring be (left and right) Noetherian, and (possibly non-Noetherian) local rings were called quasi-local rings.”
+
+**Sources:**
+
+- [W. Krull, Dimensionstheorie in Stellenringen, Journal für die reine und angewandte Mathematik 179 (1938) 204](https://doi.org/10.1515/crll.1938.179.204)
+
+### Testing depth at every prime makes Cohen–Macaulayness pass to localizations
+
+**Remember:** Defining a ring as Cohen–Macaulay via depth = dim at every prime makes localizations automatically Cohen–Macaulay.
+
+*True by definition.* Rank \#6240. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13B30. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A Noetherian ring R is Cohen–Macaulay if, for every prime 𝔭, the depth of the local ring R\_𝔭 equals its dimension. The depth is the greatest length of a sequence in the maximal ideal whose terms are nonzerodivisors modulo the earlier terms (our own).
+
+**Problem.** If R is Cohen–Macaulay and S is a multiplicatively closed subset, then S⁻¹R is Cohen–Macaulay.
+
+**How the definition helps.** The condition is tested prime by prime, and every local ring of S⁻¹R is already a local ring of R (our own). Each prime of S⁻¹R comes from a prime 𝔭 of R disjoint from S, with the same local ring R\_𝔭 (our own).
+
+**Paper or page:** [Homological Local, Theorem 4.18](https://math.uchicago.edu/~amathew/CRing.pdf), [Algebra, Lemma 10.104.5](https://stacks.math.columbia.edu/tag/00NB). It says: “That is, its localizations at any prime—or, though we haven't proved yet, at any maximal ideal—are.”
+
+**Sources:**
+
+- [The Stacks Project, Lemma 10.104.5, Tag 00NB](https://stacks.math.columbia.edu/tag/00NB)
+
+### One-dimensional Artinian socles make regular quotients preserve Gorensteinness
+
+**Remember:** Defining Gorenstein local rings by a regular sequence leaving a 1-dimensional socle lets any regular quotient reuse it.
+
+*True by definition.* Rank \#7207. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Noetherian local ring is Gorenstein if some regular sequence in its maximal ideal leaves a quotient of dimension zero with a one-dimensional socle. The socle is the set of elements killed by the maximal ideal, and regular means each element is a nonzerodivisor modulo the earlier ones.
 
@@ -3153,189 +3149,65 @@
 
 - [Hyman Bass, On the ubiquity of Gorenstein rings (1963)](https://doi.org/10.1007/bf01112819)
 
-### Testing every prime makes Cohen–Macaulay rings stay Cohen–Macaulay after localization
+### Integral closure of ideals captures multiplicity invariance via Rees's theorem
 
-**Remember:** A Noetherian ring is Cohen–Macaulay if every R\_𝔭 has dimension equal to its depth, the greatest length of a maximal-ideal sequence of nonzerodivisors mod earlier ones.
+**Remember:** Calling r integral over I when rⁿ + ∑ aᵢrⁿ⁻ⁱ = 0 (aᵢ ∈ Iⁱ) characterizes equal multiplicities in quasi-unmixed rings.
 
-*True by definition.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13B30. arXiv math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#8129. MSC 13H15 (Multiplicity theory and related topics), 13B22. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
-**Definition.** A Noetherian ring R is Cohen–Macaulay if, for every prime 𝔭, the depth of the local ring R\_𝔭 equals its dimension. The depth is the greatest length of a sequence in the maximal ideal whose terms are nonzerodivisors modulo the earlier terms (our own).
+**Definition.** An element r of a commutative ring R is integral over an ideal I if it satisfies an equation rⁿ + a<sub>1</sub> rⁿ⁻¹ + ⋯ + a<sub>n</sub> = 0 with a<sub>i</sub> ∈ Iⁱ for each i. The set of all such elements is an ideal Ī, the integral closure of I.
 
-**Problem.** If R is Cohen–Macaulay and S is a multiplicatively closed subset, then S⁻¹R is Cohen–Macaulay.
+**Problem.** In a formally equidimensional (quasi-unmixed) Noetherian local ring, an 𝔪-primary ideal J ⊆ I has the same Hilbert–Samuel multiplicity e(J) = e(I) if and only if I and J have the same integral closure.
 
-**How the definition helps.** The condition is tested prime by prime, and every local ring of S⁻¹R is already a local ring of R (our own). Each prime of S⁻¹R comes from a prime 𝔭 of R disjoint from S, with the same local ring R\_𝔭 (our own).
+**How the definition helps.** Equivalently, r ∈ Ī iff J is a reduction of J + (r), meaning rIᵏ ⊆ Iᵏ⁺¹ for large k (our own). That asymptotic power inclusion leaves the leading term of ℓ(R/Iⁿ) unchanged, while Rees's deep theorem proves the converse in quasi-unmixed local rings (our own).
 
-**Paper or page:** [Homological Local, Theorem 4.18](https://math.uchicago.edu/~amathew/CRing.pdf), [Algebra, Lemma 10.104.5](https://stacks.math.columbia.edu/tag/00NB). It says: “That is, its localizations at any prime—or, though we haven't proved yet, at any maximal ideal—are.”
-
-**Sources:**
-
-- [The Stacks Project, Lemma 10.104.5, Tag 00NB](https://stacks.math.columbia.edu/tag/00NB)
-
-### The socle detects graded quotients
-
-**Remember:** For a finite-dimensional commutative graded algebra in degrees ≥ 0 over its degree-0 field, Gorenstein means a 1-dimensional socle of elements killed by positive degrees.
-
-*Rules out counterexamples.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let A be a finite-dimensional commutative graded algebra over a field, with no negative degrees and with degree zero equal to the field. The socle of A is the set of elements killed by all elements of positive degree. The algebra A is Gorenstein when its socle is one-dimensional (our own).
-
-**Problem.** Take a surjective degree-preserving map between two such Gorenstein algebras over the same field. If their highest nonzero degrees agree, the map is an isomorphism.
-
-**How the definition helps.** A nonzero graded kernel contains its own top-degree part, which is killed by all positive degrees, so the kernel meets the socle (our own). The top degree of an algebra always lies in its socle, so in a Gorenstein source it is the whole socle (our own). The surjection must keep the top degree, so the kernel is zero. With a two-dimensional socle, k\[x,y\]/(x²,xy,y²) maps onto k\[y\]/(y²) with the same top degree (our own).
-
-**Wikipedia:** [Gorenstein ring](https://en.wikipedia.org/wiki/Gorenstein_ring). It says: “R is not Gorenstein because the socle has dimension 2 (not 1) as a k-vector space, spanned by x and y.”
-
-**Paper or page:** [Complete intersection algebras with binomial Macaulay dual generator](https://arxiv.org/abs/2503.13920v1). It says: “Any surjective degree-preserving homomorphism π : A → B between Artinian Gorenstein K-algebras with the same socle degree is an isomorphism.”
+**Wikipedia:** [Integral closure of an ideal](https://en.wikipedia.org/wiki/Integral_closure_of_an_ideal). It says: “In algebra, the integral closure of an ideal I of a commutative ring R, denoted by I‾, is the set of all elements r in R that are integral over I: that is, for each i there exists ai∈Ii such that rn+a1rn−1+⋯+an−1r+an=0. The integral closure of an ideal appears in a theorem of Rees that characterizes an analytically unramified ring.”
 
 **Sources:**
 
-- [Roberta Di Gennaro and Rosa M. Miró-Roig, Complete Intersection Algebras with Binomial Macaulay Dual Generator (2025)](https://doi.org/10.1007/s00009-025-02946-8)
+- Swanson &amp; Huneke, Integral Closure of Ideals, Rings, and Modules (2006)
 
-### Regular parameters reduce multiplicity to length
+### Restricted products of completions make adeles locally compact with K discrete
 
-**Remember:** In a dimension-d Noetherian local ring, Cohen–Macaulay means every system of parameters, d elements with ideal radical the maximal ideal, is a regular sequence mod earlier terms.
+**Remember:** Requiring almost all coordinates of an adele to lie in local integer rings makes 𝔸<sub>K</sub> locally compact and 𝔸<sub>K</sub>/K compact.
 
-*Rules out counterexamples.* MSC 13H15 (Multiplicity theory and related topics). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1429. MSC 13J20 (Global topological rings), 11R56. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** In a Noetherian local ring R of dimension d, a system of parameters is d elements generating an ideal whose radical is the maximal ideal. The ring is Cohen–Macaulay when every system of parameters is a regular sequence, each element a nonzerodivisor modulo the earlier ones (our own).
+**Definition.** For a global field K, the adele ring 𝔸<sub>K</sub> is the restricted direct product of all completions K<sub>v</sub> with respect to the local valuation rings 𝒪<sub>v</sub>: tuples (x<sub>v</sub>) with x<sub>v</sub> ∈ 𝒪<sub>v</sub> for all but finitely many non-Archimedean places v, given the restricted product topology.
 
-**Problem.** Let I be an ideal generated by a system of parameters of R, with multiplicity the limit of d!·length(R/Iⁿ)/nᵈ. If R is Cohen–Macaulay, the multiplicity of I equals the length of R/I.
+**Problem.** The adele ring 𝔸<sub>K</sub> is a locally compact, self-dual topological ring in which K embeds diagonally as a discrete subring with compact quotient 𝔸<sub>K</sub>/K.
 
-**How the definition helps.** Serre's formula writes the multiplicity as an alternating sum of lengths of Koszul homology, and for a regular sequence only H₀ = R/I survives (our own). Without Cohen–Macaulay, take k\[\[t,u,v\]\]/(u²,uv,v²,tu,tv) with I = (t), where R/I has length 3 (our own). The lengths of R/(tⁿ) are n + 2, so the multiplicity is 1 (our own).
+**How the definition helps.** An unrestricted product of locally compact fields is not locally compact, but restricting all but finitely many coordinates to the compact open subrings 𝒪<sub>v</sub> yields a compact neighborhood of 0 by Tychonoff's theorem (our own). The product formula prevents nonzero elements of K from being small everywhere, forcing K to be discrete (our own).
 
-**Paper or page:** [Intersection, Theorem 43.15.5.](https://stacks.math.columbia.edu/tag/0AZZ). It says: “Then $$ e<sub>I</sub>(M, r) = \\sum (-1)<sup>i\\text{length}</sup><sub>A</sub> H<sub>i</sub>(K\_\\bullet(f<sub>1</sub>, \\ldots, f<sub>r</sub>) \\otimes<sub>A</sub> M) $$”
-
-**Sources:** none listed.
-
-### Serre's Tor formula fixes intersection multiplicity where length overcounts
-
-**Remember:** For subvarieties meeting properly in codimension-sum components of a smooth variety, Serre's intersection multiplicity is ∑ᵢ (−1)ⁱ length<sub>A</sub> Torᵢᴬ(A/I, A/J) in local ring A.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13H15 (Multiplicity theory and related topics), 13D07, 14C17. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
-
-**Definition.** Two subvarieties of a smooth variety meet properly when each component of their intersection has codimension the sum of their codimensions. Let A be the local ring of the smooth variety along such a component, and I, J the ideals of the two subvarieties in A. Serre's intersection multiplicity at the component is ∑ᵢ (−1)ⁱ length<sub>A</sub> Torᵢᴬ(A/I,A/J) (our own).
-
-**Problem.** With Serre's multiplicities, Bézout's theorem holds for all subvarieties of projective space that meet properly. That is, the product of the two degrees is the sum over components of multiplicity times degree.
-
-**How the definition helps.** The Tor sum is the local coefficient of the intersection product, so Bézout follows from intersection theory (our own). The plain length of A/(I+J), which is the term i = 0, can overcount when a subvariety is not Cohen–Macaulay. The union of the planes x=y=0 and z=w=0, met with the plane x=z, y=w, has plain length three at the origin (our own). Additivity gives one from each plane, so the Tor sum is two, matching the degree product 2 · 1 (our own).
-
-**Wikipedia:** [Intersection number](https://en.wikipedia.org/wiki/Intersection_number). It says: “When V and W can be moved into a transverse position, this homological formula produces the expected answer.”
+**Wikipedia:** [Adele ring](https://en.wikipedia.org/wiki/Adele_ring). It says: “Formally, it is a restricted product of the local fields Kv, with respect to the valuation rings at the non-archimedean places. The restricted product topology makes 𝔸K a locally compact topological ring. The field K embeds diagonally in 𝔸K as a discrete subring, and the quotient 𝔸K/K is compact.”
 
 **Sources:**
 
-- [J.-P. Serre, Algèbre locale, multiplicités, Lecture Notes in Mathematics 11, Springer, 1965 (third edition 1975).](https://doi.org/10.1007/978-3-540-37123-6)
+- Cassels &amp; Fröhlich, Algebraic Number Theory (1967)
 
-### Serre's Tor sum corrects intersection multiplicity where length overcounts
+### Preorders of squares and inequalities give algebraic positivity certificates
 
-**Remember:** For finite modules M, N over a regular local ring A with M ⊗ N of finite length, Serre's multiplicity is χ(M, N) = ∑ᵢ (−1)ⁱ length<sub>A</sub> Torᵢᴬ(M, N).
+**Remember:** Closing inequality generators under sums, products, and squares builds a preorder certifying positivity algebraically.
 
-*Rules out counterexamples.* MSC 13H15 (Multiplicity theory and related topics), 13D07, 14C17. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#2511. MSC 13J30 (Real algebra), 14P10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
-**Definition.** For finite modules M, N over a regular local ring A with M ⊗ N of finite length, Serre's multiplicity is χ(M,N) = ∑ᵢ (−1)ⁱ length<sub>A</sub> Torᵢᴬ(M,N). The sum is finite because Tor vanishes above dim A (our own).
+**Definition.** For finite polynomial sets F, G ⊂ R\[x<sub>1</sub>, …, x<sub>n</sub>\] over a real closed field R, the preorder P(F, G) = C(F) + I(G) adds the ideal generated by G to the cone C(F), the subsemiring generated by F and all squares of polynomials.
 
-**Problem.** Serre's multiplicity is additive on short exact sequences. For Cohen–Macaulay quotients A/I and A/J whose dimensions add to dim A, with A/(I + J) of finite length, χ(A/I,A/J) is the length of A/(I + J).
+**Problem.** Krivine–Stengle Positivstellensatz: a polynomial p is strictly positive on the semialgebraic set {f ≥ 0, g = 0} if and only if there exist s, t ∈ C(F) and h ∈ I(G) with (1 + s)p = 1 + t + h (and similarly for nonnegativity and emptiness).
 
-**How the definition helps.** Additivity follows from the long exact Tor sequence, since alternating lengths cancel (our own). For such Cohen–Macaulay quotients the Tor vanishing theorem for proper intersections kills every positive Tor, leaving A/(I+J) (our own). For the union of two coordinate planes against the diagonal plane in four-space, the plain length is three while χ is two (our own).
+**How the definition helps.** Every element of C(F) is visibly nonnegative on {f ≥ 0}, so the identity (1 + s)p = 1 + t + h certifies p &gt; 0 by pure algebra (our own). The hard work is the converse, proved via the real spectrum or model completeness of real closed fields (our own).
 
-**Wikipedia:** [Intersection number](https://en.wikipedia.org/wiki/Intersection_number), [Serre's multiplicity conjectures](https://en.wikipedia.org/wiki/Serre%27s_multiplicity_conjectures). It says: “When V and W can be moved into a transverse position, this homological formula produces the expected answer.”
-
-**Sources:**
-
-- [J.-P. Serre, Local Algebra, Springer Monographs in Mathematics, Springer, 2000 (translation of Algèbre locale, multiplicités, 1965)](https://doi.org/10.1007/978-3-662-04203-8)
-
-### Early local rings had to be Noetherian, which keeps Krull's intersection theorem
-
-**Remember:** A Noetherian local ring, once called just a local ring, is a commutative ring with one maximal ideal in which every ideal is finitely generated.
-
-*Rules out counterexamples. Confidence: medium.* MSC 13H99 (Local rings and semilocal rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A Noetherian local ring is a commutative ring with exactly one maximal ideal in which every ideal is finitely generated. In the historical convention, this was simply called a local ring.
-
-**Problem.** Krull's intersection theorem: in a Noetherian local ring with maximal ideal 𝔪, the intersection of all powers 𝔪ⁿ is 0. So the powers of 𝔪 separate the elements of the ring, and the ring embeds in its completion.
-
-**How the definition helps.** Let N be the intersection of the powers 𝔪ⁿ. The Artin–Rees lemma gives N = 𝔪N, and N is finitely generated, so Nakayama's lemma gives N = 0 (our own). Without Noetherianity this fails for the ring of germs of smooth real functions at 0 (our own). The germ of exp(−1/x²) is nonzero yet divisible by every xⁿ, so it lies in every power of the maximal ideal (our own).
-
-**Wikipedia:** [Local ring](https://en.wikipedia.org/wiki/Local_ring). It says: “Before about 1960 many authors required that a local ring be (left and right) Noetherian, and (possibly non-Noetherian) local rings were called quasi-local rings.”
+**Wikipedia:** [Krivine–Stengle Positivstellensatz](https://en.wikipedia.org/wiki/Krivine%E2%80%93Stengle_Positivstellensatz). It says: “In real algebraic geometry, Krivine–Stengle Positivstellensatz (German for "positive-locus-theorem") characterizes polynomials that are positive on a semialgebraic set, which is defined by systems of inequalities of polynomials with real coefficients, or more generally, coefficients from any real closed field. In other words, P(F, G) = C + I, where C is the cone generated by F (i.e., the subsemiring of R\[X1,...,Xn\] generated by F and arbitrary squares) and I is the ideal generated by G.”
 
 **Sources:**
 
-- [W. Krull, Dimensionstheorie in Stellenringen, Journal für die reine und angewandte Mathematik 179 (1938) 204](https://doi.org/10.1515/crll.1938.179.204)
+- Bochnak, Coste &amp; Roy, Real Algebraic Geometry (1998)
 
-### Excluding the zero ring makes local rings those with one closed point
+### Lifting simple roots equates finite étale algebras over R and its residue field
 
-**Remember:** A local ring is a ring with exactly one maximal ideal, which excludes the zero ring where 0 = 1.
+**Remember:** Lifting simple monic roots across R → R/𝔪 turns reduction modulo 𝔪 into an equivalence on finite étale algebras.
 
-*Rules out counterexamples.* MSC 13H99 (Local rings and semilocal rings), 14A15. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
-
-**Definition.** A local ring is a ring with exactly one maximal ideal. The zero ring, where 0 = 1, has no maximal ideal, so it is not local.
-
-**Problem.** A ring is local exactly when its spectrum has exactly one closed point. It is also local exactly when it is not the zero ring and, for each x, x or 1 − x is a unit.
-
-**How the definition helps.** Closed points of the spectrum are the maximal ideals, and the zero ring has none, so it must be excluded from both tests (our own). With one maximal ideal, x and 1 − x cannot both lie in it, since their sum is 1 (our own). Two distinct maximal ideals sum to the whole ring, giving a nonunit x in one with 1 − x a nonunit in the other (our own).
-
-**Paper or page:** [Stacks Project, Algebra, Lemma 10.18.3](https://stacks.math.columbia.edu/tag/00E9). It says: “The following are equivalent: (1) R is a local ring, (2) Spec(R) has exactly one closed point, … (4) R is not the zero ring and for every x ∈ R either x or 1 − x is invertible”
-
-**Sources:**
-
-- [The Stacks Project Authors, The Stacks Project, Tag 00E9 (Algebra, Lemma 10.18.3)](https://stacks.math.columbia.edu/tag/00E9)
-
-### Residue sequences show p-adic integers modulo pⁿ are integers modulo pⁿ
-
-**Remember:** For a prime p, a p-adic integer is a sequence xₖ ∈ ℤ/pᵏℤ for k ≥ 1 with coordinatewise operations and xₖ₊₁ reducing to xₖ mod pᵏ.
-
-*True by definition. Confidence: medium.* MSC 13J10 (Complete rings, completion), 11S99. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
-
-**Definition.** For a prime p, a p-adic integer is a sequence of residues xₖ ∈ ℤ/pᵏℤ for k ≥ 1. Each xₖ₊₁ must reduce to xₖ modulo pᵏ, and ring operations act coordinatewise (our own).
-
-**Problem.** Write ℤₚ for the ring of p-adic integers. For each n ≥ 1, the quotient ℤₚ/pⁿℤₚ is the ring ℤ/pⁿℤ of integers modulo pⁿ.
-
-**How the definition helps.** Reduction modulo pⁿ reads the n-th term xₙ, and it is onto because any integer gives a compatible sequence (our own). If xₙ = 0, each xₙ₊ₖ is pⁿ times a well-defined residue modulo pᵏ, and these residues form a p-adic integer y with x = pⁿy (our own). So the kernel of reading xₙ is pⁿℤₚ (our own).
-
-**nLab:** [p-adic integer](https://ncatlab.org/nlab/show/p-adic+integer). It says: “More abstractly, it is the limit lim ℤ/(pⁿ), in the category of (unital) rings”
-
-**Sources:** none listed.
-
-### Every Nisnevich cover of a henselian local scheme splits, so its Nisnevich cohomology vanishes
-
-**Remember:** A local ring R with maximal ideal m and residue field k is henselian if every étale R-algebra S with a prime q over m of residue field k has a section S → R pulling m back to q.
-
-*True by definition. Confidence: medium.* MSC 13J15 (Henselian rings), 14F20. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let R be a local ring with maximal ideal m and residue field k. R is henselian if for every étale R-algebra S and every prime q of S over m with κ(q) = k, there is an R-algebra map τ: S → R with τ<sup>-1</sup>(m) = q. This is a section of R → S through q. Equivalently, Hensel's lemma holds: a simple root in k of a polynomial with coefficients in R lifts to a root in R. Fields, the p-adic integers ℤ<sub>p</sub> and every henselization O<sub>X,x</sub><sup>h</sup> of a local ring of a scheme are henselian.
-
-**Problem.** Let R be a henselian local ring. Every Nisnevich cover of Spec R has a member U<sub>i</sub> with a section Spec R → U<sub>i</sub>. Hence H<sub>Nis</sub><sup>n</sup>(Spec R, F) = 0 for every n &gt; 0 and every sheaf of abelian groups F on the small Nisnevich site of Spec R. For a field this differs from étale cohomology: H<sub>ét</sub><sup>1</sup>(Spec ℚ, ℤ/2) is ℚ<sup>×</sup>/(ℚ<sup>×</sup>)², which is infinite.
-
-**How the definition helps.** By the definition of a Nisnevich cover, some member U<sub>i</sub> has a point u over the closed point with κ(u) = k. An affine open neighbourhood Spec S of u is an étale R-algebra with such a prime, so the definition of henselian gives the section (our own). So every cover of Spec R is refined by the identity, and a section over Spec R of a quotient sheaf lifts to the larger sheaf. Taking sections over Spec R is therefore an exact functor, and an exact functor has no higher derived functors (our own). The work is the equivalence of this definition with Hensel's lemma. The theorem is why the henselian local rings are the points of the Nisnevich topology.
-
-**Wikipedia:** [Henselian ring](https://en.wikipedia.org/wiki/Henselian_ring). It says: “Henselian rings are the local rings with respect to the Nisnevich topology”
-
-**Sources:**
-
-- [Masayoshi Nagata, On the theory of Henselian rings, Nagoya Mathematical Journal 5 (1953) 45–57](https://doi.org/10.1017/S0027763000015439)
-- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
-- [The Stacks Project, Lemma 10.153.3 (Tag 04GG), characterizations of henselian local rings](https://stacks.math.columbia.edu/tag/04GG)
-
-### Henselian as finite algebras split makes finite local extensions henselian
-
-**Remember:** A local ring is henselian when every commutative algebra finite as a module over it is a finite product of local rings.
-
-*True by definition.* MSC 13J15 (Henselian rings), 13B40. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A local ring R is henselian if every commutative R-algebra that is finite as an R-module is a finite product of local rings (our own).
-
-**Problem.** If R is a henselian local ring and S is a finite R-algebra that is a local ring, then S is henselian.
-
-**How the definition helps.** A finite algebra over S is also finite over R, so it is a finite product of local rings (our own). The work moves to Stacks Lemma 10.153.3, which proves that the splitting test agrees with root lifting.
-
-**Paper or page:** [Lemma 10.153.4.](https://stacks.math.columbia.edu/tag/04GH). It says: “If R → S is a finite ring map and S is local, then S is a henselian local ring and R → S is a (finite) local ring map.”
-
-**Sources:** none listed.
-
-### Lifting simple roots makes finite étale algebras over a henselian ring the same as over its residue field
-
-**Remember:** A local ring R is henselian if simple residue roots of monic polynomials lift, and R<sup>h</sup> is initial among henselian local rings under maximal-ideal-preserving maps from R.
-
-*True by definition.* MSC 13J15 (Henselian rings), 13B40, 14F20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#4670. MSC 13J15 (Henselian rings), 13B40, 14F20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let R be a local ring with maximal ideal 𝔪 and residue field κ = R/𝔪. The ring R is henselian if simple roots lift: for every monic polynomial f in R\[T\] and every simple root a<sub>0</sub> in κ of f modulo 𝔪, some a in R has f(a) = 0 and reduction a<sub>0</sub>. A local map of local rings sends the maximal ideal into the maximal ideal. The henselization of R is a henselian local ring R<sup>h</sup> with a local map R → R<sup>h</sup> through which every local map from R to a henselian local ring factors in exactly one way.
 
@@ -3350,15 +3222,15 @@
 - [M. Nagata, On the theory of Henselian rings, Nagoya Mathematical Journal 5 (1953) 45–57](https://doi.org/10.1017/S0027763000015439)
 - [M. Raynaud, Anneaux locaux henséliens, Lecture Notes in Mathematics 169, Springer, 1970](https://doi.org/10.1007/BFb0069571)
 
-### Over a henselian local ring, every point of the special fibre of a smooth scheme lifts to a section
+### Henselian local rings lift simple residue roots and smooth points
 
-**Remember:** A local ring is henselian when every simple root in the residue field of a monic polynomial lifts to a root in the ring.
+**Remember:** A local ring is henselian when simple residue roots of monic polynomials lift, extending to smooth scheme points.
 
-*True by definition.* MSC 13J15 (Henselian rings), 14B25, 14G20. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#5705. MSC 13J15 (Henselian rings), 14B25, 14G20. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** A local ring R with maximal ideal 𝔪 and residue field k = R/𝔪 is henselian if simple roots lift: for every monic polynomial f in R\[T\] and every a₀ in k with f(a₀) = 0 and f′(a₀) ≠ 0, some a in R has f(a) = 0 and reduction a₀. Every complete discrete valuation ring, such as the ring ℤₚ of p-adic integers, is henselian. An equivalent test uses étale algebras (smooth of relative dimension 0): for every étale R-algebra S, each k-point of Spec S lifts to exactly one R-point.
+**Definition.** A local ring (R, 𝔪, k) is henselian if every simple root a₀ ∈ k of a monic polynomial f ∈ R\[T\] (with f′(a₀) ≠ 0 in k) lifts to a root in R; equivalently, étale R-algebras lift k-points uniquely.
 
-**Problem.** Let R be a henselian local ring and let X be a smooth scheme over R. Then every k-point of the special fibre of X (the fibre over the closed point of Spec R) is the reduction of an R-point of X. This fails for the ring ℤ<sub>(5)</sub> of fractions with denominator prime to 5. The scheme x² + 1 = 0 is étale over it and has the points 2 and 3 over 𝔽₅. It has no point over ℤ<sub>(5)</sub>, because −1 is not a square in ℚ. Over ℤ₅ both points lift.
+**Problem.** Over a henselian local ring R, every k-point of the special fiber of a smooth R-scheme lifts to an R-section.
 
 **How the definition helps.** Lifting points of a smooth scheme reduces to lifting roots, which the definition provides. The quoted lemma is the theorem for an affine X = Spec S. Take A = R and I = 𝔪: a local ring is henselian exactly when (R, 𝔪) is a henselian pair, and a k-point is an R-algebra map S → R/𝔪. For a general X, apply the lemma to an affine open set that contains the point (our own). The work is in the lemma. One proof (our own) writes X near the point as étale over affine space, lifts the coordinates of the image point in any way, and applies the étale test to the fibre over the lifted point.
 
@@ -3368,68 +3240,63 @@
 
 - [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
 
-### The integers of the maximal unramified extension are the strict henselization, and its Galois group is the Galois group of the residue field
+### Equivalence on shrinking neighborhoods turns holomorphic germs into local UFDs
 
-**Remember:** The strict henselization R<sup>sh</sup> of a henselian discrete valuation ring with uniformizer π is the colimit of S\_𝔮 over étale algebras S and primes 𝔮 over πR embedding into k<sup>sep</sup>.
+**Remember:** Identifying functions that agree on some neighborhood of p turns holomorphic germs into a Henselian regular local UFD.
 
-*True by definition.* MSC 13J15 (Henselian rings), 11S15, 13B40. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#7243. MSC 13J07 (Analytical algebras and rings), 32B05. arXiv math.CV, math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
-**Definition.** Let R be a henselian discrete valuation ring with uniformizer π, fraction field K and residue field k. A finite separable extension L of K is unramified if π is still a uniformizer of L and the residue field of L is separable over k. The maximal unramified extension K<sup>ur</sup> is the union of all such L in a separable closure K<sup>sep</sup> of K. Fix a separable closure k<sup>sep</sup> of k. The strict henselization R<sup>sh</sup> is the colimit of the local rings S<sub>𝔮</sub>, where S is an étale R-algebra, 𝔮 is a prime of S above πR, and the residue field of 𝔮 is embedded in k<sup>sep</sup> over k.
+**Definition.** A germ of a holomorphic function at p ∈ ℂⁿ is an equivalence class of functions holomorphic on open neighborhoods of p, where two functions are equivalent if they agree on some smaller neighborhood of p. These germs form the convergent power series ring 𝒪<sub>ℂⁿ, p</sub> ≅ ℂ{z<sub>1</sub>, …, z<sub>n</sub>}.
 
-**Problem.** The ring of integers of K<sup>ur</sup> is the strict henselization R<sup>sh</sup>. It is a discrete valuation ring with uniformizer π and residue field k<sup>sep</sup>. Reduction gives an isomorphism Gal(K<sup>ur</sup>/K) ≅ Gal(k<sup>sep</sup>/k). So the inertia group is Gal(K<sup>sep</sup>/K<sup>ur</sup>). For K = ℚₚ, the roots of unity of order prime to p generate K<sup>ur</sup>, and the Frobenius automorphism generates Gal(K<sup>ur</sup>/K) as a topological group.
+**Problem.** The ring ℂ{z<sub>1</sub>, …, z<sub>n</sub>} of holomorphic function germs at the origin is a Noetherian, Henselian, regular local ring and a unique factorization domain.
 
-**How the definition helps.** The definition builds R<sup>sh</sup> from étale algebras, and over a henselian ring these are known. An étale R-algebra S is a product A × B, where A is finite over R and B has no prime above πR (Stacks Lemma 10.153.3). So each S<sub>𝔮</sub> is a local finite étale R-algebra, which is the ring of integers of a finite unramified extension of K (our own account). The quoted lemma gives the maximal ideal πR<sup>sh</sup> and the residue field k<sup>sep</sup>; Stacks Lemma 10.155.11 identifies the colimit with its ring. The Galois groups match because finite étale algebras over R and over k match by lifting simple roots. The work is in that match.
+**How the definition helps.** Taking the colimit over shrinking neighborhoods makes every germ nonvanishing at p invertible (since continuity keeps it nonzero nearby), so nonunits form a unique maximal ideal (our own). Convergent Weierstrass preparation then gives Noetherianity and unique factorization by induction on n (our own).
 
-**Wikipedia:** [Henselian ring](https://en.wikipedia.org/wiki/Henselian_ring). It says: “For example, a strict Henselization of the field of p-adic numbers is given by the maximal unramified extension, generated by all roots of unity of order prime to p.”
-
-**Paper or page:** [Commutative Algebra, Lemma 10.155.2](https://stacks.math.columbia.edu/tag/04GP), [Fundamental Groups of Schemes, Lemma 58.13.6](https://stacks.math.columbia.edu/tag/0BUB). It says: “Let (R, 𝔪, κ) be a local ring. Let κ ⊂ κ<sup>sep</sup> be a separable algebraic closure. There exists a commutative diagram … with the following properties … R<sup>sh</sup> is strictly henselian, R<sup>sh</sup> is a filtered colimit of étale R-algebras, 𝔪R<sup>sh</sup> is the maximal ideal of R<sup>sh</sup>, and κ<sup>sep</sup> = R<sup>sh</sup>/𝔪R<sup>sh</sup>.”
+**Wikipedia:** [Germ (mathematics)](https://en.wikipedia.org/wiki/Germ_%28mathematics%29). It says: “In mathematics, the notion of a germ of an object in/on a topological space is an equivalence class of that object and others of the same kind that captures their shared local properties. In specific implementations of this idea, the functions or subsets in question will have some property, such as being analytic or smooth”
 
 **Sources:**
 
-- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+- Grauert &amp; Remmert, Coherent Analytic Sheaves (1984)
 
-### A subring of a Huber ring is a ring of definition exactly when it is open and bounded
+### Putting the topology ideal in J(A) makes completion faithfully flat
 
-**Remember:** A Huber ring has a ring of definition, an open subring with finitely generated ideal powers I<sup>n</sup> basing 0-neighborhoods; S is bounded if every open U ∋ 0 contains V·S for some open V ∋ 0.
+**Remember:** Requiring the topology ideal 𝔞 of a Noetherian ring to lie in J(A) makes every ideal closed and Â faithfully flat.
 
-*Makes the theorem clean to state or prove.* MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#8158. MSC 13J10 (Complete rings, completion), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** A Huber ring is a topological ring A with an open subring A<sub>0</sub> and a finitely generated ideal I of A<sub>0</sub> whose powers I<sup>n</sup> form a basis of open neighbourhoods of 0 in A. A ring of definition of A is any subring A<sub>0</sub> that has this property for some ideal I. A subset S of A is bounded if for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·S ⊂ U, where V·S is the set of products.
+**Definition.** A Zariski ring is a Noetherian commutative ring A equipped with the 𝔞-adic topology for an ideal 𝔞 contained in the Jacobson radical of A.
 
-**Problem.** A subring of a Huber ring A is a ring of definition if and only if it is open and bounded. So the rings of definition depend only on the topology of A, and the test names no ideal.
+**Problem.** For a Noetherian ring A with the 𝔞-adic topology, A is a Zariski ring if and only if every ideal of A is closed, and if and only if the 𝔞-adic completion Â is faithfully flat over A.
 
-**How the definition helps.** One direction is short. A ring of definition A<sub>0</sub> is open by definition. To see that A<sub>0</sub> is bounded, shrink U to a power I<sup>n</sup>. Then V = I<sup>n</sup> works, because the products of I<sup>n</sup> with A<sub>0</sub> lie in I<sup>n</sup>. The work is the converse: an open and bounded subring has an adic topology for some finitely generated ideal. The text cites Huber's Proposition 1 for it. The test is easy to use. For example, the ring generated by two rings of definition is open and bounded, so it is a ring of definition (Proposition 2.2.10 of the same text).
+**How the definition helps.** For any ideal I, Krull's intersection theorem in A/I says ⋂ (I + 𝔞ⁿ) = I whenever 𝔞 lies in every maximal ideal, so every ideal is closed (our own). In particular 𝔪Â ≠ Â for every maximal ideal 𝔪, upgrading flatness of completion to faithful flatness (our own).
 
-**Paper or page:** [Lemma 2.2.4](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A subring A<sub>0</sub> of a Huber ring A is a ring of definition if and only if it is open and bounded.”
-
-**Sources:**
-
-- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
-
-### Bounded sets of a Tate ring are those that a power of a small unit moves into a ring of definition
-
-**Remember:** A subset S of a topological ring is bounded when every open neighbourhood U of 0 admits an open neighbourhood V of 0 with V·S ⊂ U.
-
-*True by definition.* MSC 13J99 (Topological rings and modules), 14G22, 46J05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A subset S of a topological ring A is bounded if for every open neighbourhood U of 0 there is an open neighbourhood V of 0 such that V·S ⊂ U, where V·S is the set of products vs with v in V and s in S. In words, multiplication by elements close enough to 0 moves all of S into any given neighbourhood of 0 at once. The definition uses only the topology, not a norm.
-
-**Problem.** Let A be a Tate ring: a topological ring with an open subring A<sub>0</sub> whose topology is given by the powers of a finitely generated ideal, and with a unit g whose powers g<sup>n</sup> tend to 0. Then a subset S of A is bounded if and only if S ⊂ g<sup>−n</sup>A<sub>0</sub> for some n ≥ 0.
-
-**How the definition helps.** In a Tate ring the powers of g give small neighbourhoods of 0, so the test reduces to one power of g. Let S be bounded and take U = A<sub>0</sub>. Some open V has V·S ⊂ A<sub>0</sub>, and g<sup>n</sup> lies in V for large n, so g<sup>n</sup> S ⊂ A<sub>0</sub>. Conversely, let S ⊂ g<sup>−n</sup>A<sub>0</sub>. By part 2 of the same proposition, a power h = g<sup>k</sup> lies in A<sub>0</sub>, and the sets h<sup>m</sup> A<sub>0</sub> form a basis of neighbourhoods of 0. Given U, choose m with h<sup>m</sup> A<sub>0</sub> ⊂ U. The set V = g<sup>km+n</sup>A<sub>0</sub> is open, because multiplication by a unit is a homeomorphism, and V·S ⊂ h<sup>m</sup> A<sub>0</sub> ⊂ U. These steps are our own; the text leaves them as an exercise. The work is part 2.
-
-**Paper or page:** [Definition 2.2.3 and Proposition 2.2.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A subset S ⊂ A is bounded if and only if S ⊂ g<sup>−n</sup>A<sub>0</sub> for some n.”
+**Wikipedia:** [Zariski ring](https://en.wikipedia.org/wiki/Zariski_ring). It says: “In commutative algebra, a Zariski ring is a commutative Noetherian topological ring A whose topology is defined by an ideal 𝔞 contained in the Jacobson radical, the intersection of all maximal ideals. Let A be a Noetherian topological ring with the topology defined by an ideal 𝔞. Then the following are equivalent. A is a Zariski ring. The completion A^ is faithfully flat over A (in general, it is only flat over A). Every maximal ideal is closed.”
 
 **Sources:**
 
-- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
-- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+- Zariski &amp; Samuel, Commutative Algebra, Vol. II (1960)
 
-### Power-bounded elements form a ring because they are the union of the rings of definition
+### Splitting finite algebras makes finite local extensions of Henselian rings Henselian
 
-**Remember:** In a Huber ring, having open subring A<sub>0</sub> topologized by finitely generated ideal powers, x ∈ A° is power-bounded if every open U ∋ 0 has open V ∋ 0 with V·x<sup>n</sup> ⊂ U for all n ≥ 0.
+**Remember:** Defining Henselian rings by finite algebras splitting into local products passes at once to finite local extensions.
 
-*True by definition.* MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#8182. MSC 13J15 (Henselian rings), 13B40. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A local ring R is henselian if every commutative R-algebra that is finite as an R-module is a finite product of local rings (our own).
+
+**Problem.** If R is a henselian local ring and S is a finite R-algebra that is a local ring, then S is henselian.
+
+**How the definition helps.** A finite algebra over S is also finite over R, so it is a finite product of local rings (our own). The work moves to Stacks Lemma 10.153.3, which proves that the splitting test agrees with root lifting.
+
+**Paper or page:** [Lemma 10.153.4.](https://stacks.math.columbia.edu/tag/04GH). It says: “If R → S is a finite ring map and S is local, then S is a henselian local ring and R → S is a (finite) local ring map.”
+
+**Sources:** none listed.
+
+### Power-bounded elements of a Huber ring form a subring via rings of definition
+
+**Remember:** Elements x with {xⁿ} bounded equal the union of all rings of definition, making power-bounded elements A° a subring.
+
+*True by definition.* Rank \#10301. MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let A be a Huber ring: a topological ring with an open subring A<sub>0</sub>, called a ring of definition, whose topology is given by the powers of a finitely generated ideal. An element x of A is power-bounded if the set {x<sup>n</sup> : n ≥ 0} of its powers is bounded: for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·x<sup>n</sup> ⊂ U for all n. The set of power-bounded elements is written A°.
 
@@ -3446,11 +3313,49 @@
 - [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
 - [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
 
+### The real radical restores the Nullstellensatz over the real numbers
+
+**Remember:** Closing an ideal I under f²ᵐ + ∑ hᵢ² ∈ I gives the real radical, matching polynomials vanishing on real zeros.
+
+*Makes the theorem clean to state or prove.* Rank \#10738. MSC 13J30 (Real algebra), 13A15, 14P05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** The real radical I\_ℝ of an ideal I ⊆ ℝ\[x₁, …, xₙ\] consists of all polynomials f such that f²ᵐ + ∑ hᵢ² ∈ I for some integer m ≥ 1 and polynomials hᵢ ∈ ℝ\[x₁, …, xₙ\].
+
+**Problem.** For every ideal I ⊆ ℝ\[x₁, …, xₙ\], the real radical I\_ℝ is the exact ideal of all polynomials vanishing on the real zero locus V\_ℝ(I) (Real Nullstellensatz).
+
+**How the definition helps.** Over ℝ, ordinary radicals miss sums of squares like x² + y² that vanish only at (0, 0) without a power lying in the ideal (our own). Adding sums of squares to the radical condition matches Positivstellensatz certificates of empty real loci, restoring a bijection between real algebraic sets and real radical ideals (our own).
+
+**Wikipedia:** [Real radical](https://en.wikipedia.org/wiki/Real_radical). It says: “In real algebraic geometry, the Nullstellensatz fails as the real numbers are not algebraically closed. However, one can recover a similar theorem, the real Nullstellensatz, by using the real radical in place of the (ordinary) radical.”
+
+**Sources:**
+
+- J. Bochnak, M. Coste, and M.-F. Roy, Real Algebraic Geometry (1998)
+- M. Marshall, Positive Polynomials and Sums of Squares (2008)
+
+### Bounded sets in a Tate ring scale into A<sub>0</sub> by one pseudo-uniformizer power
+
+**Remember:** A topologically nilpotent unit g makes topological boundedness in a Tate ring equivalent to S ⊂ g⁻ⁿA<sub>0</sub>.
+
+*True by definition.* Rank \#11566. MSC 13J99 (Topological rings and modules), 14G22, 46J05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A subset S of a topological ring A is bounded if for every open neighbourhood U of 0 there is an open neighbourhood V of 0 such that V·S ⊂ U, where V·S is the set of products vs with v in V and s in S. In words, multiplication by elements close enough to 0 moves all of S into any given neighbourhood of 0 at once. The definition uses only the topology, not a norm.
+
+**Problem.** Let A be a Tate ring: a topological ring with an open subring A<sub>0</sub> whose topology is given by the powers of a finitely generated ideal, and with a unit g whose powers g<sup>n</sup> tend to 0. Then a subset S of A is bounded if and only if S ⊂ g<sup>−n</sup>A<sub>0</sub> for some n ≥ 0.
+
+**How the definition helps.** In a Tate ring the powers of g give small neighbourhoods of 0, so the test reduces to one power of g. Let S be bounded and take U = A<sub>0</sub>. Some open V has V·S ⊂ A<sub>0</sub>, and g<sup>n</sup> lies in V for large n, so g<sup>n</sup> S ⊂ A<sub>0</sub>. Conversely, let S ⊂ g<sup>−n</sup>A<sub>0</sub>. By part 2 of the same proposition, a power h = g<sup>k</sup> lies in A<sub>0</sub>, and the sets h<sup>m</sup> A<sub>0</sub> form a basis of neighbourhoods of 0. Given U, choose m with h<sup>m</sup> A<sub>0</sub> ⊂ U. The set V = g<sup>km+n</sup>A<sub>0</sub> is open, because multiplication by a unit is a homeomorphism, and V·S ⊂ h<sup>m</sup> A<sub>0</sub> ⊂ U. These steps are our own; the text leaves them as an exercise. The work is part 2.
+
+**Paper or page:** [Definition 2.2.3 and Proposition 2.2.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A subset S ⊂ A is bounded if and only if S ⊂ g<sup>−n</sup>A<sub>0</sub> for some n.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
 ### Topologically nilpotent elements lie in every ring of integral elements
 
-**Remember:** An element f of a topological ring is topologically nilpotent, forming the set A°°, when f<sup>n</sup> → 0, meaning every open neighbourhood of 0 contains f<sup>n</sup> for all large n.
+**Remember:** If fⁿ → 0, some fⁿ enters open A⁺, and integral closure of A⁺ forces f ∈ A⁺, giving A°° ⊂ A⁺ ⊂ A°.
 
-*True by definition.* MSC 13J99 (Topological rings and modules), 13B22, 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#11897. MSC 13J99 (Topological rings and modules), 13B22, 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An element f of a topological ring A is topologically nilpotent if its powers f<sup>n</sup> tend to 0: every open neighbourhood of 0 contains f<sup>n</sup> for all large n. The set of these elements is written A°°. In the field ℚ<sub>p</sub> of p-adic numbers, the topologically nilpotent elements are the elements of absolute value less than 1, so they form the ideal pℤ<sub>p</sub> of ℤ<sub>p</sub>.
 
@@ -3465,27 +3370,193 @@
 - [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
 - [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
 
-### Defining differentials through derivations gives their transitivity sequence at once
+### Strict henselization builds the maximal unramified extension and residue Galois group
 
-**Remember:** The module of differentials Ω(C/B) carries the universal B-derivation: an additive product-rule map killing the image of B.
+**Remember:** The colimit R<sup>sh</sup> of local étale algebras over a henselian DVR is the unramified closure with Gal(k<sup>sep</sup>/k).
 
-*True by definition. Confidence: medium.* MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12324. MSC 13J15 (Henselian rings), 11S15, 13B40. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
-**Definition.** Let B → C be a ring map and N a C-module. A B-derivation C → N is an additive map that vanishes on the image of B and obeys the product rule. The module of differentials Ω(C/B) has a universal B-derivation d: C-linear maps Ω(C/B) → N are the same as B-derivations C → N (our own).
+**Definition.** For a henselian DVR (R, πR, k) with fixed separable closure k<sup>sep</sup>, the strict henselization R<sup>sh</sup> is the filtered colimit of local rings S\_𝔮 over étale R-algebras S and primes 𝔮 above πR with residue field embedded in k<sup>sep</sup>.
 
-**Problem.** Let A → B → C be ring maps. Then Ω(C/B) is Ω(C/A) divided by the C-submodule generated by the differentials db of elements b of B.
+**Problem.** The ring of integers of the maximal unramified extension K<sup>ur</sup> is R<sup>sh</sup>, a DVR with uniformizer π, residue field k<sup>sep</sup>, and Gal(K<sup>ur</sup>/K) ≅ Gal(k<sup>sep</sup>/k).
 
-**How the definition helps.** For every C-module N, maps from the stated quotient to N correspond to A-derivations vanishing on the image of B (our own). Those are exactly the B-derivations, so the quotient has the universal property of Ω(C/B) (our own).
+**How the definition helps.** The definition builds R<sup>sh</sup> from étale algebras, and over a henselian ring these are known. An étale R-algebra S is a product A × B, where A is finite over R and B has no prime above πR (Stacks Lemma 10.153.3). So each S<sub>𝔮</sub> is a local finite étale R-algebra, which is the ring of integers of a finite unramified extension of K (our own account). The quoted lemma gives the maximal ideal πR<sup>sh</sup> and the residue field k<sup>sep</sup>; Stacks Lemma 10.155.11 identifies the colimit with its ring. The Galois groups match because finite étale algebras over R and over k match by lifting simple roots. The work is in that match.
 
-**Paper or page:** [Algebra, Lemma 10.131.7.](https://stacks.math.columbia.edu/tag/00RS). It says: “Let A → B → C be ring maps. Then there is a canonical exact sequence C ⊗ʙ Ω(B/A) → Ω(C/A) → Ω(C/B) → 0 of C-modules.”
+**Wikipedia:** [Henselian ring](https://en.wikipedia.org/wiki/Henselian_ring). It says: “For example, a strict Henselization of the field of p-adic numbers is given by the maximal unramified extension, generated by all roots of unity of order prime to p.”
+
+**Paper or page:** [Commutative Algebra, Lemma 10.155.2](https://stacks.math.columbia.edu/tag/04GP), [Fundamental Groups of Schemes, Lemma 58.13.6](https://stacks.math.columbia.edu/tag/0BUB). It says: “Let (R, 𝔪, κ) be a local ring. Let κ ⊂ κ<sup>sep</sup> be a separable algebraic closure. There exists a commutative diagram … with the following properties … R<sup>sh</sup> is strictly henselian, R<sup>sh</sup> is a filtered colimit of étale R-algebras, 𝔪R<sup>sh</sup> is the maximal ideal of R<sup>sh</sup>, and κ<sup>sep</sup> = R<sup>sh</sup>/𝔪R<sup>sh</sup>.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+
+### In a Huber ring, rings of definition are exactly the open bounded subrings
+
+**Remember:** A Huber ring has an open I-adic subring; its rings of definition are purely topological: open and bounded.
+
+*Makes the theorem clean to state or prove.* Rank \#12546. MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** A Huber ring is a topological ring A with an open subring A<sub>0</sub> and a finitely generated ideal I of A<sub>0</sub> whose powers I<sup>n</sup> form a basis of open neighbourhoods of 0 in A. A ring of definition of A is any subring A<sub>0</sub> that has this property for some ideal I. A subset S of A is bounded if for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·S ⊂ U, where V·S is the set of products.
+
+**Problem.** A subring of a Huber ring A is a ring of definition if and only if it is open and bounded. So the rings of definition depend only on the topology of A, and the test names no ideal.
+
+**How the definition helps.** One direction is short. A ring of definition A<sub>0</sub> is open by definition. To see that A<sub>0</sub> is bounded, shrink U to a power I<sup>n</sup>. Then V = I<sup>n</sup> works, because the products of I<sup>n</sup> with A<sub>0</sub> lie in I<sup>n</sup>. The work is the converse: an open and bounded subring has an adic topology for some finitely generated ideal. The text cites Huber's Proposition 1 for it. The test is easy to use. For example, the ring generated by two rings of definition is open and bounded, so it is a ring of definition (Proposition 2.2.10 of the same text).
+
+**Paper or page:** [Lemma 2.2.4](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A subring A<sub>0</sub> of a Huber ring A is a ring of definition if and only if it is open and bounded.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Quantifier elimination in ACF reduces first-order statements to polynomials
+
+**Remember:** Eliminating quantifiers in ACF reduces formulas to Boolean polynomial combinations, proving completeness of ACF<sub>p</sub>.
+
+*True by definition.* Rank \#998. MSC 13L05 (Applications of logic to commutative algebra), 03C10. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A first-order theory T has quantifier elimination if every formula φ(x) is equivalent modulo T to a quantifier-free formula ψ(x) in the same free variables. For rings, quantifier-free formulas are finite Boolean combinations of polynomial equations.
+
+**Problem.** The theory ACF of algebraically closed fields admits quantifier elimination; consequently each ACF<sub>p</sub> (characteristic 0 or prime p) is complete, decidable, and obeys Lefschetz's transfer principle.
+
+**How the definition helps.** Once quantifiers disappear, any sentence without free variables reduces to a Boolean combination of integer polynomial equalities, whose truth depends only on the characteristic (our own). That makes ACF<sub>0</sub> complete and forces any first-order sentence true over ℂ to hold in every characteristic-0 algebraically closed field and all large prime characteristics (our own).
+
+**Wikipedia:** [Quantifier elimination](https://en.wikipedia.org/wiki/Quantifier_elimination). It says: “A theory has quantifier elimination if for every formula α, there exists another formula αQF without quantifiers that is equivalent to it (modulo this theory).”
+
+**Sources:**
+
+- Marker, Model Theory: An Introduction (2002)
+
+### Constructible sets stay closed under projections by Chevalley's theorem
+
+**Remember:** Closing Zariski opens under finite Boolean operations matches quantifier-free formulas, preserved by morphisms.
+
+*Makes the theorem clean to state or prove.* Rank \#7279. MSC 13L05 (Applications of logic to commutative algebra), 13B10, 14F45. arXiv math.AC, math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+
+**Definition.** A subset of a Noetherian topological space (such as Spec R) is constructible if it is a finite Boolean combination of open sets (equivalently a finite union of locally closed sets); in general, the Boolean algebra generated by retrocompact opens.
+
+**Problem.** For any finitely presented ring map A → B, the image of a constructible subset of Spec B is constructible in Spec A (Chevalley's theorem), equivalently algebraically closed fields admit quantifier elimination.
+
+**How the definition helps.** Polynomial images of varieties need not be Zariski closed or open, but closing under finite Boolean combinations matches first-order quantifier-free formulas over fields (our own). Quantifier elimination for algebraically closed fields (or generic freeness) then shows existential projection preserves constructibility (our own).
+
+**Wikipedia:** [Constructible set (topology)](https://en.wikipedia.org/wiki/Constructible_set_%28topology%29). It says: “Equivalently the constructible subsets of a topological space X are the smallest collection ℭ of subsets of X that (i) contains all open retrocompact subsets and (ii) contains all complements and finite unions (and hence also finite intersections) of sets in it.”
+
+**Sources:**
+
+- A. Grothendieck, Éléments de géométrie algébrique IV (1964)
+- D. Marker, Model Theory: An Introduction (2002)
+
+### Solving finitely satisfiable linear systems defines pure-injective modules
+
+**Remember:** Requiring finitely solvable linear systems over R to have a global solution characterizes pure-injective modules.
+
+*True by definition.* Rank \#9574. MSC 13L05 (Applications of logic to commutative algebra), 13C11, 03C60. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** An R-module M is algebraically compact (or pure-injective) if every system of linear equations over R with parameters in M whose finite subsystems are all solvable in M has a simultaneous solution in M.
+
+**Problem.** A module is algebraically compact if and only if it is injective with respect to pure embeddings, every module embeds purely into a pure-injective hull, and complete Noetherian local rings are pure-injective.
+
+**How the definition helps.** Linear systems encode positive-primitive formulas, so finitary compactness of linear systems is the exact algebraic counterpart of logical saturation for modules (our own). Extending a map along a pure embedding becomes solving the image linear system, which finite satisfiability immediately guarantees (our own).
+
+**Wikipedia:** [Algebraically compact module](https://en.wikipedia.org/wiki/Algebraically_compact_module). It says: “In mathematics, algebraically compact modules, also called pure-injective modules, are modules that have a certain "nice" property which allows the solution of infinite systems of equations in the module by finitary means. The solutions to these systems allow the extension of certain kinds of module homomorphisms.”
+
+**Sources:**
+
+- Prest, Model Theory and Modules (1988)
+
+### Joyal's Zariski lattice makes the formal Nullstellensatz constructive
+
+**Remember:** Ordering radicals of finitely generated ideals makes D(f) ≤ ∨ D(gᵢ) ⇔ fᵐ ∈ (g₁,…,gₙ) hold without prime ideals.
+
+*True by definition. Confidence: medium.* Rank \#12714. MSC 13L05 (Applications of logic to commutative algebra), 13A15, 06D50. arXiv math.AC, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** The Zariski frame Rad(R) orders radical ideals of R by inclusion, with meets as intersections and joins as radicals of sums. Its compact elements D(g₁) ∨ … ∨ D(gₙ) = √(g₁, …, gₙ) form Joyal's Zariski lattice.
+
+**Problem.** In Joyal's Zariski lattice, D(f) ≤ D(g₁) ∨ … ∨ D(gₙ) holds iff fᵐ ∈ (g₁, …, gₙ) for some m ≥ 1 (formal Nullstellensatz), without invoking prime ideals or the axiom of choice.
+
+**How the definition helps.** The inequality is an inclusion of radical ideals, and f ∈ √(g₁, …, gₙ) means that a power of f lies in (g₁, …, gₙ). So the Nullstellensatz holds by definition, and it uses no prime ideal (our own). The rules D(fg) = D(f) ∧ D(g) and D(f + g) ≤ D(f) ∨ D(g) follow in the same way (our own). With these rules, p = {f : D(f) ∉ F} is an ideal because F is prime and closed upward, and p is prime because F is closed under meets (our own). The classical route takes the primes as points first and proves that D(f) ⊆ ∪D(gᵢ) forces a power of f into (g₁, …, gₙ); that proof needs primes. Here the work moves to matching this frame with the open sets of Spec(R), which needs every radical ideal to be the intersection of the primes that contain it (Zorn's lemma).
+
+**Wikipedia:** [Ideal (order theory)](https://en.wikipedia.org/wiki/Ideal_%28order_theory%29). It says: “Given a commutative ring A, one can associate to it the distributive lattice L(A) so that L(A) and A have the same prime and maximal spectra.”
 
 **Sources:** none listed.
 
-### Defining differentials through derivations makes them commute with base change
+### Uniserial local rings make every ideal a power of one generator
 
-**Remember:** The module of differentials Ω(S/R) carries the universal R-derivation: an additive product-rule map killing the image of R.
+**Remember:** Linearly ordering all ideals of a finite local ring forces every ideal to be (πⁱ), defining finite chain rings.
 
-*True by definition.* MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#10769. MSC 13M05 (Structure of finite commutative rings), 13H10. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** A commutative ring is uniserial (or a chain ring) if its ideals are totally ordered by inclusion. A finite commutative chain ring is a finite local ring whose ideals form a single chain R ⊃ 𝔪 ⊃ 𝔪² ⊃ ⋯ ⊃ 𝔪ᵉ = 0.
+
+**Problem.** Every ideal of a finite chain ring is principal and equals a power (πⁱ) of the maximal ideal, and every finite commutative principal ideal ring is a finite product of finite chain rings.
+
+**How the definition helps.** Linear ordering of ideals forces any two generators to divide one another, so the maximal ideal 𝔪 is principal, say (π) (our own). Every nonzero ideal then contains a smallest power of π and equals (πⁱ), making finite chain rings the finite analogue of DVRs and the local blocks of finite PIRs (our own).
+
+**Wikipedia:** [Serial module](https://en.wikipedia.org/wiki/Serial_module). It says: “In abstract algebra, a uniserial module M is a module over a ring R, whose submodules are totally ordered by inclusion. A ring R is called a right uniserial ring if it is uniserial as a right module over itself. An easy motivating example is the quotient ring ℤ/nℤ for any integer n&gt;1. This ring is always serial, and is uniserial when n is a prime power.”
+
+**Sources:**
+
+- Bini &amp; Flamini, Finite Commutative Rings and Their Applications (2002)
+
+### Dickson polynomials compose multiplicatively to generate finite-field permutations
+
+**Remember:** Defining D<sub>n</sub>(u + α/u, α) = uⁿ + (α/u)ⁿ makes D<sub>m</sub>(D<sub>n</sub>) = D<sub>mn</sub> and permutes 𝔽<sub>q</sub> iff gcd(n, q² − 1) = 1.
+
+*True by definition.* Rank \#11591. MSC 13M10 (Polynomials and finite commutative rings), 11T06, 12E10. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+
+**Definition.** For a parameter α in a finite field 𝔽<sub>q</sub>, the n-th Dickson polynomial D<sub>n</sub>(x, α) is the unique polynomial satisfying the functional identity D<sub>n</sub>(u + α/u, α) = uⁿ + (α/u)ⁿ.
+
+**Problem.** For α ≠ 0 in 𝔽<sub>q</sub>, the Dickson polynomial D<sub>n</sub>(x, α) is a permutation polynomial of 𝔽<sub>q</sub> if and only if gcd(n, q² − 1) = 1, and Dickson polynomials form a commutative semigroup under composition.
+
+**How the definition helps.** Changing variables to x = u + α/u conjugates D<sub>n</sub> to the pure power map u ↦ uⁿ on 𝔽<sub>q²</sub>× (our own). Bijectivity of u ↦ uⁿ on elements of norm α or order dividing q ± 1 immediately reduces to gcd(n, q² − 1) = 1 (our own).
+
+**Wikipedia:** [Dickson polynomial](https://en.wikipedia.org/wiki/Dickson_polynomial). It says: “In mathematics, the Dickson polynomials, denoted Dn(x,α), form a polynomial sequence introduced by L. E. Dickson (1897). One of the main reasons for interest in them is that for fixed α, they give many examples of permutation polynomials; polynomials acting as permutations of finite fields.”
+
+**Sources:**
+
+- Lidl, Mullen &amp; Turnwald, Dickson Polynomials (1993)
+
+### Commutative Frobenius rings split into Artinian local rings with simple socles
+
+**Remember:** A commutative ring is Frobenius iff it is Artinian self-injective, splitting into local rings with unique minimal ideals.
+
+*Makes the theorem clean to state or prove.* Rank \#12340. MSC 13M05 (Structure of finite commutative rings), 13E10. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+
+**Definition.** A commutative ring R is Frobenius (equivalently quasi-Frobenius) if it is Artinian and self-injective as a module over itself.
+
+**Problem.** A commutative ring is Frobenius if and only if it is a finite direct product of Artinian local rings each having a unique minimal ideal (zero-dimensional Gorenstein local rings); for finite rings this is exact equivalence with Wood's MacWilliams coding duality.
+
+**How the definition helps.** Self-injectivity over an Artinian local ring forces R to be the injective hull of its residue field, which is equivalent to having a simple (1-dimensional) socle (our own). By Artinian decomposition, a commutative Frobenius ring therefore splits cleanly into such self-dual local blocks (our own).
+
+**Wikipedia:** [Quasi-Frobenius ring](https://en.wikipedia.org/wiki/Quasi-Frobenius_ring). It says: “For a commutative ring R, the following are equivalent: R is Frobenius; R is quasi-Frobenius; R is a finite direct sum of local artinian rings which have unique minimal ideals.”
+
+**Sources:**
+
+- T. Nakayama, On Frobeniusean algebras I (1939)
+- J. A. Wood, Duality for modules over finite rings and applications to coding theory (1999)
+
+### Zero-divisor graphs encode finite commutative ring structure as finite graphs
+
+**Remember:** Connecting nonzero zero divisors with xy = 0 gives a connected graph that is finite iff the non-domain ring is finite.
+
+*Makes the theorem clean to state or prove.* Rank \#12730. MSC 13M05 (Structure of finite commutative rings), 05C25. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** The zero-divisor graph Γ(R) of a commutative ring R has the nonzero zero divisors of R as vertices, with an edge between distinct x and y whenever xy = 0.
+
+**Problem.** Anderson–Livingston theorem: Γ(R) is always connected with diameter at most 3, and Γ(R) is finite and nonempty if and only if R is a finite ring that is not a field.
+
+**How the definition helps.** If x and y are nonzero zero divisors with xy ≠ 0, taking witnesses ax = 0 and by = 0 gives short paths x − a − b − y (or x − ab − y when ab ≠ 0), bounding diameter by 3 in three lines (our own). Finiteness of the nonzero zero-divisor set forces R itself to be finite whenever zero divisors exist (our own).
+
+**Wikipedia:** [Zero-divisor graph](https://en.wikipedia.org/wiki/Zero-divisor_graph). It says: “In mathematics, and more specifically in combinatorial commutative algebra, a zero-divisor graph is an undirected graph representing the zero divisors of a commutative ring. It has elements of the ring as its vertices, and pairs of elements whose product is zero as its edges.”
+
+**Sources:**
+
+- Anderson &amp; Livingston, The zero-divisor graph of a commutative ring (1999)
+
+### Kähler differentials represent derivations and commute with base change
+
+**Remember:** Ω(S/R) carries the universal R-derivation, so base change and exact sequences follow from tensor–Hom adjunction.
+
+*True by definition.* Rank \#1020. MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let R → S be a ring map and N an S-module. An R-derivation S → N is an additive map D that vanishes on the image of R, with D(ab) = a·D(b) + b·D(a). The module of differentials Ω(S/R) has a universal R-derivation: S-linear maps Ω(S/R) → N are the same as R-derivations S → N (our own).
 
@@ -3497,11 +3568,99 @@
 
 **Sources:** none listed.
 
+### Iterated commutators define order-k differential operators on any commutative ring
+
+**Remember:** Defining order-k operators recursively by \[P, r\] having order ≤ k − 1 extends differential operators to any ring.
+
+*True by definition.* Rank \#3831. MSC 13N10 (Commutative rings of differential operators and their modules), 14F10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** Over a commutative k-algebra R, Grothendieck's k-linear differential operators of order ≤ 0 are multiplications by elements of R, and recursively P ∈ End<sub>k</sub>(R) has order ≤ m if for every r ∈ R the commutator \[P, r\](x) = P(rx) − rP(x) has order ≤ m − 1.
+
+**Problem.** The union Diff<sub>k</sub>(R) of differential operators of all finite orders is a filtered associative ring containing all derivations and their compositions, works in any characteristic and on singular rings, and recovers the Weyl algebra for R = k\[x<sub>1</sub>, …, x<sub>n</sub>\] in characteristic 0.
+
+**How the definition helps.** Inductively checking \[PQ, r\] = P\[Q, r\] + \[P, r\]Q immediately proves that composing operators of orders m and n gives order ≤ m + n (our own). Dropping coordinates and factorials lets the definition apply uniformly to singular varieties and positive characteristic (our own).
+
+**Wikipedia:** [Differential operator](https://en.wikipedia.org/wiki/Differential_operator). It says: “An equivalent, but purely algebraic description of linear differential operators is as follows: an R-linear map P is a kth-order linear differential operator, if for any k + 1 smooth functions f0,…,fk∈C∞(M) we have”
+
+**Sources:**
+
+- Grothendieck, ÉGA IV<sub>4</sub> §16.8 (1967)
+
+### The conormal exact sequence computes Kähler differentials directly from I/I²
+
+**Remember:** Applying the universal derivation to I/I² yields I/I² → Ω<sub>B/A</sub> ⊗<sub>B</sub> B/I → Ω<sub>(B/I)/A</sub> → 0, giving the Jacobian presentation.
+
+*True by definition.* Rank \#4706. MSC 13N05 (Modules of differentials), 14F10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+
+**Definition.** For an A-algebra B and an ideal I ⊆ B with C = B/I, the conormal module is I/I² (as a C-module), equipped with the C-linear map δ: I/I² → Ω<sub>B/A</sub> ⊗<sub>B</sub> C sending f̄ ↦ df ⊗ 1.
+
+**Problem.** Second fundamental (conormal) exact sequence: I/I² → Ω<sub>B/A</sub> ⊗<sub>B</sub> C → Ω<sub>C/A</sub> → 0 is exact; when B = A\[x<sub>1</sub>, …, x<sub>n</sub>\] and I = (f<sub>1</sub>, …, f<sub>m</sub>), Ω<sub>C/A</sub> is the cokernel of the Jacobian matrix (∂f<sub>i</sub>/∂x<sub>j</sub>).
+
+**How the definition helps.** By the product rule, d(I²) ⊆ I·Ω<sub>B/A</sub>, so d descends to a C-linear map on I/I² (our own). By the universal property of Ω, C-linear maps out of the cokernel correspond bijectively to A-derivations of B killing I, which are precisely A-derivations of B/I (our own).
+
+**Wikipedia:** [Kähler differential](https://en.wikipedia.org/wiki/K%C3%A4hler_differential). It says: “In mathematics, Kähler differentials provide an adaptation of differential forms to arbitrary commutative rings or schemes. Also, if X⊂Y is a closed subscheme given by the ideal sheaf ℐ, then ΩX/Y=0 and there is an exact sequence of sheaves on X”
+
+**Sources:**
+
+- Matsumura, Commutative Ring Theory (1986)
+
+### Defining differentials through derivations gives their transitivity sequence at once
+
+**Remember:** Representing B-derivations via Ω<sub>C/B</sub> immediately identifies Ω<sub>C/B</sub> as Ω<sub>C/A</sub> modulo the differentials of B.
+
+*True by definition. Confidence: medium.* Rank \#6278. MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+
+**Definition.** Let B → C be a ring map and N a C-module. A B-derivation C → N is an additive map that vanishes on the image of B and obeys the product rule. The module of differentials Ω(C/B) has a universal B-derivation d: C-linear maps Ω(C/B) → N are the same as B-derivations C → N (our own).
+
+**Problem.** Let A → B → C be ring maps. Then Ω(C/B) is Ω(C/A) divided by the C-submodule generated by the differentials db of elements b of B.
+
+**How the definition helps.** For every C-module N, maps from the stated quotient to N correspond to A-derivations vanishing on the image of B (our own). Those are exactly the B-derivations, so the quotient has the universal property of Ω(C/B) (our own).
+
+**Paper or page:** [Algebra, Lemma 10.131.7.](https://stacks.math.columbia.edu/tag/00RS). It says: “Let A → B → C be ring maps. Then there is a canonical exact sequence C ⊗ʙ Ω(B/A) → Ω(C/A) → Ω(C/B) → 0 of C-modules.”
+
+**Sources:** none listed.
+
+### Locally nilpotent derivations match additive group actions on affine varieties
+
+**Remember:** Requiring every element to be killed by some power ∂ⁿ makes exp(t∂) finite, bijecting LNDs with 𝔾<sub>a</sub>-actions on Spec(A).
+
+*True by definition.* Rank \#8884. MSC 13N15 (Derivations and commutative rings), 14R20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** A derivation ∂ on a commutative ring A is a locally nilpotent derivation (LND) if for every a ∈ A there exists n ≥ 1 with ∂ⁿ(a) = 0.
+
+**Problem.** Over a field k of characteristic 0, locally nilpotent derivations on a finitely generated domain A correspond bijectively to algebraic actions of the additive group 𝔾<sub>a</sub> = (k, +) on Spec(A), and a slice s (∂(s) = 1) splits A = ker(∂)\[s\].
+
+**How the definition helps.** Local nilpotence truncates the exponential map exp(t∂)(a) = ∑ tⁿ ∂ⁿ(a)/n! to a genuine polynomial in A\[t\], defining an algebraic coaction A → A\[t\] (our own). When a slice s exists, Taylor expansion in s − t directly proves A is a polynomial ring over the invariant subring ker(∂) (our own).
+
+**Wikipedia:** [Locally nilpotent derivation](https://en.wikipedia.org/wiki/Locally_nilpotent_derivation). It says: “In mathematics, a derivation ∂ of a commutative ring A is called a locally nilpotent derivation (LND) if every element of A is annihilated by some power of ∂. Over a field k of characteristic zero, to give a locally nilpotent derivation on the integral domain A, finitely generated over the field, is equivalent to giving an action of the additive group (k,+) to the affine variety X=Spec⁡(A).”
+
+**Sources:**
+
+- Freudenburg, Algebraic Theory of Locally Nilpotent Derivations (2017)
+
+### Hasse–Schmidt derivations replace ∂ⁿ/n! to extend Taylor maps to characteristic p
+
+**Remember:** Encoding higher derivatives as a ring map A → A\[\[t\]\] avoids dividing by n!, extending Taylor maps to characteristic p.
+
+*True by definition.* Rank \#9601. MSC 13N15 (Derivations and commutative rings), 13N05, 16W25. arXiv math.AC, math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+
+**Definition.** A Hasse–Schmidt derivation of a B-algebra A is a sequence D = (D<sub>0</sub>, D<sub>1</sub>, D<sub>2</sub>, …) of B-linear maps A → A with D<sub>0</sub> = id satisfying the generalized Leibniz rule D<sub>n</sub>(ab) = ∑<sub>i+j=n</sub> D<sub>i</sub>(a)D<sub>j</sub>(b) — equivalently, a B-algebra homomorphism A → A\[\[t\]\] reducing to id mod t.
+
+**Problem.** In characteristic 0, every derivation ∂ yields a Hasse–Schmidt derivation via D<sub>n</sub> = ∂ⁿ/n!, while in characteristic p &gt; 0 Hasse–Schmidt derivations exist even where ordinary derivations vanish on p-th powers, characterizing separability and higher-order smoothness.
+
+**How the definition helps.** Because the coefficients of a ring homomorphism A → A\[\[t\]\] automatically satisfy D<sub>n</sub>(ab) = ∑ D<sub>i</sub>(a)D<sub>j</sub>(b) without any denominators, the algebra of formal Taylor expansion works identically in every characteristic (our own).
+
+**Wikipedia:** [Hasse–Schmidt derivation](https://en.wikipedia.org/wiki/Hasse%E2%80%93Schmidt_derivation). It says: “In mathematics, a Hasse–Schmidt derivation is an extension of the notion of a derivation. For a (not necessarily commutative nor associative) ring B and a B-algebra A, a Hasse–Schmidt derivation is a homomorphism of B-algebras ... as follows from applying the Leibniz rule iteratedly.”
+
+**Sources:**
+
+- Matsumura, Commutative Ring Theory (1986)
+
 ### Kähler C∞-differentials of smooth functions are exactly the smooth 1-forms
 
-**Remember:** Kähler C∞-differentials are the target of the universal smooth derivation obeying the chain rule for all smooth f: ℝⁿ → ℝ.
+**Remember:** Requiring smooth derivations to obey the full C∞ chain rule identifies Kähler C∞-differentials with smooth 1-forms.
 
-*Rules out counterexamples.* MSC 13N05 (Modules of differentials), 58A10, 58A40. arXiv math.DG, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#10802. MSC 13N05 (Modules of differentials), 58A10, 58A40. arXiv math.DG, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A C∞-ring is a ring A on which every smooth function f: ℝⁿ → ℝ acts as an operation Aⁿ → A, as on C∞(M). A smooth derivation D from A to an A-module obeys the chain rule D(f(a)) = ∑ᵢ(∂ᵢf)(a)D(aᵢ) for all such f and all a ∈ Aⁿ. The Kähler C∞-differentials are the target of the universal smooth derivation, through which every such D factors uniquely by an A-linear map (our own).
 
@@ -3515,88 +3674,211 @@
 
 - [E. J. Dubuc, A. Kock, On 1-form classifiers, Communications in Algebra 12 (1984) 1471–1531](https://doi.org/10.1080/00927878408823064)
 
-### Small separating invariant sets force large components in the separating variety
+### Differential ideals turn differential equations into ideal theory
 
-**Remember:** The separating variety is the pairs (u, v) no invariant separates; a separating set separates every pair that some invariant does.
+**Remember:** Closing an ideal under every derivation of a differential ring makes radical differential ideals finitely generated.
 
-*Makes the theorem clean to state or prove.* MSC 13A50 (Actions of groups on commutative rings; invariant theory), 14L24. arXiv math.RT, math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#11207. MSC 13N15 (Derivations and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
-**Definition.** Let a group G act linearly on a finite-dimensional vector space V over an algebraically closed field. The separating variety is the set of pairs (u,v) in V × V that no invariant polynomial tells apart. A set of invariants is separating if it tells apart every pair that some invariant tells apart (our own).
+**Definition.** A differential ring is a commutative ring equipped with one or more derivations D obeying the Leibniz rule D(ab) = aD(b) + D(a)b. A differential ideal is an ideal I mapped into itself by every derivation.
 
-**Problem.** If m invariants form a separating set, every irreducible component of the separating variety has dimension at least 2 dim V − m. For simultaneous conjugation on n-tuples of p × p matrices, this gives m ≥ (n − 1)p² + p when n ≥ 3 (our own).
+**Problem.** Over a differential ring containing ℚ whose radical differential ideals satisfy the ascending chain condition, the differential polynomial ring R{y} retains this property, so every radical differential ideal is finitely generated as a radical differential ideal (Ritt–Raudenbush basis theorem).
 
-**How the definition helps.** A separating set of m invariants f cuts out the separating variety in V × V by the m equations f(u) = f(v) (our own). By Krull's height theorem, every component of a set cut out by m equations in V × V has codimension at most m (our own). For simultaneous matrix conjugation, the paper's bound on the dimension of a component then gives the stated inequality (our own).
+**How the definition helps.** Requiring closure under derivations preserves ideals under differentiation of equations, so quotienting by a differential ideal yields a differential ring (our own). Even though differential polynomial rings are not Noetherian, radical differential ideals satisfy the ACC via characteristic sets, algebraicizing differential elimination (our own).
 
-**Paper or page:** [The separating variety for matrix invariants](https://arxiv.org/abs/2508.13865v1), [The separating variety for matrix invariants](https://arxiv.org/abs/2508.13865v1), [The separating variety for matrix invariants](https://arxiv.org/abs/2508.13865v1). It says: “Its geometry places restrictions on the existence of small separating sets, i.e. sets of invariants which distinguish the same points as the full algebra of invariants.”
-
-**Sources:**
-
-- [Jonathan Elmer, The separating variety for matrix invariants, arXiv:2508.13865 (2025)](https://arxiv.org/abs/2508.13865v1)
-
-### Torsion-free λ-rings are rings with commuting Frobenius lifts
-
-**Remember:** A λ-ring mimics exterior powers, and commuting Frobenius lifts are commuting endomorphisms ψₚ with ψₚ(x) ≡ xᵖ mod p at each prime p.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A99 (General commutative ring theory), 13A35, 19A99. arXiv math.AC, math.KT. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A λ-ring is a commutative ring with operations λⁿ, n ≥ 0, that obey the identities of exterior powers, which we omit. A Frobenius lift at a prime p is a ring endomorphism ψₚ with ψₚ(x) ≡ xᵖ modulo p for every x. A family of commuting Frobenius lifts is one lift for each prime, with ψₚψ<sub>q</sub> = ψ<sub>q</sub>ψₚ for all primes p, q (our own).
-
-**Problem.** On a commutative ring whose additive group is torsion-free, a λ-ring structure is the same as a family of commuting Frobenius lifts ψₚ (Wilkerson). A ring map between such λ-rings preserves the operations λⁿ exactly when it commutes with the ψₚ.
-
-**How the definition helps.** Wilkerson's theorem builds unique λ-operations from the commuting lifts, which become their Adams operations (our own). Adams operations are integer polynomials in the λ-operations, and Newton's identities give n·λⁿ back from Adams operations and lower λ-operations (our own). Torsion-freeness lets one cancel n, so a map commuting with the ψₚ preserves every λⁿ (our own).
-
-**nLab:** [Lambda-ring](https://ncatlab.org/nlab/show/Lambda-ring). It says: “Equivalently, it turns out (Wilkerson 82) that a λ-ring is a commutative ring equipped with an endomorphism that lifts the Frobenius endomorphism after reduction mod p at each prime number p.”
+**Wikipedia:** [Differential ideal](https://en.wikipedia.org/wiki/Differential_ideal). It says: “In the theory of differential algebra, a differential ideal I in a differential ring R is an ideal which is mapped to itself by each differential operator.”
 
 **Sources:**
 
-- [C. Wilkerson, Lambda-rings, binomial domains, and vector bundles over CP(∞), Communications in Algebra 10 (1982) 311–328](https://doi.org/10.1080/00927878208822717)
-- [J. Borger, The basic geometry of Witt vectors, I: The affine case, 2008, arXiv:0801.1691](https://arxiv.org/abs/0801.1691)
-- [J. Borger, Lambda-rings and the field with one element, 2009, arXiv:0906.3146](https://arxiv.org/abs/0906.3146)
+- J. F. Ritt, Differential Algebra (1950)
+- E. R. Kolchin, Differential Algebra and Algebraic Groups (1973)
 
-### Elements of the Habiro ring have a value at every root of unity, and the values determine the element
+### Castelnuovo–Mumford regularity bounds syzygy degrees and Gröbner complexity
 
-**Remember:** The Habiro ring is the inverse limit of ℤ\[q\]/((q)ₙ), infinite sums ∑ aₙ(q)ₙ with aₙ ∈ ℤ\[q\] and (q)ₙ = (1 − q)⋯(1 − qⁿ).
+**Remember:** Bounding twists where Hⁱ(ℱ(r − i)) = 0 (or graded Betti shifts j − i ≤ r) caps generator, syzygy, and Gröbner basis degrees.
 
-*Makes the theorem clean to state or prove.* MSC 13B35 (Completion of commutative rings), 57K16, 11B65. arXiv math.AC, math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#2540. MSC 13P20 (Computational homological algebra), 13D02, 14F06. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
-**Definition.** Write (q)ₙ for the polynomial (1 − q)(1 − q²)⋯(1 − qⁿ). The Habiro ring is the inverse limit of the rings ℤ\[q\]/((q)ₙ). So an element is an infinite sum a₀ + a₁(q)₁ + a₂(q)₂ + ⋯ with each aₙ a polynomial with integer coefficients. If ζ is a root of unity of order m, then (q)ₙ is zero at ζ for every n ≥ m. So the sum is finite at ζ and has a value in ℤ\[ζ\]. Example: Kontsevich's series F = 1 + (q)₁ + (q)₂ + ⋯ has F(1) = 1 and F(−1) = 3.
+**Definition.** A coherent sheaf ℱ on ℙⁿ (or graded module M over k\[x<sub>0</sub>, …, x<sub>n</sub>\]) is r-regular if Hⁱ(ℙⁿ, ℱ(r − i)) = 0 for all i &gt; 0 (equivalently, all i-th syzygies of M are generated in degrees ≤ r + i). The Castelnuovo–Mumford regularity reg(M) is the smallest such integer r.
 
-**Problem.** Habiro's theorems: an element of the Habiro ring is determined by its values at all the roots of unity. Also, for each single root of unity ζ, an element is determined by its power series in q − ζ, which has coefficients in ℤ\[ζ\].
+**Problem.** If M is r-regular, then M is s-regular for all s ≥ r, its Hilbert function agrees with its Hilbert polynomial from degree r onward, and in generic coordinates the maximum degree of a revlex Gröbner basis equals reg(I).
 
-**How the definition helps.** The definition makes the theorems possible to state. A power series in q − 1 has no value at q = −1, and Kontsevich's series diverges for \|q\| &lt; 1, because its terms tend to a nonzero infinite product (our own). In the Habiro ring each value is a finite sum. If ζ has order m, then (q − ζ)ʲ divides (q)ₙ for n ≥ jm, so the sum is also a power series in q − ζ (our own). So the elements behave like holomorphic functions on the set of roots of unity. The work is the injectivity. Habiro proves it with completions of ℤ\[q\] along products of powers of cyclotomic polynomials (our own account).
+**How the definition helps.** Pairing cohomological degree i with twist −i matches the exact degree shift in minimal free resolutions (our own). That single integer therefore simultaneously governs when higher cohomology dies, when Hilbert functions stabilize, and how high degree Gröbner and syzygy computations must reach (our own).
 
-**Paper or page:** [Cyclotomic completions of polynomial rings](https://arxiv.org/abs/math/0209324). It says: “We show that any element of Z\[q\]<sup>N</sup> is uniquely determined by its power series expansion in q−ζ for each root ζ of unity. We also show that any element of Z\[q\]<sup>N</sup> is uniquely determined by its values at the roots of unity.”
-
-**Sources:**
-
-- [K. Habiro, Cyclotomic completions of polynomial rings, Publ. Res. Inst. Math. Sci. 40 (2004), 1127–1146](https://doi.org/10.2977/prims/1145475444)
-
-### Flatness makes weakly étale maps compose and survive base change
-
-**Remember:** A ring map A → B is weakly étale when both A → B and the multiplication map B ⊗ₐ B → B are flat.
-
-*True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13C11. arXiv math.AC, math.AG. Level 4: research. Mechanism: Close Under Key Operations.
-
-**Definition.** A ring map A → B is flat if tensoring with B over A preserves injections of modules. It is weakly étale if both A → B and the multiplication map B ⊗ₐ B → B are flat.
-
-**Problem.** Weakly étale ring maps remain weakly étale after composition or base change, which replaces A by A′ and B by B ⊗ₐ A′.
-
-**How the definition helps.** Both tests are flatness of maps, so they pass through base change and composition by the usual rules for flat maps. For base change, both maps are the original ones tensored with A′ over A. For A → B → C, multiplication C ⊗ₐ C → C factors through C ⊗ᵦ C, by a base change of B ⊗ₐ B → B and then a flat map (our own account).
-
-**Paper or page:** [More Algebra, Lemma 15.105.7](https://stacks.math.columbia.edu/tag/092H), [More Algebra, Lemma 15.105.9](https://stacks.math.columbia.edu/tag/092J), [More Algebra, Lemma 15.105.16](https://stacks.math.columbia.edu/tag/092Q). It says: “If A → B is weakly étale, then A′ → B′ is weakly étale.”
+**Wikipedia:** [Castelnuovo–Mumford regularity](https://en.wikipedia.org/wiki/Castelnuovo%E2%80%93Mumford_regularity). It says: “In algebraic geometry, the Castelnuovo–Mumford regularity of a coherent sheaf F over projective space 𝐏n is the smallest integer r such that it is r-regular, meaning that Hi(𝐏n,F(r−i))=0 whenever i&gt;0. The regularity controls when the Hilbert function of the sheaf becomes a polynomial; more precisely dim H0(𝐏n,F(m)) is a polynomial in m when m is at least the regularity.”
 
 **Sources:**
 
-- [The Stacks Project, Lemma 15.105.7, Tag 092H](https://stacks.math.columbia.edu/tag/092H)
-- [The Stacks Project, Lemma 15.105.9, Tag 092J](https://stacks.math.columbia.edu/tag/092J)
-- [The Stacks Project, Lemma 15.105.16, Tag 092Q](https://stacks.math.columbia.edu/tag/092Q)
-- [B. Bhatt and P. Scholze, The pro-étale topology for schemes, Astérisque 369](https://doi.org/10.24033/ast.960)
+- Eisenbud, The Geometry of Syzygies (2005)
 
-### Height-one intersections preserve reflexivity
+### Random residue powers split equal-degree finite-field factors via gcds
 
-**Remember:** A finite torsion-free module M over a normal Noetherian domain is reflexive when it equals ⋂ Mₚ over height-one primes inside M ⊗ K.
+**Remember:** On equal-degree irreducibles over odd 𝔽<sub>q</sub>, random b<sup>(qᵈ−1)/2</sup> takes ±1 independently mod each factor, splitting f by gcd.
 
-*True by definition. Confidence: medium.* MSC 13C13 (Other special types of modules and ideals in commutative rings). arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#4741. MSC 13P05 (Polynomials, factorization in commutative rings), 11T06. arXiv cs.SC, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** In equal-degree factorization over odd 𝔽<sub>q</sub>, given a square-free product f = f<sub>1</sub> ⋯ f<sub>r</sub> of distinct irreducibles of the same degree d, one chooses a random polynomial b of degree &lt; deg f and forms gcd(f, b<sup>(qᵈ−1)/2</sup> − 1).
+
+**Problem.** Cantor–Zassenhaus algorithm: each random trial splits f nontrivially with probability at least 1 − 2<sup>1−r</sup>, factoring any polynomial over 𝔽<sub>q</sub> in randomized polynomial time in deg(f) and log q.
+
+**How the definition helps.** By the Chinese remainder theorem, b mod f<sub>i</sub> behaves as an independent uniform element of 𝔽<sub>qᵈ</sub>, so b<sup>(qᵈ−1)/2</sup> hits +1 or −1 with nearly equal probability independently in each factor (our own). Whenever two factors get opposite signs, gcd(f, b<sup>(qᵈ−1)/2</sup> − 1) separates them immediately (our own).
+
+**Wikipedia:** [Cantor–Zassenhaus algorithm](https://en.wikipedia.org/wiki/Cantor%E2%80%93Zassenhaus_algorithm). It says: “In computational algebra, the Cantor–Zassenhaus algorithm is a method for factoring polynomials over finite fields (also called Galois fields). The algorithm consists mainly of exponentiation and polynomial GCD computations. The multiplicative subgroup of this field has order qd−1 and so, unless bi(x)=0, we have bi(x)qd−1=1 for each i and hence bi(x)m=±1 for each i.”
+
+**Sources:**
+
+- Cantor &amp; Zassenhaus, A new algorithm for factoring polynomials over finite fields (1981)
+
+### Maximal presentation minors determine every projective-dimension-2 ideal
+
+**Remember:** In a length-2 free resolution 0 → R<sup>n−1</sup> → Rⁿ → R → R/I → 0, I equals a regular element times the (n − 1)-minors.
+
+*Makes the theorem clean to state or prove.* Rank \#6322. MSC 13P20 (Computational homological algebra), 13D02, 13C40. arXiv math.AC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+
+**Definition.** Given a free resolution 0 → Rᵐ → Rⁿ → R → R/I → 0 of a cyclic quotient R/I of projective dimension 2, the presentation map φ: Rᵐ → Rⁿ is an n × m matrix over R whose maximal minors generate the first Fitting ideal of I.
+
+**Problem.** Hilbert–Burch theorem: in any such exact sequence, m = n − 1 and I = a · I<sub>n−1</sub>(φ) for a nonzerodivisor a ∈ R, where I<sub>n−1</sub>(φ) is the depth-2 ideal of (n − 1) × (n − 1) minors of φ.
+
+**How the definition helps.** By Cramer's rule, the signed (n − 1)-minors of φ automatically annihilate the columns of φ, hence map into the kernel of the syzygy map and divide the generators of I (our own). Exactness of the resolution forces the ratio to be a single regular factor a, turning codimension-2 Cohen–Macaulay ideals into determinantal matrices (our own).
+
+**Wikipedia:** [Hilbert–Burch theorem](https://en.wikipedia.org/wiki/Hilbert%E2%80%93Burch_theorem). It says: “In mathematics, the Hilbert–Burch theorem describes the structure of some free resolutions of a quotient of a local or graded ring in the case that the quotient has projective dimension 2. ... then m = n – 1 and the ideal I is aJ where a is a regular element of R and J, a depth-2 ideal, is the first Fitting ideal Fitt1I of I, i.e., the ideal generated by the determinants of the minors of size m of the matrix of f.”
+
+**Sources:**
+
+- Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry (1995)
+
+### Binomial differences of monomials encode integer kernels as toric ideals
+
+**Remember:** Defining the toric ideal I<sub>A</sub> as ker(x<sub>i</sub> ↦ t<sup>a<sub>i</sub></sup>) turns integer kernel moves Au = Av into binomials x<sup>u</sup> − x<sup>v</sup>.
+
+*True by definition.* Rank \#7320. MSC 13P25 (Applications of commutative algebra (e.g., to statistics, control theory, optimization, etc.)), 14M25. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** Given an integer matrix A = (a<sub>1</sub>, …, a<sub>n</sub>), the toric ideal I<sub>A</sub> ⊂ k\[x<sub>1</sub>, …, x<sub>n</sub>\] is the kernel of the monomial map x<sub>i</sub> ↦ t<sup>a<sub>i</sub></sup>; equivalently, the prime ideal generated by all pure binomials x<sup>u</sup> − x<sup>v</sup> with Au = Av.
+
+**Problem.** Every reduced Gröbner basis of a toric ideal I<sub>A</sub> consists solely of binomials, solving integer linear programs min{c·u : Au = b, u ∈ ℕⁿ} by normal-form reduction with respect to a cost-compatible monomial order.
+
+**How the definition helps.** Because the S-polynomial of two binomials is again a binomial, Buchberger's algorithm stays entirely inside binomials (our own). Reducing any feasible monomial x<sup>u</sup> modulo a cost-ordered Gröbner basis replaces u by cheaper lattice points with the same image Au until reaching the global integer optimum (our own).
+
+**Wikipedia:** [Toric ideal](https://en.wikipedia.org/wiki/Toric_ideal). It says: “In algebra, a toric ideal is an ideal generated by differences of two monomials. An affine or projective algebraic variety defined by a toric prime ideal or a homogeneous toric ideal is an affine or projective toric variety.”
+
+**Sources:**
+
+- Sturmfels, Gröbner Bases and Convex Polytopes (1996)
+
+### Syzygy modules record linear relations stably up to free summands
+
+**Remember:** Defining the syzygy module as ker(Rⁿ ↠ M) fixes it stably up to free summands and computes it from S-polynomials.
+
+*True by definition.* Rank \#8914. MSC 13P20 (Computational homological algebra), 13D02. arXiv math.AC, cs.SC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+
+**Definition.** For a generating tuple (e<sub>1</sub>, …, e<sub>n</sub>) of an R-module M, the first syzygy module Syz<sub>1</sub>(M) is the kernel of the surjection Rⁿ → M, consisting of all tuples (f<sub>1</sub>, …, f<sub>n</sub>) ∈ Rⁿ with f<sub>1</sub> e<sub>1</sub> + ⋯ + f<sub>n</sub> e<sub>n</sub> = 0. Higher syzygies iterate Syz<sub>k</sub>(M) = Syz<sub>1</sub>(Syz<sub>k−1</sub>(M)).
+
+**Problem.** By Schanuel's lemma, Syz<sub>1</sub>(M) is independent of the generating set up to direct sum with a free module; over k\[x<sub>1</sub>, …, x<sub>r</sub>\], Schreyer's theorem produces a Gröbner basis of Syz<sub>1</sub> directly from S-polynomial reductions, computing entire free resolutions.
+
+**How the definition helps.** Casting relations as a module kernel lets Schanuel's lemma compare any two presentations via their pullback, fixing Syz<sub>1</sub> stably (our own). Computationally, every S-polynomial reduction to 0 records an explicit linear relation among Gröbner basis elements, generating the full syzygy module (our own).
+
+**Wikipedia:** [Linear relation](https://en.wikipedia.org/wiki/Linear_relation). It says: “One is generally interested in the case where e1,…,en is a generating set of a finitely generated module M, in which case the module of the relations is often called a syzygy module of M. That is, if S1 and S2 are syzygy modules corresponding to two generating sets of the same module, then they are stably isomorphic, which means that there exist two free modules L1 and L2 such that S1⊕L1 and S2⊕L2 are isomorphic.”
+
+**Sources:**
+
+- Cox, Little &amp; O'Shea, Using Algebraic Geometry (2005)
+
+### Sign-invariant cylindrical cells decide real polynomial systems by projection
+
+**Remember:** Sign-invariant cells whose projections match or stay disjoint make real quantifier elimination effectively decidable.
+
+*Makes the theorem clean to state or prove.* Rank \#9632. MSC 13P15 (Solving polynomial systems; resultants), 14P10, 68W30. arXiv cs.SC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+
+**Definition.** Given finite polynomials S ⊂ ℝ\[x<sub>1</sub>, …, x<sub>n</sub>\], a cylindrical algebraic decomposition (CAD) partitions ℝⁿ into connected semialgebraic cells on which every f ∈ S has constant sign (+, −, or 0) and whose coordinate projections to ℝ<sup>n−k</sup> are either identical or disjoint.
+
+**Problem.** Collins's algorithm constructs a CAD for any finite polynomial set S, yielding an effective decision procedure for the first-order theory of real closed fields and computing topology of semialgebraic sets.
+
+**How the definition helps.** Because the cells stack into cylinders above cells of ℝ<sup>n−1</sup> with constant polynomial signs on each cell, testing any quantified formula reduces to checking one sample point per cell bottom-up (our own). The hard work is the projection operator using discriminants and resultants to keep root topology invariant over each base cell (our own).
+
+**Wikipedia:** [Cylindrical algebraic decomposition](https://en.wikipedia.org/wiki/Cylindrical_algebraic_decomposition). It says: “Given a set S of polynomials in Rn, a cylindrical algebraic decomposition is a decomposition of Rn into connected semialgebraic sets called cells, on which each polynomial has constant sign, either +, − or 0. To be cylindrical, this decomposition must satisfy the following condition: If 1 ≤ k &lt; n and π is the projection from Rn onto Rn−k consisting in removing the last k coordinates, then for every pair of cells c and d, one has either π(c) = π(d) or π(c) ∩ π(d) = ∅.”
+
+**Sources:**
+
+- Collins, Quantifier elimination for real closed fields by cylindrical algebraic decomposition (1975)
+
+### Toric Gröbner bases yield Markov bases for sampling conditional contingency tables
+
+**Remember:** Generating a discrete model's toric ideal yields Markov moves connecting every contingency table with fixed marginals.
+
+*Makes the theorem clean to state or prove.* Rank \#9665. MSC 13P25 (Applications of commutative algebra (e.g., to statistics, control theory, optimization, etc.)), 62R01. arXiv math.ST, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+
+**Definition.** For a discrete exponential statistical model with sufficient-statistics matrix A, a Markov basis is a finite set of integer moves {m<sub>j</sub>} in ker\_ℤ(A) that connects every pair of nonnegative integer contingency tables sharing the same sufficient statistics Au = Av without leaving the nonnegative orthant.
+
+**Problem.** Fundamental theorem of algebraic statistics (Diaconis–Sturmfels): a set of moves {u<sub>j</sub> − v<sub>j</sub>} is a Markov basis for the model A if and only if the binomials {x<sup>u<sub>j</sub></sup> − x<sup>v<sub>j</sub></sup>} generate the toric ideal I<sub>A</sub>.
+
+**How the definition helps.** A walk between tables u and v using nonnegative intermediate steps translates directly into writing x<sup>u</sup> − x<sup>v</sup> as a monomial-weighted sum of the move binomials (our own). Thus computing a Gröbner basis of I<sub>A</sub> automatically produces an irreducible Markov chain for exact conditional goodness-of-fit testing (our own).
+
+**Wikipedia:** [Algebraic statistics](https://en.wikipedia.org/wiki/Algebraic_statistics). It says: “Algebraic statistics is a branch of mathematical statistics that focuses on the use of algebraic, geometric, and combinatorial methods in statistics. In 1998, Diaconis and Sturmfels introduced Gröbner bases for constructing Markov chain Monte Carlo algorithms for conditional sampling from discrete exponential families.”
+
+**Sources:**
+
+- Diaconis &amp; Sturmfels, Algebraic algorithms for sampling from conditional distributions (1998)
+
+### Ritt–Wu triangular characteristic sets decompose polynomial systems algebraically
+
+**Remember:** Pseudo-dividing by minimal triangular sets decomposes polynomial zero loci cleanly without computing Gröbner bases.
+
+*Makes the theorem clean to state or prove.* Rank \#10842. MSC 13P15 (Solving polynomial systems; resultants), 68W30. arXiv cs.SC, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+
+**Definition.** Fix a variable order x<sub>1</sub> &lt; ⋯ &lt; x<sub>n</sub>. A triangular set (ascending set) is a list of polynomials with strictly increasing main variables whose coefficients are reduced with respect to earlier members; a characteristic set of a polynomial set F is a minimal triangular set whose pseudo-remainders on F vanish.
+
+**Problem.** Wu's zero-decomposition theorem: the zero set of any finite polynomial system F decomposes into a finite union of quasi-varieties defined by triangular characteristic sets (with nonvanishing initials), giving automated theorem proving in geometry.
+
+**How the definition helps.** Pseudo-division eliminates the leading variable without introducing fractions, shrinking main degrees until a triangular set captures every polynomial in F up to multiplying by initial coefficients (our own). Branching on whether each initial vanishes separates degenerate cases from the main triangular component (our own).
+
+**Wikipedia:** [Wu's method of characteristic set](https://en.wikipedia.org/wiki/Wu%27s_method_of_characteristic_set). It says: “Wenjun Wu's method is an algorithm for solving multivariate polynomial equations introduced in the late 1970s by the Chinese mathematician Wen-Tsun Wu. This method is based on the mathematical concept of characteristic set introduced in the late 1940s by J.F. Ritt. Wu's method is powerful for mechanical theorem proving in elementary geometry, and provides a complete decision process for certain classes of problem.”
+
+**Sources:**
+
+- Wu, Basic Principles of Mechanical Theorem Proving in Elementary Geometries (1984)
+
+### Frobenius splitting kills higher cohomology of ample line bundles
+
+**Remember:** Splitting 𝒪<sub>X</sub> → F\_\*𝒪<sub>X</sub> lets iterates of Frobenius inject Hⁱ(L) into Hⁱ(L<sup>p<sup>e</sup></sup>), which Serre vanishing kills.
+
+*True by definition.* Rank \#9963. MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure), 14F17. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** Over a field of prime characteristic p, a ring R (or variety X) is Frobenius split if the Frobenius map R → F\_\*R (or 𝒪<sub>X</sub> → F\_\*𝒪<sub>X</sub>) admits an R-linear (or 𝒪<sub>X</sub>-linear) left inverse.
+
+**Problem.** On every Frobenius-split projective variety X, the higher cohomology groups Hⁱ(X, L) vanish for all i &gt; 0 and every ample line bundle L (Mehta–Ramanathan).
+
+**How the definition helps.** Because the splitting gives a split injection Hⁱ(X, L) ↪︎ Hⁱ(X, L<sup>p<sup>e</sup></sup>) for every e ≥ 1, Serre vanishing for large powers L<sup>p<sup>e</sup></sup> forces Hⁱ(X, L) = 0 immediately (our own). The hard work is constructing an explicit Frobenius splitting—for instance via anticanonical sections on flag varieties and Schubert varieties (our own).
+
+**Wikipedia:** [Frobenius splitting](https://en.wikipedia.org/wiki/Frobenius_splitting). It says: “A fundamental property of Frobenius-split projective schemes X is that the higher cohomology Hi(X,L) (i&gt;0) of ample line bundles L vanishes.”
+
+**Sources:**
+
+- M. Brion &amp; S. Kumar, Frobenius Splitting Methods in Geometry and Representation Theory (2005)
+
+### Tight closure uniformly proves Briançon–Skoda and direct-summand theorems
+
+**Remember:** Testing z ∈ I\* via c·z<sup>pᵉ</sup> ∈ I<sup>\[pᵉ\]</sup> for all large e makes regular rings tightly closed and unifies char-p proofs.
+
+*Makes the theorem clean to state or prove.* Rank \#10545. MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure). arXiv math.AC. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+
+**Definition.** In a Noetherian ring R of prime characteristic p, an element z lies in the tight closure I\* of an ideal I if some c outside all minimal primes satisfies c·z<sup>pᵉ</sup> ∈ I<sup>\[pᵉ\]</sup> (the ideal of pᵉ-th powers of elements of I) for all sufficiently large e.
+
+**Problem.** In any regular ring of characteristic p, every ideal is tightly closed (I\* = I), yielding short uniform proofs of the Briançon–Skoda theorem, the Hochster–Roberts invariant theorem, and the direct-summand theorem.
+
+**How the definition helps.** Because Frobenius is flat on regular rings (Kunz's theorem), colon ideals commute with Frobenius powers, forcing c into every colon ideal and ruling out strict tight-closure containment (our own). In contrast, integral closure and colon obstructions land inside I\*, so I\* = I collapses deep homological theorems into Frobenius power checks (our own).
+
+**Wikipedia:** [Tight closure](https://en.wikipedia.org/wiki/Tight_closure). It says: “z ∈ I\* if and only if there exists a c ∈ R, where c is not contained in any minimal prime ideal of R, such that c z<sup>pᵉ</sup> ∈ I<sup>\[pᵉ\]</sup> for all e ≫ 0.”
+
+**Sources:**
+
+- M. Hochster and C. Huneke, Tight closure, invariant theory, and the Briançon–Skoda theorem (1990)
+- C. Huneke, Tight Closure and Its Applications (1996)
+
+### Height-one local intersections preserve reflexive modules
+
+**Remember:** Over a normal Noetherian domain, M is reflexive iff M = ⋂ M<sub>p</sub> (ht p = 1), so intersections stay reflexive.
+
+*True by definition. Confidence: medium.* Rank \#11426. MSC 13C13 (Other special types of modules and ideals in commutative rings). arXiv math.AC. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let R be a Noetherian normal domain, that is, integrally closed, with fraction field K, and let M be a finite torsion-free R-module. The module M is reflexive if, inside M ⊗ K, it equals the intersection of its localizations at the height-one primes, the minimal nonzero primes.
 
@@ -3608,230 +3890,119 @@
 
 **Sources:** none listed.
 
-### Cohen–Macaulay complexes give new proofs of homological conjectures
+### Big Cohen–Macaulay algebras settle the direct summand conjecture
 
-**Remember:** A maximal Cohen–Macaulay complex over (R, 𝔪, k) has bounded finitely generated homology, depth<sub>R</sub> M = dim R, and nonzero H₀(M) → H₀(k ⊗ᴸ<sub>R</sub> M).
+**Remember:** Dropping finite generation yields big Cohen–Macaulay algebras with regular parameter sequences, proving splits.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13C14 (Cohen-Macaulay modules), 13D02, 13D22. arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#4175. MSC 13D22 (Homological conjectures (intersection theorems) in commutative ring theory), 13C14. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
-**Definition.** A maximal Cohen–Macaulay complex over a Noetherian local ring (R, 𝔪, k) is a complex M with bounded, finitely generated homology and depth<sub>R</sub> M = dim R. Its degree-zero part must survive reduction to k, that is, the map H₀(M) → H₀(k ⊗ᴸ<sub>R</sub> M) is nonzero.
+**Definition.** A balanced big Cohen–Macaulay module W over a Noetherian local ring (R, 𝔪) is a (not necessarily finitely generated) R-module with 𝔪W ≠ W on which every system of parameters of R forms a regular sequence.
 
-**Problem.** If R has a maximal Cohen–Macaulay complex, then the new intersection theorem holds for R. That is, a finite free complex F with H₀(F) ≠ 0 and finite-length homology has length at least dim R.
+**Problem.** Every finite ring extension R ⊆ S of a regular ring R splits as an R-module (Direct Summand Theorem, proved in mixed characteristic by Yves André), following directly from the existence of big Cohen–Macaulay algebras.
 
-**How the definition helps.** Tensor F with a maximal Cohen–Macaulay complex M. The homology of F ⊗ M has finite length, and the nonzero map to k keeps its degree-zero part nonzero, so F ⊗ M has depth at most 0 (our own). Tensoring with a free complex of length n lowers depth by at most n, so dim R = depth M ≤ n (our own).
+**How the definition helps.** Relaxing finite generation bypasses the nonexistence of small Cohen–Macaulay modules while still giving a regular sequence on W that detects nonvanishing in top local cohomology and forces R → S to split (our own). Constructing big Cohen–Macaulay algebras in mixed characteristic required André's perfectoid-space Abhyankar lemma (our own).
 
-**Paper or page:** [Maximal Cohen-Macaulay complexes and their uses: A partial survey](https://arxiv.org/abs/2106.08173v1), [Maximal Cohen-Macaulay complexes and their uses: A partial survey](https://arxiv.org/abs/2106.08173v1), [Maximal Cohen-Macaulay complexes and their uses: A partial survey](https://arxiv.org/abs/2106.08173v1). It says: “Various constructions of maximal Cohen-Macaulay complexes are described, and their existence is applied to give new proofs of some of the homological conjectures, and also of certain results in birational geometry.”
-
-**Sources:**
-
-- [Srikanth B. Iyengar, Linquan Ma, Karl Schwede, Mark E. Walker, Maximal Cohen-Macaulay complexes and their uses: A partial survey, arXiv:2106.08173 (2021)](https://arxiv.org/abs/2106.08173v1)
-
-### One-degree duality preserves Cohen–Macaulay modules
-
-**Remember:** A finite module M of dimension d is Cohen–Macaulay when Extⁱ(M, ω) for a normalized dualizing complex ω is nonzero only at i = −d.
-
-*True by definition.* MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
-
-**Definition.** Let ω be a normalized dualizing complex over a Noetherian local ring A: applying RHom(−, ω) twice returns each finite module. A finite A-module M of dimension d is Cohen–Macaulay if its dual RHom(M, ω) lives in one degree. That is, Extⁱ(M, ω) ≠ 0 only for i = −d.
-
-**Problem.** The functor M ↦ Ext⁻ᵈ(M, ω) sends finite Cohen–Macaulay modules of dimension d to the same class and reverses maps. Applying it twice gives back M naturally, so it is an anti-equivalence of that class.
-
-**How the definition helps.** Concentration in one degree makes RHom(M, ω) the single module Ext⁻ᵈ(M, ω) in degree −d, so double duality returns M (our own). Dualizing that module gives M in the same single degree −d, so by the criterion it is Cohen–Macaulay of dimension d too (our own).
-
-**Paper or page:** [Dualizing, Lemma 47.16.7.](https://stacks.math.columbia.edu/tag/0B5A). It says: “Then $M \\mapsto \\mathop{\\mathrm{Ext}}\\nolimits<sup>-d</sup><sub>A</sub>(M, \\omega<sub>A</sub><sup>\\bullet</sup>)$ defines an anti-auto-equivalence of $CM<sub>d</sub>$.”
-
-**Sources:** none listed.
-
-### Sequentially Cohen–Macaulay modules are closed under direct sums
-
-**Remember:** A finite module is sequentially Cohen–Macaulay when a finite chain 0 ⊂ ⋯ ⊂ M has nonzero Cohen–Macaulay quotients of strictly increasing dimension.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 4: research. Mechanism: Close Under Key Operations.
-
-**Definition.** Let M be a finite module over a Noetherian local ring. It is sequentially Cohen–Macaulay if it has a finite chain of submodules, from 0 up to M, of the following kind. The successive quotients must be nonzero Cohen–Macaulay modules of strictly increasing dimension.
-
-**Problem.** Let M and N be finite modules over a Cohen–Macaulay local ring with a canonical module. Then M ⊕ N is sequentially Cohen–Macaulay exactly when M and N both are.
-
-**How the definition helps.** Merging the two filtrations by dimension gives a filtration of M ⊕ N whose layers are again Cohen–Macaulay (our own). For the converse, the canonical-module Ext criterion tests each dimension separately and passes to direct summands (our own). Nonzero Cohen–Macaulay summands of dimensions a &lt; b give depth a but dimension b, so their sum is not Cohen–Macaulay (our own).
-
-**Paper or page:** [On the notion of sequentially Cohen-Macaulay modules](https://arxiv.org/abs/2304.06609v1). It says: “Then, M and N are sequentially Cohen-Macaulay if and only if M ⊕ N is sequentially Cohen-Macaulay.”
+**Wikipedia:** [Homological conjectures in commutative algebra](https://en.wikipedia.org/wiki/Homological_conjectures_in_commutative_algebra). It says: “The Direct Summand Conjecture. If R⊆S is a module-finite ring extension with R regular (here, R need not be local but the problem reduces at once to the local case), then R is a direct summand of S as an R-module. The conjecture was proven by Yves André using a theory of perfectoid spaces.”
 
 **Sources:**
 
-- [Giulio Caviglia, Alessandro De Stefani, Enrico Sbarra, Francesco Strazzanti, On the notion of sequentially Cohen-Macaulay modules, arXiv:2304.06609 (2023), Research in the Mathematical Sciences 9 (2022), Article 40](https://arxiv.org/abs/2304.06609v1)
+- Y. André, La conjecture du facteur direct, Publ. Math. IHÉS 127 (2018)
 
-### Dual cosupport joins exact sequences
+### Grothendieck's dualizing complex excludes non-catenary Noetherian rings
 
-**Remember:** The cosupport of an R-module M is the support of its Matlis dual Hom<sub>R</sub>(M, E), where E is the injective hull of the residue field.
+**Remember:** A bounded finite-injective complex with RHom(D, D) ≅ A forces A to be catenary and drives local duality.
 
-*True by definition.* MSC 13C60 (Module categories and commutative rings). arXiv math.AC. Level 4: research. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#6649. MSC 13D09 (Derived categories and commutative rings), 13D07, 13E05. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
-**Definition.** Let E be the injective hull of the residue field of a Noetherian local ring R. The cosupport of an R-module M is the support of its Matlis dual Hom<sub>R</sub>(M,E), the primes p with Hom<sub>R</sub>(M,E)<sub>p</sub> ≠ 0.
+**Definition.** A dualizing complex D over a Noetherian ring A is a bounded complex with finitely generated cohomology and finite injective dimension. Also, the natural map A → RHom<sub>A</sub>(D,D) must be an isomorphism in the derived category.
 
-**Problem.** In a short exact sequence, the cosupport of the middle module is the union of the cosupports of the end modules.
+**Problem.** Every Noetherian ring with a dualizing complex is universally catenary and has finite Krull dimension. Universally catenary means that in every finite type algebra, all saturated chains of primes between two fixed primes have the same length.
 
-**How the definition helps.** Since E is injective, Hom<sub>R</sub>(−,E) turns the short exact sequence into a short exact sequence of duals (our own). Support is the union of the supports of the end terms in a short exact sequence, so the cosupports join in the same way (our own).
+**How the definition helps.** A dualizing complex gives a dimension function on Spec A that changes by exactly one at every immediate specialization and is bounded by the degrees of D (our own). So all chains of primes are bounded and saturated chains between fixed primes have equal length (our own). Finite type algebras inherit dualizing complexes, which gives universal catenarity and rules out Nagata's examples (our own).
 
-**Paper or page:** [On Artinianness of Formal Local Cohomology, Colocalization and Coassociated Primes](https://arxiv.org/abs/1011.4141v3). It says: “If 0 → M′ → M → M″ → 0 is exact, then CoSupp M = CoSupp M′ ∪ CoSupp M″.”
-
-**Sources:**
-
-- [Majid Eghbali, On Artinianness of Formal Local Cohomology, Colocalization and Coassociated Primes (2013)](https://doi.org/10.7146/math.scand.a-15478)
-
-### Matrix factorizations make resolutions over hypersurfaces periodic of period two
-
-**Remember:** A matrix factorization of f ∈ 𝔪 is square matrices with φψ = ψφ = fI; an A/(f)-module is maximal Cohen–Macaulay when depth equals dim A/(f).
-
-*Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C14. arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let A be a regular local ring with maximal ideal 𝔪, and let f be a nonzero element of 𝔪. A matrix factorization of f is a pair of square matrices φ, ψ over A with φψ = ψφ = fI, called reduced if all entries lie in 𝔪. A finite A/(f)-module is maximal Cohen–Macaulay if its depth equals the dimension of A/(f).
-
-**Problem.** Taking the cokernel of φ identifies equivalence classes of reduced matrix factorizations of f with isomorphism classes of maximal Cohen–Macaulay A/(f)-modules without nonzero free summands. Every finite A/(f)-module has an eventually two-periodic minimal free resolution.
-
-**How the definition helps.** Since φψ = ψφ = fI, the alternating sequence of φ and ψ is a complex modulo f, and it is exact (our own). So the cokernel of φ has this periodic resolution, which is Eisenbud's theorem. Conversely, Auslander–Buchsbaum gives a maximal Cohen–Macaulay module a square A-free presentation φ, and since f kills its cokernel, φ has a complementary factor ψ (our own). High syzygies of any finite module are maximal Cohen–Macaulay, so every minimal resolution becomes periodic (our own).
-
-**Paper or page:** [ADE Classification of Hypersurface Singularities over Local Rings](https://arxiv.org/abs/2509.15396v1). It says: “Let (A,m) be a be a regular local ring and let r ∈ A be a non unit. Then there there exists a bijection between 𝓜𝓒𝓜(A/⟨r⟩) and equivalence classes of reduced matrix factorizations of r.”
+**Paper or page:** [Dualizing, Lemma 47.17.4.](https://stacks.math.columbia.edu/tag/0A80), [Dualizing, Lemma 47.17.3.](https://stacks.math.columbia.edu/tag/0A7Z). It says: “Let A be a Noetherian ring which has a dualizing complex. Then A is universally catenary of finite dimension.”
 
 **Sources:**
 
-- [D. Eisenbud, Homological algebra on a complete intersection, with an application to group representations, Transactions of the American Mathematical Society 260 (1980), 35–64.](https://doi.org/10.1090/s0002-9947-1980-0570778-7)
+- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics 20, Springer, 1966](https://doi.org/10.1007/BFb0080482)
 
-### Tensoring factorizations of V and W gives one of V + W
+### The new intersection theorem bounds Krull dimension by free complex length
 
-**Remember:** A matrix factorization of W is a ℤ/2-graded free module with part-swapping map d, d² = W·1, tensored via d ⊗ 1 + 1 ⊗ d′ with sign (−1)<sup>\|e\|</sup>.
+**Remember:** A finite free complex 0 → G<sub>n</sub> → ⋯ → G<sub>0</sub> → 0 with nonzero finite-length homology forces dim(R) ≤ n.
 
-*True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 18G35. arXiv math.AC, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6682. MSC 13D22 (Homological conjectures (intersection theorems) in commutative ring theory), 13D02. arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
-**Definition.** A matrix factorization of W is a ℤ/2-graded free module E with a map d that swaps the two parts and has d² = W·1. The tensor product of (E, d) and (F, d′) is E ⊗ F with the map d ⊗ 1 + 1 ⊗ d′. Here (1 ⊗ d′)(e ⊗ f) = (−1)<sup>\|e\|</sup> e ⊗ d′f, where \|e\| is the degree of e.
+**Definition.** Over a Noetherian local ring (R, 𝔪), a finite free complex 0 → G<sub>n</sub> → ⋯ → G<sub>0</sub> → 0 has finite-length homology if every H<sub>i</sub>(G<sub>•</sub>) is annihilated by a power of 𝔪 (and not all H<sub>i</sub> vanish).
 
-**Problem.** If E is a matrix factorization of V and F is one of W over the same ring, then E ⊗ F is a matrix factorization of V + W. In particular, factorizations of V(x) and W(y) give factorizations of V(x) + W(y).
+**Problem.** If a Noetherian local ring R admits a bounded complex 0 → G<sub>n</sub> → ⋯ → G<sub>0</sub> → 0 of finite free modules with nonzero finite-length homology, then dim(R) ≤ n (Peskine–Szpiro–Roberts New Intersection Theorem).
 
-**How the definition helps.** Squaring d ⊗ 1 + 1 ⊗ d′ gives d² ⊗ 1 + 1 ⊗ d′² plus two cross terms (our own). The sign rule makes the cross terms cancel because d and d′ both change the degree, so the square is V + W (our own). The work moves into theorems that this product is an equivalence in good cases. Examples are Knörrer periodicity, which tensors with the factorization (u, v) of uv, and the Thom–Sebastiani theorem.
+**How the definition helps.** Restating intersection bounds purely in terms of a single finite free complex unifies the zero-divisor theorem, Bass's question, and the classical intersection theorem as immediate corollaries (our own). Proving dim(R) ≤ n in mixed characteristic required Paul Roberts's local Chern character intersection theory (our own).
 
-**nLab:** [curved dg-algebra](https://ncatlab.org/nlab/show/curved+dg-algebra). It says: “A curved dg-algebra is like a dg-algebra, but instead of the differential squaring to 0, it squares to the graded commutator with a fixed element of the algebra: its "curvature".”
-
-**Sources:**
-
-- [Horst Knörrer, Cohen–Macaulay modules on hypersurface singularities I, Invent. Math. 88 (1987) 153–164](https://doi.org/10.1007/BF01405095)
-
-### Weak proregularity makes derived completion agree with completion
-
-**Remember:** An ideal is weakly proregular when for some generators and every i, n ≥ 1, the map Hᵢ(K(a₁ᵐ,…,aᵣᵐ)) → Hᵢ(K(a₁ⁿ,…,aᵣⁿ)) is zero for some m ≥ n.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13B35, 13D45. arXiv math.AC, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** An ideal 𝔞 is weakly proregular if it has generators a₁,…,aᵣ whose positive Koszul homology dies along powers. For all i, n ≥ 1 there is m ≥ n such that the map Hᵢ(K(a₁ᵐ,…,aᵣᵐ)) → Hᵢ(K(a₁ⁿ,…,aᵣⁿ)) is zero.
-
-**Problem.** Let 𝔞 be a weakly proregular ideal. For every complex P of 𝔞-adically flat modules, the map from the derived completion LΛ𝔞(P) to the 𝔞-adic completion Λ𝔞(P) is an isomorphism.
-
-**How the definition helps.** Weak proregularity is the hypothesis under which the derived completion comparison theorem covers unbounded complexes of 𝔞-adically flat modules, so no bounded-above condition is needed (our own).
-
-**Paper or page:** [Derived Complete Complexes at Weakly Proregular Ideals](https://arxiv.org/abs/2309.01687v4). It says: “Assume either of these two conditions hold: either the complex P is bounded above, or the ideal 𝔞 is weakly proregular. Then the canonical morphism … LΛ𝔞(P) → Λ𝔞(P) in D(A) is an isomorphism.”
+**Wikipedia:** [Homological conjectures in commutative algebra](https://en.wikipedia.org/wiki/Homological_conjectures_in_commutative_algebra). It says: “The New Intersection Theorem. Let 0→Gn→⋯→G0→0 denote a finite complex of free R-modules such that ⨁iHi(G∙) has finite length but is not 0. Then the (Krull dimension) dim⁡R≤n.”
 
 **Sources:**
 
-- [Amnon Yekutieli, Derived Complete Complexes at Weakly Proregular Ideals, arXiv:2309.01687 (2023)](https://arxiv.org/abs/2309.01687v4)
-- [Peter Schenzel, Proregular sequences, local cohomology, and completion, Math. Scand. 92 (2003), 161](https://doi.org/10.7146/math.scand.a-14399)
+- P. C. Roberts, Le théorème d'intersection, C. R. Acad. Sci. Paris 304 (1987)
 
-### Weak proregularity makes Čech cohomology compute local cohomology
+### Schlessinger's conditions make deformation functors pro-representable
 
-**Remember:** A sequence a₁,…,aᵣ is weakly proregular when for all i, n ≥ 1, some m ≥ n kills Hᵢ(K(a₁ᵐ,…,aᵣᵐ)) → Hᵢ(K(a₁ⁿ,…,aᵣⁿ)).
+**Remember:** Four gluing axioms on fiber products of Artinian local rings give a formal deformation functor a miniversal hull.
 
-*True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13B35, 13D45. arXiv math.AC, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#7666. MSC 13D10 (Deformations and infinitesimal methods in commutative ring theory), 14D15. arXiv math.AC, math.AG. Level 4: research. Mechanism: Define by Universal Property.
 
-**Definition.** A finite sequence a₁,…,aᵣ in a commutative ring is weakly proregular if its positive Koszul homology dies along powers. For all i, n ≥ 1 some m ≥ n makes the map Hᵢ(K(a₁ᵐ,…,aᵣᵐ)) → Hᵢ(K(a₁ⁿ,…,aᵣⁿ)) zero.
+**Definition.** A functor of Artin rings F: Art<sub>k</sub> → Set sends local Artinian k-algebras with residue field k to sets of infinitesimal deformations; Schlessinger's axioms (H1)–(H4) require F to commute (weakly or strictly) with small extensions and have finite-dimensional tangent space F(k\[ε\]/(ε²)).
 
-**Problem.** For a weakly proregular sequence in any commutative ring, local cohomology is naturally isomorphic to Čech cohomology. Every sequence in a Noetherian ring is weakly proregular, so this includes the classical case.
+**Problem.** A functor of Artin rings F has a versal formal hull if and only if it satisfies (H1)–(H3), and is pro-representable by a complete Noetherian local ring if and only if it also satisfies (H4) (Schlessinger's theorem).
 
-**How the definition helps.** Dying Koszul homology makes positive Čech cohomology vanish on injective modules, so it is effaceable and Čech cohomology is a universal δ-functor (our own). In degree zero both theories give torsion by powers of the ideal, so they agree in all degrees (our own).
+**How the definition helps.** Testing compatibility only on square-zero small extensions lets one build a formal power series quotient step-by-step from the tangent space F(k\[ε\]/(ε²)) (our own). Verifying (H1)–(H4) for concrete algebras or schemes shifts the work to cohomology groups like T¹ = Ext¹(Ω<sub>A/k</sub>, A) and obstruction spaces T² (our own).
 
-**Paper or page:** [A note on weakly proregular sequences and local cohomology](https://arxiv.org/abs/2105.07652v2). It says: “In this note, we give an elementary proof of the result given by Schenzel that there are functorial isomorphisms between local cohomology groups and Čech cohomology groups, by using weakly proregular sequences.”
-
-**Sources:**
-
-- [Ryoya Ando, A note on weakly proregular sequences and local cohomology, arXiv:2105.07652 (2021), Moroccan J. Algebra Geom. Appl. 1 (2022), 98-107](https://arxiv.org/abs/2105.07652v2)
-- [Peter Schenzel, Proregular sequences, local cohomology, and completion, Math. Scand. 92 (2003), 161](https://doi.org/10.7146/math.scand.a-14399)
-
-### Working in the cone of Betti diagrams proves the multiplicity bounds
-
-**Remember:** A Betti diagram counts degree-j generators βᵢⱼ at step i of a minimal free resolution, and is pure if each nonzero step uses one degree.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D40. arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** The Betti diagram of a finite graded module records βᵢⱼ, the number of degree-j generators in step i of its minimal free resolution. A Betti diagram is pure if each nonzero step has generators in a single degree.
-
-**Problem.** Let S/I be a graded Cohen–Macaulay quotient of S = k\[x₁,…,xₙ\] of codimension c, with least and greatest generator degrees tᵢ and Tᵢ in step i. Its multiplicity lies between (∏ᶜᵢ₌₁ tᵢ)/c! and (∏ᶜᵢ₌₁ Tᵢ)/c!.
-
-**How the definition helps.** The Boij–Söderberg decomposition theorem writes the Betti diagram of a Cohen–Macaulay module as a positive rational combination of pure diagrams. Multiplicity and β₀ = 1 are linear in the diagram, so the multiplicity of S/I is a weighted average of normalized pure multiplicities (our own). The pure diagrams that occur have degrees between tᵢ and Tᵢ in step i (our own). Herzog–Kühl gives each normalized pure multiplicity as the product of its degrees over c! (our own).
-
-**Paper or page:** [Betti Cones of Stanley-Reisner Ideals](https://arxiv.org/abs/2401.05962v1), [Lim Ulrich sequences and Boij-Söderberg cones](https://arxiv.org/abs/2209.03498v2). It says: “There exist positive rational numbers qᵢ and a chain of decreasing sequences c¹ &lt; ⋯ &lt; cʳ in ℤʰ⁺¹ such that β(M) = q₁ π(c¹)+⋯ + qᵣ π(cʳ).”
+**Wikipedia:** [Schlessinger's theorem](https://en.wikipedia.org/wiki/Schlessinger%27s_theorem). It says: “Schlessinger's theorem is a theorem in deformation theory introduced by Schlessinger (1968) that gives conditions for a functor of artinian local rings to be pro-representable, refining an earlier theorem of Grothendieck.”
 
 **Sources:**
 
-- [D. Eisenbud and F.-O. Schreyer, Betti numbers of graded modules and cohomology of vector bundles, Journal of the American Mathematical Society 22 (2009), 859–888.](https://doi.org/10.1090/s0894-0347-08-00620-6)
+- M. Schlessinger, Functors of Artin rings, Trans. AMS 130 (1968)
 
-### Writing W as a sum of products gives Koszul matrix factorizations
+### K-flat replacements make derived tensor products strictly associative
 
-**Remember:** A matrix factorization of W has square matrices AB = BA = W·1; the Koszul matrix factorization of ∑ aᵢbᵢ tensors the 1 × 1 pairs (aᵢ, bᵢ).
+**Remember:** Resolving by complexes whose tensor preserves acyclicity makes L⊗ well-defined and associative on D(R).
 
-*True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 14B05. arXiv math.AC, math.AG. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8513. MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
-**Definition.** A matrix factorization of W is a pair of square matrices (A, B) with AB = BA = W·1. For ring elements a and b, the pair (a, b) of 1 × 1 matrices is a matrix factorization of ab. The Koszul matrix factorization of a₁b₁ + ⋯ + aₙbₙ is the tensor product of the n factorizations (aᵢ, bᵢ).
+**Definition.** A complex K over a commutative ring is K-flat if tensoring with K keeps every acyclic complex acyclic. The derived tensor product replaces both inputs by quasi-isomorphic K-flat complexes and tensors the replacements.
 
-**Problem.** If W = a₁b₁ + ⋯ + aₙbₙ in a commutative ring R, then W has a matrix factorization by two square matrices of size 2ⁿ⁻¹. So every polynomial with W(0) = 0 has one, since W = x₁W₁ + ⋯ + xₙWₙ.
+**Problem.** The derived tensor product of complexes over a commutative ring is associative up to natural isomorphism.
 
-**How the definition helps.** The tensor product of a factorization of V and a factorization of W is a factorization of V + W (our own). So the tensor product of the factorizations (aᵢ, bᵢ) is a factorization of Σ aᵢbᵢ (our own). Its total rank is 2ⁿ, split evenly between the two parts, so each matrix has size 2ⁿ⁻¹ (our own). The work moves into Dyckerhoff's theorem that, for an isolated critical point at 0, the factorization built from the xᵢ generates the category.
+**How the definition helps.** Tensor products of K-flat complexes are K-flat, so both groupings are ordinary tensor products of the same three replacements, which are associative (our own). The work goes into showing that K-flat replacements exist and are unique up to quasi-isomorphism (our own).
 
-**nLab:** [matrix factorization](https://ncatlab.org/nlab/show/matrix+factorization). It says: “A matrix factorization of an element x in a commutative ring A is an ordered pair of maps of free A-modules (φ:F→G,ψ: G→F) such that φ∘ψ = x·1<sub>G</sub> and ψ∘φ = x·1<sub>F</sub>.”
-
-**Wikipedia:** [Matrix factorization of a polynomial](https://en.wikipedia.org/wiki/Matrix_factorization_of_a_polynomial). It says: “The polynomial x² + y² is irreducible over ℝ\[x,y\], but can be written as”
+**Paper or page:** [Stacks Project, More Algebra, Lemma 15.127.1](https://stacks.math.columbia.edu/tag/0FNQ). It says: “with tensor product given by derived tensor product and associativity and commutativity constraints”
 
 **Sources:**
 
-- [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
+- [Nicolas Spaltenstein, Resolutions of unbounded complexes (1988)](https://www.numdam.org/item/CM_1988__65_2_121_0/)
 
-### The derived tensor product is an animated ring, so Tor is a graded-commutative ring
+### Hilbert–Kunz multiplicity detects regularity in prime characteristic
 
-**Remember:** Animated rings invert πᵢ-isomorphisms of simplicial commutative rings, and derived tensor Pₙ ⊗<sub>R</sub> B uses a simplicial polynomial R-algebra P with only π₀(P) = A.
+**Remember:** Limiting ℓ(R/𝔪<sup>\[q\]</sup>)/q<sup>d</sup> along q = p<sup>e</sup> gives e<sub>HK</sub>(R) ≥ 1, equaling 1 iff unmixed R is regular.
 
-*True by definition. Confidence: medium.* MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13D07, 18G31. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#9235. MSC 13D40 (Hilbert-Samuel and Hilbert-Kunz functions; Poincaré series), 13A35. arXiv math.AC. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** A simplicial commutative ring A is a sequence of commutative rings A₀, A₁, A₂, … with face maps Aₙ → Aₙ₋₁ and degeneracy maps Aₙ → Aₙ₊₁ that are ring maps and satisfy the simplicial identities. The alternating sum of the face maps makes A a chain complex, and πᵢ(A) is its ith homology. Animated rings are these objects with every map that is an isomorphism on all πᵢ made invertible. For ring maps R → A and R → B, the derived tensor product is the simplicial ring with rings Pₙ ⊗ B over R, where P is a simplicial R-algebra of polynomial rings with π₀(P) = A and no other homotopy.
+**Definition.** For a d-dimensional Noetherian local ring (R, 𝔪) of prime characteristic p, the Hilbert–Kunz function is f(q) = ℓ(R/𝔪<sup>\[q\]</sup>) where q = p<sup>e</sup> and 𝔪<sup>\[q\]</sup> is generated by q-th powers of elements of 𝔪; its limit e<sub>HK</sub>(R) = lim f(q)/q<sup>d</sup> is the Hilbert–Kunz multiplicity.
 
-**Problem.** Let R → A and R → B be maps of commutative rings. Then the groups Torᵢ(A, B) over R form a graded-commutative ring: ab = (−1)<sup>ij</sup> ba for a of degree i and b of degree j. For R = k\[x\] over a field k and A = B = k = R/(x), this ring is k\[ε\]/(ε²) with ε of degree 1.
+**Problem.** The limit e<sub>HK</sub>(R) always exists (Monsky), satisfies e<sub>HK</sub>(R) ≥ 1, and for an unmixed local ring R equals 1 if and only if R is regular (Kunz; Watanabe–Yoshida).
 
-**How the definition helps.** The derived tensor product is again a simplicial commutative ring, and its πᵢ are the Torᵢ(A, B), because every Pₙ is a free R-module (our own). The homotopy groups of every simplicial commutative ring form a graded-commutative ring, as the quoted page shows. So the product on Tor needs no construction from resolutions with a product (our own). In the example, multiplication by x resolves k, so Tor₀ = Tor₁ = k and Tor₂ = 0 (our own check). The work is Quillen's theorem that P exists and that the result does not depend on P (our own).
+**How the definition helps.** Replacing ordinary ideal powers 𝔪<sup>q</sup> by Frobenius bracket powers 𝔪<sup>\[q\]</sup> directly measures the rank and flatness of the Frobenius map—which is flat iff R is regular (Kunz's theorem)—forcing ℓ(R/𝔪<sup>\[q\]</sup>) = q<sup>d</sup> exactly in the regular case (our own). Proving the limit exists in general and computing it for singular rings is deep and can even produce irrational values (our own).
 
-**Wikipedia:** [Simplicial commutative ring](https://en.wikipedia.org/wiki/Simplicial_commutative_ring). It says: “Then the ring structure of A gives π∗A = ⊕<sub>i ≥ 0</sub> πᵢA the structure of a graded-commutative graded ring as follows.”
-
-**Sources:**
-
-- [D. G. Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer, 1967](https://doi.org/10.1007/BFb0097438)
-- [K. Česnavičius and P. Scholze, Purity for flat cohomology, arXiv:1912.10932](https://arxiv.org/abs/1912.10932)
-
-### Complete intersection dimension gives Serre's criterion for complete intersections
-
-**Remember:** Complete intersection dimension of M is inf(pd<sub>Q</sub>(M ⊗<sub>R</sub> R′) − pd<sub>Q</sub>(R′)) over flat local R → R′ and surjections Q → R′ with regular-sequence kernel.
-
-*Makes the theorem clean to state or prove.* MSC 13D05 (Homological dimension and commutative rings), 13H10. arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A quasi-deformation of a Noetherian local ring R is a pair of local maps R → R′ ← Q. Here R → R′ is flat, and Q → R′ is onto with kernel generated by a regular sequence. The complete intersection dimension of a finite module M is the infimum of pd<sub>Q</sub>(M ⊗<sub>R</sub> R′) − pd<sub>Q</sub>(R′) over all quasi-deformations, where pd is projective dimension.
-
-**Problem.** A Noetherian local ring R is a complete intersection exactly when its residue field has finite complete intersection dimension (Avramov, Gasharov and Peeva). Then every nonzero finite R-module M has finite complete intersection dimension, and this dimension equals depth R − depth M.
-
-**How the definition helps.** A complete intersection is its own witness. Take R′ to be its completion and Q a regular local ring that maps onto R′ with kernel generated by a regular sequence (our own). Over Q every module has finite projective dimension, so every finite R-module gets finite complete intersection dimension (our own). The converse and the depth formula, which extends the Auslander–Buchsbaum formula, are the work of Avramov, Gasharov and Peeva.
-
-**Paper or page:** [A Ghost Lemma for Commutative Ring Homomorphisms via André-Quillen Homology](https://arxiv.org/abs/2507.13988v1). It says: “Let (R,k) be a local ring. Then R is a complete intersection if and only if CI-dim<sub>R</sub>(k) &lt; ∞.”
+**Wikipedia:** [Hilbert–Kunz function](https://en.wikipedia.org/wiki/Hilbert%E2%80%93Kunz_function). It says: “Monsky showed that f(q)/(q<sup>d</sup>) is c+O(1/q) for some real constant c. This constant, the "Hilbert-Kunz multiplicity", is greater than or equal to 1. Watanabe and Yoshida strengthened some of Kunz's results, showing that in the unmixed case, the ring is regular precisely when c=1.”
 
 **Sources:**
 
-- [L. L. Avramov, V. N. Gasharov and I. V. Peeva, Complete intersection dimension, Publications Mathématiques de l'IHÉS 86 (1997), 67–114.](https://doi.org/10.1007/bf02698901)
+- E. Kunz, Characterizations of regular local rings of characteristic p, Amer. J. Math. 91 (1969)
 
-### Gorenstein dimension extends Auslander–Buchsbaum and characterizes Gorenstein rings
+### Gorenstein dimension generalizes Auslander–Buchsbaum to Gorenstein rings
 
-**Remember:** Totally reflexive G has G → G\*\* an isomorphism and Extⁱ(G, R) = Extⁱ(G\*, R) = 0 for i &gt; 0; Gorenstein dimension is the shortest such resolution length.
+**Remember:** Resolving by totally reflexive modules gives G-dim(M) + depth(M) = depth(R) and detects Gorenstein rings.
 
-*Makes the theorem clean to state or prove.* MSC 13D05 (Homological dimension and commutative rings), 13H10. arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#10583. MSC 13D05 (Homological dimension and commutative rings), 13H10. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Over a Noetherian local ring R, write G\* = Hom(G,R). A finite module G is totally reflexive if G → G\*\* is an isomorphism and Extⁱ(G,R) = Extⁱ(G\*,R) = 0 for all i &gt; 0. The Gorenstein dimension of M is the shortest length of a resolution of M by such modules, or ∞.
 
@@ -3845,29 +4016,29 @@
 
 - [M. Auslander and M. Bridger, Stable module theory, Memoirs of the American Mathematical Society 94 (1969).](https://doi.org/10.1090/memo/0094)
 
-### A one-module dualizing complex forces the ring to be Cohen–Macaulay
+### Matrix factorizations make hypersurface resolutions 2-periodic
 
-**Remember:** A dualizing module D is a finite A-module of finite injective dimension with A → Hom<sub>A</sub>(D, D) an isomorphism and Extⁱ<sub>A</sub>(D, D) = 0 for i &gt; 0.
+**Remember:** Pairs of square matrices with φψ = ψφ = f·I classify maximal Cohen–Macaulay modules and 2-periodic resolutions.
 
-*Makes the theorem clean to state or prove.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13C14, 13D45. arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#11085. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C14. arXiv math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
 
-**Definition.** A dualizing module over a Noetherian ring A is a finite module D that, placed in degree zero, is a dualizing complex. So D has finite injective dimension, A → Hom<sub>A</sub>(D,D) is an isomorphism, and Extⁱ<sub>A</sub>(D,D) = 0 for every i &gt; 0.
+**Definition.** Let A be a regular local ring with maximal ideal 𝔪, and let f be a nonzero element of 𝔪. A matrix factorization of f is a pair of square matrices φ, ψ over A with φψ = ψφ = fI, called reduced if all entries lie in 𝔪. A finite A/(f)-module is maximal Cohen–Macaulay if its depth equals the dimension of A/(f).
 
-**Problem.** If a Noetherian ring has a dualizing module, then it is Cohen–Macaulay.
+**Problem.** Taking the cokernel of φ identifies equivalence classes of reduced matrix factorizations of f with isomorphism classes of maximal Cohen–Macaulay A/(f)-modules without nonzero free summands. Every finite A/(f)-module has an eventually two-periodic minimal free resolution.
 
-**How the definition helps.** Localizing and normalizing keep a dualizing complex in a single degree at every prime (our own). Local duality makes dimension and depth the negatives of the lowest and highest degrees of a normalized dualizing complex, so they agree at every prime (our own).
+**How the definition helps.** Since φψ = ψφ = fI, the alternating sequence of φ and ψ is a complex modulo f, and it is exact (our own). So the cokernel of φ has this periodic resolution, which is Eisenbud's theorem. Conversely, Auslander–Buchsbaum gives a maximal Cohen–Macaulay module a square A-free presentation φ, and since f kills its cokernel, φ has a complementary factor ψ (our own). High syzygies of any finite module are maximal Cohen–Macaulay, so every minimal resolution becomes periodic (our own).
 
-**Paper or page:** [Dualizing, Lemma 47.20.3.](https://stacks.math.columbia.edu/tag/0DW5), [Dualizing, Lemma 47.20.1.](https://stacks.math.columbia.edu/tag/0AWR). It says: “Let A be a Noetherian ring. If there exists a finite A-module ω<sub>A</sub> such that ω<sub>A</sub>\[0\] is a dualizing complex, then A is Cohen-Macaulay.”
+**Paper or page:** [ADE Classification of Hypersurface Singularities over Local Rings](https://arxiv.org/abs/2509.15396v1). It says: “Let (A,m) be a be a regular local ring and let r ∈ A be a non unit. Then there there exists a bijection between 𝓜𝓒𝓜(A/⟨r⟩) and equivalence classes of reduced matrix factorizations of r.”
 
 **Sources:**
 
-- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics 20, Springer, 1966](https://doi.org/10.1007/BFb0080482)
+- [D. Eisenbud, Homological algebra on a complete intersection, with an application to group representations, Transactions of the American Mathematical Society 260 (1980), 35–64.](https://doi.org/10.1090/s0002-9947-1980-0570778-7)
 
-### L-complete modules form the abelian category that I-adically complete modules cannot
+### L-complete modules form the abelian category that I-adic completion misses
 
-**Remember:** A module M is L-complete when M → L₀(M) is an isomorphism, where L₀ is H₀ of a termwise I-adically completed projective resolution.
+**Remember:** Requiring M ≅ L₀(M) for derived I-adic completion closes complete modules under cokernels and extensions.
 
-*Makes the theorem clean to state or prove.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13B35, 13J10. arXiv math.AC. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#11452. MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13B35, 13J10. arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let I be a finitely generated ideal of a ring R, and L₀ the zeroth left derived functor of I-adic completion. To find L₀(M), complete a projective resolution of M termwise and take zeroth homology. A module M is L-complete when the natural map M → L₀(M) is an isomorphism.
 
@@ -3882,298 +4053,11 @@
 - [J. P. C. Greenlees, J. P. May, Derived functors of I-adic completion and local homology, Journal of Algebra 149 (1992) 438–453](https://doi.org/10.1016/0021-8693(92)90026-I)
 - [Andrew Salch, Approximation of subcategories by abelian subcategories, arXiv:1006.0048](https://arxiv.org/abs/1006.0048)
 
-### Regular local rings remove the non-rigid Tor of the node
+### Derived torsion and completion form an adjoint equivalence
 
-**Remember:** A finitely generated module M over a local ring is Tor-rigid if Torᵢ(M, N) = 0 for some i ≥ 1 forces Torⱼ(M, N) = 0 for all j ≥ i and finitely generated N.
+**Remember:** Adjunction between derived a-torsion RΓ<sub>a</sub> and derived completion Λ<sub>a</sub> identifies torsion and complete complexes.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13H05. arXiv math.AC. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
-
-**Definition.** A finitely generated module M over a local ring is Tor-rigid if, for every finitely generated module N, one vanishing Torᵢ(M, N) with i ≥ 1 forces Torⱼ(M, N) = 0 for all j ≥ i.
-
-**Problem.** Over a regular local ring, one whose maximal ideal is generated by as many elements as its dimension, every finitely generated module is Tor-rigid.
-
-**How the definition helps.** The theorem is the rigidity theorem of Auslander and Lichtenbaum, and regularity rules out rings like the node R = k\[\[x,y\]\]/(xy). There R/(x) has a periodic free resolution by multiplication by x and y in turn (our own). Tensoring it with R/(y) gives Tor₁ = 0 but Tor₂ = k (our own).
-
-**Paper or page:** [A study of the cohomological rigidity property](https://arxiv.org/abs/2009.06481). It says: “Assume R is a local complete intersection of dimension d and M ∈ mod(R) is Tor-rigid (e.g., R is regular).”
-
-**Sources:**
-
-- [M. Auslander, Modules over unramified regular local rings, Illinois Journal of Mathematics 5 (1961)](https://doi.org/10.1215/ijm/1255631585)
-- [S. Lichtenbaum, On the vanishing of Tor in regular local rings, Illinois Journal of Mathematics 10 (1966)](https://doi.org/10.1215/ijm/1256055103)
-
-### Asking for a dualizing complex excludes Nagata's non-catenary Noetherian rings
-
-**Remember:** A dualizing complex D over a Noetherian ring A is bounded with finitely generated cohomology, finite injective dimension, and A → RHom<sub>A</sub>(D, D) a derived isomorphism.
-
-*Rules out counterexamples.* MSC 13D09 (Derived categories and commutative rings), 13D07, 13E05. arXiv math.AC, math.AG. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A dualizing complex D over a Noetherian ring A is a bounded complex with finitely generated cohomology and finite injective dimension. Also, the natural map A → RHom<sub>A</sub>(D,D) must be an isomorphism in the derived category.
-
-**Problem.** Every Noetherian ring with a dualizing complex is universally catenary and has finite Krull dimension. Universally catenary means that in every finite type algebra, all saturated chains of primes between two fixed primes have the same length.
-
-**How the definition helps.** A dualizing complex gives a dimension function on Spec A that changes by exactly one at every immediate specialization and is bounded by the degrees of D (our own). So all chains of primes are bounded and saturated chains between fixed primes have equal length (our own). Finite type algebras inherit dualizing complexes, which gives universal catenarity and rules out Nagata's examples (our own).
-
-**Paper or page:** [Dualizing, Lemma 47.17.4.](https://stacks.math.columbia.edu/tag/0A80), [Dualizing, Lemma 47.17.3.](https://stacks.math.columbia.edu/tag/0A7Z). It says: “Let A be a Noetherian ring which has a dualizing complex. Then A is universally catenary of finite dimension.”
-
-**Sources:**
-
-- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics 20, Springer, 1966](https://doi.org/10.1007/BFb0080482)
-
-### Defining derived tensors by K-flat replacements makes them associative
-
-**Remember:** A complex is K-flat if tensoring with it preserves acyclicity, and the derived tensor product tensors quasi-isomorphic K-flat replacements.
-
-*True by definition.* MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
-
-**Definition.** A complex K over a commutative ring is K-flat if tensoring with K keeps every acyclic complex acyclic. The derived tensor product replaces both inputs by quasi-isomorphic K-flat complexes and tensors the replacements.
-
-**Problem.** The derived tensor product of complexes over a commutative ring is associative up to natural isomorphism.
-
-**How the definition helps.** Tensor products of K-flat complexes are K-flat, so both groupings are ordinary tensor products of the same three replacements, which are associative (our own). The work goes into showing that K-flat replacements exist and are unique up to quasi-isomorphism (our own).
-
-**Paper or page:** [Stacks Project, More Algebra, Lemma 15.127.1](https://stacks.math.columbia.edu/tag/0FNQ). It says: “with tensor product given by derived tensor product and associativity and commutativity constraints”
-
-**Sources:**
-
-- [Nicolas Spaltenstein, Resolutions of unbounded complexes (1988)](https://www.numdam.org/item/CM_1988__65_2_121_0/)
-
-### Defining K-flat complexes by a tensor test makes them survive base change
-
-**Remember:** A complex K of R-modules is K-flat when K ⊗<sub>R</sub> M is acyclic for every acyclic complex M of R-modules.
-
-*True by definition.* MSC 13D09 (Derived categories and commutative rings), 18G35. arXiv math.KT, math.AC. Level 4: research. Mechanism: Test Against Probes.
-
-**Definition.** A complex K of R-modules is K-flat if K ⊗<sub>R</sub> M is acyclic for every acyclic complex M of R-modules.
-
-**Problem.** For any map of commutative rings R → R′, if K is K-flat over R then K ⊗ R′ is K-flat over R′. The map R → R′ need not be flat.
-
-**How the definition helps.** For an acyclic R′-complex M, (K ⊗<sub>R</sub> R′) ⊗<sub>R′</sub> M equals K ⊗<sub>R</sub> M, and M is still acyclic as a complex of R-modules (our own). So K-flatness over R gives acyclicity, with no flatness of R → R′ needed (our own).
-
-**Paper or page:** [Stacks Project, More Algebra, Lemma 15.59.3](https://stacks.math.columbia.edu/tag/06Y1). It says: “is a K-flat complex of R′-modules.”
-
-**Sources:**
-
-- [Nicolas Spaltenstein, Resolutions of unbounded complexes (1988)](https://www.numdam.org/item/CM_1988__65_2_121_0/)
-
-### Décalage reduced modulo f is the Bockstein complex of cohomology
-
-**Remember:** For a nonzerodivisor f, the décalage η<sub>f</sub> M is the subcomplex of M\[1/f\] with degree-i terms x ∈ fⁱMⁱ and dx ∈ fⁱ⁺¹Mⁱ⁺¹ on f-torsion-free M.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D09 (Derived categories and commutative rings), 14F30. arXiv math.AG, math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let f be a nonzerodivisor of A and M a complex of f-torsion-free A-modules. The décalage ηf M is the subcomplex of M\[1/f\] whose degree i part is the set of x ∈ fⁱMⁱ with dx ∈ fⁱ⁺¹Mⁱ⁺¹. So x = fⁱy where y is a cycle modulo f (our own).
-
-**Problem.** For such M, ηf M ⊗ A/f is naturally quasi-isomorphic to the Bockstein complex, with terms Hⁱ(M ⊗ fⁱA/fⁱ⁺¹A) and Bockstein connecting maps as differentials. So the décalage modulo f is determined by the cohomology of M/f and its Bockstein maps.
-
-**How the definition helps.** Sending x = fⁱy to the class of y modulo f, with fⁱ kept as a twist, gives the map (our own). Dividing dy by f gives the Bockstein differential, and the décalage comparison lemma shows the map is a quasi-isomorphism (our own).
-
-**Paper or page:** [More Algebra](https://stacks.math.columbia.edu/tag/0F7T). It says: “There is a canonical map of complexes η<sub>fM•</sub> ⊗<sub>A</sub> A/fA → H•(M•/f) which is a quasi-isomorphism where the right hand side is the complex”
-
-**Sources:**
-
-- [The Stacks Project, Tag 0F7T](https://stacks.math.columbia.edu/tag/0F7T)
-
-### Décalage replaces each cohomology group by its quotient by f-torsion
-
-**Remember:** For a nonzerodivisor f acting injectively on M, the décalage η<sub>f</sub> M keeps degree-i elements x ∈ fⁱMⁱ in M\[1/f\] with dx ∈ fⁱ⁺¹Mⁱ⁺¹.
-
-*True by definition.* MSC 13D09 (Derived categories and commutative rings), 14F30. arXiv math.AG, math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let f be a nonzerodivisor in A and M an A-complex on whose terms f acts injectively. The décalage ηf M is the subcomplex of M\[1/f\] that in degree i keeps the x ∈ fⁱMⁱ with dx ∈ fⁱ⁺¹Mⁱ⁺¹, one extra factor of f after the differential.
-
-**Problem.** For such M and every i, multiplication by fⁱ is an isomorphism from Hⁱ(M)/Hⁱ(M)\[f\] onto Hⁱ(ηf M). Here Hⁱ(M)\[f\] is the set of classes killed by f.
-
-**How the definition helps.** Cocycles of ηf M in degree i are fⁱz for cocycles z of M, and fⁱz is a boundary in ηf M exactly when fz is a boundary in M (our own). So ηf removes the f-torsion classes from each cohomology group, an operation that ηf performs on complexes (our own).
-
-**Paper or page:** [More Algebra](https://stacks.math.columbia.edu/tag/0F7P). It says: “There is a canonical isomorphism fⁱ : Hⁱ(M•)/Hⁱ(M•)\[f\] → Hⁱ(η<sub>fM•</sub>) given by multiplication by fⁱ.”
-
-**Sources:**
-
-- [The Stacks Project, Tag 0F7P](https://stacks.math.columbia.edu/tag/0F7P)
-- [Bhargav Bhatt, Matthew Morrow and Peter Scholze, Integral p-adic Hodge theory, Publications Mathématiques de l'IHÉS (2018)](https://doi.org/10.1007/s10240-019-00102-z)
-
-### Generation by the unit makes every thick subcategory a tensor ideal
-
-**Remember:** A thick subcategory is full triangulated and closed under direct summands; the unit generates thickly when shifts, cones, and direct summands of it yield everything.
-
-*Rules out counterexamples. Confidence: medium.* MSC 13D09 (Derived categories and commutative rings), 18G80, 14A30. arXiv math.AC, math.CT. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** A thick subcategory of a triangulated category is a full triangulated subcategory closed under direct summands. The tensor unit generates thickly if every object is built from the unit by shifts, cones and direct summands. A perfect complex over a ring is a bounded complex of finitely generated projective modules.
-
-**Problem.** For a commutative noetherian ring R, the thick subcategories of perfect complexes correspond to the specialization-closed subsets of Spec R, those closed under passing to larger primes.
-
-**How the definition helps.** For b in a thick subcategory C, the x with x ⊗ b ∈ C form a thick subcategory containing R, hence all perfect complexes, so C is a tensor ideal (our own). Thomason's classification of thick tensor ideals by specialization-closed subsets then applies (our own). On ℙ¹, where 𝒪 does not generate, the thick subcategory generated by 𝒪 is not a tensor ideal (our own).
-
-**Paper or page:** [Classifying thick subcategories over a Koszul complex via the curved BGG correspondence](https://arxiv.org/abs/2502.13806), [Classifying thick subcategories over a Koszul complex via the curved BGG correspondence](https://arxiv.org/abs/2502.13806). It says: “In particular, if A is regular or concentrated in nonnegative degrees, then thick<sub>perf</sub>(A,0)(A)=perf(A,0).”
-
-**Sources:**
-
-- [Amnon Neeman, The chromatic tower for D(R), Topology 31 (1992) 519–532](https://doi.org/10.1016/0040-9383(92)90047-l)
-- [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997) 1–27](https://doi.org/10.1023/A:1017932514274)
-
-### Requiring torsion-free terms makes décalage respect quasi-isomorphisms
-
-**Remember:** For a nonzerodivisor f acting injectively on M, the décalage η<sub>f</sub> M is the subcomplex of M\[1/f\] keeping x ∈ fⁱMⁱ with dx ∈ fⁱ⁺¹Mⁱ⁺¹.
-
-*True by definition.* MSC 13D09 (Derived categories and commutative rings), 14F30. arXiv math.AG, math.AC. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
-
-**Definition.** Fix a nonzerodivisor f in A and an A-complex M on whose terms f acts injectively. The décalage ηf M is the subcomplex of M\[1/f\] that in degree i keeps the x ∈ fⁱMⁱ with dx ∈ fⁱ⁺¹Mⁱ⁺¹.
-
-**Problem.** A quasi-isomorphism between complexes of f-torsion-free modules induces a quasi-isomorphism after décalage. Every complex is quasi-isomorphic to one with free terms, so Lη(f) is a well-defined functor on the whole derived category of A.
-
-**How the definition helps.** Multiplication by fⁱ identifies Hⁱ(ηf M) with Hⁱ(M)/Hⁱ(M)\[f\], which depends only on the cohomology of M (our own). So a quasi-isomorphism stays one after décalage, and free replacements define Lη(f) on the derived category (our own).
-
-**Paper or page:** [More Algebra](https://stacks.math.columbia.edu/tag/0F7Q). It says: “If M• → N• is a quasi-isomorphism of complexes of f-torsion free A-modules, then the induced map η<sub>fM•</sub> → η<sub>fN•</sub> is a quasi-isomorphism too.”
-
-**Sources:**
-
-- [The Stacks Project, Tag 0F7Q](https://stacks.math.columbia.edu/tag/0F7Q)
-
-### Tor amplitude survives base change
-
-**Remember:** A complex K over A has Tor amplitude in \[a, b\] when K ⊗ᴸ<sub>A</sub> N has cohomology only in degrees a to b for every A-module N.
-
-*True by definition.* MSC 13D09 (Derived categories and commutative rings). arXiv math.AC. Level 4: research. Mechanism: Test Against Probes.
-
-**Definition.** A complex K over A has Tor amplitude in \[a, b\] if K ⊗ᴸ<sub>A</sub> N has cohomology only in degrees a to b for every A-module N.
-
-**Problem.** Let A → B be any ring map. If a complex K has Tor amplitude in \[a, b\] over A, then K ⊗ᴸ B has Tor amplitude in \[a, b\] over B.
-
-**How the definition helps.** For a B-module N, (K ⊗ᴸ<sub>A</sub> B) ⊗ᴸ<sub>B</sub> N equals K ⊗ᴸ<sub>A</sub> N, with N viewed as an A-module (our own). So each test over B is a test over A (our own).
-
-**Paper or page:** [More Algebra, Lemma 15.67.13.](https://stacks.math.columbia.edu/tag/066L). It says: “Then $K<sup>\\bullet</sup> \\otimes<sub>A</sub><sup>{\\mathbf{L}}</sup> B$ as a complex of $B$-modules has tor amplitude in $\[a, b\]$.”
-
-**Sources:** none listed.
-
-### A Frobenius isomorphism forces torsion modules over regular rings to be injective
-
-**Remember:** Frobenius base change of M is M ⊗<sub>A,F</sub> A along F(a) = aᵖ, and M is 𝔪-power torsion when some power of 𝔪 kills each element.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D45 (Local cohomology and commutative rings), 13A35. arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let A be a regular local ring of prime characteristic p, with maximal ideal 𝔪 and Frobenius map F(a) = aᵖ. The Frobenius base change of an A-module M is M ⊗<sub>A,F</sub> A, the tensor product along F. A module is 𝔪-power torsion if each element is killed by some power of 𝔪.
-
-**Problem.** Every 𝔪-power torsion A-module isomorphic to its Frobenius base change is a direct sum of copies of E. Here E is the injective hull of the residue field, the smallest injective module containing it.
-
-**How the definition helps.** Frobenius is flat on a regular ring by Kunz's theorem (our own). Let J be the ideal generated by the q-th powers of a minimal set of generators of 𝔪, with q a power of p. Flat base change of the elements killed by 𝔪 shows that the elements of M killed by J form a free A/J-module (our own). The ring A/J is self-injective, so M is injective, and an injective 𝔪-power torsion module is a direct sum of copies of E (our own).
-
-**Paper or page:** [Local Cohomology, Lemma 51.18.2.](https://stacks.math.columbia.edu/tag/0EC3), [Local Cohomology, Lemma 51.19.2.](https://stacks.math.columbia.edu/tag/0EC6). It says: “Let M be a 𝔪-power torsion module such that M ⊗<sub>A, F</sub> A ≅ M. Then M is isomorphic to a direct sum of copies of the injective hull E of k.”
-
-**Sources:**
-
-- [C. Huneke and R. Y. Sharp, Bass numbers of local cohomology modules, Transactions of the American Mathematical Society 339 (1993)](https://doi.org/10.1090/S0002-9947-1993-1124167-6)
-- [E. Kunz, Characterizations of regular local rings of characteristic p, American Journal of Mathematics 91 (1969)](https://doi.org/10.2307/2373351)
-
-### Derived local cohomology changes rings
-
-**Remember:** Derived local cohomology RΓ<sub>Z</sub>(K) for Z = V(f₁,…,fᵣ) tensors K with the augmented Čech complex, the tensor product of all A → A<sub>f</sub>ᵢ.
-
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
-
-**Definition.** For an ideal I = (f₁, …, fᵣ) of a ring A, the augmented Čech complex is the tensor product of the two-term complexes A → A<sub>f</sub>ᵢ. The derived local cohomology RΓ<sub>Z</sub>(K) of a complex K, for Z = V(I), is the tensor product of K with this complex.
-
-**Problem.** Let A → B be any ring map and let Y = V(IB). Then RΓ<sub>Z</sub>(K) ⊗ᴸ B = RΓ<sub>Y</sub>(K ⊗ᴸ B), naturally in K.
-
-**How the definition helps.** Tensoring with B sends each A<sub>f</sub>ᵢ to B<sub>f</sub>ᵢ, so the Čech complex of the fᵢ becomes the Čech complex of their images, which generate IB (our own). The comparison of this definition with derived sections supported on Z needs no Noetherian hypothesis (our own).
-
-**Paper or page:** [Dualizing, Lemma 47.9.3.](https://stacks.math.columbia.edu/tag/0ALZ). It says: “Then $$ R\\Gamma<sub>Z</sub>(K) \\otimes<sub>A</sub><sup>\\mathbf{L}</sup> B = R\\Gamma<sub>Y</sub>(K \\otimes<sub>A</sub><sup>\\mathbf{L}</sup> B) $$ functorially in $K \\in D(A)$.”
-
-**Sources:** none listed.
-
-### Derived supports compose by intersection
-
-**Remember:** Derived local cohomology RΓ for I = (f₁,…,fᵣ) tensors with the augmented Čech complex, the tensor product of A → A<sub>f</sub>ᵢ, for derived sections supported on V(I).
-
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
-
-**Definition.** The augmented Čech complex of generators f₁, …, fᵣ of an ideal I of a ring A is the tensor product of the two-term complexes A → A<sub>f</sub>ᵢ. Derived local cohomology RΓ for I tensors a complex with this Čech complex. This computes the derived sections supported on V(I), the primes that contain I.
-
-**Problem.** For two finitely generated ideals I and J, applying derived local cohomology for I and then for J gives derived local cohomology for I + J.
-
-**How the definition helps.** Tensoring the Čech complexes of I and J gives the Čech complex of the joined generator list, which generates I + J (our own). Since V(I + J) = V(I) ∩ V(J) and the result does not depend on the chosen generators, the composite is RΓ for the intersection (our own).
-
-**Paper or page:** [Dualizing, Lemma 47.9.6.](https://stacks.math.columbia.edu/tag/0BJC). It says: “Then $Z \\cap Y = V(I + J)$ and $R\\Gamma<sub>Y</sub> \\circ R\\Gamma<sub>Z</sub> = R\\Gamma<sub>Y \\cap Z</sub>$”
-
-**Sources:** none listed.
-
-### Derived torsion fixes torsion complexes
-
-**Remember:** Derived torsion RΓ<sub>I</sub>(K) → K is the universal map to K from an I-torsion complex, one with cohomology elements killed by powers of I.
-
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 4: research. Mechanism: Define by Universal Property.
-
-**Definition.** Call a complex I-torsion if each element of its cohomology is killed by some power of I. Then RΓ<sub>I</sub>(K) → K is the universal map from an I-torsion complex to K: every map from an I-torsion complex to K factors uniquely through it.
-
-**Problem.** Over a Noetherian ring, the map RΓ<sub>I</sub>(K) → K is an isomorphism whenever K is I-torsion.
-
-**How the definition helps.** If K is already I-torsion, its identity map has this universal property, so RΓ<sub>I</sub>(K) → K is an isomorphism (our own). Over a Noetherian ring, deriving ordinary module torsion gives this same construction (our own).
-
-**Paper or page:** [Dualizing, Lemma 47.10.1.](https://stacks.math.columbia.edu/tag/0955). It says: “the adjunction $R\\Gamma<sub>I</sub>(K) \\to K$ is an isomorphism for $K \\in D\_{I<sup>\\infty\\text{-torsion}}</sup>(A)$”
-
-**Sources:** none listed.
-
-### Leibniz operators force torsion modules over power series rings to be injective
-
-**Remember:** Leibniz operators on a k\[\[x₁,…,xₙ\]\]-module M in characteristic zero are additive maps Dᵢ satisfying Dᵢ(fz) = ∂ᵢ(f)z + fDᵢ(z).
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D45 (Local cohomology and commutative rings), 13N10. arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let A = k\[\[x₁,…,xₙ\]\] for a field k of characteristic zero, with maximal ideal 𝔪. Leibniz operators on an A-module M are additive maps D₁, …, Dₙ: M → M with Dᵢ(fz) = ∂ᵢ(f)z + fDᵢ(z) for f in A and z in M. So each partial derivative acts on M by the product rule.
-
-**Problem.** Every A-module that has Leibniz operators and in which each element is killed by a power of 𝔪 is a direct sum of copies of E. Here E is the injective hull of k, the smallest injective module containing it.
-
-**How the definition helps.** The product rule gives Dₙxₙ − xₙDₙ = 1 as maps on M (our own). By Kashiwara's argument, M is then the direct sum of the images, under the powers of Dₙ, of the elements killed by xₙ (our own). This step divides by integers, so it needs characteristic zero, and induction on n reduces M to a vector space over k (our own). Unwinding the induction shows that M is a direct sum of copies of E.
-
-**Paper or page:** [Local Cohomology, Lemma 51.18.1.](https://stacks.math.columbia.edu/tag/0EC2), [Local Cohomology, Lemma 51.19.1.](https://stacks.math.columbia.edu/tag/0EC5). It says: “Then M is isomorphic to a direct sum of copies of the injective hull E of k.”
-
-**Sources:**
-
-- [G. Lyubeznik, Finiteness properties of local cohomology modules (an application of D-modules to commutative algebra), Inventiones Mathematicae 113 (1993)](https://doi.org/10.1007/BF01244301)
-
-### Normalizing the dualizing complex makes local duality hold without a shift
-
-**Remember:** A dualizing complex ω• for a Noetherian ring A is bounded with finitely generated cohomology, finite injective dimension, and A ≅ RHom(ω•, ω•), normalized locally when RHom(κ, ω•) ≅ κ.
-
-*Makes the theorem clean to state or prove.* MSC 13D45 (Local cohomology and commutative rings), 14B15. arXiv math.AC, math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
-
-**Definition.** A dualizing complex ω• for a Noetherian ring A is a bounded complex with finitely generated cohomology and finite injective dimension. Also, A → RHom(ω•, ω•) must be an isomorphism. Over a local ring with residue field κ, RHom(κ, ω•) is κ shifted by some integer, and ω• is normalized when the shift is zero.
-
-**Problem.** Let A be a Noetherian local ring with normalized dualizing complex ω•, and E an injective hull of its residue field. For every finitely generated M, Hom(Hⁱ\_𝔪(M), E) is the completion of Ext⁻ⁱ(M, ω•), where Hⁱ\_𝔪 is local cohomology at the maximal ideal 𝔪.
-
-**How the definition helps.** Normalization makes RHom(N, ω•) equal to the Matlis dual Hom(N, E) in degree zero for every finite-length N, so it fixes every degree in local duality. Local duality for complexes then gives the formula, and for finitely generated M the derived completion is the usual completion (our own step).
-
-**Paper or page:** [Dualizing, Lemma 47.15.12.](https://stacks.math.columbia.edu/tag/0A7L), [Dualizing, Lemma 47.16.4.](https://stacks.math.columbia.edu/tag/0A7Q), [Dualizing, Theorem 47.18.3.](https://stacks.math.columbia.edu/tag/0A84). It says: “Then there exists a functorial isomorphism RHom<sub>A</sub>(N, ω<sub>A•</sub>) = Hom<sub>A</sub>(N, E)\[0\] for N running through the finite length A-modules.”
-
-**Sources:**
-
-- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics 20, Springer, 1966](https://doi.org/10.1007/BFb0080482)
-- [R. Hartshorne, Local Cohomology (a seminar given by A. Grothendieck), Lecture Notes in Mathematics 41, Springer, 1967](https://doi.org/10.1007/BFb0073971)
-
-### Small-dimensional ideals rule out Hartshorne's non-cofinite local cohomology
-
-**Remember:** Over a Noetherian ring R, a module N is a-cofinite when Supp(N) ⊆ V(a) and Extⁱ<sub>R</sub>(R/a, N) is finitely generated for every i ≥ 0.
-
-*Rules out counterexamples. Confidence: medium.* MSC 13D45 (Local cohomology and commutative rings), 13E05. arXiv math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Let a be an ideal of a Noetherian ring R. An R-module N is a-cofinite if Supp(N) ⊆ V(a) and Extⁱ<sub>R</sub>(R/a,N) is finitely generated for every i ≥ 0.
-
-**Problem.** If dim R/a ≤ 1, then for every finitely generated module M, every local cohomology module Hⁱₐ(M) is a-cofinite.
-
-**How the definition helps.** The dimension bound excludes Hartshorne’s example, where dim R/a = 2 and second local cohomology fails cofiniteness (our own). The Bahmanpour–Naghipour cofiniteness theorem supplies the conclusion in every degree when dim R/a ≤ 1 (our own).
-
-**Paper or page:** [A characterization result of cofinite local cohomology modules](https://arxiv.org/abs/2305.10202). It says: “(b) dim R/a ≤ 1. See \[BN\]. Then H<sup>i</sup><sub>a</sub>(M) is a–cofinite for all i ≥ 0.”
-
-**Sources:**
-
-- [R. Hartshorne, Affine duality and cofiniteness, Inventiones Mathematicae 9 (1970) 145–164](https://doi.org/10.1007/BF01404554)
-- [K. Bahmanpour and R. Naghipour, Cofiniteness of local cohomology modules for ideals of small dimension, Journal of Algebra 321 (2009)](https://doi.org/10.1016/j.jalgebra.2008.12.020)
-- [L. Melkersson, Modules cofinite with respect to an ideal, Journal of Algebra 285 (2005)](https://doi.org/10.1016/j.jalgebra.2004.08.037)
-
-### Torsion and completion as adjoints make torsion and complete complexes equivalent
-
-**Remember:** For finitely generated a, derived torsion RΓₐ is right adjoint to a-power torsion complexes, and derived completion Λ left-adjoins complexes K with RHom<sub>A</sub>(A\[1/f\], K) = 0 for f ∈ a.
-
-*True by definition.* MSC 13D45 (Local cohomology and commutative rings), 13D09, 13B35. arXiv math.AC. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12090. MSC 13D45 (Local cohomology and commutative rings), 13D09, 13B35. arXiv math.AC. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** For a finitely generated ideal a of A, derived torsion RΓₐ is the right adjoint of the inclusion of complexes with a-power torsion cohomology. Derived completion Λ is the left adjoint of the inclusion of derived a-complete complexes K, those with RHom<sub>A</sub>(A\[1/f\],K) = 0 for every f ∈ a.
 
@@ -4188,121 +4072,66 @@
 - [J. P. C. Greenlees and J. P. May, Derived functors of I-adic completion and local homology, Journal of Algebra 149 (1992)](https://doi.org/10.1016/0021-8693(92)90026-I)
 - [M. Porta, L. Shaul and A. Yekutieli, On the homology of completion and torsion, Algebras and Representation Theory 17 (2014)](https://doi.org/10.1007/s10468-012-9385-8)
 
-### Counting generators up to symmetry makes infinite polynomial rings Noetherian
+### Animated rings endow derived tensor products with a graded-commutative ring structure
 
-**Remember:** A polynomial ring is Noetherian up to a variable-permutation group when every invariant ideal is generated by the group translates of finitely many polynomials.
+**Remember:** Resolving A by a simplicial polynomial R-algebra P makes P ⊗<sub>R</sub> B a simplicial ring, giving Tor a ring product.
 
-*Makes the theorem clean to state or prove.* MSC 13E05 (Commutative Noetherian rings and modules), 13A50. arXiv math.RT, math.AC. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#12484. MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13D07, 18G31. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
-**Definition.** A group of permutations of the variables acts on the polynomial ring. The ring is Noetherian up to that action if each invariant ideal is generated by the translates of finitely many polynomials.
+**Definition.** An animated commutative ring is a simplicial commutative ring considered up to weak equivalences (maps inducing isomorphisms on all homotopy groups πᵢ). Replacing A by a levelwise polynomial simplicial resolution P gives the derived tensor product P ⊗<sub>R</sub> B.
 
-**Problem.** A group acts highly homogeneously on an infinite set of variables if it can move any finite subset onto any other of the same size. For such an action, the polynomial ring over a commutative Noetherian ring k is Noetherian up to the action.
+**Problem.** Because P ⊗R B is a simplicial commutative ring, its homotopy groups Tor\*<sup>R</sup>(A, B) = π\_\*(P ⊗<sub>R</sub> B) naturally form a graded-commutative ring.
 
-**How the definition helps.** Counting a whole orbit as one generator makes finite generation possible: the ideal of all variables needs infinitely many ordinary generators but only one orbit (our own example). Proving that every invariant ideal is finitely generated up to symmetry remains the hard part.
+**How the definition helps.** The derived tensor product is again a simplicial commutative ring, and its πᵢ are the Torᵢ(A, B), because every Pₙ is a free R-module (our own). The homotopy groups of every simplicial commutative ring form a graded-commutative ring, as the quoted page shows. So the product on Tor needs no construction from resolutions with a product (our own). In the example, multiplication by x resolves k, so Tor₀ = Tor₁ = k and Tor₂ = 0 (our own check). The work is Quillen's theorem that P exists and that the result does not depend on P (our own).
 
-**Paper or page:** [Noetherianity of polynomial rings up to group actions](https://arxiv.org/abs/2502.14306v2). It says: “We show that k\[S\] is Noetherian up to highly homogenous actions of groups.”
-
-**Sources:**
-
-- [Liping Li, Yinhe Peng, Zhengjun Yuan, Noetherianity of polynomial rings up to group actions, arXiv:2502.14306 (2025)](https://arxiv.org/abs/2502.14306v2)
-
-### With the Noetherian Bézout definition, ℤ is constructively a principal ideal domain
-
-**Remember:** A constructive PID is a Bézout Noetherian domain: every finite list generates a principal ideal, and ascending chains of finitely generated ideals have two equal consecutive terms.
-
-*Makes the theorem clean to state or prove.* MSC 13F10 (Principal ideal rings), 13E05, 03F65. arXiv math.AC, math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
-
-**Definition.** In constructive mathematics, Lombardi and Quitté call a domain a principal ideal domain when it is Bézout and Noetherian. Bézout means that every finite list of elements generates a principal ideal. Noetherian means that every ascending sequence of finitely generated ideals has two consecutive equal terms.
-
-**Problem.** In constructive mathematics, ℤ is Noetherian and Bézout, so it is a principal ideal domain in this sense. The classical statement that every ideal of ℤ is principal is equivalent to excluded middle.
-
-**How the definition helps.** The Euclidean algorithm gives Bézout generators, and each strict enlargement after the first nonzero ideal decreases a positive generator, so ℤ is constructively Noetherian (our own). A generator of {n ∈ ℤ \| n = 0 or P} would decide P by testing whether it is zero (our own). Conversely, excluded middle restores the classical least-positive-element argument (our own).
-
-**nLab:** [noetherian ring](https://ncatlab.org/nlab/show/noetherian+ring), [principal ideal domain](https://ncatlab.org/nlab/show/principal+ideal+domain). It says: “the ring of integers is both Noetherian and Bézout, but it is a principal ideal domain if and only if excluded middle holds.”
+**Wikipedia:** [Simplicial commutative ring](https://en.wikipedia.org/wiki/Simplicial_commutative_ring). It says: “Then the ring structure of A gives π∗A = ⊕<sub>i ≥ 0</sub> πᵢA the structure of a graded-commutative graded ring as follows.”
 
 **Sources:**
 
-- [H. Lombardi, C. Quitté, Commutative Algebra: Constructive Methods (Finite projective modules), Springer 2015](https://doi.org/10.1007/978-94-017-9944-7)
+- [D. G. Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer, 1967](https://doi.org/10.1007/BFb0097438)
+- [K. Česnavičius and P. Scholze, Purity for flat cohomology, arXiv:1912.10932](https://arxiv.org/abs/1912.10932)
 
-### Modified power series over zero-dimensional rings stay flat
+### Dynkin diagrams classify all cluster algebras of finite type
 
-**Remember:** Over R integral over an Artinian subring R₀, the modified series ring 𝓕⟦X₁,…,Xₙ⟧ holds power series whose coefficients all lie in one finite R₀-subalgebra of R.
+**Remember:** A cluster algebra has finitely many variables iff some seed has Dynkin type, matching positive roots.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13F25 (Formal power series rings), 13C11, 13C15. arXiv math.AC, math.RA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9994. MSC 13F60 (Cluster algebras), 17B22. arXiv math.AC, math.CO, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
-**Definition.** Let R be integral over an Artinian subring R₀. The modified series ring 𝓕⟦X₁,…,Xₙ⟧ consists of the series whose coefficients all lie in one finite R₀-subalgebra of R, which is itself Artinian.
+**Definition.** A cluster algebra is of finite type if iterative seed mutation produces only finitely many distinct cluster variables (equivalently, finitely many seeds).
 
-**Problem.** The modified series ring 𝓕⟦X₁, …, Xₙ⟧ is faithfully flat over R and has Krull dimension n, which is dim R + n. Over a non-Noetherian ring, the full power series ring can fail to be flat and can have infinite dimension.
+**Problem.** Cluster algebras of finite type are classified by finite-type Cartan–Killing Dynkin diagrams (A<sub>n</sub>, B<sub>n</sub>, C<sub>n</sub>, D<sub>n</sub>, E<sub>6</sub>, E<sub>7</sub>, E<sub>8</sub>, F<sub>4</sub>, G<sub>2</sub>), with non-initial cluster variables in bijection with the positive roots (Fomin–Zelevinsky).
 
-**How the definition helps.** The modified series ring is a directed union of power series rings over Artinian rings, each flat over its base and of dimension n (our own). Two theorems of the source paper pass faithful flatness and dimension n to the union (our own).
+**How the definition helps.** Encoding seed exchange matrices via skew-symmetrizable Cartan companions turns mutation finiteness into the 2-finite positivity criterion of Cartan matrices, matching denominator vectors of cluster variables directly to positive roots (our own). Verifying that every seed in a finite-type cluster algebra stays bounded uses generalized associahedra and root-system combinatorics (our own).
 
-**Paper or page:** [Power Series Rings over Zero-Dimensional Rings](https://arxiv.org/abs/2510.07496v1), [Power Series Rings over Zero-Dimensional Rings](https://arxiv.org/abs/2510.07496v1). It says: “A power series ring over non-Noetherian rings can fail to be flat over the base ring, and its dimension can be infinite, even when the dimension of the base ring is finite.”
-
-**Sources:**
-
-- [M. Richard Sayanagi, Power Series Rings over Zero-Dimensional Rings, arXiv:2510.07496 (2025)](https://arxiv.org/abs/2510.07496v1)
-
-### A δ-structure makes Frobenius kill all p-torsion
-
-**Remember:** A δ-ring is a commutative ring with δ(0) = δ(1) = 0, δ(x+y) = δ(x)+δ(y)+(xᵖ+yᵖ−(x+y)ᵖ)/p, and δ(xy) = xᵖδ(y)+yᵖδ(x)+pδ(x)δ(y), lifting Frobenius via xᵖ + pδ(x).
-
-*True by definition.* MSC 13F35 (Witt vectors and related rings). arXiv math.NT, math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
-
-**Definition.** Fix a prime p. A δ-ring is a commutative ring with a map δ, δ(0) = δ(1) = 0, such that δ(x+y) = δ(x)+δ(y)+(xᵖ+yᵖ−(x+y)ᵖ)/p and δ(xy) = xᵖδ(y)+yᵖδ(x)+pδ(x)δ(y). These rules make φ(x) = xᵖ + pδ(x) a ring map that lifts Frobenius modulo p.
-
-**Problem.** In a δ-ring, every element α with pα = 0 satisfies φ(α) = 0. So a perfect δ-ring, where φ is bijective, has no p-torsion, and no nonzero ring of characteristic p carries a δ-structure.
-
-**How the definition helps.** If pα = 0, the product rule and δ(p) = 1−pᵖ⁻¹ give 0 = δ(pα) = pδ(α)+(1−pᵖ⁻¹)αᵖ (our own). Hence φ(α) = pᵖ⁻¹αᵖ = 0, so an injective φ allows no nonzero p-torsion (our own). In characteristic p the same holds for α = 1, giving φ(1) = 0, which is impossible in a nonzero ring (our own).
-
-**Paper or page:** [Prismatic F-crystals and Lubin-Tate (φ<sub>q</sub>,Γ)-modules](https://arxiv.org/abs/2303.07620). It says: “Let A be a δ<sub>L</sub>-algebra. Then if α ∈ A is π-torsion, we have φ(α) = 0. In particular, if A is perfect then A is π-torsion free.”
+**Wikipedia:** [Cluster algebra](https://en.wikipedia.org/wiki/Cluster_algebra). It says: “They correspond to the 6 positive roots of the Dynkin diagram A3: more precisely the denominators are monomials in x1, x2, x3, corresponding to the expression of positive roots as the sum of simple roots. The 3+6 cluster variables generate a cluster algebra of finite type, associated with the Dynkin diagram A3.”
 
 **Sources:**
 
-- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022) 1135–1275](https://doi.org/10.4007/annals.2022.196.3.5)
-- [S. Marks, Prismatic F-crystals and Lubin-Tate (φq, Γ)-modules, arXiv preprint 2303.07620 (2023)](https://arxiv.org/abs/2303.07620)
+- S. Fomin &amp; A. Zelevinsky, Cluster algebras II: Finite type classification, Invent. Math. 154 (2003)
 
-### Distinguished elements make the prism condition depend only on the ideal
+### ACC on divisorial ideals splits Krull domains into finiteness plus closure
 
-**Remember:** An element d of a δ-ring is distinguished when δ(d) is a unit.
+**Remember:** ACC on integral divisorial ideals defines Mori domains, which become Krull domains once completely integrally closed.
 
-*Makes the theorem clean to state or prove.* MSC 13F35 (Witt vectors and related rings), 14F30. arXiv math.NT, math.AG. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#12666. MSC 13G05 (Integral domains), 13F05. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
-**Definition.** Fix a prime p. A δ-ring is a commutative ring with a map δ, under rules that make φ(x) = xᵖ + pδ(x) a ring map. An element d of a δ-ring is distinguished when δ(d) is a unit.
+**Definition.** A divisorial ideal (or v-ideal) of an integral domain R is an ideal equal to (I⁻¹)⁻¹. A Mori domain is an integral domain satisfying the ascending chain condition on integral divisorial ideals.
 
-**Problem.** Let A be a δ-ring with p and d in its Jacobson radical, the intersection of its maximal ideals. Then d is distinguished exactly when p ∈ (d, φ(d)), and exactly when (d) contains a distinguished element.
+**Problem.** An integral domain is a Krull domain if and only if it is a Mori domain and completely integrally closed.
 
-**How the definition helps.** If δ(d) is a unit, then φ(d) = dᵖ + pδ(d) gives p = δ(d)⁻¹(φ(d) − dᵖ), which lies in (d, φ(d)) (our own). The converse and the statement about (d) are the quoted criterion with π = p, which uses that p and d lie in the Jacobson radical (our own). Since φ(ud) = φ(u)φ(d), the ideal (d, φ(d)) does not change when d is multiplied by a unit, so the condition depends only on (d) (our own). For example, p itself is distinguished here, since δ(p) = 1 − pᵖ⁻¹ is a unit (our own).
+**How the definition helps.** Divisorial ideals are the reflexive fractional ideals that survive height-1 localization, so ACC on them supplies the exact finiteness needed to factor divisorial ideals without requiring Noetherianity (our own). Adding complete integral closure turns the monoid of divisorial ideals into a group, recovering Krull domains (our own).
 
-**Paper or page:** [Prismatic F-crystals and Lubin-Tate (φ<sub>q</sub>,Γ)-modules](https://arxiv.org/abs/2303.07620). It says: “Let A be a δ<sub>L</sub>-algebra, and let d∈Rad(A). The following are equivalent: (i) d is distinguished. (ii) The ideal (d) contains a distinguished element. (iii) π ∈ (d<sup>q</sup>,φ(d)). (iv) π ∈ (d,φ(d)).”
-
-**Sources:**
-
-- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022) 1135–1275](https://doi.org/10.4007/annals.2022.196.3.5)
-- [S. Marks, Prismatic F-crystals and Lubin-Tate (φq, Γ)-modules, arXiv preprint 2303.07620 (2023)](https://arxiv.org/abs/2303.07620)
-
-### Verschiebung substitution is injective
-
-**Remember:** Big Witt vectors of length m are series with constant term 1 modulo tᵐ⁺¹ added by multiplication, and Verschiebung Vₙ maps length m to length nm by substituting tⁿ for t.
-
-*True by definition.* MSC 13F35 (Witt vectors and related rings), 19D50. arXiv math.KT. Level 4: research. Mechanism: Encode in Richer Algebra.
-
-**Definition.** Over a commutative ring, a big Witt vector of length m is a power series with constant term 1, taken modulo tᵐ⁺¹. Witt addition is multiplication of series. The Verschiebung Vₙ maps length m to length nm by substituting tⁿ for t.
-
-**Problem.** The Verschiebung is injective over every commutative ring. For a perfect field k of positive characteristic, one where the pth power map is bijective, the relative K-groups of k\[x\]/(xⁿ) for the ideal (x) vanish in positive even degrees.
-
-**How the definition helps.** Substituting tⁿ moves the coefficient of tʲ to degree nj, so distinct coefficients go to distinct degrees and none is lost (our own). Hesselholt and Madsen's exact sequence identifies each positive even relative K-group with such a kernel, which is therefore zero (our own).
-
-**nLab:** [ring of Witt vectors](https://ncatlab.org/nlab/show/ring+of+Witt+vectors). It says: “In components, a Witt vector is an infinite sequence of elements of a given commutative ring k.”
+**Wikipedia:** [Mori domain](https://en.wikipedia.org/wiki/Mori_domain). It says: “In algebra, a Mori domain, named after Yoshiro Mori by Querré (1971, 1976), is an integral domain satisfying the ascending chain condition on integral divisorial ideals. Noetherian domains and Krull domains both have this property. A commutative ring is a Krull domain if and only if it is a Mori domain and completely integrally closed.”
 
 **Sources:**
 
-- [Lars Hesselholt and Ib Madsen, Cyclic polytopes and the K-theory of truncated polynomial algebras](https://www.math.nagoya-u.ac.jp/~larsh/papers/007/polytope.pdf)
+- Barucci, Mori Domains (2000)
 
-### Koszul Euler characteristics turn multiplicity into a test for Cohen–Macaulayness
+### Koszul Euler characteristics turn multiplicity into a Cohen–Macaulay test
 
-**Remember:** For a system of parameters x of a Noetherian local ring R, the Koszul Euler characteristic is χ(x; R) = ∑ᵢ (−1)ⁱ length Hᵢ(x; R) of the Koszul complex of x.
+**Remember:** Writing multiplicity as χ(x; R) = ∑ (−1)ⁱ ℓ(Hᵢ) makes e(x; R) ≤ ℓ(R/(x)) with equality iff R is Cohen–Macaulay.
 
-*True by definition. Confidence: medium.* MSC 13H15 (Multiplicity theory and related topics), 13D02, 13H10. arXiv math.AC. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#9269. MSC 13H15 (Multiplicity theory and related topics), 13D02, 13H10. arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a system of parameters x of a Noetherian local ring R, the Koszul Euler characteristic is χ(x;R) = ∑ᵢ (−1)ⁱ length Hᵢ(x;R). Here Hᵢ(x;R) is the homology of the Koszul complex of x, and H₀(x;R) = R/(x).
 
@@ -4316,38 +4145,92 @@
 
 - [J.-P. Serre, Algèbre locale, multiplicités, Lecture Notes in Mathematics 11, Springer, 1965 (third edition 1975).](https://doi.org/10.1007/978-3-540-37123-6)
 
-### For absolute-valued Huber rings, topological simplicity means the completion is a field
+### Weak parameter sequences keep length minus multiplicity constant in Buchsbaum rings
 
-**Remember:** A topological ring is topologically simple if its only closed ideals are 0 and the ring, and a Huber ring has an open subring with an I-adic topology for finitely generated I.
+**Remember:** Replacing zero colon ideals with 𝔪-annihilated colons defines Buchsbaum local rings, keeping ℓ(R/q) − e(q) independent of q.
 
-*True by definition. Confidence: medium.* MSC 13J10 (Complete rings, completion), 13A18, 14G22. arXiv math.NT, math.AC. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#12508. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13H15. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
-**Definition.** A topological ring is topologically simple if its only closed ideals are 0 and the whole ring. For a Hausdorff ring, this means every nonzero ideal is dense. A Huber ring has an open subring whose topology is the I-adic topology for a finitely generated ideal I.
+**Definition.** A sequence (a<sub>1</sub>, …, a<sub>r</sub>) in the maximal ideal 𝔪 of a Noetherian local ring R is a weak sequence if 𝔪 · ((a<sub>1</sub>, …, a<sub>i−1</sub>) : a<sub>i</sub>) ⊆ (a<sub>1</sub>, …, a<sub>i−1</sub>) for all i. The ring R is a Buchsbaum ring if every system of parameters is a weak sequence.
 
-**Problem.** If the completion of a Hausdorff commutative topological ring A is a field, then A is topologically simple. The converse holds for a Huber ring whose topology comes from an absolute value.
+**Problem.** A Noetherian local ring R is Buchsbaum if and only if the difference ℓ(R/q) − e(q; R) between colength and multiplicity is independent of the choice of parameter ideal q.
 
-**How the definition helps.** A field completion has no closed ideals other than 0 and itself, so A has none either (our own). Conversely, for nonzero a, density of aA gives b with \|1−ab\| &lt; 1, and a geometric series inverts ab in the completion (our own). Approximating any nonzero x in the completion by such an a with \|x−a\| &lt; \|a\| inverts x in the same way (our own).
+**How the definition helps.** Relaxing exact regularity ((a<sub>1</sub>, …, a<sub>i−1</sub>) : a<sub>i</sub>) = (a<sub>1</sub>, …, a<sub>i−1</sub>) to annihilation by 𝔪 lets the defect live solely in finite-length lower local cohomology H\_𝔪ⁱ(R) killed by 𝔪 (our own). That forces the alternating sum of lower local cohomology lengths to match ℓ(R/q) − e(q; R) uniformly for every parameter ideal q (our own).
 
-**Paper or page:** [Abhyankar valuations, Prüfer-Manis valuations, and perfectoid Tate algebras](https://arxiv.org/abs/2510.22678v2). It says: “If the completion of A is a field, then A is topologically simple. If A is a Huber ring and its topology is defined by an absolute value, then the converse is also true.”
-
-**Sources:**
-
-- [Dimitri Dine, Jack J Garzella, Abhyankar valuations, Prüfer-Manis valuations, and perfectoid Tate algebras, arXiv:2510.22678v2 (2025)](https://arxiv.org/abs/2510.22678v2)
-
-### Degree-compatible orders make two kinds of confluence agree
-
-**Remember:** For a series reducing two ways, topological confluence reduces both further to agree below any degree n, and infinitary confluence gives convergent reductions with one limit.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13F25, 68Q42. arXiv math.AC, math.RA. Level 4: research. Mechanism: Localize or Stratify in Stages.
-
-**Definition.** A fork in a reduction system on formal power series over a field is a series that reduces in two ways. The system is topologically confluent if, for every n, the two results of every fork reduce further to series that agree in degrees below n (our own). It is infinitarily confluent if the two results of every fork have convergent reductions with the same limit (our own).
-
-**Problem.** Take formal power series with a monomial order compatible with degree. Then the reduction system of a standard basis is infinitarily confluent exactly when it is topologically confluent.
-
-**How the definition helps.** With a degree-compatible order, agreement up to a fixed degree is decided in a finite truncation (our own). The quoted theorem then uses closedness of ideals to turn these approximate joins into exact limits (our own).
-
-**Paper or page:** [Topological closure of formal power series ideals and application to topological rewriting theory](https://arxiv.org/abs/2402.05511v3). It says: “Using topological closure of ideals, we finally show that in the context of rewriting theory on commutative formal power series, infinitary and topological confluences are equivalent when the monomial order considered is compatible with the degree.”
+**Wikipedia:** [Buchsbaum ring](https://en.wikipedia.org/wiki/Buchsbaum_ring). It says: “In mathematics, Buchsbaum rings are Noetherian local rings such that every system of parameters is a weak sequence. A sequence (a1,⋯,ar) of the maximal ideal m is called a weak sequence if m⋅((a1,⋯,ai−1):ai)⊂(a1,⋯,ai−1) for all i. Every Cohen–Macaulay local ring is a Buchsbaum ring.”
 
 **Sources:**
 
-- [Cyrille Chenavier, Thomas Cluzeau, Adya Musson-Leymarie, Topological closure of formal power series ideals and application to topological rewriting theory, arXiv:2402.05511 (2024)](https://arxiv.org/abs/2402.05511v3)
+- Stückrad &amp; Vogel, Buchsbaum Rings and Applications (1986)
+
+### Affinoid quotients of Tate algebras give rigid spaces Noetherian Banach rings
+
+**Remember:** Quotients of Tate algebras give rigid analytic spaces Noetherian Banach rings obeying Noether normalization.
+
+*True by definition.* Rank \#9312. MSC 13J07 (Analytical algebras and rings), 14G22. arXiv math.AG, math.AC. Level 4: research. Mechanism: Complete, Close, or Compactify.
+
+**Definition.** An affinoid algebra over a complete non-Archimedean field K is a topological K-algebra isomorphic to a quotient K⟨T<sub>1</sub>, …, T<sub>n</sub>⟩/I of a Tate algebra by an ideal I, endowed with the residue Banach norm. Rigid analytic spaces are glued from the maximal spectra of affinoid algebras.
+
+**Problem.** Every affinoid algebra is Noetherian, every ideal is closed, every finite morphism is automatic via Noether normalization over a smaller Tate algebra, and Tate's acyclicity theorem makes coherent sheaves glue cleanly.
+
+**How the definition helps.** Because every ideal of a Tate algebra is closed and finitely generated, passing to the quotient automatically keeps both Noetherianity and Banach completeness without topological pathologies (our own). The hard work is Tate's acyclicity theorem ensuring the structure presheaf is a sheaf on admissible coverings (our own).
+
+**Wikipedia:** [Rigid analytic space](https://en.wikipedia.org/wiki/Rigid_analytic_space). It says: “In mathematics, a rigid analytic space is an analogue of a complex analytic space over a nonarchimedean field. Such spaces were introduced by John Tate in 1962, as an outgrowth of his work on uniformizing p-adic elliptic curves with bad reduction using the multiplicative group. In contrast to the classical theory of p-adic analytic manifolds, rigid analytic spaces admit meaningful notions of analytic continuation and connectedness.”
+
+**Sources:**
+
+- Bosch, Güntzer &amp; Remmert, Non-Archimedean Analysis (1984)
+
+### Closing under semialgebraic functions defines real closed rings
+
+**Remember:** Closing a subring of real closed field products under semialgebraic maps defines real closed rings as real-spectrum stalks.
+
+*True by definition.* Rank \#12103. MSC 13J30 (Real algebra), 14P10. arXiv math.AC, math.AG. Level 4: research. Mechanism: Close Under Key Operations.
+
+**Definition.** A real closed ring is a commutative ring A isomorphic to a subring of a direct product of real closed fields that is closed under all continuous semialgebraic functions defined over ℤ.
+
+**Problem.** Every ring of continuous semialgebraic functions on a semialgebraic set is a real closed ring, and the stalks of the structure sheaf on the real spectrum of any ring are local real closed rings.
+
+**How the definition helps.** Building closure under continuous semialgebraic operations directly into the ring axioms guarantees intermediate values, radical extraction, and piecewise gluing inside the ring itself (our own). That makes real closed rings the exact real-algebraic counterpart of strictly Henselian local rings (our own).
+
+**Wikipedia:** [Real closed ring](https://en.wikipedia.org/wiki/Real_closed_ring). It says: “In mathematics, a real closed ring (RCR) is a commutative ring A that is a subring of a product of real closed fields, which is closed under continuous semi-algebraic functions defined over the integers.”
+
+**Sources:**
+
+- Schwartz &amp; Madden, Semi-algebraic Function Rings and Reflectors of Partially Ordered Rings (1999)
+
+### Ultraproduct transfer equates ℚ<sub>p</sub> and 𝔽<sub>p</sub>((t)) for large p
+
+**Remember:** Equicharacteristic-0 Henselian axioms equate ultraproducts of ℚ<sub>p</sub> and 𝔽<sub>p</sub>((t)), transferring Artin's conjecture to large p.
+
+*Makes the theorem clean to state or prove.* Rank \#2835. MSC 13L05 (Applications of logic to commutative algebra), 11S99, 12J10. arXiv math.LO, math.NT. Level 4: research. Mechanism: Tune the Quantifier Scope.
+
+**Definition.** A Henselian valued field of equicharacteristic 0 is a valued field whose valuation ring is Henselian and whose residue field has characteristic 0. By the Ax–Kochen–Ershov principle, its first-order theory is completely determined by its residue field and value group.
+
+**Problem.** Ax–Kochen theorem: for each degree d, for all sufficiently large primes p, every homogeneous polynomial of degree d over ℚ<sub>p</sub> in more than d² variables has a nontrivial zero.
+
+**How the definition helps.** Any nonprincipal ultraproduct of ℚ<sub>p</sub> and the corresponding ultraproduct of 𝔽<sub>p</sub>((t)) are both Henselian valued fields of residue characteristic 0 with the same residue field and value group, hence elementarily equivalent (our own). Since Lang's theorem already gives nontrivial zeros over 𝔽<sub>p</sub>((t)) for all p, Łoś's theorem transfers the sentence to ℚ<sub>p</sub> for all but finitely many p (our own).
+
+**Wikipedia:** [Ax–Kochen theorem](https://en.wikipedia.org/wiki/Ax%E2%80%93Kochen_theorem). It says: “The Ax–Kochen theorem, named for James Ax and Simon B. Kochen, states that for each positive integer d there is a finite set Yd of prime numbers, such that if p is any prime not in Yd then every homogeneous polynomial of degree d over the p-adic numbers in at least d2 + 1 variables has a nontrivial zero.”
+
+**Sources:**
+
+- Ax &amp; Kochen, Diophantine problems over local fields I (1965)
+
+### The Bézout Noetherian definition makes ℤ constructively a PID
+
+**Remember:** Defining PIDs as Bézout domains with stabilizing chains of finite ideals proves ℤ is a PID without excluded middle.
+
+*Makes the theorem clean to state or prove.* Rank \#13014. MSC 13L05 (Applications of logic to commutative algebra), 13F10, 03F65. arXiv math.AC, math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
+
+**Definition.** In constructive mathematics, Lombardi and Quitté call a domain a principal ideal domain when it is Bézout and Noetherian. Bézout means that every finite list of elements generates a principal ideal. Noetherian means that every ascending sequence of finitely generated ideals has two consecutive equal terms.
+
+**Problem.** In constructive mathematics, ℤ is Noetherian and Bézout, so it is a principal ideal domain in this sense. The classical statement that every ideal of ℤ is principal is equivalent to excluded middle.
+
+**How the definition helps.** The Euclidean algorithm gives Bézout generators, and each strict enlargement after the first nonzero ideal decreases a positive generator, so ℤ is constructively Noetherian (our own). A generator of {n ∈ ℤ \| n = 0 or P} would decide P by testing whether it is zero (our own). Conversely, excluded middle restores the classical least-positive-element argument (our own).
+
+**nLab:** [noetherian ring](https://ncatlab.org/nlab/show/noetherian+ring), [principal ideal domain](https://ncatlab.org/nlab/show/principal+ideal+domain). It says: “the ring of integers is both Noetherian and Bézout, but it is a principal ideal domain if and only if excluded middle holds.”
+
+**Sources:**
+
+- [H. Lombardi, C. Quitté, Commutative Algebra: Constructive Methods (Finite projective modules), Springer 2015](https://doi.org/10.1007/978-94-017-9944-7)
