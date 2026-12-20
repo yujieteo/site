@@ -472,11 +472,13 @@ async function wire(figure: HTMLElement): Promise<void> {
   guideClearBtn.type = "button";
   guideClearBtn.hidden = true;
   const guideLinks = make("span", "defs-guide-links");
-  const shortlistPdf = make("a", "", "Master Shortlist PDF (15 pp)");
+  const handbookPdf = make("a", "", "46 Anchors Handbook PDF (25 pp)");
+  handbookPdf.href = `${base}all-46-apexes-and-cores.pdf`;
+  const shortlistPdf = make("a", "", "Shortlist PDF (15 pp)");
   shortlistPdf.href = `${base}master-shortlist-13539-audit.pdf`;
-  const compendiumPdf = make("a", "", "Full Proofs & 5,394 Corollaries PDF (235 pp)");
+  const compendiumPdf = make("a", "", "Full 5,394 Corollaries PDF (235 pp)");
   compendiumPdf.href = `${base}complete-apexes-cores-proofs-and-corollaries.pdf`;
-  guideLinks.append(shortlistPdf, document.createTextNode("·"), compendiumPdf);
+  guideLinks.append(handbookPdf, document.createTextNode("·"), shortlistPdf, document.createTextNode("·"), compendiumPdf);
   guideFoot.append(guideMoreBtn, guideClearBtn, guideLinks);
   startBody.append(guideBar, guideDesc, derivBar, derivNote, guideList, guideFoot);
   startDetails.append(startSummary, startBody);
