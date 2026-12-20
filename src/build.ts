@@ -1,5 +1,6 @@
 import { relative, resolve, sep } from "node:path";
-import { cpSync, existsSync, mkdirSync, renameSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, renameSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { gzipSync } from "node:zlib";
 import { apiPage, callsPage, dealsPage, errorPage, homePage, minuteCrypticPage, notFoundPage, ordinaryLifeLabPage, paperPage, postPage, readerPage, sectionPage, sgCityAgentPage, wordlePage } from "./pages.ts";
 import { SITE, deals, loadNotes, notesGuide, today, type Note } from "./notes.ts";
 import { POST_TABLES, postApi, sitemapXml, writeApi, writeManifest } from "./api.ts";
@@ -148,6 +149,34 @@ async function renderSite(out: string, postsDir: string, posts: Post[]): Promise
   writeFileSync(`${out}/api/index.html`, apiPage(apis, all));
   writeFileSync(`${out}/sitemap.xml`, sitemapXml(sitemapEntries));
   writeManifest(out, apis, all);
+  writeGzipStatic(out);
+}
+
+const GZIP_EXT = /\.(?:html|css|js|json|txt|md|xml|svg|opml)$/i;
+const GZIP_MIN_BYTES = 2048;
+
+// Emit deterministic .gz siblings for OpenBSD httpd's `gzip-static` directive.
+// Runs after writeManifest so /api/manifest.json only lists canonical uncompressed paths.
+function writeGzipStatic(dir: string): void {
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const path = `${dir}/${entry.name}`;
+    if (entry.isDirectory()) {
+      writeGzipStatic(path);
+      continue;
+    }
+    if (!entry.isFile() || !GZIP_EXT.test(entry.name) || existsSync(`${path}.gz`)) continue;
+    if (statSync(path).size < GZIP_MIN_BYTES) continue;
+    const raw = readFileSync(path);
+    const gz = gzipSync(raw, { level: 6 });
+    if (gz.length >= raw.length * 0.9) continue;
+    // Zero RFC 1952 MTIME (bytes 4..7) and set OS byte (9) to 0xff (unknown) for cross-OS determinism.
+    gz[4] = 0;
+    gz[5] = 0;
+    gz[6] = 0;
+    gz[7] = 0;
+    gz[9] = 0xff;
+    writeFileSync(`${path}.gz`, gz);
+  }
 }
 
 // The pages and tables drawn from the notes. The tables go to writeApi with the rest of the API.

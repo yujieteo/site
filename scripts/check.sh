@@ -73,6 +73,9 @@ check_leaks() {
 check_xml() {
   if command -v xmllint >/dev/null 2>&1; then
     xmllint --noout "${built_tmp}/atom.xml" "${built_tmp}/sitemap.xml"
+  elif [ -n "${CI:-}" ]; then
+    echo "xmllint not installed in CI" >&2
+    return 1
   else
     echo "xmllint not installed; skipping standalone xmllint check"
   fi
@@ -80,6 +83,10 @@ check_xml() {
 
 check_parsers() {
   if [ -n "${CHECK_PYTHON:-}" ] && ! "${validate_python[@]}" -c "import feedparser, duckdb" >/dev/null 2>&1; then
+    if [ -n "${CI:-}" ]; then
+      echo "CHECK_PYTHON lacks feedparser or duckdb in CI" >&2
+      return 1
+    fi
     echo "CHECK_PYTHON lacks feedparser or duckdb; skipping parser check"
     return 0
   fi
@@ -92,6 +99,10 @@ check_frictionless() {
     return 0
   fi
   if [ -n "${CHECK_PYTHON:-}" ] && ! command -v "${frictionless_cmd[0]}" >/dev/null 2>&1; then
+    if [ -n "${CI:-}" ]; then
+      echo "frictionless not available in CI" >&2
+      return 1
+    fi
     echo "frictionless not available in CHECK_PYTHON environment; skipping"
     return 0
   fi
@@ -103,7 +114,11 @@ check_vnu() {
     echo "skipping vnu (CHECK_VNU=skip)"
     return 0
   fi
-  if [ -n "${CHECK_PYTHON:-}" ] && ! command -v vnu >/dev/null 2>&1; then
+  if [ -n "${CHECK_PYTHON:-}" ] && ! command -v "${vnu_cmd[0]}" >/dev/null 2>&1; then
+    if [ -n "${CI:-}" ]; then
+      echo "vnu not available in CI" >&2
+      return 1
+    fi
     echo "vnu not available in CHECK_PYTHON environment; skipping"
     return 0
   fi

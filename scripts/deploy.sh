@@ -19,9 +19,8 @@ else
   src=.
 fi
 head=$(git -C "${src}" rev-parse HEAD)
-# The tests build the site into a temporary folder and run the release checks. A failing test stops the deploy
-# before anything is sent.
-(cd "${src}" && bun test && bun src/build.ts)
+# Run the full verification gate (tests, leak/link check, validators, type check) before building and sending.
+(cd "${src}" && scripts/check.sh && bun src/build.ts)
 COPYFILE_DISABLE=1 tar --no-xattrs -czf "${archive}" -C "${src}/dist" .
 ssh -o BatchMode=yes deploy@10.8.0.1 site < "${archive}"
 

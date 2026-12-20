@@ -28,17 +28,28 @@ const FOOT = `<footer class="wrap"><ul>
 function shell(title: string, description: string, header: string, main: string, scripts: string[], head = "", canonical?: string): string {
   let tail = "";
   for (const src of scripts) tail += `<script type="module" src="/${src}"></script>\n`;
+  const safeTitle = escapeHtml(title);
+  const safeDesc = escapeHtml(description);
   const canonicalTag = canonical ? `<link rel="canonical" href="${SITE}${canonical}">\n` : "";
+  const ogType = canonical?.startsWith("/essays/") ? "article" : "website";
+  const ogUrl = canonical ? `<meta property="og:url" content="${SITE}${canonical}">\n` : "";
+  const ogTags = `<meta property="og:site_name" content="Yu Jie Teo">
+<meta property="og:type" content="${ogType}">
+<meta property="og:title" content="${safeTitle}">
+<meta property="og:description" content="${safeDesc}">
+${ogUrl}`;
+  const mainWithId = /^<main\b[^>]*\bid=/.test(main) ? main : main.replace(/^<main\b/, '<main id="main"');
   return `<!doctype html>
 <html lang="en">
 <head>
 ${HEAD}
-${canonicalTag}<title>${escapeHtml(title)}</title>
-<meta name="description" content="${escapeHtml(description)}">
-${head}</head>
+${canonicalTag}<title>${safeTitle}</title>
+<meta name="description" content="${safeDesc}">
+${ogTags}${head}</head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 ${header}
-${markTables(main)}
+${markTables(mainWithId)}
 ${FOOT}
 ${tail}</body>
 </html>
@@ -66,7 +77,7 @@ const NUMBER_CELL = new RegExp(`^${NUMBER}(?:\\s*(?:→|–|&ndash;)\\s*${NUMBER
 export function markTables(html: string): string {
   return html.replace(/<table>([\s\S]*?)<\/table>/g, (_table, inner: string) => {
     const rows = [...inner.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map((row) =>
-      [...(row[1] ?? "").matchAll(/<(td|th)>([\s\S]*?)<\/\1>/g)].map((cell) => ({ head: cell[1] === "th", text: (cell[2] ?? "").replace(/<[^>]+>/g, "").trim() })));
+      [...(row[1] ?? "").matchAll(/<(td|th)(?:\s+align="[^"]*")?>([\s\S]*?)<\/\1>/g)].map((cell) => ({ head: cell[1] === "th", text: (cell[2] ?? "").replace(/<[^>]+>/g, "").trim() })));
     const width = Math.max(0, ...rows.map((row) => row.length));
     const body = rows.filter((row) => !row.some((cell) => cell.head));
     const kind = Array.from({ length: width }, (_, i) => {
@@ -78,7 +89,7 @@ export function markTables(html: string): string {
     });
     const marked = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (_row, cells: string) => {
       let i = 0;
-      return `<tr>${cells.replace(/<(td|th)>/g, (_tag, tag: string) => {
+      return `<tr>${cells.replace(/<(td|th)(?:\s+align="[^"]*")?>/g, (_tag, tag: string) => {
         const name = kind[i++];
         return name ? `<${tag} class="${name}">` : `<${tag}>`;
       })}</tr>`;

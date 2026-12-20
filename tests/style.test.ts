@@ -73,3 +73,39 @@ test("checkCss catches dark mode, bad easing, slow transitions and unguarded hov
   expect(checkCss("x", ".a:hover { color: red; }").length).toBe(1);
   expect(checkCss("x", "@media (hover: hover) and (pointer: fine) { .a:hover { color: red; } } .b { transition: transform 150ms var(--ease-out); }")).toEqual([]);
 });
+
+function hexToRgb(hex: string): [number, number, number] {
+  const clean = hex.replace("#", "");
+  const full = clean.length === 3 ? clean.split("").map((c) => c + c).join("") : clean;
+  return [parseInt(full.slice(0, 2), 16), parseInt(full.slice(2, 4), 16), parseInt(full.slice(4, 6), 16)];
+}
+
+function relativeLuminance([r, g, b]: [number, number, number]): number {
+  const lin = (v: number) => {
+    const s = v / 255;
+    return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+  };
+  return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+}
+
+function contrastRatio(a: string, b: string): number {
+  const l1 = relativeLuminance(hexToRgb(a));
+  const l2 = relativeLuminance(hexToRgb(b));
+  return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+}
+
+test("kowalski.css text tokens meet WCAG contrast floors on every surface", () => {
+  const css = readFileSync(join(import.meta.dir, "..", "static/kowalski.css"), "utf8");
+  const token = (name: string): string => {
+    const m = new RegExp(`--${name}:\\s*(#[0-9a-fA-F]{3,6})\\b`).exec(css);
+    if (!m?.[1]) throw new Error(`missing --${name} token in static/kowalski.css`);
+    return m[1];
+  };
+  const ink = token("ink");
+  const muted = token("muted");
+  for (const surface of ["bg", "chip", "hover", "card"]) {
+    const bg = token(surface);
+    expect(contrastRatio(ink, bg), `--ink on --${surface}`).toBeGreaterThanOrEqual(7.0);
+    expect(contrastRatio(muted, bg), `--muted on --${surface}`).toBeGreaterThanOrEqual(6.5);
+  }
+});

@@ -1,4 +1,6 @@
-# Builds the site and runs the tests on the self-hosted runner on the NixOS desktop.
+# Builds the site and runs every check on the self-hosted runner on the NixOS desktop.
+# Tooling is pinned by flake.nix + flake.lock so no check (xmllint, feedparser/duckdb,
+# frictionless, vnu) is silently skipped in CI.
 name: CI
 
 on:
@@ -15,10 +17,9 @@ concurrency:
 
 jobs:
   check:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: [self-hosted, desktop]
     timeout-minutes: 20
-    env:
-      NIXPKGS: github:NixOS/nixpkgs/0bb8272318b4ca41bf0edc6224df3e3e3046b70d
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -32,8 +33,4 @@ jobs:
 
       - name: Run every check
         run: |
-          tools="let p = (builtins.getFlake \"${NIXPKGS}\").legacyPackages.\${builtins.currentSystem}; in {
-            python = p.python3.withPackages (ps: [ ps.numpy ps.openpyxl ps.beautifulsoup4 ]);
-            inherit (p) bun ruff shellcheck;
-          }"
-          CHECK_PYTHON=python3 CHECK_RUFF=ruff nix shell --impure --expr "${tools}" python bun ruff shellcheck -c scripts/check.sh
+          nix develop --command env CI=true scripts/check.sh

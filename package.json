@@ -1,5 +1,12 @@
 {
   "private": true,
+  "scripts": {
+    "dev": "bun scripts/dev.ts",
+    "test": "bun test",
+    "typecheck": "bun node_modules/.bin/tsc -p tsconfig.json",
+    "check": "scripts/check.sh",
+    "smoke": "bun scripts/smoke-browser.ts"
+  },
   "devDependencies": {
     "typescript": "5.9.3",
     "@types/bun": "^1.4.0",

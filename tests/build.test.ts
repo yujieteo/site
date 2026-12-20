@@ -1,7 +1,8 @@
 import { expect, test } from "bun:test";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { gunzipSync } from "node:zlib";
 
 test("a failed rebuild preserves the last preview and unrelated directories", () => {
   const dir = mkdtempSync(join(tmpdir(), "site-build-"));
@@ -132,6 +133,49 @@ test("the built site passes the release checks", () => {
         }
       });
     }
+    // Verify gzip-static siblings exist for key assets and decompress identically.
+    for (const rel of ["style.css", "api/manifest.json", "index.html"]) {
+      const gzPath = join(out, `${rel}.gz`);
+      if (!existsSync(gzPath)) {
+        problems.push(`${rel}: missing gzip-static sibling ${rel}.gz`);
+      } else {
+        const raw = readFileSync(join(out, rel));
+        const unzipped = gunzipSync(readFileSync(gzPath));
+        if (!unzipped.equals(raw)) problems.push(`${rel}.gz: decompressed bytes differ from ${rel}`);
+      }
+    }
+
+    // Verify total built size stays safely under server/sbin/deploy-only's extracted-size cap (85% headroom).
+    const sumBytes = (dir: string): number => {
+      let total = 0;
+      for (const entry of readdirSync(dir, { withFileTypes: true })) {
+        const p = join(dir, entry.name);
+        total += entry.isDirectory() ? sumBytes(p) : statSync(p).size;
+      }
+      return total;
+    };
+    const root = join(import.meta.dir, "..");
+    const serverDeploy = join(root, "..", "server", "sbin", "deploy-only");
+    let deployCapBytes = 512 * 1024 * 1024;
+    if (existsSync(serverDeploy)) {
+      const m = /-gt\s+(\d+)/.exec(readFileSync(serverDeploy, "utf8"));
+      if (m?.[1]) deployCapBytes = Number(m[1]) * 1024;
+    }
+    const builtBytes = sumBytes(out);
+    if (builtBytes > deployCapBytes * 0.85) {
+      problems.push(`built site is ${(builtBytes / 1048576).toFixed(1)} MiB, exceeding 85% of deploy-only's ${(deployCapBytes / 1048576).toFixed(0)} MiB cap`);
+    }
+
+    // When the sibling server repo is present, verify httpd.conf stays aligned with SERVER_PATHS and gzip-static.
+    const serverHttpd = join(root, "..", "server", "etc", "httpd.conf");
+    if (existsSync(serverHttpd)) {
+      const httpd = readFileSync(serverHttpd, "utf8");
+      if (!/^\s*gzip-static\b/m.test(httpd)) problems.push("server/etc/httpd.conf: missing gzip-static directive");
+      for (const sp of SERVER_PATHS) {
+        if (!httpd.includes(`"${sp}"`)) problems.push(`server/etc/httpd.conf: missing location for SERVER_PATHS entry ${sp}`);
+      }
+    }
+
     expect(problems).toEqual([]);
   } finally {
     rmSync(out, { recursive: true, force: true });
