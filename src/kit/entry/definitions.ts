@@ -65,7 +65,51 @@ interface Msc3Data {
   codes: Msc3Row[];
 }
 
-type GuideMode = "mastery" | "anchors" | "all";
+type DerivGroup = "apex" | "missing_apex" | "core" | "missing_core" | "substrate" | "orphan";
+
+interface DerivParent {
+  code: string;
+  group: DerivGroup;
+  idx: number;
+  rank: number;
+  c3: string;
+  lvl: number;
+  title: string;
+  engine: string;
+  note: string;
+  n: number;
+  sec: number;
+}
+
+interface NewPurePillar {
+  kind: "apex" | "core";
+  label: string;
+  tag: string;
+  tags: string[];
+  n: number;
+  idx: number;
+  rank: number;
+  c3: string;
+  title: string;
+  why: string;
+}
+
+type DerivRow = [parentIdx: number, secIdx: number, relIdx: number, why: string];
+
+interface DerivationsData {
+  meta: {
+    total: number;
+    macro: Record<string, number>;
+    verifier: { n: number; rigorous: number; partial: number; invalid: number };
+    orphan_clusters: [tag: string, count: number, kind: "pure" | "applied"][];
+    new_pure_pillars: NewPurePillar[];
+  };
+  parents: DerivParent[];
+  rels: string[];
+  rows: DerivRow[];
+}
+
+type GuideMode = "mastery" | "anchors" | "tree" | "all";
 
 const GUIDE_MODES: { key: GuideMode; label: string; desc: string }[] = [
   {
@@ -79,10 +123,24 @@ const GUIDE_MODES: { key: GuideMode; label: string; desc: string }[] = [
     desc: "Prose-audited deep definitions from the list (15 unifying apexes with zero redundant coverage and 12 incompressible cores across 21 primary subjects) to study closely so the surrounding theory follows as corollaries. Click any definition to open it immediately.",
   },
   {
+    key: "tree",
+    label: "13,539 derivation tree",
+    desc: "Full-corpus empirical audit of all 13,539 definitions across 26 unifying apexes (15 deployed + 11 missing), 20 incompressible cores (12 deployed + 8 missing), 4 Layer-0 substrates, and 4,893 true orphans. Click any node or orphan pillar to filter the list below and inspect every derivation link.",
+  },
+  {
     key: "all",
     label: "All 533 sub-subjects",
     desc: "Every substantive three-character MSC2020 sub-subject ranked by three-regime Empirical-Bayes apex power (synthesises X upstream → feeds Y downstream subjects). Toggle incompressibility to surface orthogonal deep cores.",
   },
+];
+
+const DERIV_GROUPS: { key: DerivGroup; label: string }[] = [
+  { key: "apex", label: "Deployed apexes (15)" },
+  { key: "missing_apex", label: "Missing apexes (11)" },
+  { key: "core", label: "Deployed cores (12)" },
+  { key: "missing_core", label: "Missing cores (8)" },
+  { key: "substrate", label: "Layer-0 (4)" },
+  { key: "orphan", label: "Orphans (4,893)" },
 ];
 
 interface Data {
@@ -95,6 +153,7 @@ interface Data {
 }
 
 interface Row {
+  idx: number;
   entry: Entry;
   // The place of the entry among its subject's entries: its h2 on the subject page, and its chunk in the Markdown.
   place: number;
@@ -103,6 +162,7 @@ interface Row {
   words: string;
   item?: HTMLLIElement;
   details?: HTMLDetailsElement;
+  derivLine?: HTMLSpanElement;
   loaded: boolean;
 }
 
@@ -173,6 +233,13 @@ const RULES = `
 .defs-guide-meta { font-family: var(--mono); font-size: var(--code); font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; flex: none; }
 .defs-guide-why { padding-left: 36px; font-size: var(--small); line-height: var(--leading); color: var(--muted); }
 .defs-guide-foot { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.defs-deriv-bar { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: 0 0 8px; }
+.defs-deriv-note { margin: 0 0 8px; font-size: var(--code); line-height: var(--leading); color: var(--muted); }
+.defs-deriv-row-wrap { display: flex; align-items: flex-start; gap: 6px; }
+.defs-deriv-row-wrap > .defs-guide-row { flex: 1 1 auto; min-width: 0; }
+.defs-deriv-anchor-btn { flex: none; margin: 6px 4px 0 0; font-size: var(--code); padding: 2px 7px; }
+.defs-deriv-line { grid-column: 2; font-size: var(--code); line-height: var(--leading); color: var(--ink); margin-top: 2px; }
+.defs-deriv-tag { font-family: var(--mono); font-weight: 600; color: var(--blue); margin-right: 5px; }
 .defs [hidden] { display: none !important; }
 `;
 
@@ -353,13 +420,13 @@ async function wire(figure: HTMLElement): Promise<void> {
     const subjTitle = data.subjects[subject]?.[1] ?? "";
     const mechName = entry[8] === undefined ? "" : mechanisms[entry[8]]?.[1] ?? "";
     const words = clean(`${entry[1]} ${entry[2]} ${entry[5]} ${entry[6]} ${subjTitle} ${mechName} #${rank}`);
-    rows.push({ entry, place, rank, learn, words, loaded: false });
+    rows.push({ idx: i, entry, place, rank, learn, words, loaded: false });
   }
   const startDetails = make("details", "defs-start");
   const startSummary = make("summary");
   startSummary.append(
-    document.createTextNode("Top-down mastery: apexes and incompressible cores"),
-    make("span", "defs-start-sub", msc3Data ? `${msc3Data.mastery.length} sub-subjects · ${msc3Data.anchors.length} anchor definitions` : ""),
+    document.createTextNode("Top-down mastery: apexes, incompressible cores & 13,539 derivation tree"),
+    make("span", "defs-start-sub", msc3Data ? `${msc3Data.mastery.length} sub-subjects · ${msc3Data.anchors.length} anchors · 13,539 tree` : ""),
   );
   const startBody = make("div", "defs-start-body");
   const guideBar = make("div", "defs-guide-bar");
@@ -376,21 +443,107 @@ async function wire(figure: HTMLElement): Promise<void> {
   const incompBtn = make("button", "button defs-sort", "Sort by incompressibility");
   incompBtn.type = "button";
   incompBtn.title = "Rank all 533 sub-subjects by orthogonal incompressibility relative to the top 10 generative apexes";
-  guideBar.append(guideModes, incompBtn);
+  const jointBtn = make("button", "button defs-sort", "+ Include joint secondary");
+  jointBtn.type = "button";
+  jointBtn.title = "Also include entries where the selected node is the secondary joint-synthesis parent";
+  jointBtn.hidden = true;
+  guideBar.append(guideModes, incompBtn, jointBtn);
   const guideDesc = make("p", "defs-guide-desc");
+  const derivBar = make("div", "defs-deriv-bar");
+  derivBar.setAttribute("role", "group");
+  derivBar.setAttribute("aria-label", "Derivation tree tier");
+  derivBar.hidden = true;
+  const derivGroupBtns = DERIV_GROUPS.map((dg) => {
+    const b = make("button", "button defs-sort", dg.label);
+    b.type = "button";
+    b.dataset.dgroup = dg.key;
+    return b;
+  });
+  derivBar.append(...derivGroupBtns);
+  const derivNote = make("p", "defs-deriv-note");
+  derivNote.hidden = true;
   const guideList = make("ol", "defs-guide-list");
   const guideFoot = make("div", "defs-guide-foot");
   const guideMoreBtn = make("button", "button", "Show all");
   guideMoreBtn.type = "button";
-  const guideClearBtn = make("button", "button", "Clear MSC filter");
+  const guideClearBtn = make("button", "button", "Clear filter");
   guideClearBtn.type = "button";
   guideClearBtn.hidden = true;
   guideFoot.append(guideMoreBtn, guideClearBtn);
-  startBody.append(guideBar, guideDesc, guideList, guideFoot);
+  startBody.append(guideBar, guideDesc, derivBar, derivNote, guideList, guideFoot);
   startDetails.append(startSummary, startBody);
   startDetails.hidden = msc3Data === null;
 
   box.replaceChildren(startDetails, tools, shown, order, mechNote, notes, pickBox, list, moreWrap);
+
+  let derivData: DerivationsData | null = null;
+  let derivLoading = false;
+  let derivError = false;
+  let derivParentMap = new Map<string, number>();
+
+  function extractOrphanTag(why: string): string {
+    const m = /^\[([a-z0-9][a-z0-9_\-/ ]*)\]/i.exec(why.trim());
+    return m?.[1] ? m[1].trim().toLowerCase() : "untagged";
+  }
+
+  async function ensureDerivations(): Promise<void> {
+    if (derivData || derivLoading) return;
+    derivLoading = true;
+    derivError = false;
+    renderGuide();
+    try {
+      const res = await fetch(`${base}derivations.json`);
+      if (!res.ok) throw new Error(String(res.status));
+      derivData = (await res.json()) as DerivationsData;
+      derivParentMap = new Map(derivData.parents.map((p, i) => [p.code, i]));
+      // Update group button labels with exact loaded totals
+      const countsByGroup = new Map<DerivGroup, number>();
+      const nodesByGroup = new Map<DerivGroup, number>();
+      for (const p of derivData.parents) {
+        countsByGroup.set(p.group, (countsByGroup.get(p.group) ?? 0) + p.n);
+        nodesByGroup.set(p.group, (nodesByGroup.get(p.group) ?? 0) + 1);
+      }
+      const shortLabels: Record<DerivGroup, string> = {
+        apex: "Deployed apexes",
+        missing_apex: "Missing apexes",
+        core: "Deployed cores",
+        missing_core: "Missing cores",
+        substrate: "Layer-0",
+        orphan: "Orphans",
+      };
+      derivGroupBtns.forEach((b) => {
+        const g = b.dataset.dgroup as DerivGroup;
+        const tot = countsByGroup.get(g) ?? 0;
+        const cnt = nodesByGroup.get(g) ?? 0;
+        b.textContent = g === "orphan" ? `${shortLabels[g]} (${tot.toLocaleString("en-US")})` : `${shortLabels[g]} (${cnt} · ${tot.toLocaleString("en-US")})`;
+      });
+    } catch {
+      derivError = true;
+    } finally {
+      derivLoading = false;
+      apply();
+    }
+  }
+
+  function paintDerivLine(row: Row): void {
+    const line = row.derivLine;
+    if (!line) return;
+    if (!derivData || (activeDeriv === "" && guideMode !== "tree")) {
+      line.hidden = true;
+      return;
+    }
+    const d = derivData.rows[row.idx];
+    if (!d) {
+      line.hidden = true;
+      return;
+    }
+    const pCode = derivData.parents[d[0]]?.code ?? "";
+    const sCode = d[1] >= 0 ? derivData.parents[d[1]]?.code ?? "" : "";
+    const rel = derivData.rels[d[2]] ?? "";
+    const tagTxt = sCode !== "" ? `${pCode} + ${sCode} [${rel}]` : `${pCode} [${rel}]`;
+    line.replaceChildren(make("span", "defs-deriv-tag", tagTxt), ...scripted(d[3]));
+    line.hidden = false;
+  }
 
   function buildDetails(row: Row): HTMLDetailsElement {
     const entry = row.entry;
@@ -401,10 +554,15 @@ async function wire(figure: HTMLElement): Promise<void> {
     titleEl.append(make("span", "defs-rank", `#${row.rank}`), document.createTextNode(entry[1]));
     const remember = make("span");
     remember.append(...scripted(entry[2]));
+    const derivLine = make("span", "defs-deriv-line");
+    derivLine.hidden = true;
+    row.derivLine = derivLine;
+    paintDerivLine(row);
     summary.append(
       make("span", `defs-dot defs-k${entry[3]}`),
       titleEl,
       remember,
+      derivLine,
       make("span", "", `${subjTitle} · MSC ${entry[5].replaceAll(" ", ", ")} · ${entry[6].replaceAll(" ", ", ")} · Level ${entry[4]}`),
     );
     details.append(summary, make("div", "defs-body"));
@@ -413,7 +571,10 @@ async function wire(figure: HTMLElement): Promise<void> {
   }
 
   function materialize(row: Row): HTMLLIElement {
-    if (row.item) return row.item;
+    if (row.item) {
+      paintDerivLine(row);
+      return row.item;
+    }
     const item = make("li");
     const details = buildDetails(row);
     item.append(details);
@@ -432,28 +593,63 @@ async function wire(figure: HTMLElement): Promise<void> {
   const initSort = params.get("sort");
   let manualSort: "" | "rank" | "learn" = initSort === "rank" || initSort === "learn" ? initSort : "";
   const initGuide = params.get("guide");
-  let guideMode: GuideMode = initGuide === "mastery" || initGuide === "anchors" || initGuide === "all" ? initGuide : "mastery";
+  let activeDeriv = params.get("deriv") ?? "";
+  let includeJoint = params.get("joint") === "1";
+  let derivGroup: DerivGroup = "apex";
+  let guideMode: GuideMode =
+    initGuide === "mastery" || initGuide === "anchors" || initGuide === "tree" || initGuide === "all"
+      ? initGuide
+      : activeDeriv !== ""
+        ? "tree"
+        : "mastery";
+  if (activeDeriv.startsWith("M")) derivGroup = "missing_apex";
+  else if (activeDeriv.startsWith("C")) derivGroup = "core";
+  else if (activeDeriv.startsWith("K")) derivGroup = "missing_core";
+  else if (activeDeriv.startsWith("S")) derivGroup = "substrate";
+  else if (activeDeriv === "ORPHAN" || activeDeriv.startsWith("tag:") || activeDeriv.startsWith("pillar:")) derivGroup = "orphan";
   let incompOnly = params.get("incomp") === "1";
   let guideExpanded = false;
   let allLimit = 10;
   let activeAnchorIdx = -1;
-  startDetails.open = msc.value === "" && search.value.trim() === "" && mech.value === "";
+  startDetails.open = (msc.value === "" && search.value.trim() === "" && mech.value === "") || activeDeriv !== "" || guideMode === "tree";
 
-  function openAnchorEntry(anchor: AnchorDef): void {
-    const row = rows[anchor.idx];
+  function openEntryInPick(idx: number, label: string): void {
+    const row = rows[idx];
     if (!row) return;
-    activeAnchorIdx = anchor.idx;
+    activeAnchorIdx = idx;
     renderGuide();
     const details = buildDetails(row);
     details.open = true;
-    const roleLabel = anchor.role === "apex" ? "Unifying apex" : "Incompressible core";
-    pickBox.replaceChildren(
-      make("p", "defs-pick-label", `Anchor #${anchor.step} (${roleLabel} · MSC ${anchor.c3}):`),
-      details,
-    );
+    pickBox.replaceChildren(make("p", "defs-pick-label", label), details);
     pickBox.hidden = false;
     void loadInto(row, details);
     pickBox.scrollIntoView({ block: "nearest" });
+  }
+
+  function openAnchorEntry(anchor: AnchorDef): void {
+    const roleLabel = anchor.role === "apex" ? "Unifying apex" : "Incompressible core";
+    openEntryInPick(anchor.idx, `Anchor #${anchor.step} (${roleLabel} · MSC ${anchor.c3}):`);
+  }
+
+  function matchesDeriv(idx: number): boolean {
+    if (activeDeriv === "" || !derivData) return true;
+    const d = derivData.rows[idx];
+    if (!d) return false;
+    if (activeDeriv.startsWith("tag:")) {
+      const wantTag = activeDeriv.slice(4);
+      const orpIdx = derivParentMap.get("ORPHAN") ?? -1;
+      return d[0] === orpIdx && extractOrphanTag(d[3]) === wantTag;
+    }
+    if (activeDeriv.startsWith("pillar:")) {
+      const wantMain = activeDeriv.slice(7);
+      const pillar = derivData.meta.new_pure_pillars.find((p) => p.tag === wantMain);
+      const orpIdx = derivParentMap.get("ORPHAN") ?? -1;
+      if (!pillar || d[0] !== orpIdx) return false;
+      return pillar.tags.includes(extractOrphanTag(d[3]));
+    }
+    const wantIdx = derivParentMap.get(activeDeriv);
+    if (wantIdx === undefined) return true;
+    return d[0] === wantIdx || (includeJoint && d[1] === wantIdx);
   }
 
   function renderGuide(): void {
@@ -466,9 +662,31 @@ async function wire(figure: HTMLElement): Promise<void> {
     incompBtn.hidden = guideMode !== "all";
     incompBtn.dataset.active = String(incompOnly);
     incompBtn.setAttribute("aria-pressed", String(incompOnly));
+    const canJoint = guideMode === "tree" && activeDeriv !== "" && !activeDeriv.startsWith("tag:") && !activeDeriv.startsWith("pillar:") && activeDeriv !== "ORPHAN";
+    jointBtn.hidden = !canJoint;
+    jointBtn.dataset.active = String(includeJoint);
+    jointBtn.setAttribute("aria-pressed", String(includeJoint));
+    derivBar.hidden = guideMode !== "tree";
+    derivGroupBtns.forEach((b) => {
+      const on = b.dataset.dgroup === derivGroup;
+      b.dataset.active = String(on);
+      b.setAttribute("aria-pressed", String(on));
+    });
     const metaMode = GUIDE_MODES.find((g) => g.key === guideMode) ?? GUIDE_MODES[0]!;
     guideDesc.textContent = metaMode.desc;
-    guideClearBtn.hidden = msc.value === "";
+    guideClearBtn.hidden = msc.value === "" && activeDeriv === "";
+    guideClearBtn.textContent = activeDeriv !== "" && msc.value !== "" ? "Clear MSC & tree filters" : activeDeriv !== "" ? "Clear tree filter" : "Clear MSC filter";
+
+    if (guideMode === "tree" && derivData) {
+      const v = derivData.meta.verifier;
+      const pctRig = ((100 * v.rigorous) / v.n).toFixed(1);
+      const pctPart = ((100 * v.partial) / v.n).toFixed(1);
+      const pctInv = ((100 * v.invalid) / v.n).toFixed(1);
+      derivNote.textContent = `Calibrated precision (independent adversarial audit of n=${v.n} A1–A15 derivations): ${v.rigorous}/${v.n} (${pctRig}%) strictly rigorous · ${v.partial}/${v.n} (${pctPart}%) partial/stretch · ${v.invalid}/${v.n} (${pctInv}%) invalid.`;
+      derivNote.hidden = false;
+    } else {
+      derivNote.hidden = true;
+    }
 
     const frag = document.createDocumentFragment();
     if (guideMode === "mastery") {
@@ -538,6 +756,142 @@ async function wire(figure: HTMLElement): Promise<void> {
       }
       guideMoreBtn.hidden = false;
       guideMoreBtn.textContent = guideExpanded ? "Show top 5 of each tier" : `Show all ${msc3Data.anchors.length} anchor definitions`;
+    } else if (guideMode === "tree") {
+      if (derivLoading) {
+        frag.append(make("li", "defs-guide-head", "Loading 13,539-entry derivation index…"));
+        guideMoreBtn.hidden = true;
+      } else if (derivError || !derivData) {
+        frag.append(make("li", "defs-guide-head", "Could not load derivations.json."));
+        guideMoreBtn.hidden = true;
+      } else if (derivGroup !== "orphan") {
+        const nodes = derivData.parents
+          .filter((p) => p.group === derivGroup)
+          .sort((a, b) => b.n - a.n || b.sec - a.sec);
+        const visibleNodes = guideExpanded ? nodes : nodes.slice(0, 8);
+        for (let i = 0; i < visibleNodes.length; i++) {
+          const node = visibleNodes[i]!;
+          const li = make("li");
+          const wrap = make("div", "defs-deriv-row-wrap");
+          const btn = make("button", "defs-guide-row");
+          btn.type = "button";
+          btn.dataset.active = String(activeDeriv === node.code);
+          const top = make("span", "defs-guide-top");
+          const left = make("span", "defs-guide-left");
+          left.append(
+            make("span", "defs-guide-rk", `#${i + 1}`),
+            make("span", "defs-guide-code", node.code),
+            make("span", "defs-guide-name-wrap", node.title),
+          );
+          const secPart = node.sec > 0 ? ` · +${node.sec} joint` : "";
+          const rkPart = node.rank > 0 ? ` · #${node.rank} ${node.c3}` : "";
+          top.append(left, make("span", "defs-guide-meta", `${node.n.toLocaleString("en-US")} prim${secPart}${rkPart}`));
+          const whyText = node.note !== "" ? `${node.engine} — ${node.note}` : node.engine;
+          btn.append(top, make("span", "defs-guide-why", whyText));
+          btn.addEventListener("click", () => {
+            activeDeriv = activeDeriv === node.code ? "" : node.code;
+            manualSort = "";
+            apply();
+          });
+          wrap.append(btn);
+          if (node.idx >= 0) {
+            const openBtn = make("button", "button defs-deriv-anchor-btn", "Anchor");
+            openBtn.type = "button";
+            openBtn.title = `Open anchor definition ${node.code} (#${node.rank})`;
+            openBtn.addEventListener("click", () => openEntryInPick(node.idx, `${node.code} anchor (#${node.rank} · MSC ${node.c3}):`));
+            wrap.append(openBtn);
+          }
+          li.append(wrap);
+          frag.append(li);
+        }
+        guideMoreBtn.hidden = nodes.length <= 8;
+        guideMoreBtn.textContent = guideExpanded ? "Show top 8" : `Show all ${nodes.length} nodes in this tier`;
+      } else {
+        // Orphan view: all-orphans row + 13 pure-math missing apexes + 14 pure-math missing cores + applied tail
+        const orpNode = derivData.parents.find((p) => p.code === "ORPHAN");
+        if (orpNode) {
+          const liAll = make("li");
+          const btnAll = make("button", "defs-guide-row");
+          btnAll.type = "button";
+          btnAll.dataset.active = String(activeDeriv === "ORPHAN");
+          const topAll = make("span", "defs-guide-top");
+          const leftAll = make("span", "defs-guide-left");
+          leftAll.append(make("span", "defs-guide-code", "ORPHAN"), make("span", "defs-guide-name-wrap", "Filter to all 4,893 true orphans"));
+          topAll.append(leftAll, make("span", "defs-guide-meta", `${orpNode.n.toLocaleString("en-US")} entries (36.1%)`));
+          btnAll.append(topAll, make("span", "defs-guide-why", orpNode.note));
+          btnAll.addEventListener("click", () => {
+            activeDeriv = activeDeriv === "ORPHAN" ? "" : "ORPHAN";
+            manualSort = "";
+            apply();
+          });
+          liAll.append(btnAll);
+          frag.append(liAll);
+        }
+        const pureApexes = derivData.meta.new_pure_pillars.filter((p) => p.kind === "apex");
+        const pureCores = derivData.meta.new_pure_pillars.filter((p) => p.kind === "core");
+        const appliedClusters = derivData.meta.orphan_clusters.filter((c) => c[2] === "applied");
+        const sections: [string, NewPurePillar[]][] = [
+          [`Newly discovered pure-math missing apexes (${pureApexes.length})`, guideExpanded ? pureApexes : pureApexes.slice(0, 6)],
+          [`Newly discovered pure-math missing cores & prerequisites (${pureCores.length})`, guideExpanded ? pureCores : pureCores.slice(0, 5)],
+        ];
+        for (const [heading, items] of sections) {
+          frag.append(make("li", "defs-guide-head", heading));
+          for (let i = 0; i < items.length; i++) {
+            const p = items[i]!;
+            const key = `pillar:${p.tag}`;
+            const li = make("li");
+            const wrap = make("div", "defs-deriv-row-wrap");
+            const btn = make("button", "defs-guide-row");
+            btn.type = "button";
+            btn.dataset.active = String(activeDeriv === key);
+            const top = make("span", "defs-guide-top");
+            const left = make("span", "defs-guide-left");
+            left.append(
+              make("span", "defs-guide-rk", `#${i + 1}`),
+              make("span", "defs-guide-code", p.c3 !== "" ? p.c3 : p.tag),
+              make("span", "defs-guide-name-wrap", p.label),
+            );
+            const metaTxt = p.n > 0 ? `${p.n} tagged` : "core cluster";
+            top.append(left, make("span", "defs-guide-meta", p.rank > 0 ? `${metaTxt} · #${p.rank}` : metaTxt));
+            btn.append(top, make("span", "defs-guide-why", p.title !== "" ? `${p.title} — ${p.why}` : p.why));
+            btn.addEventListener("click", () => {
+              activeDeriv = activeDeriv === key ? "" : key;
+              manualSort = "";
+              apply();
+            });
+            wrap.append(btn);
+            if (p.idx >= 0) {
+              const openBtn = make("button", "button defs-deriv-anchor-btn", "Anchor");
+              openBtn.type = "button";
+              openBtn.addEventListener("click", () => openEntryInPick(p.idx, `Orphan pillar anchor (#${p.rank} · MSC ${p.c3}):`));
+              wrap.append(openBtn);
+            }
+            li.append(wrap);
+            frag.append(li);
+          }
+        }
+        frag.append(make("li", "defs-guide-head", `Applied, physical & engineering orphan clusters (${appliedClusters.length} shown)`));
+        for (const [tag, cnt] of guideExpanded ? appliedClusters : appliedClusters.slice(0, 8)) {
+          const key = `tag:${tag}`;
+          const li = make("li");
+          const btn = make("button", "defs-guide-row");
+          btn.type = "button";
+          btn.dataset.active = String(activeDeriv === key);
+          const top = make("span", "defs-guide-top");
+          const left = make("span", "defs-guide-left");
+          left.append(make("span", "defs-guide-code", `[${tag}]`), make("span", "defs-guide-name", "Applied / physical domain cluster"));
+          top.append(left, make("span", "defs-guide-meta", `${cnt} entries`));
+          btn.append(top);
+          btn.addEventListener("click", () => {
+            activeDeriv = activeDeriv === key ? "" : key;
+            manualSort = "";
+            apply();
+          });
+          li.append(btn);
+          frag.append(li);
+        }
+        guideMoreBtn.hidden = false;
+        guideMoreBtn.textContent = guideExpanded ? "Show compact orphan view" : "Show all pure pillars & applied clusters";
+      }
     } else {
       const rankIdx = incompOnly ? 10 : 8;
       const scoreIdx = incompOnly ? 9 : 7;
@@ -582,10 +936,24 @@ async function wire(figure: HTMLElement): Promise<void> {
       guideMode = (b.dataset.guide as GuideMode) ?? "mastery";
       guideExpanded = false;
       allLimit = 10;
-      renderGuide();
-      syncUrl();
+      if (guideMode === "tree" && !derivData) {
+        void ensureDerivations();
+      } else {
+        apply();
+      }
     }),
   );
+  derivGroupBtns.forEach((b) =>
+    b.addEventListener("click", () => {
+      derivGroup = (b.dataset.dgroup as DerivGroup) ?? "apex";
+      guideExpanded = false;
+      renderGuide();
+    }),
+  );
+  jointBtn.addEventListener("click", () => {
+    includeJoint = !includeJoint;
+    apply();
+  });
   incompBtn.addEventListener("click", () => {
     incompOnly = !incompOnly;
     allLimit = 10;
@@ -604,6 +972,8 @@ async function wire(figure: HTMLElement): Promise<void> {
   });
   guideClearBtn.addEventListener("click", () => {
     msc.value = "";
+    activeDeriv = "";
+    includeJoint = false;
     manualSort = "";
     apply();
   });
@@ -635,6 +1005,7 @@ async function wire(figure: HTMLElement): Promise<void> {
       arxiv.value !== "" ||
       level.value !== "" ||
       source.value !== "" ||
+      activeDeriv !== "" ||
       off.size > 0
     );
   }
@@ -694,6 +1065,8 @@ async function wire(figure: HTMLElement): Promise<void> {
     if (off.size > 0) next.set("hide", [...off].sort().join(","));
     if (manualSort !== "") next.set("sort", manualSort);
     if (guideMode !== "mastery") next.set("guide", guideMode);
+    if (activeDeriv !== "") next.set("deriv", activeDeriv);
+    if (includeJoint && activeDeriv !== "") next.set("joint", "1");
     if (incompOnly && guideMode === "all") next.set("incomp", "1");
     const query = next.toString();
     history.replaceState(null, "", `${location.pathname}${query === "" ? "" : `?${query}`}${location.hash}`);
@@ -715,6 +1088,7 @@ async function wire(figure: HTMLElement): Promise<void> {
       const e = row.entry;
       const show = !off.has(e[3]) && (mechIdx < 0 || e[8] === mechIdx) && (level.value === "" || String(e[4]) === level.value) && (bit === 0 || (e[7] & bit) !== 0)
         && (msc.value === "" || mscCodes(e).includes(msc.value)) && (arxiv.value === "" || e[6].split(" ").includes(arxiv.value))
+        && matchesDeriv(row.idx)
         && words.every((w) => row.words.includes(w));
       if (show) {
         matched.push(row);
@@ -882,6 +1256,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   function describe(): string {
     const parts: string[] = [];
     if (search.value.trim() !== "") parts.push(`search "${search.value.trim()}"`);
+    if (activeDeriv !== "") parts.push(`derivation ${activeDeriv}${includeJoint ? " (+joint)" : ""}`);
     for (const select of [mech, msc, arxiv, level, source]) if (select.value !== "") parts.push((select.selectedOptions[0]?.textContent ?? "").replace(/\s*\(\d+\)$/, "").trim());
     if (off.size > 0) parts.push(`kinds: ${KINDS.filter((_, i) => !off.has(i)).map((k) => k.title).join(", ")}`);
     return parts.length === 0 ? "all entries" : parts.join("; ");
@@ -920,6 +1295,9 @@ async function wire(figure: HTMLElement): Promise<void> {
     }, 2500);
   });
 
+  if (guideMode === "tree" || activeDeriv !== "") {
+    void ensureDerivations();
+  }
   apply();
 }
 
