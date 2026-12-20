@@ -271,7 +271,8 @@ function make<K extends keyof HTMLElementTagNameMap>(tag: K, className = "", tex
 // The line to remember an entry by may hold x_1, x^2, f_{*} or f^{!}. The Markdown of an entry already has these as
 // <sub> and <sup>; the list gets plain text, so it applies the same rules here (they match `script` in the build of
 // the entries). The marks \x01 to \x04 stand for the tags until the text is split into nodes.
-function scripted(text: string): (Node | string)[] {
+function scripted(text: string | undefined): (Node | string)[] {
+  if (!text) return [];
   if (!text.includes("_") && !text.includes("^")) return [text];
   const marked = text
     .replace(/(?<![\w\\])_([A-Za-z][^_]*?[A-Za-z.])_(?![\w])/g, "$1")
@@ -321,10 +322,11 @@ async function wire(figure: HTMLElement): Promise<void> {
   const post = base.replace(/data\/$/, "");
   let data: Data;
   let msc3Data: Msc3Data | null = null;
+  const DATA_VER = "20261221-11492";
   try {
     const [answer, msc3Ans] = await Promise.all([
-      fetch(`${base}entries.json`),
-      fetch(`${base}msc3.json`).catch(() => null),
+      fetch(`${base}entries.json?v=${DATA_VER}`),
+      fetch(`${base}msc3.json?v=${DATA_VER}`).catch(() => null),
     ]);
     if (!answer.ok) throw new Error(String(answer.status));
     data = (await answer.json()) as Data;
@@ -518,7 +520,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     derivError = false;
     renderGuide();
     try {
-      const res = await fetch(`${base}derivations.json`);
+      const res = await fetch(`${base}derivations.json?v=${DATA_VER}`);
       if (!res.ok) throw new Error(String(res.status));
       derivData = (await res.json()) as DerivationsData;
       derivParentMap = new Map(derivData.parents.map((p, i) => [p.code, i]));
@@ -568,10 +570,10 @@ async function wire(figure: HTMLElement): Promise<void> {
     const pCode = parent?.code ?? "";
     const sCode = d[1] >= 0 ? derivData.parents[d[1]]?.code ?? "" : "";
     const rel = derivData.rels[d[2]] ?? "";
-    const moveObj = parent && d[3] >= 0 ? parent.moves[d[3]] : undefined;
+    const moveObj = parent && d[3] >= 0 ? parent.moves?.[d[3]] : undefined;
     const moveLabel = moveObj ? ` · ${moveObj.title}` : "";
     const tagTxt = sCode !== "" ? `${pCode} + ${sCode}${moveLabel} [${rel}]` : `${pCode}${moveLabel} [${rel}]`;
-    line.replaceChildren(make("span", "defs-deriv-tag", tagTxt), ...scripted(d[4]));
+    line.replaceChildren(make("span", "defs-deriv-tag", tagTxt), ...scripted(d[4] ?? ""));
     line.hidden = false;
   }
 
