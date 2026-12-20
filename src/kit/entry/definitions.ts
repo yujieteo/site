@@ -93,6 +93,7 @@ interface TrueSummit {
   c3: string;
   lvl: number;
   title: string;
+  slogan?: string;
   plain_idea: string;
   summit_def: string;
   why_true_summit: string;
@@ -110,6 +111,7 @@ interface DerivParent {
   lvl: number;
   short_name: string;
   title: string;
+  slogan?: string;
   plain_idea: string;
   core_def: string;
   how_to_use: string;
@@ -144,12 +146,12 @@ const GUIDE_MODES: { key: GuideMode; label: string; desc: string }[] = [
   {
     key: "tree",
     label: "Direct proof map",
-    desc: "Two-altitude refereed hierarchy across all 11,492 entries: 18 True Maximum-Generality Apexes (Baum–Connes/KK, Gelfand–Naimark C*-Algebras, ∞-Toposes, Microlocal ΨDOs, Langlands, Regularity Structures…) descending into 29 Sweet-Spot Working Apexes (Atiyah–Singer, Spectral Measures, Fourier, Sobolev…), 26 Incompressible Cores, and 8 Foundational Substrates.",
+    desc: "Two-altitude refereed hierarchy across all 11,492 entries with sloganwise direct proofs (Move → Payoff): 17 True Maximum-Generality Apexes (Condensed/Webbed, Stable ∞-Categories, Higher Connections/Lie Groupoids, Takesaki/Markov, Courant/Dirac, Microlocal Sheaves, Non-Abelian Hodge, Langlands, Kasparov KK/Baum–Connes…) descending into 29 Sweet-Spot Working Apexes, 26 Incompressible Cores, and 8 Foundational Substrates.",
   },
   {
     key: "anchors",
-    label: "44 summit & core anchors",
-    desc: "All 18 True Maximum-Generality Summit anchors paired with all 26 referee-verified Incompressible Cores. Click any anchor to read it, or click Proofs to open its specialization ladder and corollaries.",
+    label: "43 summit & core anchors",
+    desc: "All 17 True Maximum-Generality Summit anchors paired with all 26 referee-verified Incompressible Cores. Click any anchor to read it, or click Proofs to open its specialization ladder and sloganwise corollaries.",
   },
   {
     key: "mastery",
@@ -164,7 +166,7 @@ const GUIDE_MODES: { key: GuideMode; label: string; desc: string }[] = [
 ];
 
 const DERIV_GROUPS: { key: DerivGroup; label: string }[] = [
-  { key: "summit", label: "True apexes (18)" },
+  { key: "summit", label: "True apexes (17)" },
   { key: "sweet_apex", label: "Sweet-spot apexes (29)" },
   { key: "incomp_core", label: "Incompressible cores (26)" },
   { key: "substrate", label: "Foundations (8)" },
@@ -354,7 +356,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   const post = base.replace(/data\/$/, "");
   let data: Data;
   let msc3Data: Msc3Data | null = null;
-  const DATA_VER = "20261221-summits";
+  const DATA_VER = "20261221-slogans";
   try {
     const [answer, msc3Ans] = await Promise.all([
       fetch(`${base}entries.json?v=${DATA_VER}`),
@@ -473,8 +475,8 @@ async function wire(figure: HTMLElement): Promise<void> {
   const startDetails = make("details", "defs-start");
   const startSummary = make("summary");
   startSummary.append(
-    document.createTextNode("Top-down mastery: 18 true apexes, 29 sweet-spot apexes & 26 cores"),
-    make("span", "defs-start-sub", msc3Data ? `18 true apexes · 29 sweet-spot · 26 cores · ${data.entries.length.toLocaleString("en-US")} direct proofs` : ""),
+    document.createTextNode("Top-down mastery: 17 true apexes, 29 sweet-spot apexes & 26 cores"),
+    make("span", "defs-start-sub", msc3Data ? `17 true apexes · 29 sweet-spot · 26 cores · ${data.entries.length.toLocaleString("en-US")} slogan proofs` : ""),
   );
   const startBody = make("div", "defs-start-body");
   const guideBar = make("div", "defs-guide-bar");
@@ -745,6 +747,12 @@ async function wire(figure: HTMLElement): Promise<void> {
       actions.append(clrBtn);
       top.append(title, actions);
 
+      const piecesS: Node[] = [top];
+      if (summit.slogan) {
+        const slBox = make("p", "defs-parent-banner");
+        slBox.append(make("strong", "", "Slogan: "), ...scripted(summit.slogan));
+        piecesS.push(slBox);
+      }
       const ideaP = make("p", "defs-hub-idea");
       ideaP.append(make("span", "defs-hub-lbl", "Summit conceptual picture"), ...scripted(summit.plain_idea));
       const defBox = make("p", "defs-hub-def");
@@ -768,7 +776,8 @@ async function wire(figure: HTMLElement): Promise<void> {
         li.append(lTop, lProof, lCav);
         ladder.append(li);
       }
-      hubCard.replaceChildren(top, ideaP, defBox, whyP, ladderHead, ladder);
+      piecesS.push(ideaP, defBox, whyP, ladderHead, ladder);
+      hubCard.replaceChildren(...piecesS);
       hubCard.hidden = false;
       return;
     }
@@ -842,6 +851,11 @@ async function wire(figure: HTMLElement): Promise<void> {
       pieces.push(indBox);
     }
 
+    if (parent.slogan) {
+      const slP = make("p", "defs-hub-habit");
+      slP.append(make("strong", "", "Slogan: "), ...scripted(parent.slogan));
+      pieces.push(slP);
+    }
     const ideaP = make("p", "defs-hub-idea");
     ideaP.append(make("span", "defs-hub-lbl", "Conceptual picture"), ...scripted(parent.plain_idea));
     const defBox = make("p", "defs-hub-def");
@@ -1078,7 +1092,7 @@ async function wire(figure: HTMLElement): Promise<void> {
           );
           const kidsStr = s.children.map((c) => c.code).join(", ");
           top.append(left, make("span", "defs-guide-meta", `${s.n.toLocaleString("en-US")} direct · ↘ ${kidsStr}`));
-          btn.append(top, make("span", "defs-guide-why", s.plain_idea));
+          btn.append(top, make("span", "defs-guide-why", s.slogan || s.plain_idea));
           btn.addEventListener("click", () => {
             selectHub(s.code);
             if (activeDeriv !== "") hubCard.scrollIntoView({ block: "nearest" });
@@ -1118,7 +1132,8 @@ async function wire(figure: HTMLElement): Promise<void> {
           const summitPart = node.summit ? ` · ↘ ${node.summit.summit_code}` : "";
           const rkPart = node.rank > 0 ? ` · #${node.rank} ${node.c3}` : "";
           top.append(left, make("span", "defs-guide-meta", `${node.n.toLocaleString("en-US")} direct${summitPart}${rkPart}`));
-          const whyLine = node.independence ? `${node.plain_idea} [${node.independence.verdict}]` : node.plain_idea;
+          const whyText = node.slogan || node.plain_idea;
+          const whyLine = node.independence ? `${whyText} [${node.independence.verdict}]` : whyText;
           btn.append(top, make("span", "defs-guide-why", whyLine));
           btn.addEventListener("click", () => {
             selectHub(node.code);
