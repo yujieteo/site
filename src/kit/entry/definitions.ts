@@ -71,17 +71,17 @@ const GUIDE_MODES: { key: GuideMode; label: string; desc: string }[] = [
   {
     key: "mastery",
     label: "Mastery sequence",
-    desc: "18-step top-down compression order for readers with mathematical background: 10 generative apexes that collapse whole fields downstream, paired with 8 incompressible cores that resist reduction. Click any code to filter the list below.",
+    desc: "20-step top-down compression order across 20 distinct MSC subjects: 10 generative apexes that collapse whole fields downstream, paired with 10 incompressible cores that resist reduction (88.6% 1-hop sub-subject coverage). Click any code to filter the list below.",
   },
   {
     key: "anchors",
-    label: "25 anchor definitions",
-    desc: "Specific deep definitions from the list (15 unifying apexes and 10 incompressible cores) to study closely so the surrounding theory follows as corollaries. Click any definition to open it immediately.",
+    label: "27 anchor definitions",
+    desc: "Prose-audited deep definitions from the list (15 unifying apexes with zero redundant coverage and 12 incompressible cores across 21 primary subjects) to study closely so the surrounding theory follows as corollaries. Click any definition to open it immediately.",
   },
   {
     key: "all",
     label: "All 533 sub-subjects",
-    desc: "Every substantive three-character MSC2020 sub-subject ranked by bidirectional apex power (advanced depth, upstream subsumption, and downstream cross-subject reach). Toggle incompressibility to surface orthogonal deep cores.",
+    desc: "Every substantive three-character MSC2020 sub-subject ranked by three-regime Empirical-Bayes apex power (synthesises X upstream → feeds Y downstream subjects). Toggle incompressibility to surface orthogonal deep cores.",
   },
 ];
 
@@ -493,6 +493,7 @@ async function wire(figure: HTMLElement): Promise<void> {
             make("span", "defs-guide-name", step.name),
           );
           const right = make("span", "defs-guide-meta", `${step.up}→${step.dn} subjs · L${step.lvl.toFixed(1)} · ${step.n}e`);
+          right.title = `Synthesises ${step.up} upstream subjects and feeds ${step.dn} downstream subjects`;
           top.append(left, right);
           btn.append(top, make("span", "defs-guide-why", step.why));
           btn.addEventListener("click", () => {
