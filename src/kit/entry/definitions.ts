@@ -67,7 +67,7 @@ interface Msc3Data {
   codes: Msc3Row[];
 }
 
-type DerivGroup = "apex" | "missing_apex" | "pure_apex" | "core" | "missing_core" | "substrate" | "orphan";
+type DerivGroup = "summit" | "sweet_apex" | "incomp_core" | "substrate" | "orphan";
 
 interface DerivMove {
   id: string;
@@ -76,9 +76,34 @@ interface DerivMove {
   n: number;
 }
 
+interface SummitChild {
+  code: string;
+  short_name: string;
+  n: number;
+  proof: string;
+  caveat: string;
+}
+
+interface TrueSummit {
+  code: string;
+  branch: string;
+  name: string;
+  idx: number;
+  rank: number;
+  c3: string;
+  lvl: number;
+  title: string;
+  plain_idea: string;
+  summit_def: string;
+  why_true_summit: string;
+  n: number;
+  sec: number;
+  children: SummitChild[];
+}
+
 interface DerivParent {
   code: string;
-  group: DerivGroup;
+  group: "sweet_apex" | "incomp_core" | "substrate" | "orphan";
   idx: number;
   rank: number;
   c3: string;
@@ -93,6 +118,8 @@ interface DerivParent {
   note: string;
   n: number;
   sec: number;
+  summit?: { summit_code: string; summit_name: string; proof: string; caveat: string };
+  independence?: { verdict: string; independence_proof: string };
 }
 
 type DerivRow = [parentIdx: number, secIdx: number, relIdx: number, moveIdx: number, bridge: string];
@@ -105,6 +132,7 @@ interface DerivationsData {
     verifier: { n: number; rigorous: number; minor_caveat?: number; partial?: number; invalid: number; polished_fixes?: number };
     orphan_clusters: [tag: string, count: number, kind: "pure" | "applied"][];
   };
+  summits: TrueSummit[];
   parents: DerivParent[];
   rels: string[];
   rows: DerivRow[];
@@ -116,12 +144,12 @@ const GUIDE_MODES: { key: GuideMode; label: string; desc: string }[] = [
   {
     key: "tree",
     label: "Direct proof map",
-    desc: "Start from any of the 63 Concept Hubs (26 core unifying apexes, 13 pure-math apexes, 20 incompressible cores, 4 undergraduate substrates). Click any hub — such as Spectral Measures (A4) — to read its plain-English conceptual picture, filter by Proof Move, and see a direct 2-step proof of every corollary.",
+    desc: "Two-altitude refereed hierarchy across all 11,492 entries: 18 True Maximum-Generality Apexes (Baum–Connes/KK, Gelfand–Naimark C*-Algebras, ∞-Toposes, Microlocal ΨDOs, Langlands, Regularity Structures…) descending into 29 Sweet-Spot Working Apexes (Atiyah–Singer, Spectral Measures, Fourier, Sobolev…), 26 Incompressible Cores, and 8 Foundational Substrates.",
   },
   {
     key: "anchors",
-    label: "46 anchor definitions",
-    desc: "The empirically audited shortlist of 26 unifying apexes and 20 incompressible cores ordered by corpus capture count. Click any definition to read it, or click Corollaries to open its Proof Moves and every theorem it proves.",
+    label: "44 summit & core anchors",
+    desc: "All 18 True Maximum-Generality Summit anchors paired with all 26 referee-verified Incompressible Cores. Click any anchor to read it, or click Proofs to open its specialization ladder and corollaries.",
   },
   {
     key: "mastery",
@@ -136,12 +164,10 @@ const GUIDE_MODES: { key: GuideMode; label: string; desc: string }[] = [
 ];
 
 const DERIV_GROUPS: { key: DerivGroup; label: string }[] = [
-  { key: "apex", label: "Core apexes (15)" },
-  { key: "missing_apex", label: "Missing apexes (11)" },
-  { key: "pure_apex", label: "Pure-math apexes (13)" },
-  { key: "core", label: "Deployed cores (12)" },
-  { key: "missing_core", label: "Missing cores (8)" },
-  { key: "substrate", label: "Layer-0 (4)" },
+  { key: "summit", label: "True apexes (18)" },
+  { key: "sweet_apex", label: "Sweet-spot apexes (29)" },
+  { key: "incomp_core", label: "Incompressible cores (26)" },
+  { key: "substrate", label: "Foundations (8)" },
   { key: "orphan", label: "Applied & other" },
 ];
 
@@ -254,6 +280,12 @@ const RULES = `
 .defs-hub-lbl { font-family: var(--mono); font-size: var(--code); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); display: block; margin-bottom: 2px; }
 .defs-move-bar { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 8px; }
 .defs-move-recipe { margin: 0; padding: 7px 10px; border-left: 3px solid var(--blue); background: var(--bg); border-radius: 0 4px 4px 0; font-size: var(--small); line-height: var(--leading); color: var(--ink); }
+.defs-ladder { list-style: none; padding: 0; margin: 8px 0 0; border-top: 1px solid var(--line); }
+.defs-ladder > li { border-bottom: 1px solid var(--line); padding: 7px 0; }
+.defs-ladder-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px; margin-bottom: 3px; }
+.defs-ladder-proof { margin: 0 0 2px; font-size: var(--small); line-height: var(--leading); color: var(--ink); }
+.defs-ladder-caveat { margin: 0; font-size: var(--code); line-height: var(--leading); color: var(--muted); }
+.defs-parent-banner { margin: 0 0 8px; padding: 6px 9px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); font-size: var(--code); line-height: var(--leading); color: var(--ink); }
 .defs [hidden] { display: none !important; }
 `;
 
@@ -322,7 +354,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   const post = base.replace(/data\/$/, "");
   let data: Data;
   let msc3Data: Msc3Data | null = null;
-  const DATA_VER = "20261221-11492";
+  const DATA_VER = "20261221-summits";
   try {
     const [answer, msc3Ans] = await Promise.all([
       fetch(`${base}entries.json?v=${DATA_VER}`),
@@ -441,8 +473,8 @@ async function wire(figure: HTMLElement): Promise<void> {
   const startDetails = make("details", "defs-start");
   const startSummary = make("summary");
   startSummary.append(
-    document.createTextNode("Top-down mastery: conceptual apexes, cores & direct proof map"),
-    make("span", "defs-start-sub", msc3Data ? `63 concept hubs · ${msc3Data.anchors.length} anchors · ${data.entries.length.toLocaleString("en-US")} direct proofs` : ""),
+    document.createTextNode("Top-down mastery: 18 true apexes, 29 sweet-spot apexes & 26 cores"),
+    make("span", "defs-start-sub", msc3Data ? `18 true apexes · 29 sweet-spot · 26 cores · ${data.entries.length.toLocaleString("en-US")} direct proofs` : ""),
   );
   const startBody = make("div", "defs-start-body");
   const guideBar = make("div", "defs-guide-bar");
@@ -486,11 +518,11 @@ async function wire(figure: HTMLElement): Promise<void> {
   guideClearBtn.type = "button";
   guideClearBtn.hidden = true;
   const guideLinks = make("span", "defs-guide-links");
-  const handbookPdf = make("a", "", "46 Anchors & Proof Moves PDF (47 pp)");
+  const handbookPdf = make("a", "", "True & Sweet-Spot Apexes + Cores Handbook PDF");
   handbookPdf.href = `${base}all-46-apexes-and-cores.pdf`;
-  const shortlistPdf = make("a", "", "63-Hub Shortlist PDF (16 pp)");
+  const shortlistPdf = make("a", "", "Refereed Master Shortlist PDF");
   shortlistPdf.href = `${base}master-shortlist-13539-audit.pdf`;
-  const compendiumPdf = make("a", "", "Full Direct-Proofs PDF (280 pp)");
+  const compendiumPdf = make("a", "", "Full Direct-Proofs Compendium PDF");
   compendiumPdf.href = `${base}complete-apexes-cores-proofs-and-corollaries.pdf`;
   guideLinks.append(handbookPdf, document.createTextNode("·"), shortlistPdf, document.createTextNode("·"), compendiumPdf);
   guideFoot.append(guideMoreBtn, guideClearBtn, guideLinks);
@@ -508,6 +540,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   let derivLoading = false;
   let derivError = false;
   let derivParentMap = new Map<string, number>();
+  let summitMap = new Map<string, TrueSummit>();
 
   function extractOrphanTag(why: string): string {
     const m = /^\[([a-z0-9][a-z0-9_\-/ ]*)\]/i.exec(why.trim());
@@ -524,20 +557,31 @@ async function wire(figure: HTMLElement): Promise<void> {
       if (!res.ok) throw new Error(String(res.status));
       derivData = (await res.json()) as DerivationsData;
       derivParentMap = new Map(derivData.parents.map((p, i) => [p.code, i]));
+      summitMap = new Map((derivData.summits ?? []).map((s) => [s.code, s]));
+      // Sync initial derivGroup once data is known
+      if (activeDeriv !== "") {
+        if (summitMap.has(activeDeriv)) derivGroup = "summit";
+        else if (activeDeriv === "ORPHAN" || activeDeriv.startsWith("tag:")) derivGroup = "orphan";
+        else {
+          const pIdx = derivParentMap.get(activeDeriv);
+          const p = pIdx !== undefined ? derivData.parents[pIdx] : undefined;
+          if (p) derivGroup = p.group;
+        }
+      }
       // Update group button labels with exact loaded totals
       const countsByGroup = new Map<DerivGroup, number>();
       const nodesByGroup = new Map<DerivGroup, number>();
+      countsByGroup.set("summit", (derivData.summits ?? []).reduce((a, s) => a + s.n, 0));
+      nodesByGroup.set("summit", (derivData.summits ?? []).length);
       for (const p of derivData.parents) {
         countsByGroup.set(p.group, (countsByGroup.get(p.group) ?? 0) + p.n);
         nodesByGroup.set(p.group, (nodesByGroup.get(p.group) ?? 0) + 1);
       }
       const shortLabels: Record<DerivGroup, string> = {
-        apex: "Core apexes",
-        missing_apex: "Missing apexes",
-        pure_apex: "Pure-math apexes",
-        core: "Deployed cores",
-        missing_core: "Missing cores",
-        substrate: "Layer-0",
+        summit: "True apexes",
+        sweet_apex: "Sweet-spot apexes",
+        incomp_core: "Incompressible cores",
+        substrate: "Foundations",
         orphan: "Applied & other",
       };
       derivGroupBtns.forEach((b) => {
@@ -628,17 +672,13 @@ async function wire(figure: HTMLElement): Promise<void> {
   let activeDeriv = params.get("deriv") ?? "";
   let activeMove = params.get("move") ?? "";
   let includeJoint = params.get("joint") === "1";
-  let derivGroup: DerivGroup = "apex";
+  let derivGroup: DerivGroup = "summit";
   let guideMode: GuideMode =
     initGuide === "mastery" || initGuide === "anchors" || initGuide === "tree" || initGuide === "all"
       ? initGuide
       : "tree";
-  if (activeDeriv.startsWith("M")) derivGroup = "missing_apex";
-  else if (activeDeriv.startsWith("OA")) derivGroup = "pure_apex";
-  else if (activeDeriv.startsWith("C")) derivGroup = "core";
-  else if (activeDeriv.startsWith("K")) derivGroup = "missing_core";
-  else if (activeDeriv.startsWith("S")) derivGroup = "substrate";
-  else if (activeDeriv === "ORPHAN" || activeDeriv.startsWith("tag:")) derivGroup = "orphan";
+  if (activeDeriv === "ORPHAN" || activeDeriv.startsWith("tag:")) derivGroup = "orphan";
+  else if (activeDeriv.startsWith("T")) derivGroup = "summit";
   let incompOnly = params.get("incomp") === "1";
   let guideExpanded = false;
   let allLimit = 10;
@@ -652,13 +692,13 @@ async function wire(figure: HTMLElement): Promise<void> {
     } else {
       activeDeriv = code;
       activeMove = "";
-      if (code.startsWith("M")) derivGroup = "missing_apex";
-      else if (code.startsWith("OA")) derivGroup = "pure_apex";
-      else if (code.startsWith("C")) derivGroup = "core";
-      else if (code.startsWith("K")) derivGroup = "missing_core";
-      else if (code.startsWith("S")) derivGroup = "substrate";
+      if (summitMap.has(code)) derivGroup = "summit";
       else if (code === "ORPHAN" || code.startsWith("tag:")) derivGroup = "orphan";
-      else derivGroup = "apex";
+      else {
+        const pIdx = derivParentMap.get(code);
+        const p = pIdx !== undefined ? derivData?.parents[pIdx] : undefined;
+        if (p) derivGroup = p.group;
+      }
     }
     manualSort = "";
     apply();
@@ -670,6 +710,70 @@ async function wire(figure: HTMLElement): Promise<void> {
       hubCard.replaceChildren();
       return;
     }
+    // Case 1: True Maximum-Generality Summit (T1..T18)
+    const summit = summitMap.get(activeDeriv);
+    if (summit) {
+      const top = make("div", "defs-hub-top");
+      const title = make("h3", "defs-hub-title");
+      const secStr = summit.sec > 0 ? ` · +${summit.sec} joint` : "";
+      title.textContent = `${summit.code} · True Apex: ${summit.name} (${summit.n.toLocaleString("en-US")} direct${secStr})`;
+      const actions = make("span", "defs-hub-actions");
+      if (summit.idx >= 0) {
+        const openBtn = make("button", "button defs-sort", "Open summit anchor");
+        openBtn.type = "button";
+        openBtn.addEventListener("click", () => openEntryInPick(summit.idx, `${summit.code} True Summit anchor (#${summit.rank} · MSC ${summit.c3}):`));
+        actions.append(openBtn);
+      }
+      const jBtn = make("button", "button defs-sort", includeJoint ? "Showing primary + joint" : "+ Include joint secondary");
+      jBtn.type = "button";
+      jBtn.dataset.active = String(includeJoint);
+      jBtn.setAttribute("aria-pressed", String(includeJoint));
+      jBtn.addEventListener("click", () => {
+        includeJoint = !includeJoint;
+        apply();
+      });
+      actions.append(jBtn);
+      const clrBtn = make("button", "button", "Clear apex");
+      clrBtn.type = "button";
+      clrBtn.addEventListener("click", () => {
+        activeDeriv = "";
+        activeMove = "";
+        includeJoint = false;
+        manualSort = "";
+        apply();
+      });
+      actions.append(clrBtn);
+      top.append(title, actions);
+
+      const ideaP = make("p", "defs-hub-idea");
+      ideaP.append(make("span", "defs-hub-lbl", "Summit conceptual picture"), ...scripted(summit.plain_idea));
+      const defBox = make("p", "defs-hub-def");
+      defBox.append(make("span", "defs-hub-lbl", "True maximum-generality definition"), ...scripted(summit.summit_def));
+      const whyP = make("p", "defs-hub-habit");
+      whyP.append(make("strong", "", "Why this is the true summit: "), ...scripted(summit.why_true_summit));
+
+      const ladderHead = make("span", "defs-hub-lbl", `Specialization ladder (${summit.children.length} sweet-spot working ${summit.children.length === 1 ? "apex" : "apexes"} — click any to view its Proof Moves):`);
+      const ladder = make("ul", "defs-ladder");
+      for (const ch of summit.children) {
+        const li = make("li");
+        const lTop = make("div", "defs-ladder-top");
+        const chBtn = make("button", "button defs-sort", `↘ ${ch.code} · ${ch.short_name} (${ch.n} direct)`);
+        chBtn.type = "button";
+        chBtn.addEventListener("click", () => selectHub(ch.code));
+        lTop.append(chBtn);
+        const lProof = make("p", "defs-ladder-proof");
+        lProof.append(make("strong", "", "Specialization proof: "), ...scripted(ch.proof));
+        const lCav = make("p", "defs-ladder-caveat");
+        lCav.append(make("strong", "", "Honest caveat: "), ...scripted(ch.caveat));
+        li.append(lTop, lProof, lCav);
+        ladder.append(li);
+      }
+      hubCard.replaceChildren(top, ideaP, defBox, whyP, ladderHead, ladder);
+      hubCard.hidden = false;
+      return;
+    }
+
+    // Case 2: Sweet-Spot Working Apex, Incompressible Core, or Foundational Substrate
     const pIdx = derivParentMap.get(activeDeriv);
     const parent = pIdx !== undefined ? derivData.parents[pIdx] : undefined;
     if (!parent) {
@@ -680,8 +784,16 @@ async function wire(figure: HTMLElement): Promise<void> {
     const top = make("div", "defs-hub-top");
     const title = make("h3", "defs-hub-title");
     const secStr = parent.sec > 0 ? ` · +${parent.sec} joint` : "";
-    title.textContent = `${parent.code} · ${parent.short_name} (${parent.n.toLocaleString("en-US")} direct${secStr})`;
+    const tierPrefix = parent.group === "sweet_apex" ? "Sweet-Spot Apex" : parent.group === "incomp_core" ? "Incompressible Core" : parent.group === "substrate" ? "Foundational Substrate" : "Domain";
+    title.textContent = `${parent.code} · ${tierPrefix}: ${parent.short_name} (${parent.n.toLocaleString("en-US")} direct${secStr})`;
     const actions = make("span", "defs-hub-actions");
+    if (parent.summit) {
+      const upBtn = make("button", "button defs-sort", `↑ True apex: ${parent.summit.summit_code}`);
+      upBtn.type = "button";
+      upBtn.title = `Jump up to True Summit ${parent.summit.summit_code}: ${parent.summit.summit_name}`;
+      upBtn.addEventListener("click", () => selectHub(parent.summit!.summit_code));
+      actions.append(upBtn);
+    }
     if (parent.idx >= 0) {
       const openBtn = make("button", "button defs-sort", "Open anchor definition");
       openBtn.type = "button";
@@ -711,14 +823,33 @@ async function wire(figure: HTMLElement): Promise<void> {
     actions.append(clrBtn);
     top.append(title, actions);
 
+    const pieces: Node[] = [top];
+    if (parent.summit) {
+      const supBox = make("p", "defs-parent-banner");
+      supBox.append(
+        make("strong", "", `Specializes ${parent.summit.summit_code} (${parent.summit.summit_name}): `),
+        ...scripted(parent.summit.proof),
+        document.createTextNode(" — "),
+        make("em", "", `Caveat: ${parent.summit.caveat}`),
+      );
+      pieces.push(supBox);
+    } else if (parent.independence) {
+      const indBox = make("p", "defs-parent-banner");
+      indBox.append(
+        make("strong", "", `Why incompressible (${parent.independence.verdict}): `),
+        ...scripted(parent.independence.independence_proof),
+      );
+      pieces.push(indBox);
+    }
+
     const ideaP = make("p", "defs-hub-idea");
     ideaP.append(make("span", "defs-hub-lbl", "Conceptual picture"), ...scripted(parent.plain_idea));
     const defBox = make("p", "defs-hub-def");
     defBox.append(make("span", "defs-hub-lbl", "Working definition to apply"), ...scripted(parent.core_def));
     const habitP = make("p", "defs-hub-habit");
     habitP.append(make("strong", "", "How to prove corollaries from this: "), ...scripted(parent.how_to_use));
+    pieces.push(ideaP, defBox, habitP);
 
-    const pieces: Node[] = [top, ideaP, defBox, habitP];
     if (parent.moves.length > 0) {
       const mBar = make("div", "defs-move-bar");
       mBar.setAttribute("role", "group");
@@ -784,6 +915,11 @@ async function wire(figure: HTMLElement): Promise<void> {
       const wantTag = activeDeriv.slice(4);
       const orpIdx = derivParentMap.get("ORPHAN") ?? -1;
       return d[0] === orpIdx && extractOrphanTag(d[4]) === wantTag;
+    }
+    const summit = summitMap.get(activeDeriv);
+    if (summit) {
+      const childIdxs = new Set(summit.children.map((c) => derivParentMap.get(c.code)).filter((x): x is number => x !== undefined));
+      return childIdxs.has(d[0]) || (includeJoint && childIdxs.has(d[1]));
     }
     const wantIdx = derivParentMap.get(activeDeriv);
     if (wantIdx === undefined) return true;
@@ -923,11 +1059,48 @@ async function wire(figure: HTMLElement): Promise<void> {
       } else if (derivError || !derivData) {
         frag.append(make("li", "defs-guide-head", "Could not load derivations.json."));
         guideMoreBtn.hidden = true;
+      } else if (derivGroup === "summit") {
+        const summits = derivData.summits ?? [];
+        const visibleSummits = guideExpanded ? summits : summits.slice(0, 10);
+        for (let i = 0; i < visibleSummits.length; i++) {
+          const s = visibleSummits[i]!;
+          const li = make("li");
+          const wrap = make("div", "defs-deriv-row-wrap");
+          const btn = make("button", "defs-guide-row");
+          btn.type = "button";
+          btn.dataset.active = String(activeDeriv === s.code);
+          const top = make("span", "defs-guide-top");
+          const left = make("span", "defs-guide-left");
+          left.append(
+            make("span", "defs-guide-rk", `#${i + 1}`),
+            make("span", "defs-guide-code", s.code),
+            make("span", "defs-guide-name-wrap", s.name),
+          );
+          const kidsStr = s.children.map((c) => c.code).join(", ");
+          top.append(left, make("span", "defs-guide-meta", `${s.n.toLocaleString("en-US")} direct · ↘ ${kidsStr}`));
+          btn.append(top, make("span", "defs-guide-why", s.plain_idea));
+          btn.addEventListener("click", () => {
+            selectHub(s.code);
+            if (activeDeriv !== "") hubCard.scrollIntoView({ block: "nearest" });
+          });
+          wrap.append(btn);
+          if (s.idx >= 0) {
+            const openBtn = make("button", "button defs-deriv-anchor-btn", "Anchor");
+            openBtn.type = "button";
+            openBtn.title = `Open True Summit anchor ${s.code} (#${s.rank})`;
+            openBtn.addEventListener("click", () => openEntryInPick(s.idx, `${s.code} True Summit anchor (#${s.rank} · MSC ${s.c3}):`));
+            wrap.append(openBtn);
+          }
+          li.append(wrap);
+          frag.append(li);
+        }
+        guideMoreBtn.hidden = summits.length <= 10;
+        guideMoreBtn.textContent = guideExpanded ? "Show top 10 true apexes" : `Show all ${summits.length} true maximum-generality apexes`;
       } else if (derivGroup !== "orphan") {
         const nodes = derivData.parents
           .filter((p) => p.group === derivGroup)
           .sort((a, b) => b.n - a.n || b.sec - a.sec);
-        const visibleNodes = guideExpanded ? nodes : nodes.slice(0, 8);
+        const visibleNodes = guideExpanded ? nodes : nodes.slice(0, 10);
         for (let i = 0; i < visibleNodes.length; i++) {
           const node = visibleNodes[i]!;
           const li = make("li");
@@ -942,10 +1115,11 @@ async function wire(figure: HTMLElement): Promise<void> {
             make("span", "defs-guide-code", node.code),
             make("span", "defs-guide-name-wrap", `${node.short_name} — ${node.title}`),
           );
-          const secPart = node.sec > 0 ? ` · +${node.sec} joint` : "";
+          const summitPart = node.summit ? ` · ↘ ${node.summit.summit_code}` : "";
           const rkPart = node.rank > 0 ? ` · #${node.rank} ${node.c3}` : "";
-          top.append(left, make("span", "defs-guide-meta", `${node.n.toLocaleString("en-US")} direct${secPart}${rkPart}`));
-          btn.append(top, make("span", "defs-guide-why", node.plain_idea));
+          top.append(left, make("span", "defs-guide-meta", `${node.n.toLocaleString("en-US")} direct${summitPart}${rkPart}`));
+          const whyLine = node.independence ? `${node.plain_idea} [${node.independence.verdict}]` : node.plain_idea;
+          btn.append(top, make("span", "defs-guide-why", whyLine));
           btn.addEventListener("click", () => {
             selectHub(node.code);
             if (activeDeriv !== "") hubCard.scrollIntoView({ block: "nearest" });
@@ -961,8 +1135,8 @@ async function wire(figure: HTMLElement): Promise<void> {
           li.append(wrap);
           frag.append(li);
         }
-        guideMoreBtn.hidden = nodes.length <= 8;
-        guideMoreBtn.textContent = guideExpanded ? "Show top 8" : `Show all ${nodes.length} hubs in this tier`;
+        guideMoreBtn.hidden = nodes.length <= 10;
+        guideMoreBtn.textContent = guideExpanded ? "Show top 10" : `Show all ${nodes.length} hubs in this tier`;
       } else {
         const orpNode = derivData.parents.find((p) => p.code === "ORPHAN");
         if (orpNode) {
@@ -1059,7 +1233,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   );
   derivGroupBtns.forEach((b) =>
     b.addEventListener("click", () => {
-      derivGroup = (b.dataset.dgroup as DerivGroup) ?? "apex";
+      derivGroup = (b.dataset.dgroup as DerivGroup) ?? "summit";
       guideExpanded = false;
       renderGuide();
     }),
