@@ -356,7 +356,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   const post = base.replace(/data\/$/, "");
   let data: Data;
   let msc3Data: Msc3Data | null = null;
-  const DATA_VER = "20261221-slogans";
+  const DATA_VER = "20261221-slogans2";
   try {
     const [answer, msc3Ans] = await Promise.all([
       fetch(`${base}entries.json?v=${DATA_VER}`),
