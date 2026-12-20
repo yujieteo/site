@@ -233,6 +233,8 @@ const RULES = `
 .defs-guide-meta { font-family: var(--mono); font-size: var(--code); font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; flex: none; }
 .defs-guide-why { padding-left: 36px; font-size: var(--small); line-height: var(--leading); color: var(--muted); }
 .defs-guide-foot { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.defs-guide-links { display: inline-flex; flex-wrap: wrap; gap: 10px; font-size: var(--code); color: var(--muted); }
+.defs-guide-links a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
 .defs-deriv-bar { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: 0 0 8px; }
 .defs-deriv-note { margin: 0 0 8px; font-size: var(--code); line-height: var(--leading); color: var(--muted); }
 .defs-deriv-row-wrap { display: flex; align-items: flex-start; gap: 6px; }
@@ -469,7 +471,13 @@ async function wire(figure: HTMLElement): Promise<void> {
   const guideClearBtn = make("button", "button", "Clear filter");
   guideClearBtn.type = "button";
   guideClearBtn.hidden = true;
-  guideFoot.append(guideMoreBtn, guideClearBtn);
+  const guideLinks = make("span", "defs-guide-links");
+  const shortlistPdf = make("a", "", "Master Shortlist PDF (15 pp)");
+  shortlistPdf.href = `${base}master-shortlist-13539-audit.pdf`;
+  const compendiumPdf = make("a", "", "Full Proofs & 5,394 Corollaries PDF (235 pp)");
+  compendiumPdf.href = `${base}complete-apexes-cores-proofs-and-corollaries.pdf`;
+  guideLinks.append(shortlistPdf, document.createTextNode("·"), compendiumPdf);
+  guideFoot.append(guideMoreBtn, guideClearBtn, guideLinks);
   startBody.append(guideBar, guideDesc, derivBar, derivNote, guideList, guideFoot);
   startDetails.append(startSummary, startBody);
   startDetails.hidden = msc3Data === null;
